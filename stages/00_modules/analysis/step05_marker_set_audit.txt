@@ -1,0 +1,23 @@
+Stage 0 — Step 0.5 Marker-Set (R_m) Audit
+=========================================
+Locked modules covered: 8/8 (M1, M2, M3, M4, M5, M6a, M6b, M7)
+Total required markers across all modules: 35
+Total optional markers excluded from R_m:  2
+Per-module |R_m|:
+  M1: |R_m|=5 (optional=0; full=5/5; partial>=0.67 needs 4/5)
+  M2: |R_m|=5 (optional=0; full=5/5; partial>=0.67 needs 4/5)
+  M3: |R_m|=5 (optional=2; full=5/5; partial>=0.67 needs 4/5)
+  M4: |R_m|=8 (optional=0; full=8/8; partial>=0.67 needs 6/8)
+  M5: |R_m|=4 (optional=0; full=4/4; partial>=0.67 needs 3/4)
+  M6a: |R_m|=3 (optional=0; full=3/3; partial>=0.67 needs 3/3)
+  M6b: |R_m|=4 (optional=0; full=4/4; partial>=0.67 needs 3/4)
+  M7: |R_m|=1 (optional=0; full=1/1; partial>=0.67 needs 1/1)
+
+Invariant checks:
+  - Unique marker IDs:                     PASS
+  - All ECs verified in Step 0.3 table:    PASS
+  - Mislabeled EC 1.2.99.6 excluded:       PASS
+  - Riboflavin ECs excluded from |R_M3|:   PASS
+  - Every locked module has >=1 marker:    PASS
+
+OVERALL STATUS: PASS

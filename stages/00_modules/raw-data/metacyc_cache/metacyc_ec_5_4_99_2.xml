@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-5.4.99.2%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-5.4.99.2&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:METHYL-MALONYL-COA' orgid='META' frameid='METHYL-MALONYL-COA'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:METHYLMALONYL-COA-MUT-ENZRXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <synonym datatype='string'>MCM</synonym>
+        <synonym datatype='string'>(R)-2-methyl-3-oxopropanoyl-CoA CoA carboxylmutase</synonym>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-7741' orgid='META' frameid='CPLX0-7741'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-1137' orgid='META' frameid='ENZRXN66-1137' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-340' orgid='META' frameid='CPLX66-340'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22234' orgid='META' frameid='ENZRXN-22234' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8766' orgid='META' frameid='CPLX-8766'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20217' orgid='META' frameid='ENZRXN-20217' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8465' orgid='META' frameid='CPLX-8465'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-18773' orgid='META' frameid='ENZRXN-18773' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-16261' orgid='META' frameid='MONOMER-16261'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14673' orgid='META' frameid='ENZRXN-14673' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7576' orgid='META' frameid='CPLX-7576'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14485' orgid='META' frameid='ENZRXN-14485' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13591' orgid='META' frameid='MONOMER-13591'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13934' orgid='META' frameid='ENZRXN-13934' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7348' orgid='META' frameid='CPLX-7348'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-8828' orgid='META' frameid='ENZRXN-8828' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYLMALONYL-COA-MUT-RXN' orgid='META' frameid='METHYLMALONYL-COA-MUT-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methylmalonyl-CoA mutase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-8610' orgid='META' frameid='MONOMER-8610'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:SUC-COA' orgid='META' frameid='SUC-COA'/>
+    </right>
+    <ec-number>EC-5.4.99.2
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

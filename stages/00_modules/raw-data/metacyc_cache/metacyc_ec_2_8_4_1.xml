@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-2.8.4.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-2.8.4.1&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:METHYL-COM-HTP-RXN' orgid='META' frameid='METHYL-COM-HTP-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Me-CoM' orgid='META' frameid='Me-CoM'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CPD-1281' orgid='META' frameid='CPD-1281'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-722' orgid='META' frameid='ENZRXN-722' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYL-COM-HTP-RXN' orgid='META' frameid='METHYL-COM-HTP-RXN'/>
+        </reaction>
+        <synonym datatype='string'>methyl-CoM reductase</synonym>
+        <common-name datatype='string'>methyl-coenzyme M reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-668' orgid='META' frameid='CPLX-668'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-721' orgid='META' frameid='ENZRXN-721' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYL-COM-HTP-RXN' orgid='META' frameid='METHYL-COM-HTP-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methyl-coenzyme M reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-664' orgid='META' frameid='CPLX-664'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-561' orgid='META' frameid='ENZRXN-561' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYL-COM-HTP-RXN' orgid='META' frameid='METHYL-COM-HTP-RXN'/>
+        </reaction>
+        <synonym datatype='string'>methyl-coenzyme M reductase</synonym>
+        <synonym datatype='string'>methyl-coenzyme M methylreductase</synonym>
+        <common-name datatype='string'>methyl-CoM reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-501' orgid='META' frameid='CPLX-501'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-341' orgid='META' frameid='ENZRXN-341' detail='low'>
+        <reaction>
+          <Reaction resource='#META:METHYL-COM-HTP-RXN' orgid='META' frameid='METHYL-COM-HTP-RXN'/>
+        </reaction>
+        <synonym datatype='string'>MCR</synonym>
+        <synonym datatype='string'>MR</synonym>
+        <synonym datatype='string'>methyl-CoM reductase</synonym>
+        <synonym datatype='string'>methyl-coenzyme M reductase</synonym>
+        <common-name datatype='string'>2-(methylthio)ethanesulfonate:N-(7-thioheptanoyl)-3-O-phosphothreonine S-(2-sulfoethyl)thiotransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-302' orgid='META' frameid='CPLX-302'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-1282' orgid='META' frameid='CPD-1282'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CH4' orgid='META' frameid='CH4'/>
+    </right>
+    <ec-number>EC-2.8.4.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

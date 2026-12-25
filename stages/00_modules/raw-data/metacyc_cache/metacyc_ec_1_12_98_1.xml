@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.12.98.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.12.98.1&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:COENZYME-F420-HYDROGENASE-RXN' orgid='META' frameid='COENZYME-F420-HYDROGENASE-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Oxidized-Factor-F420' orgid='META' frameid='Oxidized-Factor-F420' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:HYDROGEN-MOLECULE' orgid='META' frameid='HYDROGEN-MOLECULE'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13385' orgid='META' frameid='ENZRXN-13385' detail='low'>
+        <reaction>
+          <Reaction resource='#META:COENZYME-F420-HYDROGENASE-RXN' orgid='META' frameid='COENZYME-F420-HYDROGENASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>factor F&lt;sub&gt;420&lt;/sub&gt;-reducing hydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7202' orgid='META' frameid='CPLX-7202'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Reduced-Factor-F420' orgid='META' frameid='Reduced-Factor-F420' class='true'/>
+    </right>
+    <ec-number>EC-1.12.98.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

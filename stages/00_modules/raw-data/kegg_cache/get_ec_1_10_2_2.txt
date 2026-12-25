@@ -1,0 +1,8 @@
+ENTRY       EC 1.10.2.2       Obsolete  Enzyme
+NAME        Transferred to 7.1.1.8
+CLASS       Oxidoreductases;
+            Acting on diphenols and related substances as donors;
+            With a cytochrome as acceptor
+COMMENT     Transferred entry: quinol-cytochrome-c reductase. Now EC 7.1.1.8, quinol-cytochrome-c reductase
+HISTORY     EC 1.10.2.2 created 1978, modified 2013, deleted 2018
+///

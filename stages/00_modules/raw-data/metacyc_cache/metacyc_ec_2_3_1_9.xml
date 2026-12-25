@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-2.3.1.9%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-2.3.1.9&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-24770' orgid='META' frameid='RXN-24770' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Composite-Reactions' orgid='META' frameid='Composite-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ACYL-COA' orgid='META' frameid='ACYL-COA' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-31926' orgid='META' frameid='ENZRXN-31926' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-24770' orgid='META' frameid='RXN-24770'/>
+        </reaction>
+        <common-name datatype='string'>acetyl-CoA &lt;em&gt;C&lt;/em&gt;-acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-85498' orgid='META' frameid='CPLX-85498'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:3-Oxoacyl-CoAs' orgid='META' frameid='3-Oxoacyl-CoAs' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </right>
+    <ec-number>EC-2.3.1.9</ec-number>
+  </Reaction>
+</ptools-xml>

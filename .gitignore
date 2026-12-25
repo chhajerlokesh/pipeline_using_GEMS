@@ -1,0 +1,49 @@
+# OS & macOS junk (PDF Stage 12.7)
+.DS_Store
+._*
+Thumbs.db
+__MACOSX/
+
+# Legacy / scratch directories (PDF Stage 12.7)
+TRIAL/
+tmp/
+*.tmp
+*.swp
+
+# External tool databases (GTDB-Tk, Bakta, KofamScan, geNomad, antiSMASH, etc.)
+databases/
+*.dmnd
+*.sqlite
+*.db
+
+# Large sequence / alignment / binary data (track SHA256SUMS.txt + SOURCE_PROVENANCE.txt instead)
+*.fna
+*.fasta
+*.fa
+*.faa
+*.ffn
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.gbff
+*.gbk
+*.gz
+*.bz2
+*.zip
+*.tar
+
+# Python, Jupyter & local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.conda/
+
+# Raw solver/tool logs (keep curated analysis/*_audit.txt files tracked)
+*.log

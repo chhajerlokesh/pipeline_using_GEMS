@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-7.1.1.8%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-7.1.1.8&quot;]</query>
+    <num_results>7</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-15829' orgid='META' frameid='RXN-15829' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-CycA1-cytochromes' orgid='META' frameid='Oxidized-CycA1-cytochromes' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-18620' orgid='META' frameid='ENZRXN-18620' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-15829' orgid='META' frameid='RXN-15829'/>
+        </reaction>
+        <common-name datatype='string'>ubiquinol--cytochrome-c reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8219' orgid='META' frameid='CPLX-8219'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Reduced-CycA1-cytochromes' orgid='META' frameid='Reduced-CycA1-cytochromes' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-15816' orgid='META' frameid='RXN-15816' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ETR-Quinols' orgid='META' frameid='ETR-Quinols' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Cytochromes-C-Oxidized' orgid='META' frameid='Cytochromes-C-Oxidized' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <right>an electron-transfer quinone</right>
+    <right>
+      <Protein resource='getxml?META:Cytochromes-C-Reduced' orgid='META' frameid='Cytochromes-C-Reduced' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-18584' orgid='META' frameid='RXN-18584' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-NapC-proteins' orgid='META' frameid='Oxidized-NapC-proteins' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-25587' orgid='META' frameid='ENZRXN-25587' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-18584' orgid='META' frameid='RXN-18584'/>
+        </reaction>
+        <common-name datatype='string'>ubiquinol&amp;mdash;[NapC cytochrome] reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-3241' orgid='META' frameid='CPLX0-3241'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-25580' orgid='META' frameid='ENZRXN-25580' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-18584' orgid='META' frameid='RXN-18584'/>
+        </reaction>
+        <common-name datatype='string'>quinol--cytochrome-&lt;i&gt;c&lt;/i&gt; reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13449' orgid='META' frameid='MONOMER-13449'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Reduced-NapC-proteins' orgid='META' frameid='Reduced-NapC-proteins' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-24947' orgid='META' frameid='RXN-24947' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ETR-Quinols' orgid='META' frameid='ETR-Quinols' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-CymA-Proteins' orgid='META' frameid='Oxidized-CymA-Proteins' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-25581' orgid='META' frameid='ENZRXN-25581' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-24947' orgid='META' frameid='RXN-24947'/>
+        </reaction>
+        <common-name datatype='string'>quinol&amp;mdash;cytochrome-&lt;em&gt;c&lt;/em&gt; reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-20175' orgid='META' frameid='MONOMER-20175'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-32033' orgid='META' frameid='ENZRXN-32033' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-24947' orgid='META' frameid='RXN-24947'/>
+        </reaction>
+        <common-name datatype='string'>quinol&amp;mdash;cytochrome-&lt;em&gt;c&lt;/em&gt; reductase CymA&lt;sub&gt;ES-1&lt;/sub&gt;</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-124842' orgid='META' frameid='MONOMER-124842'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>an electron-transfer quinone</right>
+    <right>
+      <Protein resource='getxml?META:Reduced-CymA-Proteins' orgid='META' frameid='Reduced-CymA-Proteins' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:1.10.2.2-RXN' orgid='META' frameid='1.10.2.2-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Cytochromes-C-Oxidized' orgid='META' frameid='Cytochromes-C-Oxidized' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-5748' orgid='META' frameid='ENZRXN66-5748' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.10.2.2-RXN' orgid='META' frameid='1.10.2.2-RXN'/>
+        </reaction>
+        <common-name datatype='string'>cytochrome &lt;i&gt;bc&lt;/i&gt;&lt;sub&gt;1&lt;/sub&gt; complex</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-558' orgid='META' frameid='CPLX66-558'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-8985' orgid='META' frameid='ENZRXN-8985' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.10.2.2-RXN' orgid='META' frameid='1.10.2.2-RXN'/>
+        </reaction>
+        <common-name datatype='string'>cytochrome &lt;i&gt;c&lt;/i&gt; reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-5321' orgid='META' frameid='CPLX-5321'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-29642' orgid='META' frameid='ENZRXN-29642' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.10.2.2-RXN' orgid='META' frameid='1.10.2.2-RXN'/>
+        </reaction>
+        <common-name datatype='string'>quinol&amp;mdash;cytochrome-&lt;em&gt;c&lt;/em&gt; reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX3O-109' orgid='META' frameid='CPLX3O-109'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <common-name datatype='string'>Q-cycle (mitochondria)</common-name>
+    <right>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Cytochromes-C-Reduced' orgid='META' frameid='Cytochromes-C-Reduced' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-25133' orgid='META' frameid='RXN-25133' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-CycA1-cytochromes' orgid='META' frameid='Oxidized-CycA1-cytochromes' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </left>
+    <right>
+      <Protein resource='getxml?META:Reduced-CycA1-cytochromes' orgid='META' frameid='Reduced-CycA1-cytochromes' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-14107' orgid='META' frameid='RXN-14107' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Menaquinols' orgid='META' frameid='Menaquinols' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Cytochromes-C-Oxidized' orgid='META' frameid='Cytochromes-C-Oxidized' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-27383' orgid='META' frameid='ENZRXN-27383' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14107' orgid='META' frameid='RXN-14107'/>
+        </reaction>
+        <common-name datatype='string'>menaquinol:cytochrome c oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9446' orgid='META' frameid='CPLX-9446'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <synonym datatype='string'>menaquinone:cytochrome c reductase</synonym>
+    <common-name datatype='string'>menaquinol-cytochrome c reductase</common-name>
+    <right>
+      <Compound resource='getxml?META:Menaquinones' orgid='META' frameid='Menaquinones' class='true'/>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Cytochromes-C-Reduced' orgid='META' frameid='Cytochromes-C-Reduced' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <ec-number>EC-7.1.1.8</ec-number>
+  </Reaction>
+</ptools-xml>

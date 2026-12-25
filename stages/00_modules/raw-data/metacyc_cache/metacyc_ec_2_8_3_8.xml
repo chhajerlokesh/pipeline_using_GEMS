@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-2.8.3.8%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-2.8.3.8&quot;]</query>
+    <num_results>3</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:R8-RXN' orgid='META' frameid='R8-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-20' orgid='META' frameid='CPD-20'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ACET' orgid='META' frameid='ACET'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-24909' orgid='META' frameid='ENZRXN-24909' detail='low'>
+        <reaction>
+          <Reaction resource='#META:R8-RXN' orgid='META' frameid='R8-RXN'/>
+        </reaction>
+        <common-name datatype='string'>3-hydroxy-5-oxohexanoyl-CoA:acetate CoA-transferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-6' orgid='META' frameid='MONOMER-6'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-19' orgid='META' frameid='CPD-19'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </right>
+    <ec-number>EC-2.8.3.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-15727' orgid='META' frameid='RXN-15727' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PENTANOYLCOA-CPD' orgid='META' frameid='PENTANOYLCOA-CPD'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ACET' orgid='META' frameid='ACET'/>
+    </left>
+    <common-name datatype='string'>pentanoyl-CoA:acetate CoA-transferase</common-name>
+    <right>
+      <Compound resource='getxml?META:VALERATE' orgid='META' frameid='VALERATE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </right>
+    <ec-number>EC-2.8.3.8</ec-number>
+  </Reaction>
+  <Reaction ID='META:ACECOATRANS-RXN' orgid='META' frameid='ACECOATRANS-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Saturated-Fatty-Acyl-CoA' orgid='META' frameid='Saturated-Fatty-Acyl-CoA' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ACET' orgid='META' frameid='ACET'/>
+    </left>
+    <right>
+      <Compound resource='getxml?META:CPD66-39' orgid='META' frameid='CPD66-39' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </right>
+    <ec-number>EC-2.8.3.8
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

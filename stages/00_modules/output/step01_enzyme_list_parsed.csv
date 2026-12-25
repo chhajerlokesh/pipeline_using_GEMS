@@ -1,0 +1,50 @@
+source_file,source_location,section_num,section_name,subgroup,provisional_module,enzyme_name,ec_raw,ec_tokens,role,workbook_pathway,alternative_to,flags
+Enzyme list.txt,line 2,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Propionyl-CoA carboxylase,6.4.1.3,6.4.1.3,core_listed,,,
+Enzyme list.txt,line 3,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Methylmalonyl-CoA mutase,5.4.99.2,5.4.99.2,core_listed,,,
+Enzyme list.txt,line 4,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Succinyl-CoA synthetase (also known as Succinyl-CoA synthase),6.2.1.5,6.2.1.5,core_listed,,,
+Enzyme list.txt,line 5,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Oxaloacetate decarboxylase,7.2.4.2,7.2.4.2,core_listed,,,
+Enzyme list.txt,line 6,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Succinate dehydrogenase,1.3.5.1,1.3.5.1,core_listed,,,
+Enzyme list.txt,line 7,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Fumarate reductase (Cytoplasmic),,,no_ec_or_complex,,,no_ec_listed;needs_specific_ec_or_ko_in_step03
+Enzyme list.txt,line 8,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Methylmalonyl-CoA carboxyltransferase,2.1.3.1,2.1.3.1,alternative,,,
+Enzyme list.txt,line 9,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Malate dehydrogenase,1.1.1.37,1.1.1.37,alternative,,,
+Enzyme list.txt,line 10,1,Enzymes Involved in Propionate Oxidation,,M1 (provisional),Malic enzyme,1.1.1.38,1.1.1.38,alternative,,,
+Enzyme list.txt,line 12,2,Enzymes Involved in Butyrate Oxidation,,M2 (provisional),Acetyl CoA-transferase (HS-CoA transferase),2.8.3.8,2.8.3.8,core_listed,,,
+Enzyme list.txt,line 13,2,Enzymes Involved in Butyrate Oxidation,,M2 (provisional),Acetyl-CoA C-acetyltransferase (Thiolase),2.3.1.9,2.3.1.9,core_listed,,,
+Enzyme list.txt,line 14,2,Enzymes Involved in Butyrate Oxidation,,M2 (provisional),Butyryl-CoA dehydrogenase,1.3.8.1,1.3.8.1,core_listed,,,
+Enzyme list.txt,line 15,2,Enzymes Involved in Butyrate Oxidation,,M2 (provisional),Butyryl-CoA dehydrogenase / EtfAB complex (Bifurcating),1.3.1.109,1.3.1.109,alternative,,,complex_or_protein_family
+Enzyme list.txt,line 16,2,Enzymes Involved in Butyrate Oxidation,,M2 (provisional),Electron-transferring flavoprotein dehydrogenase (ETF-quinone oxidoreductase),1.5.5.1,1.5.5.1,core_listed,,,
+Enzyme list.txt,line 17,2,Enzymes Involved in Butyrate Oxidation,,M2 (provisional),"Electron-Transferring Flavoproteins (EtfA, EtfB carrier proteins)",,,no_ec_or_complex,,,no_ec_listed;complex_or_protein_family
+Enzyme list.txt,line 19,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Alcohol dehydrogenase (also referred to as Ethanol dehydrogenase),1.1.1.1,1.1.1.1,core_listed,,,
+Enzyme list.txt,line 20,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Aldehyde ferredoxin oxidoreductase,1.2.7.5,1.2.7.5,core_listed,,,
+Enzyme list.txt,line 21,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Aldehyde Dehydrogenase (NAD+),1.2.1.3,1.2.1.3,alternative,,,
+Enzyme list.txt,line 22,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),CoA-acetylating Aldehyde Dehydrogenase,1.2.1.10,1.2.1.10,alternative,,,
+Enzyme list.txt,line 23,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),CO Dehydrogenase/Acetyl-CoA Synthase (CODH/ACS) (Wood–Ljungdahl pathway enzyme),1.2.99.2 / 2.3.1.169,1.2.99.2;2.3.1.169,core_listed,,,multi_ec_entry
+Enzyme list.txt,line 24,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Acetate decarboxylation enzymes,,,no_ec_or_complex,,,no_ec_listed;needs_specific_ec_or_ko_in_step03
+Enzyme list.txt,line 25,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Carbonic anhydrase,4.2.1.1,4.2.1.1,core_listed,,,
+Enzyme list.txt,line 26,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Phosphotransacetylase,2.3.1.8,2.3.1.8,core_listed,,,
+Enzyme list.txt,line 27,3,Enzymes Involved in Ethanol and Acetate Oxidation,,M3 (provisional),Acetate kinase,2.7.2.1,2.7.2.1,core_listed,,,
+Enzyme list.txt,line 30,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Ferrodoxin hydrogenase ([FeFe]/[NiFe]),1.12.7.2,1.12.7.2,core_listed,,,
+Enzyme list.txt,line 31,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Hydrogen dehydrogenase (NAD+) (Hnd),1.12.1.3,1.12.1.3,core_listed,,,
+Enzyme list.txt,line 32,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Coenzyme F420 hydrogenase,1.12.98.1,1.12.98.1,core_listed,,,
+Enzyme list.txt,line 33,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Formate hydrogenlyase,1.2.1.2 + 1.2.99.6,1.2.1.2;1.2.99.6,core_listed,,,multi_ec_entry
+Enzyme list.txt,line 34,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Hox (Hydrogenase involved in confurcation),,,no_ec_or_complex,,,no_ec_listed;complex_or_protein_family
+Enzyme list.txt,line 35,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Ech (Energy-converting hydrogenase),,,no_ec_or_complex,,,no_ec_listed;complex_or_protein_family
+Enzyme list.txt,line 36,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Hydrogenases,M6a (provisional),Ehb (Energy-converting hydrogenase B),,,no_ec_or_complex,,,no_ec_listed;complex_or_protein_family
+Enzyme list.txt,line 38,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Formate Dehydrogenases,M6a (provisional),Formate dehydrogenase,1.17.1.10,1.17.1.10,core_listed,,,
+Enzyme list.txt,line 39,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Formate Dehydrogenases,M6a (provisional),Formate dehydrogenase - N,1.17.1.9,1.17.1.9,core_listed,,,
+Enzyme list.txt,line 40,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Formate Dehydrogenases,M6a (provisional),Periplasmic Formate Dehydrogenase,,,no_ec_or_complex,,,no_ec_listed;needs_specific_ec_or_ko_in_step03
+Enzyme list.txt,line 41,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Formate Dehydrogenases,M6a (provisional),"Membrane-bound, quinone-linked Formate Dehydrogenase",,,no_ec_or_complex,,,no_ec_listed;needs_specific_ec_or_ko_in_step03
+Enzyme list.txt,line 42,4,Enzymes for Mediated Interspecies Electron Transfer (MIET),Formate Dehydrogenases,M6a (provisional),FDH1,,,no_ec_or_complex,,,no_ec_listed;needs_specific_ec_or_ko_in_step03
+Enzyme list.txt,line 44,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),Rnf Complex (Ferrodoxin:NAD+ oxidoreductase),7.2.1.2,7.2.1.2,core_listed,,,
+Enzyme list.txt,line 45,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),Ubiquinol-cytochrome C reductase,1.10.2.2,1.10.2.2,core_listed,,,complex_or_protein_family
+Enzyme list.txt,line 46,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),NADH-quinone oxidoreductase,7.1.1.2,7.1.1.2,core_listed,,,
+Enzyme list.txt,line 47,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),Ferrodoxin - NAD+ reductase,1.18.1.3,1.18.1.3,core_listed,,,
+Enzyme list.txt,line 48,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),c-type Cytochromes (Cyt-C),,,no_ec_or_complex,,,no_ec_listed;complex_or_protein_family
+Enzyme list.txt,line 49,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),Cytochrome b:quinone oxidoreductase,,,no_ec_or_complex,,,no_ec_listed;complex_or_protein_family
+Enzyme list.txt,line 50,5,Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport,,M6b (provisional),Iron-sulfur oxidoreductase,,,no_ec_or_complex,,,no_ec_listed
+Enzyme list.txt,line 52,6,Enzymes Involved in Methanogenesis,,M4 (provisional),Formylmethanofuran dehydrogenase,1.2.99.5,1.2.99.5,core_listed,,,
+Enzyme list.txt,line 53,6,Enzymes Involved in Methanogenesis,,M4 (provisional),Formylmethanofuran-tetrahydromethanopterin N-formyltransferase,2.3.1.101,2.3.1.101,core_listed,,,
+Enzyme list.txt,line 54,6,Enzymes Involved in Methanogenesis,,M4 (provisional),Methenyltetrahydromethanopterin cyclohydrolase,3.5.4.27,3.5.4.27,core_listed,,,
+Enzyme list.txt,line 55,6,Enzymes Involved in Methanogenesis,,M4 (provisional),Methylene-H4MPT-dehydrogenase,1.5.98.1,1.5.98.1,core_listed,,,
+Enzyme list.txt,line 56,6,Enzymes Involved in Methanogenesis,,M4 (provisional),Coenzyme F420-dependent methylene-H4MPT reductase,1.5.98.2,1.5.98.2,core_listed,,,
+Enzyme list.txt,line 57,6,Enzymes Involved in Methanogenesis,,M4 (provisional),Methyl-CoM reductase,2.8.4.1,2.8.4.1,core_listed,,,

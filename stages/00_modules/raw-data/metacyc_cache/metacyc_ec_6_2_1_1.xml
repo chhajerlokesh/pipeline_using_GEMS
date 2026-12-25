@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-6.2.1.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-6.2.1.1&quot;]</query>
+    <num_results>4</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-18447' orgid='META' frameid='RXN-18447' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ISOBUTYRATE' orgid='META' frameid='ISOBUTYRATE'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-25489' orgid='META' frameid='ENZRXN-25489' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-18447' orgid='META' frameid='RXN-18447'/>
+        </reaction>
+        <common-name datatype='string'>isobutanoate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-20125' orgid='META' frameid='MONOMER-20125'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PPI' orgid='META' frameid='PPI'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:AMP' orgid='META' frameid='AMP'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ISOBUTYRYL-COA' orgid='META' frameid='ISOBUTYRYL-COA'/>
+    </right>
+    <ec-number>EC-6.2.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-18448' orgid='META' frameid='RXN-18448' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-16943' orgid='META' frameid='CPD-16943'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-25490' orgid='META' frameid='ENZRXN-25490' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-18448' orgid='META' frameid='RXN-18448'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanoate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-20125' orgid='META' frameid='MONOMER-20125'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:2-METHYL-BUTYRYL-COA' orgid='META' frameid='2-METHYL-BUTYRYL-COA'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PPI' orgid='META' frameid='PPI'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:AMP' orgid='META' frameid='AMP'/>
+    </right>
+    <ec-number>EC-6.2.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-18446' orgid='META' frameid='RXN-18446' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ISOVALERATE' orgid='META' frameid='ISOVALERATE'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-25488' orgid='META' frameid='ENZRXN-25488' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-18446' orgid='META' frameid='RXN-18446'/>
+        </reaction>
+        <common-name datatype='string'>isovalerate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-20124' orgid='META' frameid='MONOMER-20124'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PPI' orgid='META' frameid='PPI'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:AMP' orgid='META' frameid='AMP'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ISOVALERYL-COA' orgid='META' frameid='ISOVALERYL-COA'/>
+    </right>
+    <ec-number>EC-6.2.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ACET' orgid='META' frameid='ACET'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ACS-ENZRXN' orgid='META' frameid='ACS-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <synonym datatype='string'>acetate-CoA ligase</synonym>
+        <synonym datatype='string'>acetyl-coenzyme A synthetase</synonym>
+        <synonym datatype='string'>acyl-activating enzyme</synonym>
+        <synonym datatype='string'>acetyl-activating enzyme</synonym>
+        <synonym datatype='string'>acetate thiokinase</synonym>
+        <synonym datatype='string'>acetate:CoA ligase (AMP-forming)</synonym>
+        <common-name datatype='string'>acetyl-CoA synthetase (AMP-forming)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:ACS-MONOMER' orgid='META' frameid='ACS-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-1411' orgid='META' frameid='ENZRXN3O-1411' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetyl CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:YLR153C-MONOMER' orgid='META' frameid='YLR153C-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-915' orgid='META' frameid='ENZRXN3O-915' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetyl CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:YAL054C-MONOMER' orgid='META' frameid='YAL054C-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-2455' orgid='META' frameid='ENZRXN66-2455' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetyl-coA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:HS05484-MONOMER' orgid='META' frameid='HS05484-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14534' orgid='META' frameid='ENZRXN-14534' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetate:CoA ligase (AMP-forming)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13637' orgid='META' frameid='MONOMER-13637'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-30274' orgid='META' frameid='ENZRXN-30274' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-21790' orgid='META' frameid='MONOMER-21790'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-30490' orgid='META' frameid='ENZRXN-30490' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETATE--COA-LIGASE-RXN' orgid='META' frameid='ACETATE--COA-LIGASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetate&amp;mdash;CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-21856' orgid='META' frameid='MONOMER-21856'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PPI' orgid='META' frameid='PPI'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:AMP' orgid='META' frameid='AMP'/>
+    </right>
+    <ec-number>EC-6.2.1.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

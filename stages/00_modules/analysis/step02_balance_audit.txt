@@ -1,0 +1,26 @@
+Stage 0 — Step 0.2 Balance Verification Audit
+=============================================
+Total entries checked: 11 (10 stoichiometric reactions/half-reactions + 1 regulatory non-flux M7)
+  R01_M1_propionate_ox: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R02_M2_butyrate_ox: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R03_M3_ethanol_ox: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R04_M3_acetate_ox: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R05_M4_hydrogenotrophic_methanogenesis: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R06_M5_acetoclastic_methanogenesis: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R07_M6a_formate_h2_transfer: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R08_M6b_DIET_donor_half: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R09_M6b_DIET_acceptor_half: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R10_M6b_DIET_net: BALANCED (dC=0, dH=0, dO=0, dq=0)
+  R11_M7_quorum_sensing: NON_FLUX_NA (dC=n/a, dH=n/a, dO=n/a, dq=n/a)
+
+DIET electron-cancellation check (2*R08 + R09 == R10): PASS
+MIET vs DIET net equivalence (2*R03 + R05 == R10):     PASS
+
+Buswell CH4 yield cross-checks:
+  - Propionate (R01 + 0.75*R05 + 1*R06): 1.75 vs 1.75 -> PASS
+  - Butyrate (R02 + 0.5*R05 + 2*R06): 2.50 vs 2.50 -> PASS
+  - Ethanol (R03 + 0.5*R05 + 1*R06): 1.50 vs 1.50 -> PASS
+  - Acetate via M5 (R06): 1.00 vs 1.00 -> PASS
+  - Acetate via SAO+M4 (R04 + 1*R05): 1.00 vs 1.00 -> PASS
+
+OVERALL STATUS: PASS

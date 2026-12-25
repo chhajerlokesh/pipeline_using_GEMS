@@ -1,0 +1,356 @@
+# DIET-SynCom Pipeline Flowchart (Top to Bottom)
+
+This flowchart tracks every completed pipeline step from inputs to processing to outputs.
+
+## Stage 0 — Step 0.1: Reaction & Enzyme Inventory
+
+```mermaid
+flowchart TD
+    S01_TITLE["STAGE 0 - STEP 0.1: Reaction and Enzyme Inventory"]
+
+    subgraph IN ["INPUTS (stages/00_modules/raw-data/)"]
+        I1["Enzyme list.txt (57 lines, sections 1-6)"]
+        I2["heat map 12.12.25.xlsx (Sheet1: 56 rows; Sheet2 and Sheet3 empty)"]
+    end
+
+    subgraph DO ["WHAT WAS DONE (code/stage00/stage00_step01_inventory.py)"]
+        P1["1. Parse Enzyme list.txt line by line: sections 1-6, subgroups, raw EC numbers, and Alternative tags"]
+        P2["2. Parse workbook Sheet1 via built-in Python zipfile and XML: columns A-C and Alternative columns I-J"]
+        P3["3. Exclude workbook strain color scores and 7 Theoretical percentage summary rows"]
+        P4["4. Keep raw EC strings verbatim; flag missing ECs, multi-EC entries, non-core riboflavin rows, candidate typo 1.17.19, and duplicate ECs"]
+        P5["5. Combine both sources and compute source diff and exact counts"]
+    end
+
+    subgraph OUT ["OUTPUTS (stages/00_modules/)"]
+        O1["output/step01_enzyme_list_parsed.csv (49 rows: 31 core, 6 alt, 12 no-EC/complex)"]
+        O2["output/step01_workbook_enzymes_parsed.csv (40 rows: 34 core, 5 alt, 1 complex)"]
+        O3["output/step01_combined_inventory.csv (89 rows combined, full traceability)"]
+        O4["output/step01_reaction_list.md (substrate to CH4 overview and tables)"]
+        O5["analysis/step01_source_audit.txt (counts, diff, duplicate checks)"]
+    end
+
+    NEXT["Proceed to Step 0.2 (Balance Reactions)"]
+
+    S01_TITLE --> I1
+    S01_TITLE --> I2
+    I1 --> P1
+    I2 --> P2
+    P2 --> P3
+    P1 --> P4
+    P3 --> P4
+    P4 --> P5
+    P5 --> O1
+    P5 --> O2
+    P5 --> O3
+    P5 --> O4
+    P5 --> O5
+    O3 --> NEXT
+    O4 --> NEXT
+    O5 --> NEXT
+```
+
+---
+
+## Stage 0 — Step 0.2: Balanced Reaction Equations
+
+```mermaid
+flowchart TD
+    S02_TITLE["STAGE 0 - STEP 0.2: Balanced Reaction Equations"]
+
+    subgraph IN02 ["INPUTS"]
+        I02_1["Step 0.1 reaction list (stages/00_modules/output/step01_reaction_list.md)"]
+        I02_2["DIET-SynCom v3 Stage 0 reaction table (pages 4-5) and Buswell yields (page 22)"]
+    end
+
+    subgraph DO02 ["WHAT WAS DONE (code/stage00/stage00_step02_balance.py)"]
+        P02_1["1. Encode chemical formulas (C, H, O, charge) for 11 species including e-"]
+        P02_2["2. Write 10 stoichiometric equations (M1-M6b, DIET donor and acceptor half-reactions separate) plus non-flux M7"]
+        P02_3["3. Verify dC = 0, dH = 0, dO = 0, and dCharge = 0 on both sides of every equation"]
+        P02_4["4. Verify DIET electron cancellation (2 x R08 + R09 = R10) and MIET equivalence (2 x R03 + R05 = R10)"]
+        P02_5["5. Cross-check 5 coupled Buswell CH4 yields (propionate 1.75, butyrate 2.50, ethanol 1.50, acetate 1.00)"]
+    end
+
+    subgraph OUT02 ["OUTPUTS (stages/00_modules/)"]
+        O02_1["output/step02_balanced_reactions.tsv (11 rows, machine-verifiable TSV)"]
+        O02_2["output/step02_balanced_reactions.md (human-readable balanced table and checks)"]
+        O02_3["analysis/step02_balance_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT02["Proceed to Step 0.3 (EC and KO Check)"]
+
+    S02_TITLE --> I02_1
+    S02_TITLE --> I02_2
+    I02_1 --> P02_1
+    I02_2 --> P02_1
+    P02_1 --> P02_2
+    P02_2 --> P02_3
+    P02_3 --> P02_4
+    P02_4 --> P02_5
+    P02_5 --> O02_1
+    P02_5 --> O02_2
+    P02_5 --> O02_3
+    O02_1 --> NEXT02
+    O02_2 --> NEXT02
+    O02_3 --> NEXT02
+```
+
+---
+
+## Stage 0 — Step 0.3: EC Number & KO ID Verification (KEGG Live + Cached)
+
+```mermaid
+flowchart TD
+    S03_TITLE["STAGE 0 - STEP 0.3: Cross-Check EC Numbers and Attach KO IDs"]
+
+    subgraph IN03 ["INPUTS"]
+        I03_1["Step 0.1 combined inventory (43 distinct raw EC tokens + 13 no-EC/complex rows)"]
+        I03_2["3 PDF Stage 0 additions (6.2.1.1, 7.2.1.4, 1.8.98.1)"]
+        I03_3["KEGG REST API (rest.kegg.jp; release enzyme 2026/11/30, ko 2026/12/25)"]
+    end
+
+    subgraph DO03 ["WHAT WAS DONE (code/stage00/stage00_step03_ec_ko_check.py)"]
+        P03_1["1. Query /info/kegg, /get/ec, and /link/ko/ec (98 queries) and cache all raw responses locally"]
+        P03_2["2. Inspect ENTRY Obsolete and NAME Transferred-to headers; follow transfer chains (auto-fetched 1.2.7.4, 1.2.7.12, 7.1.1.8)"]
+        P03_3["3. Apply documented typo fix 1.17.19 to 1.17.1.9"]
+        P03_4["4. Merge workbook duplicates (2.5.1.9 and 2.3.1.184) and attach KO IDs to 59 unique enzyme rows"]
+        P03_5["5. Flag 0-KO ECs (1.2.99.6 and 1.3.1.109), 13 no-EC rows, and pending MetaCyc manual spot-checks"]
+    end
+
+    subgraph OUT03 ["OUTPUTS (stages/00_modules/)"]
+        O03_1["raw-data/kegg_cache/ (98 cached files) and raw-data/metacyc_cache/ (50 cached XML files)"]
+        O03_2["output/step03_ec_verification_kegg_metacyc.tsv (49/49 ECs agreed across KEGG and MetaCyc 30.1)"]
+        O03_3["output/step03_enzyme_ec_ko_mapping.tsv (59 de-duplicated enzyme rows)"]
+        O03_4["output/step03_ec_ko_report.md (corrections, transfers, and full table)"]
+        O03_5["analysis/step03_kegg_audit.txt and analysis/step03_metacyc_audit.txt"]
+    end
+
+    NEXT03["Proceed to Step 0.4 (Lock Module IDs M1-M7)"]
+
+    S03_TITLE --> I03_1
+    S03_TITLE --> I03_2
+    S03_TITLE --> I03_3
+    I03_1 --> P03_1
+    I03_2 --> P03_1
+    I03_3 --> P03_1
+    P03_1 --> P03_2
+    P03_2 --> P03_3
+    P03_3 --> P03_4
+    P03_4 --> P03_5
+    P03_5 --> O03_1
+    P03_5 --> O03_2
+    P03_5 --> O03_3
+    P03_5 --> O03_4
+    P03_5 --> O03_5
+    O03_2 --> NEXT03
+    O03_3 --> NEXT03
+    O03_4 --> NEXT03
+```
+
+---
+
+## Stage 0 — Step 0.4: Lock Fixed Module IDs (M1–M7)
+
+```mermaid
+flowchart TD
+    S04_TITLE["STAGE 0 - STEP 0.4: Lock Fixed Module IDs (M1-M7 with M6a and M6b)"]
+
+    subgraph IN04 ["INPUTS"]
+        I04_1["Step 0.2 balanced reactions (step02_balanced_reactions.tsv, 11 entries)"]
+        I04_2["Step 0.3 KEGG + MetaCyc 30.1 verified ECs (step03_ec_verification_kegg_metacyc.tsv)"]
+    end
+
+    subgraph DO04 ["WHAT WAS DONE (code/stage00/stage00_step04_lock_modules.py)"]
+        P04_1["1. Lock 8 immutable module IDs: M1, M2, M3, M4, M5, M6a, M6b, M7"]
+        P04_2["2. Map 11/11 Step 0.2 reactions to exactly one module ID (0 unmapped, 0 duplicates)"]
+        P04_3["3. Assign 43/43 verified current ECs to modules (6 shared across modules as expected)"]
+        P04_4["4. Explicitly exclude mislabeled EC 1.2.99.6 and isolate optional M3 riboflavin ECs (3.5.4.25, 2.5.1.9)"]
+        P04_5["5. Preserve non-EC items per module for Step 0.5 / Stage 2.4 / Stage 3.6"]
+    end
+
+    subgraph OUT04 ["OUTPUTS (stages/00_modules/)"]
+        O04_1["output/step04_locked_modules.tsv (8 locked module rows + verified KO pools)"]
+        O04_2["output/step04_locked_modules.md (human-readable registry)"]
+        O04_3["analysis/step04_module_lock_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT04["Proceed to Step 0.5 (Define Marker Sets R_m)"]
+
+    S04_TITLE --> I04_1
+    S04_TITLE --> I04_2
+    I04_1 --> P04_1
+    I04_2 --> P04_1
+    P04_1 --> P04_2
+    P04_2 --> P04_3
+    P04_3 --> P04_4
+    P04_4 --> P04_5
+    P04_5 --> O04_1
+    P04_5 --> O04_2
+    P04_5 --> O04_3
+    O04_1 --> NEXT04
+    O04_2 --> NEXT04
+    O04_3 --> NEXT04
+```
+
+---
+
+## Stage 0 — Step 0.5: Marker Sets (`R_m`) with `AND` / `OR` Logic
+
+```mermaid
+flowchart TD
+    S05_TITLE["STAGE 0 - STEP 0.5: Define Marker Sets R_m per Locked Module"]
+
+    subgraph IN05 ["INPUTS"]
+        I05_1["Step 0.3 KEGG + MetaCyc verified EC-KO map (step03_ec_verification_kegg_metacyc.tsv)"]
+        I05_2["Step 0.4 locked module IDs (step04_locked_modules.tsv)"]
+        I05_3["Workbook alternative enzyme rules (Sheet1 cols I-J) and PDF Stage 0/2 notes"]
+    end
+
+    subgraph DO05 ["WHAT WAS DONE (code/stage00/stage00_step05_marker_sets.py)"]
+        P05_1["1. Define 35 required marker slots across M1-M7 (M1=5, M2=5, M3=5, M4=8, M5=4, M6a=3, M6b=4, M7=1)"]
+        P05_2["2. Encode workbook alternatives as explicit OR / AND logic rules"]
+        P05_3["3. Isolate 2 optional riboflavin markers (3.5.4.25, 2.5.1.9) outside |R_M3|"]
+        P05_4["4. Exclude mislabeled EC 1.2.99.6 and handle 0-KO EC 1.3.1.109 via subunit KOs"]
+        P05_5["5. Flag 1.8.98.1 HdrDE vs HdrABC and M6a 2/3=0.667 rounding edge case for Stage 2"]
+    end
+
+    subgraph OUT05 ["OUTPUTS (stages/00_modules/)"]
+        O05_1["output/step05_marker_sets.tsv (37 rows: 35 required + 2 optional)"]
+        O05_2["output/step05_marker_set_summary.tsv (|R_m| and 0.67 partial hit cutoffs)"]
+        O05_3["output/step05_marker_sets.md (human-readable marker table and curations)"]
+        O05_4["analysis/step05_marker_set_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT05["Proceed to Step 0.6 (Record Verbatim Membership Rule)"]
+
+    S05_TITLE --> I05_1
+    S05_TITLE --> I05_2
+    S05_TITLE --> I05_3
+    I05_1 --> P05_1
+    I05_2 --> P05_1
+    I05_3 --> P05_2
+    P05_1 --> P05_2
+    P05_2 --> P05_3
+    P05_3 --> P05_4
+    P05_4 --> P05_5
+    P05_5 --> O05_1
+    P05_5 --> O05_2
+    P05_5 --> O05_3
+    P05_5 --> O05_4
+    O05_1 --> NEXT05
+    O05_2 --> NEXT05
+    O05_3 --> NEXT05
+```
+
+---
+
+## Stage 0 — Step 0.6: Verbatim Membership Rule in Table Header
+
+```mermaid
+flowchart TD
+    S06_TITLE["STAGE 0 - STEP 0.6: Record Verbatim Many-to-Many Membership Rule"]
+
+    subgraph IN06 ["INPUTS"]
+        I06_1["DIET-SynCom v3 PDF page 1: The core rule (6 verbatim bullets)"]
+        I06_2["Step 0.4 locked modules (step04_locked_modules.tsv)"]
+        I06_3["Step 0.5 marker sets (step05_marker_sets.tsv and summary)"]
+    end
+
+    subgraph DO06 ["WHAT WAS DONE (code/stage00/stage00_step06_membership_rule.py)"]
+        P06_1["1. Embed verbatim 6-line membership rule into CSV comment header and Markdown header"]
+        P06_2["2. Merge balanced equations, current ECs, |R_m|, and AND/OR marker logic into one master table"]
+        P06_3["3. Programmatically verify all 9 key verbatim clauses are intact"]
+    end
+
+    subgraph OUT06 ["OUTPUTS (stages/00_modules/)"]
+        O06_1["output/step06_membership_rule_verbatim.md (standalone rule for Stage 9 / Gate 2)"]
+        O06_2["output/step06_module_table_with_rule_header.csv (8 rows + verbatim header)"]
+        O06_3["output/step06_module_table_with_rule_header.md (8 rows + verbatim header)"]
+        O06_4["analysis/step06_rule_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT06["Proceed to Step 0.7 (Keep Both Transfer Scenarios Active)"]
+
+    S06_TITLE --> I06_1
+    S06_TITLE --> I06_2
+    S06_TITLE --> I06_3
+    I06_1 --> P06_1
+    I06_2 --> P06_2
+    I06_3 --> P06_2
+    P06_1 --> P06_3
+    P06_2 --> P06_3
+    P06_3 --> O06_1
+    P06_3 --> O06_2
+    P06_3 --> O06_3
+    P06_3 --> O06_4
+    O06_2 --> NEXT06
+    O06_3 --> NEXT06
+```
+
+---
+
+## Stage 0 — Step 0.7: Active Electron-Transfer Scenarios (MIET & DIET)
+
+```mermaid
+flowchart TD
+    S07_TITLE["STAGE 0 - STEP 0.7: Keep Both Transfer Scenarios Active (STAGE 0 COMPLETE)"]
+
+    subgraph IN07 ["INPUTS"]
+        I07_1["Step 0.2 balanced reactions (R07, R08, R09, R10)"]
+        I07_2["Step 0.6 master module table (M6a and M6b)"]
+    end
+
+    subgraph DO07 ["WHAT WAS DONE (code/stage00/stage00_step07_transfer_scenarios.py)"]
+        P07_1["1. Confirm M6a (MIET, H2/formate) and M6b (DIET, conductive) BOTH stay ACTIVE"]
+        P07_2["2. Document Stage 8.2 GEM exchange coupling and Stage 8.4 eQuilibrator checks per mode"]
+        P07_3["3. Run final Stage 0 end-to-end audit (15/15 deliverables present across Steps 0.1-0.7)"]
+    end
+
+    subgraph OUT07 ["OUTPUTS (stages/00_modules/)"]
+        O07_1["output/step07_transfer_scenarios.tsv (MIET + DIET config table)"]
+        O07_2["output/step07_transfer_scenarios.md (scenario summary and verdicts)"]
+        O07_3["analysis/step07_stage0_completion_audit.txt (STAGE 0: COMPLETE - PASS)"]
+    end
+
+    NEXT07["NEXT STAGE: Stage 1 (Resolve 27 genomes: QC, completeness, GTDB-Tk, FastANI, TYGS, names)"]
+
+    S07_TITLE --> I07_1
+    S07_TITLE --> I07_2
+    I07_1 --> P07_1
+    I07_2 --> P07_1
+    P07_1 --> P07_2
+    P07_2 --> P07_3
+    P07_3 --> O07_1
+    P07_3 --> O07_2
+    P07_3 --> O07_3
+    O07_1 --> NEXT07
+    O07_3 --> NEXT07
+```
+
+---
+
+## Completed Steps Summary Table
+
+| Step | Phase | Items |
+|---|---|---|
+| **0.1** | **Inputs** | `stages/00_modules/raw-data/Enzyme list.txt` (copied from repo `data/PCA_DATA 12.12.25/`); `stages/00_modules/raw-data/heat map 12.12.25.xlsx` (`Sheet1`) |
+| **0.1** | **Script** | `code/stage00/stage00_step01_inventory.py` (Python stdlib only; no external packages or web calls) |
+| **0.1** | **Outputs** | `step01_enzyme_list_parsed.csv` (49 rows); `step01_workbook_enzymes_parsed.csv` (40 rows); `step01_combined_inventory.csv` (89 rows); `step01_reaction_list.md`; `analysis/step01_source_audit.txt` |
+| **0.2** | **Inputs** | `stages/00_modules/output/step01_reaction_list.md`; PDF Stage 0 table (pp. 4–5) & Buswell yields (p. 22) |
+| **0.2** | **Script** | `code/stage00/stage00_step02_balance.py` (Python stdlib only; atom, charge, e⁻, and Buswell verification) |
+| **0.2** | **Outputs** | `step02_balanced_reactions.tsv` (11 rows, **ALL PASS**); `step02_balanced_reactions.md`; `analysis/step02_balance_audit.txt` |
+| **0.3** | **Inputs** | `step01_combined_inventory.csv` (43 ECs + no-EC rows); 3 PDF `†` additions (`6.2.1.1`, `7.2.1.4`, `1.8.98.1`); KEGG REST API + MetaCyc 30.1 (`websvc.biocyc.org`) |
+| **0.3** | **Script** | `code/stage00/stage00_step03_ec_ko_check.py` + `code/stage00/stage00_step03_metacyc_check.py` (stdlib only; local raw caches for offline replay) |
+| **0.3** | **Outputs** | `raw-data/kegg_cache/` & `metacyc_cache/`; `step03_ec_verification.tsv`; `step03_ec_verification_kegg_metacyc.tsv` (**49/49 agree**); `step03_enzyme_ec_ko_mapping.tsv` (59 rows); `step03_ec_ko_report.md`; `analysis/step03_kegg_audit.txt` & `step03_metacyc_audit.txt` |
+| **0.4** | **Inputs** | `step02_balanced_reactions.tsv` (11 entries); `step03_ec_verification_kegg_metacyc.tsv` (49 rows) |
+| **0.4** | **Script** | `code/stage00/stage00_step04_lock_modules.py` (Python stdlib only; enforces unique IDs and 100% mapping) |
+| **0.4** | **Outputs** | `step04_locked_modules.tsv` (8 rows); `step04_locked_modules.md`; `analysis/step04_module_lock_audit.txt` (**PASS**) |
+| **0.5** | **Inputs** | `step03_ec_verification_kegg_metacyc.tsv`; `step04_locked_modules.tsv`; workbook alt rules & PDF Stage 0/2 notes |
+| **0.5** | **Script** | `code/stage00/stage00_step05_marker_sets.py` (Python stdlib only; validates unique IDs, EC verification, exclusions) |
+| **0.5** | **Outputs** | `step05_marker_sets.tsv` (37 rows); `step05_marker_set_summary.tsv` (8 rows); `step05_marker_sets.md`; `analysis/step05_marker_set_audit.txt` (**PASS**) |
+| **0.6** | **Inputs** | PDF p. 1 core rule; `step04_locked_modules.tsv`; `step05_marker_sets.tsv` & summary |
+| **0.6** | **Script** | `code/stage00/stage00_step06_membership_rule.py` (Python stdlib only; verifies 9/9 verbatim clauses) |
+| **0.6** | **Outputs** | `step06_membership_rule_verbatim.md`; `step06_module_table_with_rule_header.csv` & `.md`; `analysis/step06_rule_audit.txt` (**PASS**) |
+| **0.7** | **Inputs** | `step02_balanced_reactions.tsv` (`R07`–`R10`); `step06_module_table_with_rule_header.csv` (`M6a`, `M6b`) |
+| **0.7** | **Script** | `code/stage00/stage00_step07_transfer_scenarios.py` (Python stdlib only; full Stage 0 audit) |
+| **0.7** | **Outputs** | `step07_transfer_scenarios.tsv` & `.md`; `analysis/step07_stage0_completion_audit.txt` (**STAGE 0 COMPLETE — PASS**) |
+| **Next** | **Stage 1** | Resolve 27 genomes (`01_genomes`) |

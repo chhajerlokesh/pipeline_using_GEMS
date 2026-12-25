@@ -1,0 +1,52 @@
+ENTRY       EC 1.2.99.6                 Enzyme
+NAME        carboxylate reductase;
+            aldehyde:(acceptor) oxidoreductase
+CLASS       Oxidoreductases;
+            Acting on the aldehyde or oxo group of donors;
+            With unknown physiological acceptors
+SYSNAME     aldehyde:acceptor oxidoreductase
+REACTION    an aldehyde + acceptor + H2O = a carboxylate + reduced acceptor [RN:R00544]
+ALL_REAC    R00544 > R00326 R00638
+SUBSTRATE   aldehyde [CPD:C00071];
+            acceptor [CPD:C00028];
+            H2O [CPD:C00001]
+PRODUCT     carboxylate [CPD:C00060];
+            reduced acceptor [CPD:C00030]
+COMMENT     Contains bis(tungstenpterin) cofactor, FAD, and iron-sulfur clusters. While the physiological electron acceptor is thought to be ferredoxin, the enzyme from Aromatoleum aromaticum can use benzyl viologen, NAD+, and molecular hydrogen. Unlike some other aldehyde oxidorductases, in the presence of strong reductants this enzyme is able to catalyse the reverse reaction, reducing non-activated acids to aldehydes. cf. EC 1.2.7.5, aldehyde ferredoxin oxidoreductase.
+HISTORY     EC 1.2.99.6 created 1992
+REFERENCE   1  [PMID:2550230]
+  AUTHORS   White H, Strobl G, Feicht R, Simon H.
+  TITLE     Carboxylic acid reductase: a new tungsten enzyme catalyses the reduction of non-activated carboxylic acids to aldehydes.
+  JOURNAL   Eur J Biochem 184:89-96 (1989)
+            DOI:10.1111/j.1432-1033.1989.tb14993.x
+REFERENCE   2  [PMID:24214948]
+  AUTHORS   Debnar-Daumler C, Seubert A, Schmitt G, Heider J.
+  TITLE     Simultaneous involvement of a tungsten-containing aldehyde:ferredoxin oxidoreductase and a phenylacetaldehyde dehydrogenase in anaerobic phenylalanine metabolism.
+  JOURNAL   J Bacteriol 196:483-92 (2014)
+            DOI:10.1128/JB.00980-13
+REFERENCE   3  [PMID:28784814]
+  AUTHORS   Schmitt G, Arndt F, Kahnt J, Heider J.
+  TITLE     Adaptations to a Loss-of-Function Mutation in the Betaproteobacterium Aromatoleum aromaticum: Recruitment of Alternative Enzymes for Anaerobic Phenylalanine Degradation.
+  JOURNAL   J Bacteriol 199:JB.00383-17 (2017)
+            DOI:10.1128/JB.00383-17
+REFERENCE   4  [PMID:30766522]
+  AUTHORS   Arndt F, Schmitt G, Winiarska A, Saft M, Seubert A, Kahnt J, Heider J.
+  TITLE     Characterization of an Aldehyde Oxidoreductase From the Mesophilic Bacterium Aromatoleum aromaticum EbN1, a Member of a New Subfamily of Tungsten-Containing Enzymes.
+  JOURNAL   Front Microbiol 10:71 (2019)
+            DOI:10.3389/fmicb.2019.00071
+REFERENCE   5  [PMID:35874620]
+  AUTHORS   Winiarska A, Hege D, Gemmecker Y, Krysciak-Czerwenka J, Seubert A, Heider J, Szaleniec M.
+  TITLE     Tungsten Enzyme Using Hydrogen as an Electron Donor to Reduce Carboxylic Acids and NAD().
+  JOURNAL   ACS Catal 12:8707-8717 (2022)
+            DOI:10.1021/acscatal.2c02147
+REFERENCE   6  [PMID:3726735]
+  AUTHORS   Rasbach DA, Basarab RM, Friedlander M, Harrison TS.
+  TITLE     Thallium-technetium subtraction scanning for preoperative localization of adenomas of the parathyroid gland.
+  JOURNAL   Surg Gynecol Obstet 163:82-4 (1986)
+PATHWAY     ec00620  Pyruvate metabolism
+DBLINKS     ExplorEnz - The Enzyme Database: 1.2.99.6
+            IUBMB Enzyme Nomenclature: 1.2.99.6
+            ExPASy - ENZYME nomenclature database: 1.2.99.6
+            BRENDA, the Enzyme Database: 1.2.99.6
+            CAS: 125008-36-8
+///

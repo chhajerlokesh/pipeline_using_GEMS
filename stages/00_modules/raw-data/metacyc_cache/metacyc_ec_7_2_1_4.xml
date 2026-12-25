@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-7.2.1.4%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-7.2.1.4&quot;]</query>
+    <num_results>2</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-23967' orgid='META' frameid='RXN-23967' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Transport-Reactions' orgid='META' frameid='Transport-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CoM' orgid='META' frameid='CoM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CPD-9' orgid='META' frameid='CPD-9'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NA+' orgid='META' frameid='NA+'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-541' orgid='META' frameid='ENZRXN-541' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-23967' orgid='META' frameid='RXN-23967'/>
+        </reaction>
+        <synonym datatype='string'>methyl-H&lt;SUB&gt;4&lt;/SUB&gt;SPT:coenzyme M methyltransferase</synonym>
+        <synonym datatype='string'>methyl-H&lt;SUB&gt;4&lt;/SUB&gt;SPT:CoM methyltransferase</synonym>
+        <common-name datatype='string'>tetrahydrosarcinapterin S-methyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-481' orgid='META' frameid='CPLX-481'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-362' orgid='META' frameid='ENZRXN-362' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-23967' orgid='META' frameid='RXN-23967'/>
+        </reaction>
+        <synonym datatype='string'>methyl-H&lt;SUB&gt;4&lt;/SUB&gt;SPT:coenzyme M methyltransferase</synonym>
+        <common-name datatype='string'>5-methyl-tetrahydrosarcinapterin:CoM methyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-322' orgid='META' frameid='CPLX-322'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Me-CoM' orgid='META' frameid='Me-CoM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-8' orgid='META' frameid='CPD-8'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NA+' orgid='META' frameid='NA+'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-7.2.1.4</ec-number>
+  </Reaction>
+  <Reaction ID='META:2.1.1.86-RXN' orgid='META' frameid='2.1.1.86-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Transport-Reactions' orgid='META' frameid='Transport-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CoM' orgid='META' frameid='CoM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:METHYL-THMPT' orgid='META' frameid='METHYL-THMPT'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NA+' orgid='META' frameid='NA+'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN2065-393' orgid='META' frameid='ENZRXN2065-393' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.1.1.86-RXN' orgid='META' frameid='2.1.1.86-RXN'/>
+        </reaction>
+        <common-name datatype='string'>tetrahydromethanopterin S-methyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX2065-6' orgid='META' frameid='CPLX2065-6'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-702' orgid='META' frameid='ENZRXN-702' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.1.1.86-RXN' orgid='META' frameid='2.1.1.86-RXN'/>
+        </reaction>
+        <synonym datatype='string'>tetrahydromethanopterin S-methyltransferase</synonym>
+        <synonym datatype='string'>N&lt;SUP&gt;5&lt;/SUP&gt;-methyltetrahydromethanopterin-coenzyme M methyltransferase</synonym>
+        <synonym datatype='string'>5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferase</synonym>
+        <common-name datatype='string'>methyl-H&lt;SUB&gt;4&lt;/SUB&gt;MPT:coenzyme M methyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-643' orgid='META' frameid='CPLX-643'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Me-CoM' orgid='META' frameid='Me-CoM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:THMPT' orgid='META' frameid='THMPT'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NA+' orgid='META' frameid='NA+'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-7.2.1.4
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

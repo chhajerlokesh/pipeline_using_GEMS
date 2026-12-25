@@ -1,0 +1,8 @@
+ENTRY       EC 1.2.1.2        Obsolete  Enzyme
+NAME        Transferred to 1.17.1.9
+CLASS       Oxidoreductases;
+            Acting on the aldehyde or oxo group of donors;
+            With NAD+ or NADP+ as acceptor
+COMMENT     Transferred entry: formate dehydrogenase. Now EC 1.17.1.9, formate dehydrogenase
+HISTORY     EC 1.2.1.2 created 1961, deleted 2017
+///

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-7.2.1.2%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-7.2.1.2&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:TRANS-RXN-276' orgid='META' frameid='TRANS-RXN-276' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Transport-Reactions' orgid='META' frameid='Transport-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Protein resource='getxml?META:Reduced-ferredoxins' orgid='META' frameid='Reduced-ferredoxins' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NA+' orgid='META' frameid='NA+'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-29641' orgid='META' frameid='ENZRXN-29641' detail='low'>
+        <reaction>
+          <Reaction resource='#META:TRANS-RXN-276' orgid='META' frameid='TRANS-RXN-276'/>
+        </reaction>
+        <common-name datatype='string'>ferredoxin&amp;mdash;NAD&lt;small&gt;&lt;sup&gt;+&lt;/sup&gt;&lt;/small&gt; oxidoreductase (Na&lt;small&gt;&lt;sup&gt;+&lt;/sup&gt;&lt;/small&gt;-transporting)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9534' orgid='META' frameid='CPLX-9534'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:Oxidized-ferredoxins' orgid='META' frameid='Oxidized-ferredoxins' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NA+' orgid='META' frameid='NA+'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-7.2.1.2
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

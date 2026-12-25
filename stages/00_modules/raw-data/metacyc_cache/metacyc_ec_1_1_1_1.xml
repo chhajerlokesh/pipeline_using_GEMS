@@ -1,0 +1,1095 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.1.1.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.1.1.1&quot;]</query>
+    <num_results>18</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-10915' orgid='META' frameid='RXN-10915' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-11497' orgid='META' frameid='CPD-11497'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16972' orgid='META' frameid='ENZRXN-16972' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10915' orgid='META' frameid='RXN-10915'/>
+        </reaction>
+        <common-name datatype='string'>3-methoxy-4-hydroxyphenylglycol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-101' orgid='META' frameid='CPLX66-101'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <common-name datatype='string'>3,4-dihydroxyphenylglycol dehydrogenase</common-name>
+    <right>
+      <Compound resource='getxml?META:CPD-11876' orgid='META' frameid='CPD-11876'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-7657' orgid='META' frameid='RXN-7657' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ISOBUTANOL' orgid='META' frameid='ISOBUTANOL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4173' orgid='META' frameid='ENZRXN3O-4173' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7657' orgid='META' frameid='RXN-7657'/>
+        </reaction>
+        <common-name datatype='string'>isobutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4171' orgid='META' frameid='ENZRXN3O-4171' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7657' orgid='META' frameid='RXN-7657'/>
+        </reaction>
+        <common-name datatype='string'>isobutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4168' orgid='META' frameid='ENZRXN3O-4168' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7657' orgid='META' frameid='RXN-7657'/>
+        </reaction>
+        <common-name datatype='string'>isobutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4167' orgid='META' frameid='ENZRXN3O-4167' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7657' orgid='META' frameid='RXN-7657'/>
+        </reaction>
+        <common-name datatype='string'>isobutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12297' orgid='META' frameid='ENZRXN-12297' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7657' orgid='META' frameid='RXN-7657'/>
+        </reaction>
+        <common-name datatype='string'>isobutanol:NAD+ oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7009' orgid='META' frameid='CPLX-7009'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-7000' orgid='META' frameid='CPD-7000'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-7693' orgid='META' frameid='RXN-7693' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-7032' orgid='META' frameid='CPD-7032'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4141' orgid='META' frameid='ENZRXN3O-4141' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7693' orgid='META' frameid='RXN-7693'/>
+        </reaction>
+        <common-name datatype='string'>3-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4139' orgid='META' frameid='ENZRXN3O-4139' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7693' orgid='META' frameid='RXN-7693'/>
+        </reaction>
+        <common-name datatype='string'>3-methlbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4136' orgid='META' frameid='ENZRXN3O-4136' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7693' orgid='META' frameid='RXN-7693'/>
+        </reaction>
+        <common-name datatype='string'>3-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4131' orgid='META' frameid='ENZRXN3O-4131' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7693' orgid='META' frameid='RXN-7693'/>
+        </reaction>
+        <common-name datatype='string'>3-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-19499' orgid='META' frameid='ENZRXN-19499' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7693' orgid='META' frameid='RXN-7693'/>
+        </reaction>
+        <common-name datatype='string'>3-methylbutanal dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-101' orgid='META' frameid='CPLX66-101'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12303' orgid='META' frameid='ENZRXN-12303' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7693' orgid='META' frameid='RXN-7693'/>
+        </reaction>
+        <common-name datatype='string'>3-methylbutanol:NAD+ oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7009' orgid='META' frameid='CPLX-7009'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-7031' orgid='META' frameid='CPD-7031'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ETOH' orgid='META' frameid='ETOH'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ADHP-ENZRXN' orgid='META' frameid='ADHP-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <synonym datatype='string'>ethanol dehydrogenase/acetaldehyde reductase</synonym>
+        <synonym datatype='string'>alcohol dehydrogenase, propanol-preferring</synonym>
+        <synonym datatype='string'>aldehyde reductase</synonym>
+        <synonym datatype='string'>alcohol:NAD+ oxidoreductase</synonym>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-8015' orgid='META' frameid='CPLX0-8015'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-26775' orgid='META' frameid='ENZRXN-26775' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <synonym datatype='string'>acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)</synonym>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:ADHE-CPLX' orgid='META' frameid='ADHE-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-19503' orgid='META' frameid='ENZRXN-19503' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8344' orgid='META' frameid='CPLX-8344'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-26158' orgid='META' frameid='ENZRXN-26158' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:STM2461-MONOMER' orgid='META' frameid='STM2461-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-23427' orgid='META' frameid='ENZRXN-23427' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8956' orgid='META' frameid='CPLX-8956'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-1655' orgid='META' frameid='ENZRXN3O-1655' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-1653' orgid='META' frameid='ENZRXN3O-1653' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-1652' orgid='META' frameid='ENZRXN3O-1652' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-1651' orgid='META' frameid='ENZRXN3O-1651' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNIO2-2' orgid='META' frameid='ENZRXNIO2-2' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:GIO2-535-MONOMER' orgid='META' frameid='GIO2-535-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20065' orgid='META' frameid='ENZRXN-20065' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17184' orgid='META' frameid='MONOMER-17184'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-18143' orgid='META' frameid='ENZRXN-18143' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AADCLOS-MONOMER' orgid='META' frameid='AADCLOS-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16909' orgid='META' frameid='ENZRXN-16909' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-15105' orgid='META' frameid='MONOMER-15105'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16898' orgid='META' frameid='ENZRXN-16898' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-15099' orgid='META' frameid='MONOMER-15099'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16897' orgid='META' frameid='ENZRXN-16897' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-15098' orgid='META' frameid='MONOMER-15098'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14163' orgid='META' frameid='ENZRXN-14163' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13298' orgid='META' frameid='MONOMER-13298'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13950' orgid='META' frameid='ENZRXN-13950' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NAD-dependent alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13097' orgid='META' frameid='MONOMER-13097'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-11404' orgid='META' frameid='ENZRXN-11404' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11088' orgid='META' frameid='MONOMER-11088'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-9062' orgid='META' frameid='ENZRXN-9062' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-5381' orgid='META' frameid='CPLX-5381'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-3881' orgid='META' frameid='ENZRXN66-3881' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol:NAD+ oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-101' orgid='META' frameid='CPLX66-101'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-29736' orgid='META' frameid='ENZRXN-29736' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>ethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8690' orgid='META' frameid='CPLX-8690'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:ACETALD' orgid='META' frameid='ACETALD'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10781' orgid='META' frameid='RXN-10781' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-11671' orgid='META' frameid='CPD-11671'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16820' orgid='META' frameid='ENZRXN-16820' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10781' orgid='META' frameid='RXN-10781'/>
+        </reaction>
+        <synonym datatype='string'>alcohol dehydrogenase</synonym>
+        <synonym datatype='string'>aldehyde reductase</synonym>
+        <common-name datatype='string'>5-hydroxyindole acetaldehyde reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-101' orgid='META' frameid='CPLX66-101'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <common-name datatype='string'>5-hydroxytryptophol dehydrogenase</common-name>
+    <right>
+      <Compound resource='getxml?META:5-HYDROXYINDOLE_ACETALDEHYDE' orgid='META' frameid='5-HYDROXYINDOLE_ACETALDEHYDE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Primary-Alcohols' orgid='META' frameid='Primary-Alcohols' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN0-7583' orgid='META' frameid='ENZRXN0-7583' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-8015' orgid='META' frameid='CPLX0-8015'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ALCOHOL-DEHYDROG-ENZRXN' orgid='META' frameid='ALCOHOL-DEHYDROG-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <synonym datatype='string'>ADH</synonym>
+        <synonym datatype='string'>alcohol:NAD+ oxidoreductase</synonym>
+        <synonym datatype='string'>aldehyde reductase</synonym>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:ADHE-CPLX' orgid='META' frameid='ADHE-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-23444' orgid='META' frameid='ENZRXN-23444' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:G18NG-12424-MONOMER' orgid='META' frameid='G18NG-12424-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21759' orgid='META' frameid='ENZRXN-21759' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21756' orgid='META' frameid='ENZRXN-21756' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21753' orgid='META' frameid='ENZRXN-21753' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1G-3463' orgid='META' frameid='ENZRXN1G-3463' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ALCOHOL-DEHYDROG-GENERIC-RXN' orgid='META' frameid='ALCOHOL-DEHYDROG-GENERIC-RXN'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:G185E-4280-MONOMER' orgid='META' frameid='G185E-4280-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Aldehydes' orgid='META' frameid='Aldehydes' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-21862' orgid='META' frameid='RXN-21862' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-23748' orgid='META' frameid='CPD-23748'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <right>
+      <Compound resource='getxml?META:CPD-23750' orgid='META' frameid='CPD-23750'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN66-478' orgid='META' frameid='RXN66-478' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PHYTOL' orgid='META' frameid='PHYTOL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <common-name datatype='string'>phytol dehydrogenase</common-name>
+    <right>
+      <Compound resource='getxml?META:CPD-14926' orgid='META' frameid='CPD-14926'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-25641' orgid='META' frameid='RXN-25641' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PENTANOL' orgid='META' frameid='PENTANOL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <right>
+      <Compound resource='getxml?META:CPD-9053' orgid='META' frameid='CPD-9053'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-5424' orgid='META' frameid='RXN-5424' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:INDOLE-3-GLYCOL' orgid='META' frameid='INDOLE-3-GLYCOL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <common-name datatype='string'>indole-3-glycol dehydrogenase</common-name>
+    <right>
+      <Compound resource='getxml?META:3-INDOLYLGLYCOLALDEHYDE' orgid='META' frameid='3-INDOLYLGLYCOLALDEHYDE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-12448' orgid='META' frameid='RXN-12448' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Secondary-Alcohols' orgid='META' frameid='Secondary-Alcohols' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-23445' orgid='META' frameid='ENZRXN-23445' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-12448' orgid='META' frameid='RXN-12448'/>
+        </reaction>
+        <common-name datatype='string'>alcohol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:G18NG-12424-MONOMER' orgid='META' frameid='G18NG-12424-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:LONG-CHAIN-KETONE' orgid='META' frameid='LONG-CHAIN-KETONE' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10911' orgid='META' frameid='RXN-10911' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-11878' orgid='META' frameid='CPD-11878'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16969' orgid='META' frameid='ENZRXN-16969' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10911' orgid='META' frameid='RXN-10911'/>
+        </reaction>
+        <common-name datatype='string'>3,4-dihydroxyphenylglycolaldehyde reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7922' orgid='META' frameid='CPLX-7922'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <synonym datatype='string'>3,4-dihydroxyphenylglycol dehydrogenase</synonym>
+    <right>
+      <Compound resource='getxml?META:DIHYDROXYPHENYLGLYCOLALDEHYDE' orgid='META' frameid='DIHYDROXYPHENYLGLYCOLALDEHYDE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-7694' orgid='META' frameid='RXN-7694' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-7033' orgid='META' frameid='CPD-7033'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4113' orgid='META' frameid='ENZRXN3O-4113' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7694' orgid='META' frameid='RXN-7694'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4112' orgid='META' frameid='ENZRXN3O-4112' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7694' orgid='META' frameid='RXN-7694'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8690' orgid='META' frameid='CPLX-8690'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4111' orgid='META' frameid='ENZRXN3O-4111' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7694' orgid='META' frameid='RXN-7694'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4109' orgid='META' frameid='ENZRXN3O-4109' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7694' orgid='META' frameid='RXN-7694'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-4106' orgid='META' frameid='ENZRXN3O-4106' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7694' orgid='META' frameid='RXN-7694'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12288' orgid='META' frameid='ENZRXN-12288' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7694' orgid='META' frameid='RXN-7694'/>
+        </reaction>
+        <common-name datatype='string'>2-methylbutanol:NAD+ oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7009' orgid='META' frameid='CPLX-7009'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:METHYLBUT-CPD' orgid='META' frameid='METHYLBUT-CPD'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-7700' orgid='META' frameid='RXN-7700' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-7035' orgid='META' frameid='CPD-7035'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-192' orgid='META' frameid='ENZRXN3O-192' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7700' orgid='META' frameid='RXN-7700'/>
+        </reaction>
+        <common-name datatype='string'>2-phenylethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-186' orgid='META' frameid='ENZRXN3O-186' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7700' orgid='META' frameid='RXN-7700'/>
+        </reaction>
+        <common-name datatype='string'>2-phenylethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-183' orgid='META' frameid='ENZRXN3O-183' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7700' orgid='META' frameid='RXN-7700'/>
+        </reaction>
+        <common-name datatype='string'>2-phenylethanol oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-180' orgid='META' frameid='ENZRXN3O-180' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7700' orgid='META' frameid='RXN-7700'/>
+        </reaction>
+        <common-name datatype='string'>2-phenylethanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14541' orgid='META' frameid='ENZRXN-14541' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7700' orgid='META' frameid='RXN-7700'/>
+        </reaction>
+        <common-name datatype='string'>phenylacetaldehyde reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13644' orgid='META' frameid='MONOMER-13644'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12309' orgid='META' frameid='ENZRXN-12309' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7700' orgid='META' frameid='RXN-7700'/>
+        </reaction>
+        <common-name datatype='string'>2-phenylethanol:NAD+ oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7009' orgid='META' frameid='CPLX-7009'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PHENYLACETALDEHYDE' orgid='META' frameid='PHENYLACETALDEHYDE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-13198' orgid='META' frameid='RXN-13198' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PROPANOL' orgid='META' frameid='PROPANOL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-29737' orgid='META' frameid='ENZRXN-29737' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-13198' orgid='META' frameid='RXN-13198'/>
+        </reaction>
+        <common-name datatype='string'>propanol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8690' orgid='META' frameid='CPLX-8690'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-11569' orgid='META' frameid='ENZRXN3O-11569' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-13198' orgid='META' frameid='RXN-13198'/>
+        </reaction>
+        <common-name datatype='string'>propionaldehyde reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:G3O-32155-MONOMER' orgid='META' frameid='G3O-32155-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20180' orgid='META' frameid='ENZRXN-20180' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-13198' orgid='META' frameid='RXN-13198'/>
+        </reaction>
+        <synonym datatype='string'>1-propanol dehydrogenase</synonym>
+        <synonym datatype='string'>n-propanol dehydrogenase</synonym>
+        <synonym datatype='string'>propanol dehydrogenase</synonym>
+        <common-name datatype='string'>propanal reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:STM2052-MONOMER' orgid='META' frameid='STM2052-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-665' orgid='META' frameid='CPD-665'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN3O-4113' orgid='META' frameid='RXN3O-4113' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD3O-4151' orgid='META' frameid='CPD3O-4151'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21762' orgid='META' frameid='ENZRXN-21762' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN3O-4113' orgid='META' frameid='RXN3O-4113'/>
+        </reaction>
+        <common-name datatype='string'>tyrosol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21757' orgid='META' frameid='ENZRXN-21757' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN3O-4113' orgid='META' frameid='RXN3O-4113'/>
+        </reaction>
+        <common-name datatype='string'>tyrosol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21754' orgid='META' frameid='ENZRXN-21754' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN3O-4113' orgid='META' frameid='RXN3O-4113'/>
+        </reaction>
+        <common-name datatype='string'>tyrosol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21751' orgid='META' frameid='ENZRXN-21751' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN3O-4113' orgid='META' frameid='RXN3O-4113'/>
+        </reaction>
+        <common-name datatype='string'>tyrosol:NAD+oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:HYDRPHENYLAC-CPD' orgid='META' frameid='HYDRPHENYLAC-CPD'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-7706' orgid='META' frameid='RXN-7706' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-7037' orgid='META' frameid='CPD-7037'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21778' orgid='META' frameid='ENZRXN-21778' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7706' orgid='META' frameid='RXN-7706'/>
+        </reaction>
+        <common-name datatype='string'>methionol:NAD oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8693' orgid='META' frameid='CPLX-8693'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21758' orgid='META' frameid='ENZRXN-21758' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7706' orgid='META' frameid='RXN-7706'/>
+        </reaction>
+        <common-name datatype='string'>methionol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8689' orgid='META' frameid='CPLX-8689'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21755' orgid='META' frameid='ENZRXN-21755' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7706' orgid='META' frameid='RXN-7706'/>
+        </reaction>
+        <common-name datatype='string'>methionol dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8688' orgid='META' frameid='CPLX-8688'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21752' orgid='META' frameid='ENZRXN-21752' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7706' orgid='META' frameid='RXN-7706'/>
+        </reaction>
+        <common-name datatype='string'>methionol reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8687' orgid='META' frameid='CPLX-8687'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12321' orgid='META' frameid='ENZRXN-12321' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-7706' orgid='META' frameid='RXN-7706'/>
+        </reaction>
+        <common-name datatype='string'>methionol:NAD+ oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7009' orgid='META' frameid='CPLX-7009'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-7036' orgid='META' frameid='CPD-7036'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:MEVALDATE-REDUCTASE-RXN' orgid='META' frameid='MEVALDATE-REDUCTASE-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:MEVALONATE' orgid='META' frameid='MEVALONATE'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <right>
+      <Compound resource='getxml?META:MEVALDATE' orgid='META' frameid='MEVALDATE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.1</ec-number>
+  </Reaction>
+</ptools-xml>

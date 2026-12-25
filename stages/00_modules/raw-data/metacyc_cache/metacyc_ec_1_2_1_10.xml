@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.2.1.10%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.2.1.10&quot;]</query>
+    <num_results>2</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ACETALD' orgid='META' frameid='ACETALD'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN0-8531' orgid='META' frameid='ENZRXN0-8531' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <synonym datatype='string'>A-ALD</synonym>
+        <common-name datatype='string'>acetaldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:G7285-MONOMER' orgid='META' frameid='G7285-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:MHPF-ENZRXN' orgid='META' frameid='MHPF-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <synonym datatype='string'>acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)</synonym>
+        <common-name datatype='string'>acetaldehyde dehydrogenase (acetylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MHPF-MONOMER' orgid='META' frameid='MHPF-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ACETALD-DEHYDROG-ENZRXN' orgid='META' frameid='ACETALD-DEHYDROG-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <synonym datatype='string'>acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)</synonym>
+        <synonym datatype='string'>ACDH</synonym>
+        <synonym datatype='string'>coenzyme A linked aldehyde dehydrogenase</synonym>
+        <common-name datatype='string'>acetaldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:ADHE-CPLX' orgid='META' frameid='ADHE-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-26159' orgid='META' frameid='ENZRXN-26159' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase (acetylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:STM2463-MONOMER' orgid='META' frameid='STM2463-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21046' orgid='META' frameid='ENZRXN-21046' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:GIO2-535-MONOMER' orgid='META' frameid='GIO2-535-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20828' orgid='META' frameid='ENZRXN-20828' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase (CoA-aylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17646' orgid='META' frameid='MONOMER-17646'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14164' orgid='META' frameid='ENZRXN-14164' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>aldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13299' orgid='META' frameid='MONOMER-13299'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13574' orgid='META' frameid='ENZRXN-13574' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase (acylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-12780' orgid='META' frameid='MONOMER-12780'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-11711' orgid='META' frameid='ENZRXN-11711' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acylating aldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11388' orgid='META' frameid='MONOMER-11388'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-650' orgid='META' frameid='ENZRXN-650' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-354' orgid='META' frameid='MONOMER-354'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-142' orgid='META' frameid='ENZRXN-142' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AADCLOS-MONOMER' orgid='META' frameid='AADCLOS-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-27171' orgid='META' frameid='ENZRXN-27171' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase (acetylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-20853' orgid='META' frameid='MONOMER-20853'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-31525' orgid='META' frameid='ENZRXN-31525' detail='low'>
+        <reaction>
+          <Reaction resource='#META:ACETALD-DEHYDROG-RXN' orgid='META' frameid='ACETALD-DEHYDROG-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acetaldehyde dehydrogenase (acetylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-124484' orgid='META' frameid='MONOMER-124484'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.2.1.10
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-13671' orgid='META' frameid='RXN-13671' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-7000' orgid='META' frameid='CPD-7000'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20827' orgid='META' frameid='ENZRXN-20827' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-13671' orgid='META' frameid='RXN-13671'/>
+        </reaction>
+        <common-name datatype='string'>isobutanal dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17646' orgid='META' frameid='MONOMER-17646'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:ISOBUTYRYL-COA' orgid='META' frameid='ISOBUTYRYL-COA'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.2.1.10</ec-number>
+  </Reaction>
+</ptools-xml>

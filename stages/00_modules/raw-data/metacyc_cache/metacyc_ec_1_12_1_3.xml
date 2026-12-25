@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.12.1.3%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.12.1.3&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:1.12.1.3-RXN' orgid='META' frameid='1.12.1.3-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:NADP' orgid='META' frameid='NADP'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:HYDROGEN-MOLECULE' orgid='META' frameid='HYDROGEN-MOLECULE'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-18915' orgid='META' frameid='ENZRXN-18915' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.12.1.3-RXN' orgid='META' frameid='1.12.1.3-RXN'/>
+        </reaction>
+        <synonym datatype='string'>sulfur reductase</synonym>
+        <common-name datatype='string'>hydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8599' orgid='META' frameid='CPLX-8599'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13386' orgid='META' frameid='ENZRXN-13386' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.12.1.3-RXN' orgid='META' frameid='1.12.1.3-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NADP-dependent hydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7203' orgid='META' frameid='CPLX-7203'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:NADPH' orgid='META' frameid='NADPH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.12.1.3
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

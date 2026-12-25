@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-3.5.4.25%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-3.5.4.25&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:GTP-CYCLOHYDRO-II-RXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+      <coefficient datatype='integer'>4</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:GTP' orgid='META' frameid='GTP'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:GTP-CYCLOHYDRO-II-ENZRXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:GTP-CYCLOHYDRO-II-RXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-RXN'/>
+        </reaction>
+        <synonym datatype='string'>GTP 7,8-8,9-dihydrolase (pyrophosphate-forming)</synonym>
+        <common-name datatype='string'>GTP cyclohydrolase II</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:GTP-CYCLOHYDRO-II-CPLX' orgid='META' frameid='GTP-CYCLOHYDRO-II-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-26289' orgid='META' frameid='ENZRXN-26289' detail='low'>
+        <reaction>
+          <Reaction resource='#META:GTP-CYCLOHYDRO-II-RXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-RXN'/>
+        </reaction>
+        <common-name datatype='string'>GTP cyclohydrolase II</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-20497' orgid='META' frameid='MONOMER-20497'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22991' orgid='META' frameid='ENZRXN-22991' detail='low'>
+        <reaction>
+          <Reaction resource='#META:GTP-CYCLOHYDRO-II-RXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-RXN'/>
+        </reaction>
+        <common-name datatype='string'>GTP cyclohydrolase II</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-18792' orgid='META' frameid='MONOMER-18792'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNQT-6423' orgid='META' frameid='ENZRXNQT-6423' detail='low'>
+        <reaction>
+          <Reaction resource='#META:GTP-CYCLOHYDRO-II-RXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-RXN'/>
+        </reaction>
+        <common-name datatype='string'>GTP cyclohydrolase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AT5G64300-MONOMER' orgid='META' frameid='AT5G64300-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-967' orgid='META' frameid='ENZRXN3O-967' detail='low'>
+        <reaction>
+          <Reaction resource='#META:GTP-CYCLOHYDRO-II-RXN' orgid='META' frameid='GTP-CYCLOHYDRO-II-RXN'/>
+        </reaction>
+        <common-name datatype='string'>GTP cyclohydrolase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:YBL033C-MONOMER' orgid='META' frameid='YBL033C-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <coefficient datatype='integer'>3</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Pi' orgid='META' frameid='Pi'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:DIAMINO-OH-PHOSPHORIBOSYLAMINO-PYR' orgid='META' frameid='DIAMINO-OH-PHOSPHORIBOSYLAMINO-PYR'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FORMATE' orgid='META' frameid='FORMATE'/>
+    </right>
+    <ec-number>EC-3.5.4.25
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

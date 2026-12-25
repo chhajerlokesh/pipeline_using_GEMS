@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-2.3.1.184%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-2.3.1.184&quot;]</query>
+    <num_results>7</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-10025' orgid='META' frameid='RXN-10025' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Octanoyl-ACPs' orgid='META' frameid='Octanoyl-ACPs' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16026' orgid='META' frameid='ENZRXN-16026' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10025' orgid='META' frameid='RXN-10025'/>
+        </reaction>
+        <common-name datatype='string'>&lt;i&gt;N&lt;/i&gt;-octanoyl-L-homoserine lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14568' orgid='META' frameid='MONOMER-14568'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-10785' orgid='META' frameid='CPD-10785'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10023' orgid='META' frameid='RXN-10023' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:3-oxo-dodecanoyl-ACPs' orgid='META' frameid='3-oxo-dodecanoyl-ACPs' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16025' orgid='META' frameid='ENZRXN-16025' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10023' orgid='META' frameid='RXN-10023'/>
+        </reaction>
+        <common-name datatype='string'>&lt;i&gt;N&lt;/i&gt;-(3-oxododecanoyl)-L-homoserine lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14567' orgid='META' frameid='MONOMER-14567'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-10783' orgid='META' frameid='CPD-10783'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10026' orgid='META' frameid='RXN-10026' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Beta-3-hydroxybutyryl-ACPs' orgid='META' frameid='Beta-3-hydroxybutyryl-ACPs' class='true'/>
+    </left>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-10781' orgid='META' frameid='CPD-10781'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10024' orgid='META' frameid='RXN-10024' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Butanoyl-ACPs' orgid='META' frameid='Butanoyl-ACPs' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16022' orgid='META' frameid='ENZRXN-16022' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10024' orgid='META' frameid='RXN-10024'/>
+        </reaction>
+        <common-name datatype='string'>&lt;i&gt;N&lt;/i&gt;-(butyryl)-L-homoserine lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14565' orgid='META' frameid='MONOMER-14565'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-10784' orgid='META' frameid='CPD-10784'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10022' orgid='META' frameid='RXN-10022' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:3-oxo-hexanoyl-ACPs' orgid='META' frameid='3-oxo-hexanoyl-ACPs' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16023' orgid='META' frameid='ENZRXN-16023' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10022' orgid='META' frameid='RXN-10022'/>
+        </reaction>
+        <common-name datatype='string'>&lt;i&gt;N&lt;/i&gt;-(3-oxohexanoyl)-L-homoserine lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14564' orgid='META' frameid='MONOMER-14564'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-10780' orgid='META' frameid='CPD-10780'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184</ec-number>
+  </Reaction>
+  <Reaction ID='META:2.3.1.184-RXN' orgid='META' frameid='2.3.1.184-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:ACYL-ACP' orgid='META' frameid='ACYL-ACP' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16027' orgid='META' frameid='ENZRXN-16027' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.3.1.184-RXN' orgid='META' frameid='2.3.1.184-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acyl-homoserine-lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14568' orgid='META' frameid='MONOMER-14568'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16024' orgid='META' frameid='ENZRXN-16024' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.3.1.184-RXN' orgid='META' frameid='2.3.1.184-RXN'/>
+        </reaction>
+        <common-name datatype='string'>Acyl-homoserine-lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14567' orgid='META' frameid='MONOMER-14567'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16020' orgid='META' frameid='ENZRXN-16020' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.3.1.184-RXN' orgid='META' frameid='2.3.1.184-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acyl-homoserine-lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14566' orgid='META' frameid='MONOMER-14566'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16019' orgid='META' frameid='ENZRXN-16019' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.3.1.184-RXN' orgid='META' frameid='2.3.1.184-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acyl-homoserine-lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14565' orgid='META' frameid='MONOMER-14565'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16018' orgid='META' frameid='ENZRXN-16018' detail='low'>
+        <reaction>
+          <Reaction resource='#META:2.3.1.184-RXN' orgid='META' frameid='2.3.1.184-RXN'/>
+        </reaction>
+        <common-name datatype='string'>acyl-homoserine-lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14564' orgid='META' frameid='MONOMER-14564'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Acyl-homoserine-lactones' orgid='META' frameid='Acyl-homoserine-lactones' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-10020' orgid='META' frameid='RXN-10020' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:S-ADENOSYLMETHIONINE' orgid='META' frameid='S-ADENOSYLMETHIONINE'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:3-Oxo-octanoyl-ACPs' orgid='META' frameid='3-Oxo-octanoyl-ACPs' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16021' orgid='META' frameid='ENZRXN-16021' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-10020' orgid='META' frameid='RXN-10020'/>
+        </reaction>
+        <common-name datatype='string'>&lt;i&gt;N&lt;/i&gt;-(3-oxooctanoyl)-L-homoserine lactone synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-14566' orgid='META' frameid='MONOMER-14566'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:ACP' orgid='META' frameid='ACP' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:5-METHYLTHIOADENOSINE' orgid='META' frameid='5-METHYLTHIOADENOSINE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CPD-10782' orgid='META' frameid='CPD-10782'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-2.3.1.184</ec-number>
+  </Reaction>
+</ptools-xml>

@@ -1,0 +1,28 @@
+Stage 0 — Step 0.3 KEGG EC & KO Verification Audit
+==================================================
+Run timestamp (UTC): 2026-12-25T17:37:15.767464+00:00
+KEGG release lines:  enzyme       6,972  2026/11/30 | ko          28,675  2026/12/25
+Cache directory:     stages/00_modules/raw-data/kegg_cache/
+API stats:           live_queries=0, cache_hits=98
+
+Unique input ECs checked (43 Step 0.1 + 3 PDF † additions): 46
+Extra transfer-target ECs auto-fetched:                     3 (['1.2.7.12', '1.2.7.4', '7.1.1.8'])
+EC verification status counts:                              {'VERIFIED_ACTIVE_WITH_KO': 39, 'TRANSFERRED_UPDATED': 4, 'TYPO_CORRECTED': 1, 'VERIFIED_ACTIVE_NO_KO': 2}
+De-duplicated enzyme mapping rows:                          59
+Enzyme mapping status counts:                               {'VERIFIED_EC_WITH_KO': 40, 'NO_EC_RESOLVE_KO_OR_STAGE_2.4_HMM': 13, 'NEEDS_KO_OR_STAGE_2.4_CHECK': 1, 'UPDATED_EC_WITH_KO': 5}
+
+Key EC corrections / transfers / non-active entries:
+  - 1.10.2.2 -> 7.1.1.8 [TRANSFERRED_UPDATED] KO=K00411;K03886;K03887;K03888;K03889;K03890;K03891 (1.10.2.2 transferred to 7.1.1.8)
+  - 1.17.19 -> 1.17.1.9 [TYPO_CORRECTED] KO=K00122;K00123;K00126;K22515 (Typo fix 1.17.19 -> 1.17.1.9)
+  - 1.2.1.2 -> 1.17.1.9 [TRANSFERRED_UPDATED] KO=K00122;K00123;K00126;K22515 (1.2.1.2 transferred to 1.17.1.9)
+  - 1.2.99.2 -> 1.2.7.4 [TRANSFERRED_UPDATED] KO=K00192;K00198 (1.2.99.2 transferred to 1.2.7.4)
+  - 1.2.99.5 -> 1.2.7.12 [TRANSFERRED_UPDATED] KO=K00200;K00201;K00202;K00203;K11261 (1.2.99.5 transferred to 1.2.7.12)
+
+Checked ECs returning 0 KO IDs:
+  - 1.2.99.6 [VERIFIED_ACTIVE_NO_KO] 1.2.99.6: carboxylate reductase; aldehyde:(acceptor) oxidoreductase
+  - 1.3.1.109 [VERIFIED_ACTIVE_NO_KO] 1.3.1.109: butanoyl-CoA dehydrogenase complex (NAD+, ferredoxin); bifurcating butyryl-CoA dehydrogenase; butyryl-CoA dehydrogenase/Etf complex; Etf-Bcd complex; bifurcating butanoyl-CoA dehydrogenase; butanoyl-CoA dehydrogenase/Etf complex; butanoyl-CoA dehydrogenase (NAD+, ferredoxin)
+
+MetaCyc note: MetaCyc has no unauthenticated bulk REST API; all rows are marked
+  'pending_manual_web_check' for optional spot-checking in Step 0.3 / Stage 2.3.
+
+Status: Step 0.3 KEGG verification COMPLETE.

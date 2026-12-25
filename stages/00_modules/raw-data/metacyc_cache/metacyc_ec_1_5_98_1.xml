@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.5.98.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.5.98.1&quot;]</query>
+    <num_results>2</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:MTDMBARK-RXN' orgid='META' frameid='MTDMBARK-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-10' orgid='META' frameid='CPD-10'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:Oxidized-Factor-F420' orgid='META' frameid='Oxidized-Factor-F420' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-363' orgid='META' frameid='ENZRXN-363' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MTDMBARK-RXN' orgid='META' frameid='MTDMBARK-RXN'/>
+        </reaction>
+        <common-name datatype='string'>F&lt;SUB&gt;420&lt;/SUB&gt;-dependent methylene-H&lt;SUB&gt;4&lt;/SUB&gt;SPT dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-323' orgid='META' frameid='CPLX-323'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-11' orgid='META' frameid='CPD-11'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Reduced-Factor-F420' orgid='META' frameid='Reduced-Factor-F420' class='true'/>
+    </right>
+    <ec-number>EC-1.5.98.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:1.5.99.9-RXN' orgid='META' frameid='1.5.99.9-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:METHYLENETETRAHYDROMETHANOPTERIN' orgid='META' frameid='METHYLENETETRAHYDROMETHANOPTERIN'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:Oxidized-Factor-F420' orgid='META' frameid='Oxidized-Factor-F420' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN26TB-1201' orgid='META' frameid='ENZRXN26TB-1201' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.5.99.9-RXN' orgid='META' frameid='1.5.99.9-RXN'/>
+        </reaction>
+        <common-name datatype='string'>F420-dependent methylenetetrahydromethanopterin dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AF_RS03625-MONOMER' orgid='META' frameid='AF_RS03625-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-681' orgid='META' frameid='ENZRXN-681' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.5.99.9-RXN' orgid='META' frameid='1.5.99.9-RXN'/>
+        </reaction>
+        <synonym datatype='string'>methylenetetrahydromethanopterin dehydrogenase</synonym>
+        <synonym datatype='string'>F&lt;SUB&gt;420&lt;/SUB&gt;-dependent methylenetetrahydromethanopterin dehydrogenase</synonym>
+        <synonym datatype='string'>MTD</synonym>
+        <synonym datatype='string'>coenzyme F&lt;SUB&gt;420&lt;/SUB&gt;-dependent N&lt;SUP&gt;5&lt;/SUP&gt;, N&lt;SUP&gt;10&lt;/SUP&gt;-methylenetetrahydromethanopterin dehydrogenase</synonym>
+        <synonym datatype='string'>5,10-methylenetetrahydromethanopterin:coenzyme F&lt;SUB&gt;420&lt;/SUB&gt; oxidoreductase</synonym>
+        <common-name datatype='string'>F&lt;SUB&gt;420&lt;/SUB&gt;-dependent methylene-H&lt;SUB&gt;4&lt;/SUB&gt;MPT dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-621' orgid='META' frameid='CPLX-621'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:METHENYLTETRAHYDROMETHANOPTERIN' orgid='META' frameid='METHENYLTETRAHYDROMETHANOPTERIN'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Reduced-Factor-F420' orgid='META' frameid='Reduced-Factor-F420' class='true'/>
+    </right>
+    <ec-number>EC-1.5.98.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

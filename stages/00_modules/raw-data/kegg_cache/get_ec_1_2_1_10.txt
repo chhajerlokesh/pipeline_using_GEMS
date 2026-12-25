@@ -1,0 +1,4001 @@
+ENTRY       EC 1.2.1.10                 Enzyme
+NAME        acetaldehyde dehydrogenase (acetylating);
+            aldehyde dehydrogenase (acylating);
+            ADA;
+            acylating acetaldehyde dehyrogenase;
+            DmpF;
+            BphJ
+CLASS       Oxidoreductases;
+            Acting on the aldehyde or oxo group of donors;
+            With NAD+ or NADP+ as acceptor
+SYSNAME     acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)
+REACTION    acetaldehyde + CoA + NAD+ = acetyl-CoA + NADH + H+ [RN:R00228]
+ALL_REAC    R00228;
+            (other) R01172
+SUBSTRATE   acetaldehyde [CPD:C00084];
+            CoA [CPD:C00010];
+            NAD+ [CPD:C00003]
+PRODUCT     acetyl-CoA [CPD:C00024];
+            NADH [CPD:C00004];
+            H+ [CPD:C00080]
+COMMENT     Also acts, more slowly, on glycolaldehyde, propanal and butanal. In several bacterial species this enzyme forms a bifunctional complex with EC 4.1.3.39, 4-hydroxy-2-oxovalerate aldolase. The enzymes from the bacteria Burkholderia xenovorans and Thermus thermophilus also perform the reaction of EC 1.2.1.87, propanal dehydrogenase (propanoylating). Involved in the meta-cleavage pathway for the degradation of phenols, methylphenols and catechols. NADP+ can replace NAD+ but the rate of reaction is much slower [3].
+HISTORY     EC 1.2.1.10 created 1961, modified 2006, modified 2011
+REFERENCE   1  [PMID:13061511]
+  AUTHORS   BURTON RM, STADTMAN ER.
+  TITLE     The oxidation of acetaldehyde to acetyl coenzyme A.
+  JOURNAL   J Biol Chem 202:873-90 (1953)
+REFERENCE   2  [PMID:7458347]
+  AUTHORS   Smith LT, Kaplan NO.
+  TITLE     Purification, properties, and kinetic mechanism of coenzyme A-linked aldehyde dehydrogenase from Clostridium kluyveri.
+  JOURNAL   Arch Biochem Biophys 203:663-75 (1980)
+            DOI:10.1016/0003-9861(80)90224-6
+REFERENCE   3  [PMID:8419288]
+  AUTHORS   Powlowski J, Sahlman L, Shingler V
+  TITLE     Purification and properties of the physically associated meta-cleavage pathway enzymes 4-hydroxy-2-ketovalerate aldolase and aldehyde dehydrogenase (acylating) from Pseudomonas sp. strain CF600.
+  JOURNAL   J Bacteriol 175:377-85 (1993)
+            DOI:10.1128/JB.175.2.377-385.1993
+  SEQUENCE  [ag:CAA43226]
+REFERENCE   4  [PMID:19476337]
+  AUTHORS   Baker P, Pan D, Carere J, Rossi A, Wang W, Seah SY
+  TITLE     Characterization of an aldolase-dehydrogenase complex that exhibits substrate channeling in the polychlorinated biphenyls degradation pathway.
+  JOURNAL   Biochemistry 48:6551-8 (2009)
+            DOI:10.1021/bi9006644
+  SEQUENCE  [bxe:Bxe_C1188]
+REFERENCE   5  [PMID:22316175]
+  AUTHORS   Baker P, Hillis C, Carere J, Seah SY
+  TITLE     Protein-protein interactions and substrate channeling in orthologous and chimeric aldolase-dehydrogenase complexes.
+  JOURNAL   Biochemistry 51:1942-52 (2012)
+            DOI:10.1021/bi201832a
+  SEQUENCE  [ttj:TTHB247]
+PATHWAY     ec00360  Phenylalanine metabolism
+            ec00362  Benzoate degradation
+            ec00620  Pyruvate metabolism
+            ec00621  Dioxin degradation
+            ec00622  Xylene degradation
+            ec00650  Butanoate metabolism
+            ec01100  Metabolic pathways
+            ec01120  Microbial metabolism in diverse environments
+ORTHOLOGY   K00132  acetaldehyde dehydrogenase (acetylating)
+            K04072  acetaldehyde dehydrogenase / alcohol dehydrogenase
+            K04073  acetaldehyde dehydrogenase
+            K18366  acetaldehyde/propanal dehydrogenase
+GENES       TMN: UCRPA7_2908
+            EHI: EHI_024240 EHI_150490(124.t00001) EHI_160940(22.t00022)
+            EDI: EDI_342050
+            EIV: EIN_084190 EIN_181600 EIN_497720 EIN_498390
+            CPV: cgd8_1720
+            CHO: Chro.80199
+            ECO: b0351(mhpF) b1241(adhE)
+            ECJ: JW0342(mhpF) JW1228(adhE)
+            ECD: ECDH10B_1302(adhE)
+            EBW: BWG_0240(mhpF) BWG_1066(adhE)
+            ECOK: ECMDS42_0273(mhpF) ECMDS42_1036(adhE)
+            ECOC: C3026_07295 C3026_24890
+            ECE: Z0450(mhpF) Z2016(adhE)
+            ECS: ECs_0406(mhpF) ECs_1741(adhE)
+            ECF: ECH74115_0426(mhpF) ECH74115_1725(adhE)
+            ETW: ECSP_0415(mhpF) ECSP_1631(adhE)
+            ELX: CDCO157_0394 CDCO157_1670
+            EOI: ECO111_0387(mhpF) ECO111_1568(adhE)
+            EOJ: ECO26_0387(mhpF) ECO26_1752(adhE)
+            EOH: ECO103_0333(mhpF) ECO103_1341(adhE)
+            ECOO: ECRM13514_0495(mhpF) ECRM13514_1607(adhE)
+            ECOH: ECRM13516_0331(mhpF) ECRM13516_1567(adhE)
+            ESL: O3K_14440 O3K_19720
+            ESO: O3O_05575 O3O_11175
+            ESM: O3M_14420 O3M_19705
+            ECK: EC55989_0358(mhpF) EC55989_1337(adhE)
+            ECG: E2348C_1367(adhE)
+            EOK: G2583_0464(mhpF) G2583_1513(adhE)
+            ELR: ECO55CA74_02230 ECO55CA74_07360
+            ELH: ETEC_0407 ETEC_1343
+            ECW: EcE24377A_0375(mhpF) EcE24377A_1389(adhE)
+            EUN: UMNK88_1560 UMNK88_401
+            ECP: ECP_1287 ECP_4603
+            ENA: ECNA114_0334(mhpF) ECNA114_1411(adhE)
+            ECOS: EC958_0495 EC958_1514(adhE)
+            ECV: APECO1_355(adhE)
+            ECOA: APECO78_05275 APECO78_10065
+            ECX: EcHS_A0415(mhpF) EcHS_A1350(adhE)
+            ECM: EcSMS35_0382(mhpF) EcSMS35_1901(adhE)
+            ECY: ECSE_0376 ECSE_1289
+            ECR: ECIAI1_0352(mhpF) ECIAI1_1259(adhE)
+            ECQ: ECED1_0379(mhpF) ECED1_1392(adhE)
+            EUM: ECUMN_0394(mhpF) ECUMN_1538(adhE)
+            ECT: ECIAI39_0327(mhpF) ECIAI39_1575(adhE)
+            EOC: CE10_0319(mhpF) CE10_1418(adhE) CE10_4245
+            EBR: ECB_00305(mhpF) ECB_01215(adhE)
+            ECOB: C3029_05360 C3029_10605
+            EBL: ECD_00305(mhpF) ECD_01215(adhE)
+            EBD: ECBD_2383 ECBD_3306
+            ECI: UTI89_C1438(adhE) UTI89_C4967
+            EIH: ECOK1_1395(adhE)
+            ECZ: ECS88_1308(adhE)
+            ECC: c1705(adhE)
+            ELO: EC042_0388(mhpF) EC042_1294(adhE)
+            ELN: NRG857_06370
+            ESE: ECSF_0322 ECSF_1221
+            ECL: EcolC_2387 EcolC_3274
+            EKF: KO11_16620(adhE) KO11_21825(mhpF)
+            EAB: ECABU_c15220(adhE)
+            EDJ: ECDH1ME8569_0338(mhpF) ECDH1ME8569_1179(adhE)
+            ELU: UM146_10870 UM146_22060
+            ELW: ECW_m0429(mhpF) ECW_m1331(adhE)
+            ELL: WFL_02110(mhpF) WFL_06495(adhE)
+            ELC: i14_1537(adhE)
+            ELD: i02_1537(adhE)
+            ELP: P12B_c0311(mhpF) P12B_c0369(mhpF) P12B_c1899(adhE)
+            ELF: LF82_0035(adhE)
+            ECOL: LY180_02145
+            ECOI: ECOPMV1_01372(adhE_1)
+            ECOJ: P423_01845 P423_07010
+            EFE: EFER_1714(adhE)
+            EAL: EAKF1_ch0196(adhE)
+            EMA: C1192_05890 C1192_10900
+            ESZ: FEM44_16330 FEM44_21250(adhE)
+            ERUY: OSH18_01500(adhE)
+            ESF: ACK8NJ_13260(adhE) ACK8NJ_17990(mhpF)
+            STY: STY1302(adh)
+            STT: t1660(adh)
+            SEX: STBHUCCB_17650
+            SENT: TY21A_08435
+            STM: STM1749(adhE)
+            SEO: STM14_2113(adhE)
+            SEV: STMMW_17441
+            SEY: SL1344_1680(adh)
+            SEM: STMDT12_C17710
+            SEJ: STMUK_1722(adhE)
+            SEB: STM474_1766(adhE)
+            SEF: UMN798_1841(adh)
+            SETU: STU288_05120
+            SETC: CFSAN001921_08340
+            SENR: STMDT2_16731(adh)
+            SEND: DT104_17191(adh)
+            SENI: CY43_08935
+            SEEN: SE451236_14685
+            SPT: SPA1129(adh)
+            SEK: SSPA1048
+            SPQ: SPAB_01493 SPAB_02687
+            SEI: SPC_1980(adh)
+            SEC: SCH_1744(adhE)
+            SEH: SeHA_C1939(adhE)
+            SHB: SU5_02356
+            SENH: CFSAN002069_00205
+            SEEH: SEEH1578_18010
+            SEE: SNSL254_A1876(adhE)
+            SENN: SN31241_28320
+            SEW: SeSA_A1882(adhE)
+            SEA: SeAg_B1396(adhE)
+            SENS: Q786_06445
+            SED: SeD_A1579(adhE)
+            SEG: SG1367(adhE)
+            SEL: SPUL_1563(adhE)
+            SEGA: SPUCDC_1563(adhE)
+            SET: SEN1287(adhE)
+            SENA: AU38_06620
+            SENO: AU37_06615
+            SENV: AU39_06625
+            SENQ: AU40_07470
+            SENL: IY59_06790
+            SENJ: CFSAN001992_02715
+            SEEC: CFSAN002050_10675 CFSAN002050_15210
+            SEEB: SEEB0189_010755
+            SEEP: I137_07055
+            SENB: BN855_18030(adhE)
+            SENE: IA1_08680
+            SENC: SEET0819_11060 SEET0819_15485
+            SES: SARI_01204
+            SBG: SBG_1611(adh)
+            SBZ: A464_1847
+            SBV: N643_07770
+            SALZ: EOS98_10500 EOS98_15045
+            SFL: SF1240(adhE)
+            SFX: S1326(adhE)
+            SFV: SFV_1253(adhE)
+            SFE: SFxv_1413(adhE)
+            SFN: SFy_1786
+            SFS: SFyv_1843
+            SFT: NCTC1_01310(adhE)
+            SSN: SSON_0330(mhpF) SSON_1939(adhE)
+            SBO: SBO_1828(adhE)
+            SBC: SbBS512_E1406(adhE)
+            SDY: SDY_1295(adhE)
+            SDZ: Asd1617_01702
+            SHQ: A0259_05425 A0259_10280
+            SHIG: LXH19_12535(adhE) LXH19_16950(mhpF)
+            ENC: ECL_01635
+            ENL: A3UG_13005
+            ECLG: EC036_25420
+            ECLE: ECNIH2_12725
+            ECLN: ECNIH4_10155
+            ECLI: ECNIH5_11930
+            ECLX: LI66_12395
+            ECLY: LI62_14210
+            ECLZ: LI64_12220
+            ECLO: ENC_07970
+            EHM: AB284_12895
+            EXF: BFV63_12400
+            ECLA: ECNIH3_11970
+            ECLC: ECR091_11905
+            EAU: DI57_06345
+            EKB: BFV64_12910
+            ENO: ECENHK_12810
+            EEC: EcWSU1_02588(adhE)
+            ELG: BH714_08780
+            ECAN: CWI88_09760
+            ERN: BFV67_12530
+            ECLS: LI67_013195
+            ECHG: FY206_13910(adhE)
+            ESH: C1N69_12690
+            EPT: HWQ17_00465(adhE)
+            ECHU: RQP59_11595(adhE)
+            ENT: Ent638_2304
+            EAS: Entas_2409
+            ENR: H650_01735
+            ENX: NI40_012850
+            ENF: AKI40_3351
+            LNI: CWR52_22305
+            EBG: FAI37_16495(adhE)
+            END: A4308_17170
+            ENZ: G0034_12755(adhE)
+            ENS: HWQ15_21055(adhE)
+            ENK: LOC22_00550(adhE)
+            EHU: D5067_0010160(adhE)
+            EMOR: L6Y89_12175(adhE)
+            ENB: ELK40_13145
+            EQU: OM418_12530(adhE)
+            EPU: QVH39_13265(adhE)
+            EDY: F0320_12260(adhE)
+            EAX: AAHF05_12345(adhE)
+            ENTE: GXP72_13195(adhE)
+            ENTY: H2Z33_18530(adhE)
+            ENJ: QRD42_15550(adhE)
+            ENHK: EnteroDNA1_00934(adhE)
+            ENTL: FZF21_20165(adhE)
+            ENTC: NWV12_12690(adhE)
+            ENTJ: RY075_13265(adhE)
+            ENTH: ABFI50_21465(adhE)
+            ENV: KGP24_13240(adhE)
+            EIT: ACN6BD_12360(adhE)
+            ESA: ESA_01539
+            CSK: ES15_1765(adhE)
+            CSZ: CSSP291_07430
+            CSJ: CSK29544_02837
+            CCON: AFK62_10755
+            CDM: AFK67_11045
+            CSI: P262_02527
+            CMJ: AFK66_008350
+            CUI: AFK65_11230
+            CMW: AFK63_07430
+            CTU: CTU_23840(adhE)
+            KPN: KPN_02118(mhpF) KPN_02199(adhE)
+            KPU: KP1_3213(mhpF) KP1_3311(adhE)
+            KPM: KPHS_31000 KPHS_31950
+            KPP: A79E_2038 A79E_2126
+            KPH: KPNIH24_12525 KPNIH24_12950
+            KPZ: KPNIH27_14845 KPNIH27_15260
+            KPV: KPNIH29_15505 KPNIH29_15955
+            KPW: KPNIH30_15785 KPNIH30_16240
+            KPY: KPNIH31_14640 KPNIH31_15425
+            KPG: KPNIH32_15680 KPNIH32_16135
+            KPC: KPNIH10_15305 KPNIH10_15730
+            KPQ: KPR0928_15280 KPR0928_15705
+            KPT: VK055_0254(adhE) VK055_0343
+            KPO: KPN2242_13545 KPN2242_14015
+            KPR: KPR_0824 KPR_2663(mhpF) KPR_3118(adhE)
+            KPJ: N559_2080 N559_2172
+            KPI: D364_10855 D364_11255
+            KPA: KPNJ1_02248 KPNJ1_02344
+            KPS: KPNJ2_02208 KPNJ2_02304
+            KPX: PMK1_04482(mhpF) PMK1_04566(adhE_4)
+            KPB: FH42_06685 FH42_07115
+            KPNE: KU54_010380 KU54_010835
+            KPNU: LI86_10335 LI86_10790
+            KPNK: BN49_3223(mhpF) BN49_3308(adhE)
+            KVA: Kvar_1983 Kvar_2157 Kvar_4517
+            KPE: KPK_2109(adhE) KPK_2205(mhpF) KPK_4880
+            KPK: A593_00570 A593_25645
+            KVD: KR75_23565 KR75_24355
+            KVQ: SP68_04220 SP68_04630 SP68_17830
+            KQU: AVR78_07590 AVR78_19670 AVR78_20115
+            KQV: B8P98_11405 B8P98_11810
+            KOX: KOX_09785 KOX_22675 KOX_23025
+            KOE: A225_0659 A225_3412 A225_3491
+            KOY: J415_14620 J415_14970 J415_27960
+            KOM: HR38_20970 HR38_21320
+            KMI: VW41_12445
+            KOK: KONIH1_03505 KONIH1_16710 KONIH1_17065
+            KOC: AB185_18845 AB185_19195 AB185_32675
+            EAE: EAE_10085 EAE_16895
+            EAR: CCG30528 CCG31973
+            KLL: BJF97_04045 BJF97_16830 BJF97_17185
+            KLW: DA718_11755(adhE) DA718_12105 DA718_19170(adhE) DA718_25015 DA718_25910(adhE)
+            KAR: LGL98_09945(adhE)
+            KGR: JJJ10_11740(adhE) JJJ10_12075 JJJ10_24460
+            KPAS: LUW96_10010 LUW96_23320 LUW96_23660(adhE)
+            KLC: K7H21_11455(adhE) K7H21_11790 K7H21_24635
+            KLM: BWI76_03590 BWI76_16905 BWI76_17250
+            REE: electrica_02067(adhE_4) electrica_02139(mhpF) electrica_04426(adhE_5)
+            KLP: GUC22_10625(adhE) GUC22_10960 GUC22_23690
+            KLX: GQR96_02870 GQR96_14160 GQR96_14605(adhE)
+            ROR: RORB6_03955 RORB6_04295 RORB6_15735
+            RON: TE10_17475
+            RPLN: B1209_10595 B1209_10950 B1209_23705
+            RAO: DSD31_10375 DSD31_10725 DSD31_22525
+            RTG: NCTC13098_03034(adhE_1) NCTC13098_06484(adhE_3)
+            CRO: ROD_08021(adh) ROD_17681(adhE)
+            CKO: CKO_01318
+            CFD: CFNIH1_11850 CFNIH1_19375
+            CBRA: A6J81_05800
+            CWE: CO701_08865 CO701_16975
+            CYO: CD187_10745 CD187_18575
+            CPOT: FOB25_06040 FOB25_22285(adhE)
+            CFQ: C2U38_05265 C2U38_10995
+            CSED: JY391_10180(adhE) JY391_16895
+            CAMA: F384_08180
+            CAF: AL524_14045
+            CIF: AL515_06455 AL515_13290
+            CFAR: CI104_14295
+            CIR: C2U53_23305
+            CIE: AN232_16785 AN232_24610
+            CPAR: CUC49_01490 CUC49_09025
+            CTEL: GBC03_16290(adhE)
+            CITZ: E4Z61_06635(adhE) E4Z61_11835
+            CARS: E1B03_06460 E1B03_14790(adhE)
+            CIX: M4I31_10555(adhE) M4I31_18165
+            CIB: HF677_010830(adhE) HF677_018175
+            CENS: P2W74_10640(adhE)
+            CITR: GUC46_10775(adhE) GUC46_18100
+            CIQ: FD428_10215(adhE)
+            CIY: HAP28_13150(adhE)
+            EBT: EBL_c07490 EBL_c18990(adhE) EBL_c20000(mhpF)
+            CNT: JT31_22905
+            CEM: LH23_18425
+            CEN: LH86_17210
+            CLAP: NCTC11466_01951(adhE)
+            CDAV: ACG1VR_10260(adhE)
+            PGE: LG71_09600 LG71_12225 LG71_15130
+            ESC: Entcl_2072
+            KLE: AO703_11820
+            KSA: C813_02295
+            KOR: AWR26_11705(adhE)
+            KRD: A3780_12375
+            KCO: BWI95_17565
+            KOT: EH164_10610
+            KPSE: IP581_12340(adhE)
+            KOB: HF650_12350(adhE)
+            KOO: O9K67_11465(adhE)
+            KOU: C0557_13290
+            KCA: AAEY27_10585(adhE)
+            KSY: Q5705_18285(adhE)
+            KIE: NCTC12125_01110(adhE_1) NCTC12125_01111(adhE_2)
+            KAS: KATP_18750 KATP_20210(mhpF) KATP_29110
+            KLU: K7B04_14130 K7B04_18205 K7B04_18460(adhE)
+            KCY: RIN60_10050(adhE) RIN60_10465 RIN60_14295
+            KGN: GY169_10630(adhE) GY169_10885 GY169_15055
+            LAX: APT61_09390
+            LEI: C2U54_18140
+            LEH: C3F35_21630
+            LEE: DVA44_10005
+            LER: GNG29_12675(adhE)
+            LEA: GNG26_12965(adhE)
+            LPNU: KQ929_08665(adhE)
+            LEY: DVA43_04600
+            LAZ: A8A57_12005
+            LEF: LJPFL01_2346
+            LEW: DAI21_14555
+            BUF: D8682_26060
+            BAGE: BADSM9389_23240
+            BFT: MNO13_14125(adhE)
+            BSEL: RHD99_13020(adhE)
+            SYM: K6K13_20585
+            AHN: NCTC12129_02952(adhE_2)
+            ASUB: NLZ15_09525(adhE)
+            YRE: HEC60_07060(adhE) HEC60_11535
+            SGOE: A8O29_009995(adhE)
+            KIN: AB182_13300
+            PDZ: HHA33_16235(adhE)
+            METY: MRY16398_30860
+            IZH: FEM41_19125(adhE) FEM41_20665
+            PSHI: SAMEA2665130_1056(adhE)
+            PSGC: G163CM_09460(adhE) G163CM_10080(mhpF)
+            SCOL: KFZ77_10835(adhE)
+            PVJ: LMA04_01120(adhE)
+            SUPE: P0H77_12095(adhE)
+            TOE: QMG90_12235(adhE)
+            MPHG: MPHASIOC01_001415(adhE) MPHASIOC01_003442
+            FPUL: ACBV55_09805(adhE)
+            EBF: D782_1919 D782_1986
+            EBC: C2U52_24165
+            EBU: CUC76_00400 CUC76_12240 CUC76_25485
+            EBB: F652_1554
+            YPE: YPO2180(adhE)
+            YPK: y2023(adhE)
+            YPH: YPC_1802(adhE)
+            YPA: YPA_1537
+            YPN: YPN_1646
+            YPM: YP_1976(adhE)
+            YPP: YPDSF_0956
+            YPG: YpAngola_A2165(adhE)
+            YPZ: YPZ3_1666(adhE)
+            YPT: A1122_15255
+            YPD: YPD4_1917
+            YPX: YPD8_1632(adhE)
+            YPW: CH59_3940(adhE)
+            YPJ: CH55_271(adhE)
+            YPV: BZ15_1359(adhE)
+            YPL: CH46_2932(adhE)
+            YPS: YPTB2103(adhE)
+            YPO: BZ17_359(adhE)
+            YPI: YpsIP31758_1963(adhE)
+            YPY: YPK_2072
+            YPB: YPTS_2171
+            YPQ: DJ40_201(adhE)
+            YPU: BZ21_1384(adhE)
+            YPR: BZ20_6(adhE)
+            YPC: BZ23_1668(adhE)
+            YPF: BZ19_1461
+            YEN: YE2238(adhE)
+            YEP: YE105_C2281
+            YEY: Y11_11021
+            YEW: CH47_1667(adhE)
+            YET: CH48_3931(adhE)
+            YEF: FORC2_1937
+            YEE: YE5303_17691(adhE)
+            YSI: BF17_19575
+            YAL: AT01_522(adhE)
+            YFR: AW19_1111(adhE)
+            YIN: CH53_3871
+            YKR: CH54_551
+            YRO: CH64_473
+            YRU: BD65_250
+            YRB: UGYR_01330
+            YMA: DA391_10745
+            YHI: D5F51_09325
+            YEL: LC20_02542
+            YCA: F0T03_11420(adhE)
+            YMO: HRD69_15045(adhE)
+            YAS: N0H69_14815(adhE)
+            YKI: HRD70_16035(adhE)
+            YEG: PL78_04810
+            YFE: ACF3VQ_11170(adhE)
+            SMAR: SM39_2176(adhE)
+            SMAC: SMDB11_1973(adhE)
+            SMW: SMWW4_v1c27170(adhE)
+            SPE: Spro_2704 Spro_3026
+            SRR: SerAS9_2734
+            SRL: SOD_c25450(adhE)
+            SRY: M621_13890
+            SPLY: Q5A_014100(adhE)
+            SRS: SerAS12_2735
+            SRA: SerAS13_2736
+            SMAF: D781_0480 D781_2447
+            SLQ: M495_05210 M495_13550 M495_15445
+            SERF: L085_15225
+            SERS: SERRSCBI_12755
+            SFW: WN53_15180 WN53_22245
+            SFG: AV650_06370 AV650_10720 AV650_18075
+            SRZ: AXX16_0066 AXX16_0496 AXX16_2677
+            SERM: CLM71_02390 CLM71_12740
+            SQU: E4343_00885 E4343_02580(adhE)
+            SFJ: SAMEA4384070_2744(adhE)
+            SOF: NCTC11214_04181(adhE_1)
+            SSUR: ATE40_010200
+            SURI: J0X03_10380(adhE)
+            SRHZ: FO014_07600 FO014_09805(adhE) FO014_20965(adhE)
+            SENP: KHA73_13335(adhE)
+            SNEM: NLX84_13680(adhE)
+            SNEV: OI978_18980(adhE)
+            SGRI: SGBXF1_02745(adhE) SGBXF1_03034(bphJ)
+            SSAR: SSARUM_002629(adhE)
+            SERB: QEP77_09065(adhE)
+            SERN: GUC32_13340(adhE)
+            SERT: TAN611_0032(adhE) TAN611_2632(adhE)
+            SERH: GF111_24715(adhE)
+            SERU: OK023_01300 OK023_08135(adhE)
+            SERV: KGP17_02730 KGP17_07020 KGP17_14090(adhE)
+            SBOC: ACSJLU_002683(adhE)
+            SFO: Z042_26095
+            RAH: Rahaq_2642
+            RACE: JHW33_03965(adhE)
+            RAQ: Rahaq2_2033
+            RAA: Q7S_13160
+            ROX: BV494_03630
+            RVC: J9880_20180(adhE)
+            RIU: I2123_14680(adhE)
+            GQU: AWC35_00025
+            RBAD: H2866_16320(adhE)
+            ROU: AB3G37_15535(adhE)
+            CARU: P0E69_11220(adhE)
+            NIG: C1N62_09050
+            SERA: Ser39006_013955 Ser39006_017375
+            SERQ: CWC46_13950 CWC46_17375
+            PROD: PCO85_10670(adhE) PCO85_13850
+            ECA: ECA1428(nahO) ECA2326(adhE)
+            PATR: EV46_07230 EV46_11185
+            PATO: GZ59_14670(nahO) GZ59_22360(adhE)
+            PCT: PC1_1983
+            PCC: PCC21_020430
+            PCV: BCS7_10235
+            PWA: Pecwa_2284
+            PPAR: A8F97_07210
+            PEC: W5S_2228
+            PWS: A7983_18775
+            PPOA: BJK05_04945
+            PBRA: B5S52_11715
+            PPUJ: E2566_10585(adhE)
+            PARI: I2D83_10770(adhE)
+            PAQU: DMB82_0011080(adhE)
+            PVZ: OA04_22740(adhE)
+            PPAV: LOZ86_10270(adhE)
+            PQU: IG609_009805(adhE)
+            PPOO: LW347_10385(adhE)
+            PCAC: OI450_09735(adhE)
+            PACB: M9782_12475(adhE)
+            PARL: PEC302110_19740(adhE)
+            PPEU: DUT67_11160(adhE)
+            PSIA: ACSJGL_08820(adhE)
+            DDD: Dda3937_04056(adhE)
+            DZE: Dd1591_2197
+            DDC: Dd586_2144
+            DZC: W909_07055 W909_09390
+            DSO: A4U42_19300
+            CED: LH89_01845
+            DFN: CVE23_10905
+            DDQ: DDI_1890
+            DAQ: DAQ1742_02254(adhE)
+            DIC: Dpoa569_0002006(adhE)
+            DLC: O1Q98_02105(adhE)
+            DAD: V6C41_18190(adhE)
+            DDA: Dd703_1955
+            BGJ: AWC36_07965 AWC36_22665
+            BRB: EH207_09115
+            BNG: EH206_03405 EH206_11250
+            BIZ: HC231_03460(adhE) HC231_10685(adhE)
+            LPOP: I6N93_08170(adhE)
+            SGL: SG1372
+            SOD: Sant_1834(adhE)
+            EAM: EAMY_1942(adhE3)
+            ETA: ETA_15810(adhE)
+            EBI: EbC_24010
+            EPE: CI789_07175
+            ERWI: GN242_10915(adhE) GN242_15585
+            ETP: LU633_12175(adhE)
+            ERP: LJN55_12855(adhE)
+            EPI: Q3V30_11220(adhE)
+            ERWE: GKQ23_13305(adhE)
+            ERWL: ACLI4M_19925(adhE)
+            ETO: RIN69_12675(adhE)
+            EGE: EM595_1985(adhE)
+            PAM: PANA_2089(adhE)
+            PLF: PANA5342_2081(adhE)
+            PAJ: PAJ_1411(adhE)
+            PAQ: PAGR_g2004
+            PVA: Pvag_1532(adhE)
+            PAGG: AL522_14875
+            PAO: Pat9b_2178
+            KLN: LH22_11720
+            PANT: PSNIH1_14190
+            PANP: PSNIH2_07415
+            PAGC: BEE12_17585
+            PSTW: DSJ_14700
+            PALH: B1H58_16745
+            PANS: FCN45_10555(adhE)
+            PEY: EE896_08755(adhE)
+            PDIS: D8B20_09305
+            PER: LAC65_08250(adhE)
+            PJI: KTJ90_08860(adhE)
+            PANO: OJ965_10930(adhE)
+            KPIE: N5580_07855(adhE)
+            PALF: K6R05_08660(adhE)
+            PPHO: CTZ24_11045
+            PDIP: KFZ74_09845(adhE)
+            PANE: P6287_10435(adhE)
+            PAMT: IAI47_09055(adhE)
+            PANZ: NR302_10435(adhE)
+            PPHI: ACF2G4_06075(adhE)
+            PALT: ACRPH8_10050(adhE)
+            PGZ: C2E15_11445
+            PCD: C2E16_11290
+            MINT: C7M51_01461(adhE_3)
+            MTHI: C7M52_01288(adhE_1)
+            MHAN: K6958_11365(adhE)
+            TCI: A7K98_10335
+            TPTY: NCTC11468_02038(adhE)
+            PMAK: PMPD1_2370
+            PLU: plu2496(adhE)
+            PLUM: A4R40_12425
+            PAY: PAU_02030(adhE)
+            PTT: VY86_18955
+            PAKH: B0X70_12625
+            PLUI: CE143_12625
+            PMR: PMI1486(adhE) PMI2719
+            PMIB: BB2000_1517(adhE) BB2000_2719
+            PVL: AOB99_09350
+            PVG: CRN77_06045 CRN77_11640
+            PHAU: PH4a_05135 PH4a_16755
+            PROT: BTA34_08915 BTA34_14860
+            PCOL: F1325_10565(adhE) F1325_17065
+            PCIB: F9282_10655(adhE) F9282_17425
+            PPEE: I6G31_11535 I6G31_17460(adhE)
+            PAPP: QQS39_10650(adhE) QQS39_16705
+            PRON: LG402_11255(adhE) LG402_18600
+            XBO: XBJ1_0406 XBJ1_2430(adhE)
+            XBV: XBW1_2223(adhE) XBW1_4373
+            XNE: XNC1_2481(adhE)
+            XDO: XDD1_2236(adhE)
+            XPO: XPG1_1648(adhE)
+            XHO: A9255_04200 A9255_05830
+            XGR: QL128_09820(adhE)
+            XET: WDV74_09160(adhE)
+            XSK: AB0856_002206(adhE)
+            XTA: TCT1_18590(adhE)
+            PSI: S70_00650
+            PSX: DR96_3274(adhE)
+            PSTA: BGK56_03605
+            PTHA: OI982_01645(adhE)
+            PRG: RB151_023650(adhE_1) RB151_023660(adhE_2) RB151_038890(adhE_4)
+            PALA: CO695_06840 CO695_14160
+            PHEI: NCTC12003_01898(adhE_1) NCTC12003_03422(adhE_3)
+            PRQ: CYG50_04745(adhE) CYG50_19270
+            PRJ: NCTC6933_02023(adhE_1) NCTC6933_03480(adhE_3)
+            PVC: G3341_09840(adhE)
+            PMAG: JI723_09705(adhE)
+            PHAG: PZ638_10210(adhE) PZ638_17680
+            PZJ: QS795_008890(adhE) QS795_015265
+            PZN: ACE2AM_09580(adhE)
+            PXH: ACE2AL_09930(adhE) ACE2AL_17575
+            PLAZ: ACIH2S_10005(adhE) ACIH2S_16995
+            PROV: ABE954_10670(adhE) ABE954_19110
+            MMK: MU9_2315
+            ANS: ArsFIN_19930(adhE)
+            AET: LDL57_07670(adhE)
+            AAPC: QG404_08205(adhE)
+            ARSE: QE177_07330(adhE)
+            ANIV: WH390_06550(adhE)
+            MWI: MNY66_01695 MNY66_08515(adhE)
+            EIC: NT01EI_1665
+            ETD: ETAF_1398
+            ETE: ETEE_3511(adhE)
+            ETR: ETAE_1508(adhE)
+            ETC: ETAC_07080
+            EDW: QY76_12395
+            EDL: AAZ33_07820(adhE)
+            EHO: A9798_09465
+            HAV: AT03_10140
+            HPAR: AL518_13575
+            OPO: DSM2777_17350
+            LPV: HYN51_00215
+            PRAG: EKN56_06540(adhE)
+            PFQ: QQ39_11160
+            LRI: NCTC12151_01470(adhE) NCTC12151_03195(mhpF)
+            LGB: V8L73_07965(adhE)
+            HPIT: NCTC13334_01264(adhE)
+            HPAA: E5Q53_07335(adhE)
+            GLE: CJD39_10380
+            PMU: PM1453(adh2)
+            PMV: PMCN06_1717(adhE)
+            PUL: NT08PM_1773
+            PMP: Pmu_17060(adhE)
+            PDAG: 4362423_01775(adhE_2)
+            PCAI: K7G93_001731(adhE)
+            MSU: MS2190(eutG)
+            BSUN: A4G13_07945
+            MHT: D648_17620
+            MHQ: D650_8520
+            MHAT: B824_17580(adhE)
+            MHX: MHH_c26180(adhE)
+            MHAE: F382_03845
+            MHAM: J450_02880
+            MHAO: J451_04090
+            MHAL: N220_09945
+            MHAQ: WC39_04250
+            MHAY: VK67_04250
+            MVR: X781_7370
+            MVI: X808_15080
+            MVG: X874_14010
+            MVE: X875_5990
+            MGRA: A4G16_06145
+            MBOS: ICJ55_05850(adhE)
+            MPEG: HV560_06025(adhE)
+            MANN: GM695_05520(adhE)
+            MGLU: ACJ7Z2_09975(adhE)
+            APL: APL_1011(adh2)
+            APJ: APJL_1029(adh2)
+            APA: APP7_1068(adhE)
+            ASU: Asuc_0591
+            ASI: ASU2_01515
+            ASS: ASU1_01525
+            AEU: ACEE_01480
+            APOR: DDU33_06765
+            AIO: EXH44_06530(adhE)
+            ALIG: NCTC10568_00289(adh2_1) NCTC10568_00290(adh2_2)
+            AGP: NYR63_05310(adhE)
+            AGK: NYR60_01675(adhE)
+            AAP: NT05HA_1312
+            AAZ: ADJ80_10465
+            AAT: D11S_1811
+            AAO: ANH9381_2191
+            AAN: D7S_00535
+            AAH: CF65_02784
+            AACN: AANUM_1370
+            AACT: ACT75_02210
+            GAN: UMN179_01404
+            GSS: NYR30_12300(adhE)
+            BTO: WQG_6060
+            BTRE: F542_15990
+            BTRH: F543_17680
+            BTRA: F544_6380
+            APAG: EIA51_08485
+            AVT: NCTC3438_00778(adhE)
+            RHAE: IHV77_05840(adhE)
+            RABS: THUN1654_16770(adhE)
+            FCL: A4G17_05945
+            MSEP: CEP49_05800
+            PAET: NCTC13378_01777(adhE_1)
+            PSD: DSC_09370
+            LSY: H8L67_00475
+            RGL: CS053_01765
+            RTH: LRK53_10285
+            RBD: ALSL_0878 ALSL_1081
+            VCH: VC_2033
+            VCF: IR04_15305
+            VCS: MS6_1795
+            VCE: Vch1786_I1524(adhE)
+            VCQ: EN18_13265
+            VCJ: VCD_002334
+            VCI: O3Y_09825
+            VCO: VC0395_A1619(adhE)
+            VCR: VC395_2148(adhE)
+            VCM: VCM66_1957(adhE)
+            VCL: VCLMA_A1771
+            VCX: VAA049_847
+            VCZ: VAB027_2670
+            VVU: VV1_3111
+            VVY: VV1175
+            VVM: VVMO6_02043
+            VVL: VV93_v1c10950
+            VPA: VP2121
+            VPB: VPBB_1956
+            VPK: M636_11240
+            VPF: M634_12860
+            VPH: VPUCM_2224
+            VHA: VIBHAR_03018
+            VCA: M892_15930
+            VAG: N646_1240
+            VEX: VEA_002931
+            VDB: AL552_19245
+            VHR: AL538_04550
+            VNA: PN96_03185 PN96_04715 PN96_06255
+            VOW: A9237_13440
+            VRO: BSZ04_12855
+            VSP: VS_0958
+            VEJ: VEJY3_06800 VEJY3_08620 VEJY3_11000
+            VFU: vfu_A00330 vfu_A01296 vfu_A01972
+            VNI: VIBNI_A0888(adhE)
+            VAN: VAA_03354
+            LAG: N175_05830
+            VAU: VANGNB10_cI1844c(adhE)
+            VCY: IX92_10295
+            VCT: JV59_28170
+            VTU: IX91_10630
+            VEU: IXK98_07255 IXK98_19400(adhE)
+            VSI: MTO69_04275(adhE)
+            VFL: AL536_10420
+            VMI: AL543_19445
+            VBR: A6E01_04065
+            VSC: VSVS12_01118(adhE)
+            VGA: BSQ33_14160
+            VSH: BSZ05_01265
+            VQI: CCZ37_08780
+            VTA: A1711 A2070(adhE)
+            VAF: D1115_22445
+            VNL: D3H41_11660
+            VCC: FAZ90_04830(adhE)
+            VAS: GT360_09015 GT360_10035(adhE)
+            VAQ: FIV01_05065(adhE2)
+            VSR: Vspart_02236(adhE_1)
+            VKA: BTD91_01765(adhE)
+            VZI: G5S32_04430(adhE)
+            VNV: IF132_20150(adhE)
+            VGI: MID13_10800(adhE)
+            VSL: LTQ54_13570(adhE)
+            VPL: SA104470976_00781(adhE)
+            VJP: NP165_04215(adhE)
+            VPG: LZI70_11795(adhE)
+            VOS: KNV97_07965(adhE)
+            VTI: CEQ48_08795
+            VCRA: IS519_15480(adhE)
+            VNP: KW548_07220(adhE)
+            VLE: ISX51_06140(adhE)
+            VSY: K08M4_09580(adhE)
+            VRU: RND59_11565(adhE)
+            VMT: QYQ96_04270(adhE)
+            VIB: VspSTUT11_08300 VspSTUT11_14730(mhpF) VspSTUT11_40770
+            VIS: VspSTUT16_09270
+            VIO: AB2S62_04270(adhE)
+            VIH: AB0763_08700(adhE)
+            VCK: PG915_05470(adhE)
+            VID: DBX26_06960 DBX26_08525 DBX26_09895
+            VIP: H9L11_01825(adhE)
+            VIC: SNR28_21135(adhE) SNR28_22360 SNR28_22425
+            VII: ACHFJ9_18080(adhE)
+            VIZ: M4S28_12595(adhE)
+            VIQ: QV280_04070(adhE)
+            VIV: IUZ65_011390(adhE)
+            VCID: ACSEYT_04560(adhE)
+            VPX: L0992_11160(adhE)
+            VCG: L0991_02485(adhE)
+            VSB: MAO6_25000(adhE)
+            VAES: MCL31_11845(adhE)
+            VIA: ACLKML_07610(adhE)
+            VIBR: ACJ3Y0_13560(adhE)
+            VFI: VF_0918(adhE)
+            VFM: VFMJ11_0957
+            VSA: VSAL_I1855(adhE)
+            AWD: AWOD_I_0901(adhE)
+            PPR: PBPRA1103(ADHE)
+            PGB: H744_2c1305
+            PDS: CAY62_04395
+            PGH: FH974_04420 FH974_05005(adhE)
+            PHOT: L4174_010940(adhE)
+            PATE: NNL38_04745(adhE) NNL38_10105 NNL38_21640
+            PPIL: ACJZU6_11385(adhE)
+            GHO: AL542_04110
+            GKD: K6Q96_05340(adhE)
+            SALY: E8E00_03990(adhE)
+            SKS: FCN78_08890(adhE)
+            SCOT: HBA18_09310(adhE)
+            SPRO: N7E60_09800(adhE)
+            ELIT: AB8599_10155(adhE)
+            PLAS: NF212_11690(adhE)
+            PRE: PCA10_13830 PCA10_33750 PCA10_p0380(carF)
+            PFUW: KF707C_12180 KF707C_15570(bzaG) KF707C_16060(salG) KF707C_16240(bphX2)
+            PLAL: FXN65_06425
+            PCQ: PcP3B5_23490(dmpF_1) PcP3B5_25710(dmpF_2)
+            PNT: G5B91_07430
+            PPF: Pput_2874 Pput_2889
+            PPW: PputW619_1983 PputW619_2008
+            PPI: ND085(nahO)
+            PPX: T1E_4257(amnH) T1E_4273(tobI)
+            PPUH: B479_25870
+            PPUT: L483_14060
+            PPUN: PP4_27270(mhpF)
+            PMON: X969_10890 X969_10965
+            PMOT: X970_10545 X970_10620
+            PPJ: RK21_04236
+            PWD: LOY45_10125
+            PMOS: O165_005920
+            PVR: PverR02_11590 PverR02_12295 PverR02_14385 PverR02_14705
+            PPUU: PputUW4_01661(mhpF)
+            PSV: PVLB_26062
+            PKC: PKB_3257(amnh1) PKB_3605(amnh3) PKB_4238(nahO)
+            PFZ: AV641_10530
+            PLQ: AA042_19760
+            PALK: PSAKL28_05970
+            PSES: PSCI_2057(xylQ)
+            PPSY: AOC04_07830 AOC04_16960
+            PSOS: POS17_2262(xylQ)
+            PFK: PFAS1_28770
+            PSET: THL1_1434 THL1_491
+            PSIL: PMA3_11730 PMA3_18065
+            PKE: DLD99_14430 DLD99_14500 DLD99_14745
+            PUM: HGP31_20765
+            PPSH: G5J76_13485 G5J76_17855
+            PSEP: C4K39_5452 C4K39_5742
+            PPII: QL104_12020
+            PDAN: PFZ56_16995
+            PTRT: HU722_0015005
+            PQI: KH389_15730
+            PMUY: KSS95_17245
+            PMAM: KSS90_10070
+            PAZE: KSS91_19290
+            PTAE: NCTC10697_02056(bphJ) NCTC10697_02310(dmpF)
+            PCAV: D3880_02360 D3880_08160 D3880_11805 D3880_17510
+            PPHN: HU825_04965 HU825_14760
+            PIZ: LAB08_R28790 LAB08_R40960
+            PFIT: KJY40_13675
+            PASI: LG197_17410 LG197_17485
+            PKM: PZ739_11540 PZ739_18245
+            PSOA: PSm6_34050(mhpF)
+            PSOB: ACSC9U_18925 ACSC9U_19015
+            PKJ: Q1W70_06545
+            PTRL: OU419_14735
+            PSHS: JJN09_05430
+            PFOU: OZ911_14075
+            PBEJ: PSH84_15835
+            PSKP: KU43P_19450(mhpF_1) KU43P_25810(mhpF_2)
+            PDEU: QEP73_19145
+            PBUB: V6B39_16910
+            PSML: V6P94_13785 V6P94_18060
+            PSMZ: V6L79_14205 V6L79_17975
+            PSIV: LZ023_16905
+            PSWO: SD196_12920
+            PMOR: PMm318_A52880
+            PAGB: AWM79_01190 AWM79_23610
+            PSNS: CI807_01145
+            PSNY: ACPFMA_22010
+            PSYQ: HXW90_12100 HXW90_14220
+            PSAO: SK095_02805 SK095_03825 SK095_05180 SK095_14855 SK095_16790 SK095_20850
+            PTUS: QC631_011510
+            PSLZ: B195_010480
+            PSDY: D6Z43_12845
+            PSDD: N0B28_15765
+            PSHL: CS390_14360
+            PBER: HS968_04360 HS968_25935
+            PSMP: ELQ88_20645 ELQ88_22280 ELQ88_30395
+            PPSE: BN5_3619(xylQ)
+            PALL: UYA_06725 UYA_06975 UYA_07055 UYA_20150
+            PHF: NLY38_02330
+            PSC: A458_06515
+            PSTU: UIB01_22745
+            PBM: CL52_14715
+            SDEG: GOM96_01765
+            AVN: Avin_08700(xylQ) Avin_15120(mhpF) Avin_30580(lapF) Avin_42130
+            AVL: AvCA_08700(xylQ) AvCA_15120(mhpF) AvCA_30580(lapF) AvCA_42130
+            AVD: AvCA6_08700(xylQ) AvCA6_15120(mhpF) AvCA6_30580(lapF) AvCA6_42130
+            ACX: Achr_27760(mhpF) Achr_32740(xylQ)
+            HPEG: EAO82_00550 EAO82_09430
+            HAES: LO767_17675
+            HARR: HV822_17980
+            PPHA: BVH74_06160 BVH74_16345 BVH74_17965
+            HASM: QAO71_12435
+            MAD: HP15_1114(mhpF) HP15_4035(mhpF)
+            MSR: AU15_09335
+            MLQ: ASQ50_09210
+            MSQ: BKP64_13845
+            MARJ: MARI_05450(bphJ)
+            MALL: PBN92_01675
+            MSHE: MAALD49_03440(mhpF) MAALD49_03520(mhpF) MAALD49_03870(mhpF)
+            MANP: EHN06_02450 EHN06_02795
+            MAMM: ABNF92_03745 ABNF92_09335
+            KAK: Kalk_07860
+            PUR: AOC03_11590
+            PSYK: AADH33_06595
+            ALC: OTEC02_08815
+            ASEI: I8T81_09225
+            AEI: AOY20_01980
+            AJO: RZ95_18610
+            ASJ: AsACE_CH00351
+            ADV: DJ533_01785 DJ533_16965
+            ARJ: DOM24_01570
+            AWU: BEN71_02685
+            ACUM: C9E88_006010
+            ALW: FOB21_11705
+            ADS: FPL17_05440
+            ATN: FM020_06345 FM020_13985
+            ACHI: CDG60_02960
+            ALJ: G8D99_13405
+            AWG: GFH30_01710
+            ASHA: G8E00_02250
+            ATG: J4G44_04385
+            AVB: RYU24_27160
+            ABOU: ACBO_15580(mhpF) ACBO_27750
+            ACIU: A3K93_01260
+            APOT: MZO21_10845
+            ATZ: M5E07_14195
+            ACIE: KIP84_08185
+            ACIG: BS636_03600 BS636_11015
+            ACOT: QLH32_00245
+            ATV: ABEF79_01855
+            ACIZ: TOL5_39990(todI)
+            ACWC: CDG61_05970 CDG61_15270
+            APIS: ACDW34_15760
+            ACAZ: ABJ384_12950
+            ACAQ: IHE35_01740
+            AZU: ACJQW4_03245
+            APSE: LDO52_12635
+            ACCX: NDN13_09355
+            AFAL: P3S51_01950
+            SON: SO_2136(adhE)
+            SDN: Sden_2000
+            SFR: Sfri_1898
+            SAZ: Sama_1693
+            SBL: Sbal_1922
+            SBM: Shew185_1948
+            SBN: Sbal195_1955
+            SBP: Sbal223_2371
+            SBT: Sbal678_1994
+            SBS: Sbal117_2041
+            SBB: Sbal175_2431
+            SLO: Shew_1910
+            SPC: Sputcn32_1811
+            SHP: Sput200_2181
+            SSE: Ssed_2349
+            SPL: Spea_2044 Spea_2117
+            SHE: Shewmr4_1683
+            SHM: Shewmr7_1758
+            SHN: Shewana3_1788
+            SHW: Sputw3181_2214
+            SHL: Shal_2089 Shal_2250
+            SWD: Swoo_1391 Swoo_2241
+            SWP: swp_2623
+            SVO: SVI_2024(adhE)
+            SHF: CEQ32_06065
+            SJA: SJ2017_1975
+            SPSW: Sps_00769
+            SBJ: CF168_11780
+            SMAV: CFF01_09800
+            SHEW: CKQ84_18410
+            SALG: BS332_18245
+            SLJ: EGC82_12055
+            SPOL: FH971_10475(adhE)
+            SBK: SHEWBE_2832(adhE)
+            SKH: STH12_01370(adhE)
+            SAES: HBH39_15005(adhE)
+            SLIT: JQC75_08450(adhE)
+            SCAA: TUM17387_18860(adhE)
+            SPSH: FM037_13030(adhE)
+            SEUR: FM038_012775(adhE) FM038_016475
+            SCYP: JYB88_09210(adhE)
+            SAVI: JYB87_08535(adhE)
+            SSEM: JYB85_09425(adhE)
+            SGLA: FJ709_07425(adhE)
+            SINV: K8B83_11960(adhE)
+            SXM: MKD32_08970(adhE)
+            SVM: KDH10_000867(adhE)
+            SHEJ: MZ182_09055(adhE)
+            SCHK: GII14_11765(adhE)
+            SAEG: K0H80_09710(adhE)
+            SDEO: D0436_12330(adhE)
+            SMES: K0I73_09780(adhE)
+            SHAO: K0H81_10185(adhE)
+            SZH: K0H63_09120(adhE)
+            SSPA: K0I31_09865(adhE)
+            SHNS: K0J45_09760(adhE)
+            SRHS: K0I63_09870(adhE)
+            SPSJ: K0I62_10150(adhE)
+            SMAY: K0H60_09265(adhE)
+            SOG: RA178_12585(adhE)
+            SPSR: EGC80_16880
+            SHEA: GUY17_09960(adhE)
+            SHEL: JM642_11500(adhE)
+            SHEH: ABIS04_09995(adhE)
+            SHEM: HWQ47_08250 HWQ47_12680(adhE)
+            SHEP: AYJ58_12225
+            SHEY: FS418_14360(adhE) FS418_18275
+            SHEN: FJD32_013260(adhE)
+            COLW: A3Q33_18580
+            CBER: B5D82_11265
+            THT: E2K93_02065(adhE) E2K93_11205
+            TPSY: RGQ13_14545
+            TNN: RI845_05120
+            TFT: RI844_19345
+            PHA: PSHAa2142(mhpF)
+            PTN: PTRA_a0481 PTRA_a2595(bphJ)
+            PNG: PNIG_a2789(bphJ)
+            LAL: AT746_01295
+            SALH: HMF8227_02731(bphJ)
+            AGZ: M0C34_13935(adhE)
+            AGQ: LQZ07_08870(adhE)
+            AGAR: OAG1_28700
+            AGAZ: ACRRSZ_14680(adhE)
+            HARO: R50071_02980(mhpF) R50071_12470 R50071_15470
+            PIN: Ping_3315
+            PSY: PCNPT3_01945
+            PSYS: ACJ3XG_11050(adhE)
+            FBL: Fbal_1490
+            FES: HER31_07350(adhE)
+            MVS: MVIS_3119(adhE)
+            MYA: MORIYA_0030(adhE) MORIYA_2242 MORIYA_2254
+            MMAA: FR932_02865(adhE)
+            MOQ: HWV03_06275(adhE)
+            MORI: HWV00_14455(adhE)
+            CJA: CJA_1528(nahO)
+            CEK: D0B88_14845
+            CEG: D0C16_06470
+            TTU: TERTU_0505 TERTU_1282
+            MNY: R50073_13370(mhpF)
+            SPOI: IMCC21906_00396 IMCC21906_02715
+            SNAN: I6N98_10795
+            STAW: NCG89_14275
+            ZAL: AZF00_03865 AZF00_11425 AZF00_17815
+            MSPN: M8T91_14345
+            HJA: BST95_09510
+            HALC: EY643_13290
+            HAUI: ABXT62_09570
+            KIM: G3T16_05380
+            AFUS: EYZ66_02680 EYZ66_12970
+            PAQM: E0F26_07470
+            LUN: ACMAY6_01370
+            HMAR: HVMH_0575(mhpF)
+            CYQ: Q91_0509(nahO) Q91_1490
+            CZA: CYCME_0970(nahO) CYCME_2102
+            CYY: CPC19_05400 CPC19_10510
+            BLEP: AL038_01295
+            THIS: HZT40_10610
+            AEH: Mlg_2461
+            TBN: TBH_C0929
+            HCS: FF32_08355
+            HBH: E4T21_00780
+            HBP: HPTD01_723
+            HAXH: J4377_02195
+            HABD: OM794_22365
+            HADN: NKF27_02195(adhE)
+            HLB: ACS8MR_02165(adhE)
+            HART: NFG58_02380(adhE)
+            HAHQ: NFG57_02255(adhE)
+            HALK: CUU95_03825
+            HVN: EI420_02105
+            HAMC: HNO52_11075
+            APAC: S7S_06995 S7S_13270
+            MMW: Mmwyl1_3802
+            MPC: Mar181_0889
+            MPRI: MP3633_3150
+            MGEO: CFI10_00430 CFI10_04580 CFI10_04965 CFI10_06045
+            MSEC: LN244_04510 LN244_04770 LN244_11325 LN244_12110
+            MRZ: KDW95_00760 KDW95_22760
+            NCU: F0U83_03050
+            NJP: NEJAP_0672(mhpF)
+            NIK: F5I99_02025 F5I99_10100 F5I99_10515
+            BMAR: HF888_11000
+            AJP: AMJAP_2525 AMJAP_2998
+            GSN: YC6258_04924
+            RFO: REIFOR_03045
+            OME: OLMES_4058
+            ENW: MJO57_26810(adhE)
+            EEI: NX720_19225(adhE)
+            ENG: O2T12_19865(adhE) O2T12_24445
+            EMP: EZMO1_1318(tesF) EZMO1_3636(adhE)
+            AHA: AHA_1333(eutE) AHA_2616
+            AHY: AHML_07245 AHML_13890
+            AHD: AI20_06375 AI20_12505
+            AHR: V428_07465 V428_14380
+            AHP: V429_07470 V429_14400
+            AHJ: V469_08710 V469_16030
+            AHH: RY45_13575
+            AHI: VU14_08670 VU14_16030
+            AAJ: BOQ57_06485 BOQ57_13400
+            ASA: ASA_1695(adhE)
+            AEO: O23A_p0983
+            AVR: B565_1387
+            AVO: AMS64_12775
+            AMED: B224_1485
+            ASR: WL1483_3637(adhE)
+            ADH: CK627_12985
+            AEM: CK911_03760
+            AEA: C2U39_08285
+            ARV: C7N77_16960
+            AES: C2U30_05270
+            AEL: NCTC12917_01609(adhE)
+            ASIM: FE240_03465 FE240_11395(adhE)
+            AALL: I6G90_08280(adhE) I6G90_11525
+            AJD: I6H43_18685(adhE)
+            ARIV: KYK33_11960(adhE)
+            ASAA: KXJ75_09270(adhE)
+            AEJ: E5E97_11320 E5E97_18400(adhE)
+            ABES: IU367_08620(adhE) IU367_15310
+            AERO: CK910_14640 CK910_21600
+            AERZ: E5E96_14170 E5E96_20790(adhE)
+            AOJ: ACPDZI_06445 ACPDZI_23490(adhE)
+            AMYQ: ACFWHB_13575(adhE)
+            TAU: Tola_2176
+            ZDF: AN401_03020 AN401_05335 AN401_14620
+            ZOB: ACEVBK_04815 ACEVBK_04890 ACEVBK_06655(adhE) ACEVBK_16275
+            ZON: ACT7DK_04720 ACT7DK_13545(adhE) ACT7DK_15325
+            PAGI: ABHF91_10045(adhE)
+            CHJ: NCTC10426_01232(adhE)
+            GAP: GAPWK_0384
+            GAQ: RAM11_03220(adhE)
+            FPP: FPB0191_02048
+            ORB: IPMB12_03430(adhE)
+            OMO: RHO11_11065(adhE)
+            OWH: RHO14_12365(adhE)
+            OSV: RHO12_09675(adhE)
+            UBR: RHO15_02715(adhE)
+            SOK: D0B54_04230 D0B54_06195
+            SINI: GT972_13750 GT972_14665
+            FCE: JN531_005835
+            GBI: PG2T_09670
+            CDIZ: CEDIAZO_02335(adhE)
+            GPB: HDN1F_27080(aphF)
+            NSI: A6J88_04440
+            NMJ: NM96_12620
+            NEI: BG910_08825
+            NFV: FAH67_08100(adhE)
+            NZO: SAMEA4504057_0443(bphJ)
+            NCI: NCTC10296_00918(bphJ)
+            NANI: NCTC12227_01419(aldA_2)
+            NWD: H3L96_04780
+            NMUS: H7A79_0951
+            NSC: J7445_11065(adhE)
+            NPF: LPB400_02950(adhE)
+            NDN: H3L92_05385(adhE)
+            NDU: LVJ88_00575 LVJ88_09480(adhE)
+            NMB: MON40_00735(adhE)
+            VFF: VITFI_CDS1375
+            VMS: LVJ82_11880
+            PTES: JQU52_04845
+            MCER: MON37_00630(adhE)
+            USU: LVJ78_02475(adhE) LVJ78_03645
+            UTE: LVJ83_02270(adhE)
+            CVI: CV_1137(adhE)
+            CVC: BKX93_18790
+            CHRO: CXB49_03855 CXB49_16475
+            CHRI: DK842_13230
+            CHRB: DK843_18685
+            CRZ: D1345_04050 D1345_11520
+            CHRM: FYK34_01310(adhE)
+            CHAE: CH06BL_07810 CH06BL_23610(mhpF)
+            CSUT: U6115_18930(adhE)
+            CHRU: DXT74_20945
+            CHHL: AB1Z25_03410(adhE) AB1Z25_10930
+            AMAH: DLM_3152
+            AQS: DKK66_07215 DKK66_11430
+            PFLX: THUN1379_30520(adhE)
+            IOD: EJO50_06600
+            IFL: C1H71_18550
+            JEU: BJP62_02140
+            JES: JHS3_10400(adhE)
+            JWK: R0382_002980(adhE)
+            DEE: HQN60_13585(adhE)
+            DTK: K4H28_06510(adhE)
+            CHIZ: HQ393_04670(adhE)
+            CFON: HZU75_16670(adhE)
+            CMAV: ABHF33_16580(adhE)
+            CHIC: N8I74_12215(adhE)
+            CSES: ACTSKR_09465(adhE)
+            AQL: BXU06_16255 BXU06_16880 BXU06_17060
+            RSO: RSp0894(dmpF)
+            RSE: F504_4323
+            RPU: CDC45_22085
+            RNC: GO999_18500
+            RSM: CMR15_mp10878(mhpF)
+            RPI: Rpic_4618
+            RPF: Rpic12D_3542
+            RPJ: N234_08165 N234_12200 N234_23025 N234_29160 N234_34810
+            RIN: ACS15_4355 ACS15_4684
+            REH: H16_A1806(h16_A1806) H16_B0551(mhpF) H16_B0596(h16_B0596)
+            CNC: CNE_1c17870 CNE_2c04970(mhpF) CNE_2c05410 CNE_BB1p11960(mhpF1) CNE_BB1p13250(mhpF2)
+            CUH: BJN34_09350 BJN34_24655 BJN34_26425
+            REU: Reut_B5824
+            RME: Rmet_1320(mhpF) Rmet_5208(mhpF)
+            CTI: RALTA_B0400(mhpF)
+            CBW: RR42_m1054 RR42_s1479 RR42_s2314 RR42_s2481
+            CCUP: BKK81_05960
+            CUP: BKK80_05265
+            CUU: BKK79_07015
+            COX: E0W60_03760 E0W60_07655 E0W60_07790 E0W60_08020
+            CCAX: KZ686_10000
+            CUK: KB879_20205 KB879_20420 KB879_31600
+            CNAN: A2G96_22785
+            CUPP: CTP10_R37530 CTP10_R37990 CTP10_R38460 CTP10_R70470
+            CUPA: LPA45_24190 LPA45_24420 LPA45_24645
+            CUPD: ABNX08_008140 ABNX08_012085 ABNX08_027375 ABNX08_034305 ABNX08_034675 ABNX08_036100
+            BPS: BPSS1808(mhpF)
+            BPM: BURPS1710b_A0891(mhpF)
+            BPL: BURPS1106A_A2455
+            BPD: BURPS668_A2591
+            BPR: GBP346_B1895
+            BPSE: BDL_5208
+            BPSM: BBQ_4324
+            BPSU: BBN_5271
+            BPSD: BBX_4374
+            BPZ: BP1026B_II1938(mhpF)
+            BPQ: BPC006_II2419
+            BPK: BBK_4538
+            BPSH: DR55_5931
+            BPSA: BBU_4206
+            BPSO: X996_5728
+            BUT: X994_5291
+            BTE: BTH_II0569(mhpF)
+            BTQ: BTQ_3863
+            BTJ: BTJ_4895
+            BTZ: BTL_5689
+            BTD: BTI_5185
+            BTV: BTHA_4521
+            BTHE: BTN_5351
+            BTHM: BTRA_5625
+            BTHA: DR62_5489
+            BTHL: BG87_5696
+            BOK: DM82_6080
+            BOC: BG90_4585
+            BUU: WS70_26435
+            BSAV: WS86_28140
+            BHG: I6G56_07580 I6G56_27020
+            BUD: AQ610_12640 AQ610_29485
+            BUL: BW21_2672 BW21_4721
+            BVI: Bcep1808_5385 Bcep1808_7604
+            BVE: AK36_3501
+            BUR: Bcep18194_B1187 Bcep18194_B1458 Bcep18194_B2960 Bcep18194_C7645
+            BCJ: BCAM1614(mhpF) BCAM2122
+            BCEN: DM39_1992 DM39_3382 DM39_4833 DM39_4967
+            BCEW: DM40_5001
+            BCEO: I35_5474(mhpF) I35_6004
+            BMUL: NP80_3433 NP80_3872
+            BCT: GEM_4110 GEM_5402
+            BCED: DM42_4992 DM42_6344
+            BCEP: APZ15_31150
+            BPYR: ABD05_27815
+            BCON: NL30_04135 NL30_24595 NL30_34155
+            BDF: WI26_15990 WI26_21150 WI26_30225
+            BLAT: WK25_27485
+            BTEI: WS51_00565 WS51_05700
+            BSEM: WJ12_26055
+            BPSL: WS57_02995 WS57_06040 WS57_12160 WS57_12775 WS57_14620
+            BMEC: WJ16_20005 WJ16_26795
+            BSTL: BBJ41_10515 BBJ41_21345 BBJ41_34075 BBJ41_34130
+            BANN: JFN94_18710 JFN94_19130 JFN94_25655 JFN94_26785
+            BARI: NLX30_30180 NLX30_34975 NLX30_35030 NLX30_35140
+            BAEN: L3V59_21745 L3V59_23080 L3V59_23180 L3V59_30400 L3V59_37690
+            BGL: bglu_2g02760
+            BGU: KS03_3375
+            BUG: BC1001_0835 BC1001_3832
+            BGD: bgla_2g03160
+            BGO: BM43_7071
+            BUK: MYA_5003
+            BUQ: AC233_11190
+            BGP: BGL_2c02520
+            BPLA: bpln_1g12700 bpln_2g02940
+            BURK: DM992_32620
+            BURT: BTHE68_57040(mhpF)
+            BURF: Bsp3421_000170 Bsp3421_002159
+            BUV: FPJ27_17435
+            BXE: Bxe_A1151(amnH) Bxe_A3547 Bxe_B2326 Bxe_C1188(bphJ)
+            BXB: DR64_1246 DR64_3310 DR64_4658 DR64_8617
+            BPH: Bphy_3511 Bphy_4538
+            BGE: BC1002_4114 BC1002_4721
+            BPX: BUPH_00406 BUPH_05358 BUPH_08387
+            BPY: Bphyt_1467
+            BUZ: AYM40_21225 AYM40_26550
+            BFN: OI25_256 OI25_4590
+            PARB: CJU94_31725 CJU94_37875 CJU94_38120
+            PHS: C2L64_35635
+            PTER: C2L65_38860
+            PGP: CUJ91_31735
+            PCAF: DSC91_003290
+            PMEG: FNZ07_21160
+            PTRO: G5S35_21485 G5S35_30260(adhE)
+            PGIS: I6I06_26790
+            PACP: FAZ97_22985
+            PEW: KZJ38_28100
+            PDIO: PDMSB3_0766.1(mhpF)
+            PBRY: NDK50_06175 NDK50_32880
+            PKF: RW095_04155
+            PPAI: E1956_20830 E1956_24325 E1956_27305 E1956_37235 E1956_45890
+            PHUN: U0042_13230 U0042_26775
+            PADD: ACOCG7_00715
+            PAPG: PPGU19_096640(mhpF)
+            BRH: RBRH_00202
+            MENF: IHE33_08415
+            PPK: U875_01895 U875_05295 U875_16895
+            PPNO: DA70_08965 DA70_24485
+            PPNM: LV28_21845
+            PRB: X636_07575 X636_17525 X636_24970
+            PPUL: RO07_16235
+            PSPU: NA29_20925
+            PAPI: SG18_00065
+            PVE: UC34_07490
+            POX: MB84_11825
+            PFG: AB870_18180
+            PNR: AT302_26560
+            PAND: DRB87_06755
+            PFIB: PI93_020355
+            PCOM: NTU39_08500
+            PANN: PanNE5_00350(mhpF)
+            PANX: OYT13_06755
+            CABA: SBC2_49010(bphJ)
+            BUE: BRPE67_FCDS01770
+            LIMN: HKT17_03825
+            TCAR: U0034_03560(adhE)
+            RAND: ACQUFY_19730
+            PMEM: HTMS3_16940
+            BAV: BAV0599(bphG)
+            BHZ: ACR54_00828(mhpF)
+            BPDZ: BBN53_03695
+            BOJ: CBF45_02950
+            AXY: AXYL_04308
+            AIS: BUW96_12465
+            ACHR: C2U31_03435
+            APES: FOC84_00310
+            AVH: WHX56_03390
+            PUT: PT7_2461
+            AALN: Q3V95_01640 Q3V95_07645
+            CDN: BN940_14426
+            CAST: ABCV34_07860
+            AFA: UZ73_04250
+            AFQ: AFA_06560 AFA_13955
+            AAQU: D3M96_08290 D3M96_14815
+            AAMM: FE795_12910
+            ALCN: MID00_13000
+            APAR: AB1Z35_07750
+            PIG: EGT29_26655
+            KGY: EHF36_03360
+            PUD: G9Q38_01260 G9Q38_15005
+            AAQA: ACMYR3_10255 ACMYR3_10410 ACMYR3_13285
+            RFR: Rfer_0455
+            RHF: EUB48_20675
+            RLH: MIZ03_0649 MIZ03_1025
+            POL: Bpro_5135
+            PNA: Pnap_4143
+            AJS: Ajs_0223
+            ACK: C380_15910(bphG)
+            ACID: CBP33_01110 CBP33_05425
+            ACIP: CBP36_01205 CBP36_05875 CBP36_10180
+            ACIN: CBP34_01115 CBP34_05260 CBP34_10000
+            ACIS: CBP35_08745 CBP35_13070 CBP35_17745
+            ATEM: PQV96_18675
+            ACIX: AAFF19_09475
+            AMON: H9L24_14180
+            VEI: Veis_0660 Veis_2782
+            VPD: VAPA_1c22850
+            VBO: CKY39_22050 CKY39_28500
+            VAV: IG196_08135
+            VAE: RZE79_18245
+            CTT: CtCNB1_1352 CtCNB1_3148
+            CTES: O987_07735 O987_08270
+            COF: FOZ74_08310
+            CRJ: QMY55_07015
+            ADN: Alide_0338
+            ADK: Alide2_0283
+            OTD: J1M35_00050
+            LIH: L63ED372_00186(adhE_1)
+            HYL: LPB072_18195
+            HPSE: HPF_01855(bphJ)
+            HYN: F9K07_02770 F9K07_11455
+            HTN: KI616_01950
+            HYX: IM738_22740
+            DIH: G7047_09700 G7047_22425
+            DRG: H9K76_21085
+            DIM: K2L43_01280 K2L43_12570
+            DIS: I3K84_11920
+            SIMP: C6571_13620 C6571_19095
+            MELA: C6568_07855
+            MJE: LVC68_01010
+            STHM: IS481_10545 IS481_17695
+            SAQA: OMP39_09125
+            MPT: Mpe_A2267 Mpe_A3322
+            METP: C1M51_06445 C1M51_16315
+            ROI: N4261_21130
+            SNN: EWH46_19315
+            SMIO: CATMQ487_04060(mhpF_1) CATMQ487_17580 CATMQ487_31620(mhpF_2)
+            LCH: Lcho_3341
+            IDC: LRM40_19580
+            RGU: A4W93_06705
+            JAG: GJA_233
+            JAB: VN23_06255
+            JAJ: EKL02_01795 EKL02_13155
+            HEE: hmeg3_19560
+            MASW: AM586_18655
+            TMJ: P0M04_05505 P0M04_30660
+            OVB: NB640_12855(adhE)
+            TEK: ACPP3B_05790
+            RBU: PG1C_14095
+            NIV: JY500_04975(adhE)
+            NTB: ACHFB9_14010(adhE)
+            ABRE: pbN1_20570(mhpF)
+            DAR: Daro_0906 Daro_1355 Daro_3239 Daro_3783 Daro_3807
+            DEY: HYN24_14115 HYN24_14205
+            DDEN: KI615_16875
+            QAU: KI612_15150
+            FLE: KI610_08590 KI610_13430 KI610_15455
+            AZO: azo1856(lapF) azo1973(mhpF) azo2432(nahO)
+            AOA: dqs_2009 dqs_2128 dqs_2576
+            AZI: AzCIB_1508 AzCIB_4410
+            AZD: CDA09_09960 CDA09_10330 CDA09_10455 CDA09_21435
+            AZR: CJ010_12265 CJ010_12840 CJ010_15210
+            TMZ: Tmz1t_2078 Tmz1t_3106
+            THU: AC731_001815 AC731_008900
+            THAU: C4PIVTH_2808(mhpF) C4PIVTH_4320(mhpF) C4PIVTH_4381(mhpF)
+            THK: CCZ27_04600 CCZ27_10755
+            THAG: CKCBHOJB_01547(bphJ_1) CKCBHOJB_02380(bphJ_2)
+            THAJ: AAG895_06085 AAG895_10430
+            AZQ: G3580_00545 G3580_08275
+            ACOM: CEW83_03605
+            MESS: ABSY17_20620
+            AAK: AA2016_6634
+            KMN: HW532_07145
+            NEN: NCHU2750_41620(adhE)
+            NPM: QEO92_31655
+            RLS: HB780_13250
+            ARA: Arad_7256
+            SHZ: shn_33315
+            ABAW: D5400_20375
+            BIC: LMTR13_06475
+            BSEP: HAP48_0048955
+            BBRA: QA636_27485
+            RPC: RPC_4481
+            RPE: RPE_3692
+            RHOL: RBJ75_06195(adhE)
+            XAU: Xaut_0937
+            XDI: EZH22_00040
+            MSL: Msil_1478
+            MTUN: MTUNDRAET4_3893(mhpF)
+            MEY: TM49_20585
+            MAAD: AZF01_01070 AZF01_08280
+            MMED: Mame_00138(mhpF)
+            MLUT: JET14_02275(adhE) JET14_11060
+            PSF: PSE_1331(adhE)
+            PBRI: KGB56_04500(adhE)
+            CAUE: ACN2C6_09345
+            PHEY: O4N75_11975
+            CAUL: KCG34_11035
+            BBUL: U0030_00130
+            RUA: D1823_08255
+            RUT: FIU92_05000(adhE)
+            PHP: PhaeoP97_04062(bphJ)
+            PPIC: PhaeoP14_03832(bphJ)
+            PBRZ: ACEQPH_18735
+            OAR: OA238_c24320
+            OCT: FTO60_10565
+            LEJ: ETW24_22850
+            LEV: ETW23_23685
+            CID: P73_1381
+            CEH: CEW89_11440
+            CON: TQ29_16130 TQ29_16175
+            SUAM: BOO69_22165
+            ROM: EI983_13905
+            ROH: FIU89_05095(adhE)
+            THAA: CFI11_19400
+            PFIS: JHX87_04700
+            DAA: AKL17_3p0138
+            TEC: AKL02_008265
+            PAED: G5B38_12670
+            MON: G8E03_15170
+            PGV: SL003B_p0057
+            THAS: C6Y53_13075
+            AALK: LGT41_0005355
+            FRB: AB6B37_08180
+            CBOT: ATE48_17635
+            NAR: Saro_3688 Saro_3853
+            NPP: PP1Y_AT15707 PP1Y_AT31583 PP1Y_AT32733 PP1Y_Mpl3112
+            NPN: JI59_24635
+            NRE: BES08_18610
+            NOV: TQ38_027300
+            NOT: C7W88_20920
+            NOG: GKE62_05090
+            NHUM: PQ457_19190 PQ457_20600
+            NOVO: IM701_15585 IM701_20975
+            NOVB: ACFFDA_06090
+            SPHM: G432_01980
+            SSAN: NX02_12705 NX02_19000
+            SPAN: AWL63_19820
+            SPKC: KC8_03555 KC8_19640
+            SPHF: DM480_04895
+            SPHA: D3Y57_15220
+            SLAN: GV829_01850
+            SBIN: SBA_ch2_4280(mhpF)
+            SNAP: PQ455_11160
+            SPCL: F9288_17105 F9288_18415 F9288_18800
+            SPHJ: BSL82_10325 BSL82_10440 BSL82_11290
+            SPHK: SKP52_00930
+            SMAG: AN936_00760
+            SMAZ: LH19_00770 LH19_27410
+            STER: AOA14_03875
+            SGI: SGRAN_1421(mhpF2) SGRAN_1580(mhpF)
+            SPHO: C3E99_03970
+            SINA: KNJ79_18295
+            SPEG: SPYCW_2514(carF)
+            SPFD: SPYCA_3476(xylQ)
+            SPUS: KEC45_03715
+            SPOG: EEB18_002720
+            SPJJ: V6U71_00780
+            SPHU: SPPYR_1438(mhpF)
+            SWI: Swit_1640 Swit_2112 Swit_4924
+            SPHD: HY78_14955 HY78_17385
+            RDI: CMV14_04955
+            SJP: SJA_C1-11900(mhpF)
+            SINB: SIDU_08315
+            SCH: Sphch_3494
+            SYB: TZ53_09025 TZ53_09340 TZ53_23470
+            SPHB: EP837_03395(mhpF)
+            SPHT: K426_04855 K426_12670 K426_22934
+            SHYD: CJD35_06510
+            SUFL: FIL70_18665 FIL70_18990
+            SBAR: H5V43_20325 H5V43_20640 H5V43_22335
+            SPPH: KFK14_16515
+            SPAG: sphantq_04433(mhpF)
+            SPCA: GL174_15775
+            SPRS: EGM87_21515
+            SPJS: NUH86_21135
+            SPTA: Sj15T_03540(mhpF)
+            SFLA: SPHFLASMR4Y_02367(bphJ)
+            SPHY: CHN51_06970 CHN51_18320
+            PHAO: HF685_05515
+            PALG: HFP57_16670
+            ALTN: LBX01_06755
+            PMAS: NCF86_10600
+            TFV: IDJ81_04965
+            CNA: AB433_18125
+            CMAN: A9D14_00960
+            ERY: CP97_03145 CP97_14225
+            ERK: CD351_08250
+            PHZ: CHX26_05325
+            NTD: EGO55_02915 EGO55_13675
+            CAEN: K5X80_05365
+            EBLA: JGUZn3_01940(adhE)
+            RAP: RHOA_2819(adhE)
+            AZL: AZL_a08020(adh)
+            ALI: AZOLI_p10253(adhE2) AZOLI_p20688(adhE)
+            ABS: AZOBR_p470098(adhE)
+            ABQ: ABAZ39_32640
+            ABF: AMK58_25455
+            ATI: AL072_26890
+            AHU: A6A40_21860
+            AZT: TSH58p_20000
+            AZM: DM194_21235
+            AZZ: DEW08_05745
+            AOZ: HUE56_25325(adhE)
+            AARE: D3093_28850
+            AZS: E6C72_13765(adhE)
+            AZP: E6C67_07640(adhE)
+            NCB: C0V82_21145
+            HTQ: FRZ44_22030
+            HADH: FRZ61_25050
+            TXI: TH3_21413
+            MAGQ: MGMAQ_0650
+            TMO: TMO_b0122
+            GSO: PH603_12400
+            HTL: HPTL_0048
+            SHAL: SHALO_2224
+            ACIB: ACBT_0260(dmpF)
+            AFC: AFAEC_1845(dmpF)
+            AAQI: AAQM_0981(dmpF)
+            ACLO: ACLO_a0140(dmpF)
+            ADZ: ADFLV_2552(dmpF)
+            ARC: ABLL_2443
+            AROS: NJU99_01645
+            ALK: ALEK_0382(dmpF)
+            AANA: AANAER_1259(dmpF)
+            GLO: Glov_2874
+            PCA: Pcar_2758
+            PACE: A6070_02230 A6070_04965 A6070_10745
+            PEF: A7E78_00085 A7E78_06310 A7E78_09575 A7E78_10920
+            PPD: Ppro_1924
+            DDS: Ddes_1356 Ddes_1360
+            DFI: AXF13_04215
+            DEF: CNY67_08920
+            DFK: ACF3NB_03610 ACF3NB_03630
+            PSYF: N1030_14330
+            DSB: LN040_10140
+            DLG: GTC18478_17480
+            DDE: Dde_3279 Dde_3283
+            DSA: Desal_0471
+            DHY: DESAM_21357
+            PSEL: GM415_17795
+            DSX: GD604_01505(adhE)
+            DSD: GD606_09045(adhE)
+            PBIZ: LWC08_03600
+            DVM: DvMF_2322
+            TMUR: JBF11_01135(adhE)
+            DOA: AXF15_07760
+            DSF: UWK_01179
+            DGL: LA52FAK_42060
+            DEK: DSLASN_11350 DSLASN_11630 DSLASN_12110
+            APAU: AMPC_02830(mhpF)
+            TRO: trd_1393
+            AAQW: K1X11_007830
+            PBAP: Pla133_41390(adhE)
+            SFEO: Poly30_20210(adhE)
+            PBU: L21SP3_00501(adhE)
+            PBP: STSP1_00461(adhE)
+            ALUS: STSP2_02149(adhE)
+            UAM: UABAM_00108 UABAM_04096
+            UHL: UABHE_002666 UABHE_005301
+            VBL: L21SP4_02481(adhE)
+            TAER: GT409_02575(adhE)
+            VBC: C5Q97_20200
+            LBV: JYG24_00060(adhE) JYG24_00065(adhE)
+            LBAC: LJT99_07495(adhE)
+            SSM: Spirs_3974 Spirs_4176
+            SFC: Spiaf_2451
+            SPER: EW093_12285(adhE)
+            SLR: L21SP2_0541
+            SBU: SpiBuddy_0965
+            SGP: SpiGrapes_1027
+            SASS: MUG09_05490(adhE)
+            SCC: Spico_0344
+            PCAH: JCM31475_22500(adhE)
+            TPI: TREPR_1323 TREPR_3297
+            TPHG: FUT81_00280(adhE)
+            TRC: DYE49_02070
+            TRI: DYE50_11600
+            TPAV: HRQ91_02005(adhE)
+            BPAA: K7I13_00435(adhE)
+            TAZ: TREAZ_2006
+            BHC: JFL75_08495
+            BPO: BP951000_1671
+            BPJ: B2904_orf2245
+            BPIP: BPP43_06865
+            BPW: WESB_0505
+            ABA: Acid345_0379
+            SUS: Acid_0382
+            ABAC: LuPra_03465(adhE)
+            LUB: TBR22_A25570
+            THYD: TTHT_1726
+            MSIL: METEAL_13290
+            MSEA: METESE_15660
+            EMI: Emin_0755 Emin_0772
+            EPM: Dip510_001668
+            PPRX: Dip518_000550
+            ETI: RSTT_557(adh_adhE)
+            RSD: TGRD_585
+            MICA: P0L94_06570(adhE)
+            CSAC: SIO70_19765(adhE)
+            MGOT: MgSA37_02959(adhE)
+            PPSV: PEPS_14670(adhE)
+            FBI: L0669_13225(adhE)
+            FHU: M0M44_01705
+            CTS: Ctha_1060
+            RLO: GQ464_005740
+            MRO: MROS_0357
+            CPRV: CYPRO_2004
+            ALAM: RT761_00698(mhpF)
+            PCAY: FRD00_17520
+            BBAE: FRD01_16495
+            BLI: BL00199
+            BLD: BLi04290
+            BLH: BaLi_c42840
+            BSON: S101395_05007(adhE)
+            BAN: BA_4599
+            BAR: GBAA_4599
+            BAT: BAS4267
+            BAH: BAMEG_4636
+            BAI: BAA_4619
+            BAX: H9401_4388
+            BANT: A16_45970
+            BANR: A16R_46550
+            BANS: BAPAT_4414
+            BANH: HYU01_22430
+            BANV: DJ46_3276
+            BAL: BACI_c43570
+            BCE: BC4365
+            BCA: BCE_2156 BCE_4453
+            BCZ: BCE33L4115
+            BCR: BCAH187_A4504
+            BCB: BCB4264_A4490
+            BCU: BCAH820_4451
+            BCG: BCG9842_B0746
+            BCQ: BCQ_4155
+            BCX: BCA_2154 BCA_4483
+            BNC: BCN_4281
+            BCF: bcf_10210 bcf_21740
+            BCER: BCK_13340 BCK_24225
+            BCEF: BcrFT9_01688
+            BTK: BT9727_4104
+            BTL: BALH_1843 BALH_3956
+            BTB: BMB171_C4032
+            BTT: HD73_4679
+            BTHR: YBT1520_23205
+            BTHI: BTK_23045
+            BTC: CT43_CH4388
+            BTF: YBT020_21530
+            BTG: BTB_c45110(adhE)
+            BTI: BTG_27220
+            BTN: BTF1_20460
+            BTHT: H175_ch4457
+            BTHU: YBT1518_24310
+            BTW: BF38_125
+            BTHY: AQ980_07965
+            BWE: BcerKBAB4_4218
+            BWW: bwei_0568(adhC)
+            BMYO: BG05_1655
+            BTM: MC28_3662 MC28_F046
+            BTY: Btoyo_1608
+            BMYC: DJ92_1466 DJ92_4637
+            BBY: CY96_21030
+            BWD: CT694_23480 CT694_31910
+            BTRO: FJR70_09225 FJR70_15645(adhE)
+            BMOB: MLA2C4_22805
+            BNT: GSN03_10145 GSN03_20795(adhE)
+            BPAC: LMD38_05150(adhE)
+            BPAN: NLJ82_21245(adhE)
+            BALU: QRY64_24750(adhE)
+            BAAP: BGI23_21105
+            BPAM: AABL52_05605(adhE)
+            BAHB: CU648_08370
+            BPAY: AAG068_21940(adhE)
+            BMET: BMMGA3_02605(adhE1) BMMGA3_02610(adhE2)
+            BSM: BSM4216_0948
+            BGY: BGLY_4675
+            BFD: NCTC4823_00792(mhpF)
+            BSHI: LGQ02_01075(adhE)
+            BACI: B1NLA3E_07135 B1NLA3E_08430 B1NLA3E_09190 B1NLA3E_09900 B1NLA3E_13975
+            GST: HW35_13085
+            BACO: OXB_1303 OXB_1765 OXB_2502
+            BACQ: DOE78_01175 DOE78_09225
+            BACA: FAY30_07990(adhE) FAY30_13580(adhE) FAY30_21545
+            BAQU: K6959_02300
+            BCAO: LC087_17380(adhE)
+            BARD: QRY57_21560(adhE)
+            BKN: WDJ61_15470
+            BASD: LCG60_02940(adhE) LCG60_12265
+            BACV: I7V34_08025
+            BAEZ: DPQ26_18715 DPQ26_24785
+            BACH: BSZ43_21115
+            BACJ: CJO35_21295
+            BAAZ: GD442_21440(adhE)
+            BABD: EKQ63_23395
+            BACD: C3Y97_22670
+            BANP: M654_000950(adhE)
+            BACR: BHV55_21900(adhE)
+            BAKC: R5H20_23125(adhE)
+            BAPP: MU858_22215(adhE)
+            BABZ: BAQ53_20375
+            BAPM: K9N56_23095(adhE)
+            BCRB: K8M08_19170(adhE)
+            BCO: Bcell_1976
+            BHK: B4U37_13940
+            BCIR: C2I06_13525
+            NTX: NQZ71_05055(adhE)
+            NIL: L8T27_016580(adhE)
+            NTGC: AB3U99_03075 AB3U99_19330(adhE)
+            NIAK: Q5760_03860 Q5760_24115(adhE)
+            BMQ: BMQ_3588(mhpF) BMQ_3679(eutE)
+            BMD: BMD_3573(mhpF) BMD_3662(eutE)
+            BMEG: BG04_462
+            BKW: BkAM31D_23415(mhpF)
+            BPF: BpOF4_12605
+            BON: A361_13795
+            BKO: CKF48_08555
+            CGOT: J1899_15920(adhE)
+            CFIR: NAF01_12685
+            CSPG: LS684_09625(adhE)
+            CPSS: M5V91_07495
+            BDA: FSZ17_03620(adhE)
+            CYX: ACR42H_13525
+            CSUA: IM538_20920(adhE)
+            OCN: CUC15_03675
+            OJD: NP439_03830
+            OON: NP440_01005(adhE)
+            AXL: AXY_03010(adhE)
+            LSP: Bsph_2103
+            LGY: T479_08275 T479_19650
+            LYS: LBYS11_07500
+            LYB: C3943_09530 C3943_22680
+            LYZ: DCE79_01750 DCE79_07495
+            LYG: C1N55_08070
+            LPAK: GDS87_08610 GDS87_20235
+            LAGR: FJQ98_09110
+            LMAC: I6G82_09170 I6G82_10445
+            LYC: FH508_0003695 FH508_0008870
+            LCAP: ICJ70_15430 ICJ70_16725
+            LIU: OU989_07430
+            LLB: R6U77_17030
+            LYQ: MY533_07070
+            LYO: NV349_07780 NV349_18695
+            LYI: AAJG31_05875
+            LXN: ACQCPS_08060
+            LYR: AB9L17_07995
+            HMN: HM131_05470 HM131_18835
+            VIG: BKP57_02910 BKP57_09385 BKP57_14165 BKP57_16060
+            VNE: CFK40_04630
+            VPN: A21D_00370(adhE_1) A21D_02890(adhE_2)
+            VPT: KBP50_05845(adhE) KBP50_13900 KBP50_15775
+            VNT: OLD84_14185
+            VIK: KFZ58_14505
+            LAO: AOX59_17245
+            APAK: AP3564_06565 AP3564_14095
+            ACOP: RI196_01660 RI196_09005
+            BSJ: UP17_10520
+            PASA: BAOM_3170 BAOM_4657(mhpF)
+            PPSR: I6J18_17585(adhE)
+            PFRI: L8956_11385
+            PERJ: JNUCC41_20320
+            PESI: V1500_06605
+            BTHV: CQJ30_12865
+            PSYB: KD050_10215
+            PSYU: ACEPXG_18620
+            PRD: F7984_08680 F7984_12030 F7984_16465(adhE)
+            GRC: GI584_02875(adhE)
+            RUE: DT065_12680 DT065_13785 DT065_15110 DT065_15200
+            SALE: EPH95_15035
+            PCHU: QNI29_01755(adhE)
+            PONA: IMZ31_01700(adhE)
+            NMK: CHR53_16755 CHR53_16875
+            NTM: BTDUT50_02005 BTDUT50_14555
+            NDT: L1999_04970 L1999_07515(adhE) L1999_16470(adhE) L1999_17450
+            NCM: QNK12_05500 QNK12_09515(adhE) QNK12_17465 QNK12_19090
+            NNV: QNH39_08435(adhE) QNH39_14190(adhE) QNH39_25205
+            NNA: ACN6MT_01530 ACN6MT_20245 ACN6MT_26080(adhE) ACN6MT_29080(adhE)
+            NPG: AA0X95_14005 AA0X95_16760 AA0X95_19485 AA0X95_22370(adhE)
+            NNR: RCG22_02340(adhE) RCG22_07285(adhE) RCG22_10895
+            AIA: AWH56_010370(adhE)
+            ROSS: V2W31_07740
+            BCK: BCO26_0567
+            BAG: Bcoa_0619
+            BCOA: BF29_3073
+            BOU: I5818_04795
+            BBEV: BBEV_1607(adhE)
+            BSE: Bsel_1978
+            GAJ: MY490_08565 MY490_14160(adhE) MY490_15910(adhE)
+            SLMS: MM221_20170(adhE)
+            MJO: FOF60_11975(adhE)
+            MSUT: LC048_10145(adhE) LC048_10420
+            FHL: OE105_00915(adhE)
+            FAF: OE104_10615(adhE)
+            ALKL: MM271_15000(adhE)
+            BBAD: K7T73_18285
+            RPHO: AA0X71_00795 AA0X71_22885(adhE)
+            BBAM: RJD24_10895(adhE)
+            FPN: ABE65_004740
+            FAR: ABE41_004880
+            FTGC: ACNJYY_05325
+            PNH: V1497_05650
+            GTM: GT3921_09505
+            GTN: GTNG_3152(nbaJ)
+            GWC: GWCH70_0573
+            GYC: GYMC61_2297
+            GYA: GYMC52_1425
+            GCT: GC56T3_2056
+            GMC: GY4MC1_1595 GY4MC1_1883 GY4MC1_3213 GY4MC1_3793
+            GGH: GHH_c14830(pheF)
+            GJF: M493_00040 M493_12200(nahO) M493_17925
+            GEJ: A0V43_04650 A0V43_07755
+            GZA: IC807_03360
+            GTH: Geoth_1678 Geoth_1948 Geoth_3234 Geoth_3897
+            PTL: AOT13_03315 AOT13_06465 AOT13_12985 AOT13_14445
+            PTB: DER53_07465 DER53_07480
+            PARG: PspKH34_14910 PspKH34_15470 PspKH34_31480 PspKH34_37590
+            PCAL: BV455_00228(mhpF) BV455_03429(adhE)
+            AFL: Aflv_2814
+            AGN: AFK25_14395
+            AAYD: B379_07165
+            ANOX: ACPF7I_14320(adhE)
+            ACAI: ISX45_15365(adhE)
+            AAMY: GFC30_272
+            STEA: C0679_13210
+            SAU: SA0143(adhE)
+            SAV: SAV0148(adhE)
+            SAW: SAHV_0147(adhE)
+            SAH: SaurJH1_0139
+            SAJ: SaurJH9_0134
+            SAM: MW0123(adhE)
+            SAS: SAS0123
+            SAR: SAR0150(adhE)
+            SAC: SACOL0135
+            SAX: USA300HOU_0162
+            SAA: SAUSA300_0151(adhE)
+            SAO: SAOUHSC_00113
+            SAE: NWMN_0094(adhE)
+            SAD: SAAV_0116
+            SUU: M013TW_0138(adhE)
+            SUV: SAVC_00510
+            SUE: SAOV_0095
+            SUJ: SAA6159_00132(adhE)
+            SUK: SAA6008_00126(adhE)
+            SUC: ECTR2_105
+            SUT: SAT0131_00138
+            SUQ: HMPREF0772_10350
+            SUZ: MS7_0142
+            SUD: ST398NM01_0162
+            SUX: SAEMRSA15_01130(adhE)
+            SUW: SATW20_01590(adhE)
+            SUG: SAPIG0162
+            SUF: SARLGA251_01220(adhE)
+            SAUA: SAAG_00631
+            SAUE: RSAU_000102(adhE)
+            SAUN: SAKOR_00128
+            SAUS: SA40_0115(adhE)
+            SAUU: SA957_0130(adhE)
+            SAUG: SA268_0127(adhE)
+            SAUZ: SAZ172_0158(adhE)
+            SAUT: SAI1T1_2001030(adhE)
+            SAUJ: SAI2T2_1001030(adhE)
+            SAUK: SAI3T3_1001030(adhE)
+            SAUQ: SAI4T8_1001030(adhE)
+            SAUV: SAI7S6_1001030(adhE)
+            SAUW: SAI5S5_1001020(adhE)
+            SAUX: SAI6T6_1001030(adhE)
+            SAUY: SAI8T7_1001030(adhE)
+            SAUF: X998_0131
+            SAB: SAB0089
+            SUY: SA2981_0149(adhE)
+            SAUB: C248_0137(adhE)
+            SAUM: BN843_1530
+            SAUC: CA347_159
+            SAUR: SABB_01693(adhE)
+            SAUI: AZ30_00780
+            SAUD: CH52_04985
+            SAMS: NI36_00675
+            SUH: SAMSHR1132_01220
+            SER: SERP0389
+            SEP: SE_0506
+            SEPP: SEB_00423
+            SEPS: DP17_1801
+            SSCH: LH95_00825
+            SSCZ: RN70_01040
+            SSIF: AL483_11645
+            SLZ: B5P37_05620
+            SFQ: C7J90_03455
+            SPIC: SAMEA4384060_0411(adhE)
+            SSH: NCTC13712_00102(adhE)
+            SSIM: SAMEA4384339_0115(adhE)
+            SSAC: I6I31_06370(adhE)
+            SFF: FOB90_06950(adhE)
+            MANM: ACMGE9_06220(adhE)
+            SBAH: RQP18_11340
+            SAHZ: ACKRAT_12760
+            LMO: lmo1179 lmo1634
+            LMN: LM5578_1252 LM5578_1781
+            LMY: LM5923_1205 LM5923_1733
+            LMT: LMRG_00625 LMRG_01332
+            LMOC: LMOSLCC5850_1169(eutE) LMOSLCC5850_1699(adhE)
+            LMOE: BN418_1383 BN418_1925
+            LMOB: BN419_1381 BN419_1925
+            LMOD: LMON_1172 LMON_1702
+            LMOW: AX10_02260 AX10_14400
+            LMOQ: LM6179_01486 LM6179_02386(lap)
+            LMR: LMR479A_1200 LMR479A_1731(ADH)
+            LMOM: IJ09_01810
+            LMF: LMOf2365_1189 LMOf2365_1656(adhE)
+            LMC: Lm4b_01184 Lm4b_01645
+            LMOG: BN389_11980(adhE) BN389_16580(ADH2)
+            LMP: MUO_06090 MUO_08395
+            LMOL: LMOL312_1167(eutE) LMOL312_1636(adhE)
+            LMOJ: LM220_19835
+            LMOZ: LM1816_08323 LM1816_17620(adhE)
+            LMOX: AX24_03280 AX24_05715
+            LMH: LMHCC_0928 LMHCC_1471
+            LMQ: LMM7_1185(eutE) LMM7_1726(adhE)
+            LML: lmo4a_1162(eutE) lmo4a_1694(adhE)
+            LMG: LMKG_00566 LMKG_01752
+            LMS: LMLG_1082 LMLG_1155
+            LMJ: LMOG_00053 LMOG_00547
+            LMW: LMOSLCC2755_1172(eutE) LMOSLCC2755_1644(adhE)
+            LMX: LMOSLCC2372_1176(eutE) LMOSLCC2372_1699(adhE)
+            LMZ: LMOSLCC2482_1219(eutE) LMOSLCC2482_1695(adhE)
+            LMON: LMOSLCC2376_1131(eutE) LMOSLCC2376_1592(adhE)
+            LMOS: LMOSLCC7179_1147(eutE) LMOSLCC7179_1608(adhE)
+            LMOO: LMOSLCC2378_1185(eutE) LMOSLCC2378_1652(adhE)
+            LMOY: LMOSLCC2479_1176(eutE) LMOSLCC2479_1697(adhE)
+            LMOT: LMOSLCC2540_1158(eutE) LMOSLCC2540_1714(adhE)
+            LMOA: LMOATCC19117_1180(eutE) LMOATCC19117_1646(adhE)
+            LMOK: CQ02_06060 CQ02_08365
+            LMV: Y193_07535(adhE) Y193_09840
+            LIN: lin1143 lin1675
+            LWE: lwe1137 lwe1650
+            LSG: lse_1058(eutE) lse_1555
+            LIV: LIV_1111 LIV_1600
+            LII: JL52_08375
+            LIW: AX25_05995 AX25_08525
+            LIA: JL58_08570
+            LIO: JL53_09035
+            LGZ: NCTC10812_01644(adhE)
+            LMAR: LAX80_005475 LAX80_007835(lap)
+            LIWA: QJV29_005690 QJV29_008065(lap)
+            LNW: OTR81_13285(adhE)
+            LWI: UE46_08210
+            BTHS: CNY62_00185 CNY62_11195
+            BCAM: ACJYYY_06710
+            ESI: Exig_1232
+            EAT: EAT1b_0155
+            EAN: Eab7_1181
+            EXM: U719_06360
+            EXU: ESP131_08755
+            EAP: KB235_09840(adhE)
+            EACE: KKI46_06540(adhE)
+            EAUR: NMQ00_08450(adhE)
+            EMM: PTI97_06650(adhE)
+            EPF: OE059_08020(adhE)
+            EXI: A0126_06135 A0126_16410
+            EXH: HNY42_07800(adhE)
+            EMEX: ACNOIU_08385(adhE)
+            GOT: AXE85_01295 AXE85_01330
+            GMO: NCTC11323_01229(adhE)
+            GEQ: CG018_03070 CG018_03105
+            BBE: BBR47_29770 BBR47_56250
+            BLR: BRLA_c025380(adhE_1) BRLA_c026770(adhE_3) BRLA_c042500(adhE_4)
+            BFM: BP422_09715 BP422_23730
+            BAGR: BA6348_04315 BA6348_25065
+            BRW: GOP56_05225 GOP56_05915 GOP56_13770(adhE)
+            BCHS: JNE38_24240 JNE38_29465
+            BPAB: PSE45_08145 PSE45_21730 PSE45_26645
+            BHUI: LOK74_00605
+            BAYD: BSPP4475_07460
+            BBOR: RFB14_01075 RFB14_13235 RFB14_22160
+            BRUM: NDK47_26160
+            BREH: HP435_08280 HP435_22220 HP435_27210
+            ASED: IRT44_17625
+            BREP: M655_001980 M655_023750
+            BGEL: AAFJ72_20470
+            BREW: A6764_07645 A6764_09260
+            GYM: GYMC10_2063
+            PPY: PPE_02875
+            PPM: PPSC2_15245(adhE)
+            PPO: PPM_3064(adhE)
+            PPOL: X809_31630
+            PPQ: PPSQR21_030310
+            PPOY: RE92_21475
+            PMS: KNP414_01428(adh2) KNP414_04362
+            PMQ: PM3016_1744
+            PMW: B2K_08885
+            PTA: HPL003_24230
+            PLV: ERIC2_c11010(adhE1) ERIC2_c25340(adhE2)
+            PSAB: PSAB_16830
+            PDU: PDUR_18575
+            PBD: PBOR_24765
+            PGM: PGRAT_00990 PGRAT_21980
+            POD: PODO_21795
+            PAEN: P40081_24790
+            PAEF: R50345_21790
+            PAEQ: R50912_22990
+            PSTE: PSTEL_18425
+            PAEA: R70723_22495
+            PAEE: R70331_21575 R70331_28780
+            PAEH: H70357_25225
+            PAEJ: H70737_22150
+            PBJ: VN24_13490
+            PIH: UB51_04750
+            PRI: PRIO_4720(ADH2)
+            PPEO: ABE82_15655
+            PNP: IJ22_00680 IJ22_35280 IJ22_48580
+            POW: IJ21_27270
+            PBV: AR543_17060
+            PXL: BS614_23275
+            PYG: AWM70_10430
+            PDH: B9T62_20520 B9T62_21575
+            PIB: BBD41_04765
+            PCX: LPB68_04200
+            PKB: B4V02_09885
+            PAIH: ASL14_22685
+            PLW: D5F53_19330
+            PLEN: EIM92_13435
+            PPSC: EHS13_29470
+            PLUT: EI981_09650
+            PCHI: PC41400_23230
+            PBK: Back11_59760 Back11_61890
+            PBAC: HUB98_06995(adhE)
+            PSOP: KP014_23220(adhE)
+            PTRI: KDC22_21890(adhE)
+            PCEL: HUB94_05755(adhE)
+            PTJ: JRJ22_20580(adhE)
+            PALR: HGI30_04855(adhE)
+            PTHI: NDS46_14810 NDS46_18800(adhE) NDS46_24730
+            PKA: PQ456_14675(adhE)
+            PUI: PUW25_17570(adhE)
+            PMAH: PTQ21_26250(adhE)
+            PDY: QJQ58_03195(adhE) QJQ58_07160 QJQ58_25350 QJQ58_27380
+            PMAE: LMZ02_25405(adhE) LMZ02_30885
+            PWN: QNH46_15205(adhE)
+            PSPN: L1F29_01045 L1F29_14260(adhE)
+            PPOG: QPK24_16935(adhE)
+            PHK: SK066_08770(adhE)
+            PNK: AASFL403_04420(adhE)
+            PPAB: KET34_23090(adhE)
+            PKP: SK3146_01374(adhE_1) SK3146_04905(adhE_2)
+            PGLU: A3958_18925
+            PHEX: L0M14_00665(adhE)
+            PLZH: C0638_17815
+            PACL: DCC85_13420
+            PEZZ: HW560_16705(adhE)
+            PAUB: PUR_35510
+            PROO: MJB10_24595(adhE)
+            PELG: ACJ7K1_09070(adhE) ACJ7K1_21430
+            PAJN: JNUCC32_15045(adhE)
+            PAYG: LDO05_07825(adhE)
+            PTUN: V6W81_19260(adhE)
+            PNJ: ACN6KS_21595(adhE)
+            PTAC: ACJYJG_21175(adhE)
+            PASZ: KAI36_03226(adhE)
+            PAZR: PAJ34TS1_22250(adhE) PAJ34TS1_35700
+            PASB: KAI37_03246(adhE)
+            PAMZ: ACETMN_22555(adhE)
+            PADY: ACSFXJ_10460(adhE)
+            PAFA: ACP8HI_12755(adhE)
+            PACU: B9D94_18760
+            PHEB: ACR32F_21545(adhE)
+            PAMY: V6668_19955(adhE)
+            PAPK: QNO02_19700(adhE)
+            PLIR: ACKGJP_17250
+            PASN: ACRRNK_08570(adhE)
+            PGLY: ACR9FF_25360(adhE)
+            PPOS: ACBP56_36800(adhE)
+            TCO: Theco_3713
+            ANX: ACH33_10375 ACH33_11710
+            ASOC: CB4_02451
+            ATHE: K3F53_07230 K3F53_08600
+            AUD: PO771_09000
+            ANEU: PP175_12685 PP175_14130 PP175_14230
+            COH: EAV92_02600 EAV92_05515 EAV92_06855
+            COHN: KCTCHS21_35370
+            CCHL: FPL14_22125 FPL14_22370(adhE)
+            CHEB: HH215_06660 HH215_34125(adhE)
+            COHL: J4772_14955(adhE)
+            SACA: FFV09_01340(adhE)
+            PLIG: NAG76_00650(adhE)
+            AAC: Aaci_1620
+            AAD: TC41_0801(mhpF) TC41_1516(mhpF)
+            AACO: K1I37_06155
+            ADAU: NZD86_00700 NZD86_06130
+            AFAS: NZD89_10105
+            ALIC: GI364_17545
+            BTS: Btus_0968
+            KYR: CVV65_10350 CVV65_11295 CVV65_12985
+            EFF: skT53_33760
+            FFE: LSG31_10975 LSG31_21090
+            SIV: SSIL_0067 SSIL_3691
+            SSIL: SOLI23_18500 SOLI23_19600
+            SOB: CSE16_14635
+            PLL: I858_008615
+            PDG: BCM40_03710
+            PLIQ: QWY22_04065 QWY22_10470 QWY22_17945
+            PSHE: QWY16_03555 QWY16_07650 QWY16_10570 QWY16_17805
+            PSHX: QWY21_10865 QWY21_17790
+            KZO: NCTC404_01742(bphJ)
+            SPSY: AZE41_20455
+            SPOR: SporoP33_08460
+            SPOP: SporoP37_08910
+            SURE: SporoP32a_08890
+            SPAE: E2C16_04455 E2C16_12285 E2C16_15630
+            SPOO: J3U78_11180 J3U78_17325
+            SURL: BI350_00160 BI350_03495
+            SPOH: GGGNBK_09130
+            PANC: E2636_15975
+            HYI: K2M58_04695 K2M58_09715
+            LLA: L13145(adhE)
+            LLK: LLKF_2398(adhE)
+            LLT: CVCAS_2184(adhE)
+            LLS: lilo_2129(adhE)
+            LLD: P620_12660
+            LLX: NCDO2118_2257(adhE)
+            LLJ: LG36_2089(adhE)
+            LLM: llmg_2432(adhE)
+            LLC: LACR_2457
+            LLR: llh_12485
+            LLN: LLNZ_12570
+            LLI: uc509_2132(adhE)
+            LLW: kw2_2214
+            LGR: LCGT_1862
+            LGV: LCGL_1883
+            LACT: D7I46_09095
+            LACK: FLP15_01430(adhE)
+            LTI: JW886_00490(adhE)
+            LPET: lgb_01919(adhE)
+            LFO: LMK00_10855(adhE)
+            LACN: QJV49_06580(adhE)
+            LAKT: ACRYLU_10995(adhE)
+            LPK: LACPI_2207(adhE)
+            LRN: CMV25_06010
+            LCAR: BHS00_00605
+            LPAA: BHS01_10275
+            SPZ: M5005_Spy0039(adh2)
+            SPYM: M1GAS476_0062(adh2)
+            SPYA: A20_0072(adh2)
+            SPM: spyM18_0043(adhE)
+            SPG: SpyM3_0036(adh2)
+            SPS: SPs0037
+            SPH: MGAS10270_Spy0042
+            SPI: MGAS10750_Spy0041
+            SPJ: MGAS2096_Spy0041
+            SPK: MGAS9429_Spy0040(adh2)
+            SPF: SpyM50039(adhE)
+            SPA: M6_Spy0088
+            SPB: M28_Spy0039
+            STG: MGAS15252_0060(adhE)
+            STX: MGAS1882_0060(adh2)
+            SOZ: Spy49_0038(adhE)
+            STZ: SPYALAB49_000069(adh2)
+            SPYH: L897_00365
+            SPYO: STAB901_00375 STAB901_00380
+            SPN: SP_2026
+            SPD: SPD_1834
+            SPR: spr1837(adhE)
+            SPW: SPCG_1991(adhE)
+            SJJ: SPJ_2031
+            SNV: SPNINV200_18380(adhE)
+            SPX: SPG_1938
+            SNT: SPT_2021
+            SND: MYY_1945
+            SPNN: T308_09590
+            SNE: SPN23F20460(adhE)
+            SPV: SPH_2179
+            SNC: HMPREF0837_10020
+            SNM: SP70585_2111
+            SPP: SPP_2062
+            SNI: INV104_17440(adhE)
+            SPNG: HMPREF1038_02021
+            SNB: SP670_2105
+            SNP: SPAP_2052
+            SNX: SPNOXC17830(adhE)
+            SNU: SPNA45_00195(adhE)
+            SPNE: SPN034156_08640(adhE)
+            SPNU: SPN034183_17870(adhE)
+            SPNM: SPN994038_17760(adhE)
+            SPNO: SPN994039_17770(adhE)
+            SAG: SAG0053(adhE)
+            SAN: gbs0053
+            SAK: SAK_0086
+            SGC: A964_0052(adhE)
+            SAGS: SaSA20_0053
+            SAGL: GBS222_0204
+            SAGM: BSA_860
+            SAGI: MSA_930
+            SAGR: SAIL_900
+            SAGP: V193_01260
+            SAGC: DN94_01260
+            SAGT: GBSCOH1_0053
+            SAGE: EN72_00445
+            SAGG: EN73_00440
+            SAGN: W903_0089
+            SAGJ: ID870_09275(adhE)
+            SMU: SMU_148(adhE)
+            SMC: SmuNN2025_0126(adhE)
+            SMUT: SMUGS5_00630
+            SMJ: SMULJ23_0123(adhE)
+            SMUA: SMUFR_0122(adhE)
+            STC: str1881 str1882 str1884
+            STL: stu1881 stu1882 stu1884
+            SSA: SSA_0068(adhE) SSA_0523
+            SSB: SSUBM407_0252(adhE)
+            SSU: SSU05_0280
+            SSV: SSU98_0275
+            SSI: SSU0261(adhE)
+            SSS: SSUSC84_0250(adhE)
+            SSF: SSUA7_0262
+            SSW: SSGZ1_0257
+            SUP: YYK_01220
+            SSUS: NJAUSS_0269
+            SST: SSUST3_0284
+            SSUY: YB51_1395
+            SSK: SSUD12_0257
+            SSQ: SSUD9_0306
+            SUI: SSUJS14_0267
+            SUO: SSU12_0265
+            SRP: SSUST1_0277
+            SSUT: TL13_0307(adhP)
+            SSUI: T15_0271(adhE)
+            SGO: SGO_0113(acdH)
+            SEZ: Sez_0043(adh2)
+            SEQ: SZO_00440
+            SEZO: SeseC_00051(adhE)
+            SEQU: Q426_09110
+            SEU: SEQ_0044
+            SUB: SUB0063(adhE)
+            SDS: SDEG_0061(adh2)
+            SDG: SDE12394_00225 SDE12394_09955 SDE12394_10010
+            SDA: GGS_0059(adh2) GGS_1819(adh2) GGS_1830(adh2)
+            SDC: SDSE_0066(adhE)
+            SDQ: SDSE167_0065 SDSE167_0066(adh2) SDSE167_2073 SDSE167_2085
+            SGA: GALLO_0220
+            SGG: SGGBAA2069_c02350(adhE)
+            SGT: SGGB_0262(adhE)
+            SMB: smi_0231(adhE)
+            SGW: D7D53_08255
+            STOY: STYK_02050(adhE)
+            SOR: SOR_0187(adhE)
+            STK: STP_0041
+            STB: SGPB_0206(adhE)
+            SCP: HMPREF0833_11529(adh)
+            SCF: Spaf_0058(adhE)
+            SLIN: SM123_00450(adhE)
+            SSR: SALIVB_2019(adH2)
+            STF: Ssal_00122(adhE)
+            STJ: SALIVA_1949(adhE)
+            STRS: SSAL8618_09610
+            SSAH: HSISS4_01783
+            STD: SPPN_10360
+            SMN: SMA_0243(adhE)
+            SIF: Sinf_0222
+            SIE: SCIM_0062(adhE) SCIM_0644
+            SIB: SIR_0086(adhE)
+            SIU: SII_0089(adhE)
+            SANG: SAIN_0081(adhE)
+            SANC: SANR_0083(adhE)
+            SANS: DK43_09700
+            SCG: SCI_0109(adhE)
+            SCON: SCRE_0089(adhE)
+            SCOS: SCR2_0089(adhE)
+            SOI: I872_00255
+            SIK: K710_0073 K710_0228 K710_0240
+            SIQ: DQ08_00360 DQ08_01095 DQ08_01150
+            SIO: DW64_00360 DW64_01090 DW64_01145
+            SIZ: SI82_00370 SI82_01345 SI82_01400
+            SLU: KE3_0170
+            SIG: N596_07630
+            SIP: N597_05105 N597_09515
+            STV: V470_00920
+            SPAT: A0O21_08025
+            STRA: ATM98_07295
+            STRN: SNAG_0255(adhE)
+            SSOB: DK181_09385
+            SRQ: SR187_1445 SR187_4435
+            SEQI: A6J79_02320
+            SKI: D7D50_02750
+            SPEI: EHW89_00420
+            SRAT: FY406_03525(adhE) FY406_07995
+            SPLR: C0J00_00460
+            STRG: SRT_01470(adhE)
+            SVB: NCTC12167_01827(adhE)
+            SMEN: SAMEA4412692_0343(adhE_2) SAMEA4412692_1749(adhE_3) SAMEA4412692_2068(sucD) SAMEA4412692_2079(adhE_4)
+            SFER: NCTC12278_00106(adhE)
+            SCAI: NCTC12191_00523(adhE)
+            SPSU: NCTC13786_01139(adhE)
+            SCHJ: DDV21_010800
+            SPOC: NCTC10925_00067(adhE)
+            SPAB: KQ224_08370(adhE)
+            SLAT: J4854_00440(adhE)
+            SAUP: NCTC3168_00697(adhE)
+            SURN: NCTC13766_02216(adhE)
+            SACO: SAME_00078(adhE)
+            SVF: NCTC3166_00076(adhE)
+            SOS: INT76_09215(adhE)
+            SRUM: GPZ88_05800(adhE)
+            SACY: O6R09_01000(adhE)
+            SMIE: NCTC11169_00082(adhE)
+            SRUN: LPB404_01190(adhE)
+            SPAM: SP4011_02490(adhE)
+            SZG: J5M87_01140(adhE)
+            SDEN: SM121_01830(adhE)
+            SNID: AAFQ93_02570(adhE)
+            SSUV: PXH68_01255(adhE)
+            SINS: PW252_06580 PW252_09865(adhE)
+            STAG: ACFSN5_09285(adhE)
+            SHIL: AB6M99_00360(adhE)
+            STKH: ABKA15_08890(adhE)
+            SORI: ACOX92_08150(adhE)
+            STKU: ACORHU_09225(adhE)
+            STKD: ABVF55_00930(adhE)
+            STKK: ACOXXR_09310(adhE)
+            SNAS: AB1F57_02475(adhE)
+            FPEN: KIW23_09720(adhE)
+            LJO: LJ_1766
+            LJF: FI9785_1548(adhE)
+            LJH: LJP_1525c
+            LJN: T285_07615
+            LAC: LBA0461(adhE)
+            LAD: LA14_0489
+            LAF: SD55_0488(adhE)
+            LDE: LDBND_0837 LDBND_1598
+            LDL: LBU_1457
+            LGA: LGAS_1561
+            LHL: LBHH_1636(adhE)
+            LHR: R0052_09445
+            LHV: lhe_0498
+            LHH: LBH_0396(adhE)
+            LHD: HUO_09665
+            LCR: LCRIS_00464(adhE)
+            LAM: LA2_02445
+            LAI: LAC30SC_02385
+            LAY: LAB52_02255
+            LKE: WANG_1197
+            LAE: LBAT_1353
+            LGL: AO203_05030
+            LAMY: B1745_05695
+            LPW: LpgJCM5343_15380(adhE)
+            LTA: H1A07_07575(adhE)
+            LUU: H4B44_08975(adhE)
+            LID: GYK47_03635(adhE)
+            LIQ: KBW87_06365(adhE)
+            LCA: LSEI_0775
+            LCZ: LCAZH_0718
+            LCS: LCBD_0851
+            LCE: LC2W_0851
+            LCW: BN194_08400(ADH2)
+            LCL: LOCK919_0877
+            LPQ: AF91_10330
+            LPI: LBPG_02839
+            LPAP: LBPC_0701
+            LCB: LCABL_08380(adhE)
+            LCX: LCA12A_0778
+            LRH: LGG_00757(adhE)
+            LRG: LRHM_0735
+            LRL: LC705_00751(adhE)
+            LRA: LRHK_753
+            LRO: LOCK900_0701
+            LRC: LOCK908_0750
+            LCHI: KG086_03105(adhE)
+            LZE: KG087_03615(adhE)
+            LHN: LHUE1_001835(adhE)
+            LPAB: PQ472_01805
+            LPAH: LACPH_000705(adhE)
+            LSB: LACSTY_000666(adhE)
+            LPL: lp_0329(acdH) lp_3662(adhE)
+            LPJ: JDM1_0292(acdH) JDM1_2930(adhE)
+            LPT: zj316_0201(adhE) zj316_0522(acdH)
+            LPS: LPST_C0274(acdH) LPST_C2992(adhE)
+            LPR: LBP_cg0288 LBP_cg2927
+            LPZ: Lp16_0292 Lp16_2819
+            LPB: SH83_15205
+            LPX: ASU28_03785 ASU28_14420
+            LPG: BB562_01510 BB562_16245
+            LARG: LPA65_01435 LPA65_15290
+            LBS: MH1LPH_02870(acdH)
+            LKC: C5Z26_08055
+            LKS: C5Z25_06825
+            LRE: Lreu_0321
+            LRF: LAR_0310
+            LRU: HMPREF0538_21527(adh)
+            LRT: LRI_1617
+            LRR: N134_01700
+            LFE: LAF_0277
+            LFR: LC40_0201
+            LFF: LBFF_0296
+            LMU: LBLM1_09530
+            LOR: AYI71_04465 AYI71_07885
+            LVA: LV515_01640(adhE)
+            LFN: LF145_01730(adhE)
+            LPON: LP475_01785(adhE)
+            LPAS: KZE55_02530(adhE)
+            LPOR: PRK60_07330(adhE)
+            LALO: ABC765_01345(adhE)
+            LNG: BSQ50_04565
+            LHW: BSQ49_09535
+            LMAL: LM596_09920(adhE)
+            LSN: LSA_02080(adh2)
+            LLE: AYR59_03405
+            LFV: LF543_06285(adhE)
+            FIX: M8332_00915(adhE)
+            FCLI: M3M38_03460(adhE)
+            FHIN: M3M39_00255(adhE)
+            FMT: M3M35_05700(adhE)
+            FCP: M3M37_05120(adhE)
+            FVS: R4B61_01345(adhE)
+            LBH: Lbuc_2143
+            LBN: LBUCD034_2244(adhE)
+            LPAR: FAM21731_01252
+            LCU: PL11_004740
+            LKF: DNL43_06600
+            LHIL: G8J22_02516(adhE)
+            LLAO: LHL71_00310(adhE)
+            LTM: O0236_009990(adhE)
+            LBR: LVIS_0119
+            LBK: LVISKB_0118
+            LKO: ABN16_06330
+            LZY: LZ3411_2306
+            LSUA: H3M12_02205(adhE)
+            LNA: RIN67_01195(adhE)
+            LACD: JCM15949_25060(adhE_1) JCM15949_25070(adhE_2)
+            LSL: LSL_1901
+            LSI: HN6_01645
+            LSJ: LSJ_2149c
+            LRM: LRC_16710 LRC_17730
+            LACA: LAC1533_2235
+            LANI: FAX13_01540(adhE)
+            LMUR: CPS94_07335
+            LSW: GTO87_08970(adhE)
+            LFD: QFX10_02430(adhE)
+            LBT: AYR52_02250
+            LCY: LC20004_10080
+            LHO: LOOC260_120500(adhE)
+            LOL: LACOL_0255(adhE)
+            LNN: F0161_01990(adhE)
+            LKU: APS55_03090
+            ABOM: D7I45_00610
+            LPD: AYR62_12510
+            LMAE: FGL90_05105(adhE)
+            PCE: PECL_451
+            PDM: ADU72_0668
+            PIO: PI20285_01210
+            PSIS: ACLJJ6_01670
+            LROS: LROSL1_2271
+            FCQ: ABUE36_12530(adhE)
+            LGN: ABM34_12530
+            LHI: JP39_03220
+            LCT: BI355_0651
+            LALW: BTM29_07385
+            LALI: LA20249_00585
+            LFM: LF20184_08965
+            LFT: FG051_08780(adhE)
+            CPAB: G6534_02880(adhE)
+            LSA: LCA_0379(adhE)
+            LCV: FBA2_01945
+            LGM: LG542_07450(adhE)
+            LPAE: ACPBEH_05650(adhE)
+            LHB: D1010_11100(adhE) D1010_14405
+            LDX: LH506_06890(adhE)
+            OOE: OEOE_1248
+            OEN: DSM07_09610(adhE)
+            OSI: DLJ48_00535(adhE)
+            OAO: ACKP2L_03315(adhE)
+            LME: LEUM_0146
+            LMM: MI1_00600
+            LMK: LMES_0117
+            LCI: LCK_00119(adhE)
+            LKI: LKI_04135
+            LEC: LGMK_08285
+            LCN: C270_00220
+            LGS: LEGAS_0220(adhE)
+            LGE: C269_00950
+            LLF: BCR17_03605
+            LGC: A9176_02125
+            LSU: A6B45_00620
+            LPSE: FGL85_01770(adhE)
+            LKN: FGL74_05190(adhE)
+            WKO: WKK_04280
+            WCE: WS08_1164
+            WTR: KHQ32_06465(adhE)
+            WCT: WS74_1233
+            WCI: WS105_1227
+            WCB: AO080_03240 AO080_10215
+            WJO: FOL01_1787
+            WPA: CO680_09440
+            WCF: C6P13_01055
+            WSO: WSWS_00168(adhE)
+            WHE: EFA59_08335
+            WDI: H9L19_04255(adhE)
+            WVR: IE337_00520(adhE)
+            WCO: G7084_07930(adhE)
+            WSA: AB9G37_08375(adhE)
+            WEI: EQG49_09640(adhE)
+            XAK: KIMC2_11240
+            XAP: XA3_11210
+            AFK: ACNAN0_01930 ACNAN0_08825(adhE)
+            EFA: EF0900(adhE) EF1624
+            EFL: EF62_1273(adhE) EF62_2006(eutE)
+            EFI: OG1RF_10627(aad) OG1RF_11340
+            EFD: EFD32_0711 EFD32_1363
+            EFS: EFS1_0725(adhE) EFS1_1384
+            EFN: DENG_00950(adhE) DENG_01794
+            EFQ: DR75_2836 DR75_627
+            ENE: ENT_21890
+            EFC: EFAU004_00239(adhE)
+            EFAU: EFAU085_00197
+            EFU: HMPREF0351_10204(aad)
+            EFM: M7W_427
+            EFT: M395_01125
+            EHR: EHR_03695
+            ECAS: ECBG_01601
+            EMU: EMQU_0224 EMQU_2205
+            EDU: LIU_00250
+            EGA: AL523_07520
+            ESS: ATZ33_04235 ATZ33_06395 ATZ33_16710
+            ETH: CK496_00995
+            EGV: EGCR1_04790 EGCR1_13935 EGCR1_13950 EGCR1_18025
+            EAV: EH197_02970 EH197_08365 EH197_15355
+            ESG: EsVE80_20570(aad)
+            ELAC: I4Q40_01140(adhE)
+            ECEC: NCTC12421_00408(aad)
+            ERAF: J9537_01815(adhE) J9537_16375
+            EIE: ENLAB_23200(adhE)
+            EDS: PML78_09975(adhE) PML78_10240
+            EMS: P3T75_02290(adhE)
+            ENI: CXM95_02540
+            ERX: ATZ35_08345 ATZ35_12935 ATZ35_14930
+            ENQ: RBL01_000990(adhE)
+            EDE: AAEO79_01155(adhE) AAEO79_01170(adhE)
+            ESY: ACMHDP_10685(adhE)
+            ECLW: A5888_000472 A5888_001721
+            EPAL: A5821_000992 A5821_001723
+            ELEM: A5866_002849
+            EDUN: A5889_000663 A5889_001277 A5889_002680
+            EMD: DOK79_000350 DOK79_001434
+            ELOW: DOK78_000097
+            MPS: MPTP_0693
+            MPX: MPD5_1237
+            THL: TEH_21000(adhE)
+            TEY: GLW17_04205(adhE)
+            TOO: C7K38_01780
+            TKR: C7K43_12175
+            VTE: BHY08_08775
+            VPI: BW732_05565 BW732_07190 BW732_10225 BW732_11090
+            VAC: E4Z98_00970(adhE)
+            VAO: FA707_09545(adhE)
+            VAH: G7081_01665(adhE)
+            VCP: H9L18_02390(adhE) H9L18_11680
+            VHY: G7082_03780(adhE) G7082_08980
+            VFV: K5K99_00690(adhE)
+            VLU: M2919_04865(adhE)
+            VLC: G314FT_01650(adhE_1) G314FT_08110(adhE_4) G314FT_09000(adhE_5)
+            VIE: OL234_00570(adhE) OL234_07245
+            AUR: HMPREF9243_0076
+            AUN: AWM73_00170
+            AUI: APT62_03175
+            AVS: AWM76_07035
+            AUH: AWM75_01495
+            ALOY: CJ190_000340(adhE)
+            AMIT: DBT49_0000365(adhE)
+            ATJ: DBT50_006350(adhE)
+            ADC: FOC79_09025(adhE)
+            ABAE: CL176_05815 CL176_08825
+            IRU: M0R79_01575(adhE)
+            GSG: CYJ72_001500(adhE)
+            FCT: NRE15_02060(adhE) NRE15_10520
+            RTF: VQP54_03305(adhE)
+            TLJ: I4Q36_06395(adhE)
+            TYA: JDW14_06080(adhE)
+            CRN: CAR_c06980(adhE)
+            CML: BN424_2072(aad2) BN424_441(eutE)
+            CAW: Q783_03080
+            CARC: NY10_2402
+            CDJ: BFC22_04810 BFC22_09315
+            CVD: LHA31_03490(adhE)
+            MARR: BKP56_09610
+            JEP: BW721_04105
+            JDA: BW727_100369(adhE_2) BW727_100585(adhE_3)
+            JEH: EJN90_11670
+            JAR: G7057_10110(adhE)
+            JPO: G7058_10735(adhE)
+            JEM: LZ578_07760(adhE)
+            DPM: FNV33_08170(adhE)
+            DST: VUQ06_05540(adhE)
+            GAD: K8O88_09295(adhE)
+            GEG: LK443_07220(adhE)
+            DINC: QNK01_05230(adhE)
+            ALKF: ACO1PF_00005(adhE)
+            CAC: CA_P0035(adhe) CA_P0162(adhe1)
+            CAE: SMB_P034(adhe) SMB_P160(adhe1)
+            CAY: CEA_P0034(adhe) CEA_P0160(adhe1)
+            CPE: CPE0902 CPE2531
+            CPF: CPF_0895 CPF_2855(adhE)
+            CPR: CPR_2540(adhE)
+            CTC: CTC_01366 CTC_01441 CTC_02172(eutE)
+            CTET: BN906_01473 BN906_01594 BN906_02360(eutE)
+            CNO: NT01CX_0488
+            CBO: CBO0345(adhE) CBO2108(eutE) CBO2119
+            CBA: CLB_0388(adhE) CLB_2045(eutE) CLB_2056
+            CBH: CLC_0403(adhE) CLC_2050(eutE) CLC_2061
+            CBY: CLM_0413(adhE) CLM_2316(eutE) CLM_2327
+            CBL: CLK_1561(eutE) CLK_1572 CLK_3533(adhE)
+            CBK: CLL_A1452 CLL_A1465
+            CBB: CLD_0407(adhE) CLD_2522 CLD_2533(eutE)
+            CBI: CLJ_B0401(adhE) CLJ_B2312(eutE) CLJ_B2323
+            CBN: CbC4_1726 CbC4_1735
+            CBT: CLH_1375 CLH_1388 CLH_1998
+            CBF: CLI_0416(adhE) CLI_2151(eutE) CLI_2162
+            CBM: CBF_0384 CBF_2135(eutE) CBF_2146
+            CBJ: H04402_00353 H04402_02113 H04402_02124
+            CBE: Cbei_0305
+            CBZ: Cbs_0305
+            CBEI: LF65_00328
+            CDY: F3K33_01540(adhE)
+            CKL: CKL_1074 CKL_1076 CKL_1077 CKL_1614(aad)
+            CKR: CKR_0977 CKR_0979 CKR_0980 CKR_1499
+            CLJ: CLJU_c11960 CLJU_c16510(adhE1) CLJU_c16520(adhE2) CLJU_c39730
+            CCB: Clocel_2402
+            CLB: Clo1100_3852 Clo1100_4002
+            CSR: Cspa_c37180(adhE2)
+            CPAS: Clopa_1347 Clopa_1400 Clopa_1767
+            CPAT: CLPA_c05730(adhE1) CLPA_c15160(adhE2) CLPA_c15660(adhE3) CLPA_c28930(adhE4)
+            CPAE: CPAST_c05730(adhE1) CPAST_c15160(adhE2) CPAST_c15660(adhE3) CPAST_c28930(adhE4)
+            CSB: CLSA_c03350(adhE)
+            CAH: CAETHG_1819 CAETHG_3287 CAETHG_3747(adhE) CAETHG_3748(adhE)
+            CLT: CM240_1840(adhE)
+            CBV: U729_808
+            CSQ: CSCA_0076 CSCA_1267 CSCA_1619 CSCA_4495
+            CLD: CLSPO_c03750(adhE1) CLSPO_c21210(adhE2)
+            CCK: Ccar_07995 Ccar_08000 Ccar_18975
+            CBUT: ATN24_00765
+            CEU: A7L45_07240 A7L45_08380
+            CTAE: BGI42_08675
+            CCHV: BTM20_06315 BTM20_11015
+            CARG: RSJ17_04940 RSJ17_13575 RSJ17_18880
+            CDRK: B9W14_11205 B9W14_12495 B9W14_18215 B9W14_22520
+            CIA: BEN51_05880
+            CSEP: CP523_01205 CP523_12480
+            CFER: D4Z93_07670
+            CGAS: J1C67_01540 J1C67_17650(adhE)
+            CLOS: DMR38_06050 DMR38_08340(adhE) DMR38_08345(adhE) DMR38_16245 DMR38_19810
+            CCAA: KQH81_05825 KQH81_09765(adhE) KQH81_10415
+            CMAH: C1I91_09540
+            CRW: CROST_023560(adhE_1) CROST_046760(adhE_2)
+            CFB: CLFE_022470(adhE_1) CLFE_046450(adhE_2)
+            CAUN: CLAUR_007440(adhE_1) CLAUR_046420(adhE_2)
+            CNN: CNEO_2261(adhE)
+            CGEL: psyc5s11_17940(adhE)
+            CTAG: LL095_06540 LL095_06700 LL095_10525(adhE)
+            CINT: HZF06_01645(adhE) HZF06_05335(adhE)
+            CTHD: CDO33_01310
+            CLOM: AXY43_15720
+            CLOO: RCG18_09650(adhE) RCG18_12160(adhE) RCG18_13790 RCG18_22745
+            CCAK: ACFLKC_01520(adhE) ACFLKC_09295
+            ASF: SFBM_1344
+            ASM: MOUSESFB_1253
+            ASO: SFBmNL_01415
+            ASB: RATSFB_1172
+            HHW: NCTC503_00603(eutE_1) NCTC503_01826(eutE_2)
+            CALE: FDN13_12110(adhE)
+            CALD: PWK10_10395 PWK10_12690(adhE)
+            CRS: FQB35_03285 FQB35_10060 FQB35_10275(adhE)
+            CRAS: KVH43_05295(adhE) KVH43_06785
+            SARJ: HH195_10290(adhE) HH195_10295(adhE)
+            OCW: OW730_13645(adhE) OW730_14510
+            OSE: KDK92_10690 KDK92_10745 KDK92_14900(adhE) KDK92_15980
+            HLQ: ACHF1L_01615(adhE) ACHF1L_04190 ACHF1L_04245 ACHF1L_09360(adhE)
+            HSPG: ACER0A_005860(adhE)
+            CLO: HMPREF0868_0538
+            CCE: Ccel_3198
+            RHER: EHE19_002445(adhE)
+            RPAY: P0092_20670(adhE) P0092_21465(adhE)
+            CCEL: CCDG5_1611(ADH2)
+            CSS: Cst_c18840(adhE)
+            CSD: Clst_1812(adhE)
+            FPLA: A4U99_02265 A4U99_13295 A4U99_15555
+            EHA: Ethha_1385
+            RAL: Rumal_3178 Rumal_3401
+            RCH: RUM_00890
+            RUM: CK1_24440
+            RUS: RBI_I01221(adhE)
+            RUJ: E5Z56_01010(adhE) E5Z56_02435(adhE)
+            RGV: NQ502_05390 NQ502_07585
+            RUC: LCN94_07030(adhE)
+            OVA: OBV_16540(adhE)
+            SMAN: C12CBH8_14080 C12CBH8_16720(adhE1)
+            PFAA: MM59RIKEN_22150(adhE1)
+            LASA: L9O85_02710(adhE)
+            PETR: QKW49_00450 QKW49_00595(adhE) QKW49_08505(adhE) QKW49_16110(adhE)
+            PALM: RBG61_01355(adhE)
+            AIM: PYS61_03795(adhE)
+            ANQ: PYS63_02530(adhE)
+            OKO: Ruko_17840(adhE)
+            RUK: A4V00_04285
+            ESR: ES1_06490
+            ESU: EUS_24510
+            AMUR: ADH66_04705
+            INT: RX717_01735
+            DSY: DSY0406 DSY4993 DSY5007
+            DHD: Dhaf_0356 Dhaf_1244 Dhaf_4892 Dhaf_4906
+            DDH: Desde_0354 Desde_4185 Desde_4198
+            DNS: ACHOLT_19625
+            DESD: AusDCA_3707
+            SGY: Sgly_2728
+            DOR: Desor_0612 Desor_1634 Desor_1912 Desor_5408
+            DAI: Desaci_1569 Desaci_1582
+            DMI: Desmer_1603 Desmer_1753 Desmer_4378 Desmer_4390
+            DCA: Desca_1928
+            PTH: PTH_0482(MhpF) PTH_1584
+            DRM: Dred_1305 Dred_1495 Dred_3266
+            DRU: Desru_0619 Desru_2076 Desru_2092
+            DFG: B0537_00245 B0537_00315
+            DAE: Dtox_1709
+            DKU: Desku_0616 Desku_1273
+            TFR: BR63_08745(adhE) BR63_18620
+            FWA: DCMF_11515
+            AACX: DEACI_1574
+            DPK: JCM17209_01460(adhE)
+            TJR: TherJR_0047 TherJR_1111
+            DGI: Desgi_0898
+            DESL: ABDB91_16670(adhE)
+            HMO: HM1_2632(adhE)
+            HCV: FTV88_1494
+            AWO: Awo_c06310(adhE)
+            AMAJ: ACIUZZ_05370
+            ACAG: ACIZ62_08010 ACIZ62_16490(adhE)
+            ALAC: JYE50_08245(adhE)
+            AHC: JYE49_08025(adhE)
+            TMR: Tmar_1780
+            SAY: TPY_0641(mhpF)
+            SAP: Sulac_2998
+            IBU: IB211_02638c
+            BPEN: NQ488_14500(adhE)
+            CBAF: JS518_01270(adhE)
+            CTH: Cthe_0423
+            CTX: Clo1313_1798
+            CCL: Clocl_0117
+            HSC: HVS_14125(adhE)
+            CCT: CC1_25500
+            ROB: CK5_15330
+            BYL: A4V09_06235 A4V09_22695
+            BLAU: DQQ01_02440 DQQ01_03695
+            BPRO: PMF13cell1_00927(adhE_1) PMF13cell1_04116(adhE_3)
+            BCOC: BLCOC_31300(adhE_2) BLCOC_47800(adhE_4)
+            BLAB: EYS05_08505(adhE)
+            BLIQ: INP51_02460 INP51_08760(adhE)
+            BWX: NQ550_18220(adhE)
+            BMAS: LK422_15060(adhE)
+            BLAR: LC508_03770 LC508_23200(adhE)
+            BHV: BLHYD_03360(adhE_1)
+            CPY: Cphy_1416 Cphy_1428 Cphy_2642 Cphy_3925
+            LACY: A4V08_07735 A4V08_17660 A4V08_24200
+            CSCI: HDCHBGLK_00499(adhE)
+            CHYL: CE91St63_05360(adhE1)
+            CSH: Closa_1500 Closa_4007 Closa_4287
+            LXA: OW255_00110(adhE) OW255_01780
+            LSIA: VIG27_15975 VIG27_17505(adhE)
+            HSD: SD1D_2255(adhE)
+            LUA: D4A81_10750
+            LGG: QJR73_09900(adhE)
+            ANR: Ana3638_04825(adhE) Ana3638_05515(adhE)
+            ACEL: acsn021_25460 acsn021_45140
+            ACHT: bsdcttw_49440
+            EEL: EUBELI_02054
+            RTO: RTO_09610
+            RGN: RGna_08150
+            RLR: NQ541_02100(adhE)
+            MFLN: Meflin_10230(adhE)
+            CBOL: CGC65_30515
+            CASP: NQ535_00110(adhE) NQ535_03270 NQ535_08275
+            ECLF: QMP25_29640(adhE)
+            DLO: K5I24_06705(adhE)
+            DFM: NQ560_01980(adhE)
+            SINT: K5I26_00195(adhE)
+            SCAG: ACI3DM_08250(adhE)
+            SCAZ: ACI3DN_01910(adhE)
+            MFOR: NQ534_11015
+            AHB: bsdtb5_43090(adhE1)
+            KIB: RBB56_15705(adhE)
+            KSI: V6984_15450(adhE)
+            CBIL: EUBC25_08560(adhE1)
+            HHJ: NQ487_06680 NQ487_31590(adhE)
+            LBW: C3V36_12060
+            LBX: lbkm_3312
+            CPRO: CPRO_10650(adhE)
+            ANV: RBQ60_04315(adhE)
+            CLE: Clole_0779 Clole_3867 Clole_4088
+            CEW: EKH84_00725(adhE) EKH84_01695 EKH84_07060(adhE)
+            CBAR: PATL70BA_2494
+            VGU: HYG85_10560(adhE)
+            VPY: HZI73_01860(adhE)
+            CSPO: QNI18_02580 QNI18_06700(adhE)
+            AMIJ: EQM06_03515 EQM06_11380
+            AMIC: Ami3637_00890 Ami3637_03390
+            ABUT: Ami103574_05705 Ami103574_09535 Ami103574_13360
+            AHAD: FRZ06_02185(adhE) FRZ06_12280 FRZ06_12445 FRZ06_16665(adhE)
+            AMT: Amet_0259 Amet_3824
+            AOE: Clos_0801 Clos_2387
+            CACE: CACET_c04020 CACET_c30080
+            CFM: BJL90_00650 BJL90_07695 BJL90_15485 BJL90_19995
+            GFE: Gferi_15880 Gferi_17970
+            PBIF: KXZ80_02450(adhE) KXZ80_05240 KXZ80_14270(adhE)
+            PSOR: RSJ16_16125
+            CDF: CD630_03340(adhE) CD630_19170(eutE) CD630_29660(adhE1)
+            PDC: CDIF630_00462(adhE1) CDIF630_02121(eutE) CDIF630_03250(adhE2)
+            CDC: CD196_0353(adhE) CD196_1792 CD196_2753(adhE)
+            CDL: CDR20291_0339(adhE) CDR20291_1838 CDR20291_2800(adhE)
+            PDF: CD630DERM_03340(adhE) CD630DERM_19170(eutE) CD630DERM_29660(adhE1)
+            ROC: HF520_11650(adhE)
+            RIL: CRIB_2231
+            RHOM: FRIFI_2556
+            PHX: KGNDJEFE_00467(adhE)
+            TEM: JW646_06585(adhE) JW646_13850(adhE) JW646_13875(adhE)
+            TGC: L0P85_13795(adhE) L0P85_13820(adhE)
+            TMY: TEMA_11670(adhE_1) TEMA_20190(adhE_3) TEMA_20240(adhE_4)
+            TPET: TPHSE_31110(adhE_1) TPHSE_31160(adhE_2)
+            TVT: TVTCOM_05440(adhE_1) TVTCOM_30030(adhE_2) TVTCOM_30090(adhE_3)
+            TEB: T8CH_2100(adhE)
+            THYR: P4S50_06710
+            IBR: NQ514_04280(adhE)
+            PEB: O0R46_02845(adhE)
+            PANB: M1L67_09555(adhE)
+            EAC: EAL2_c09080(adhE)
+            CST: CLOST_0251
+            ANOT: ANDSL2_02380(adhE)
+            DAU: Daud_2043
+            TEX: Teth514_0627
+            THX: Thet_2299
+            TIT: Thit_2204
+            TMT: Tmath_2110
+            TBO: Thebr_0212
+            TPD: Teth39_0206
+            TWI: Thewi_2535
+            CHY: CHY_1279(mhpF)
+            TPZ: Tph_c06970(adhE)
+            TTM: Tthe_2646
+            TTO: Thethe_02686
+            TXY: Thexy_2316
+            TSH: Tsac_0416
+            THED: SAMN05660242_2302
+            DTF: ACPV0M_00055(adhE)
+            MAS: Mahau_2335
+            MTA: Moth_1776
+            MTHO: MOTHE_c17900
+            MTHZ: MOTHA_c18730
+            MHUI: MHLNE_17980
+            NCJ: MCACP_19670
+            DBC: MFMK1_001328
+            TOC: Toce_0377
+            HOR: Hore_02110
+            HPK: Hprae_0281
+            HALS: D7D81_12240 D7D81_17770
+            IFN: GM661_09375(adhE) GM661_14420(adhE)
+            AAR: Acear_1963
+            HHL: Halha_0037 Halha_1027
+            MPEC: B9O19_02145
+            PTRH: RsTaC01_0496
+            AVG: I6H45_07850
+            AOB: I6H46_01805
+            MHAP: JFY71_09930
+            HOV: EQF90_007135(adhE)
+            HKU: HIF96_05905(adhE)
+            MFOM: VZL98_02980
+            GBX: SANA_25870(adhE)
+            SPOA: EQM13_02465(adhE) EQM13_05620
+            CAZO: G3A45_08610(adhE)
+            TIS: P3962_13170
+            TIZ: RBU61_04000(adhE) RBU61_05840
+            SEDZ: JYG23_13270
+            SEDM: RBQ61_05250
+            MHW: ACT01_04870
+            PFT: JBW_04060
+            STED: SPTER_02990(bphJ_1) SPTER_36970(bphJ_2) SPTER_38740(adhE_1) SPTER_38900(adhE_2)
+            SSPH: SPSPH_044550(bphJ)
+            SOVA: SOV_06330(bphJ)
+            SSID: SPSIL_007180(bphJ) SPSIL_048460(adhE_2)
+            SACV: SPACI_009550(adhE_2) SPACI_032850 SPACI_043990(adhE_3) SPACI_046140(adhE_4)
+            SCAO: SCACP_39470(bphJ)
+            SMAW: SMWOGL2_02240(adhE_2) SMWOGL2_34540(adhE_3)
+            SRHA: SRRS_46880(adhE_4)
+            SSPR: JCM13218_30580
+            ERH: ERH_1346
+            ERL: AOC36_07990
+            ERD: G7062_04565(adhE)
+            EIO: H9L01_04675(adhE)
+            EEH: LLS04_01520(adhE)
+            EAMS: ERYAMS_01468(adhE)
+            BULL: JOS54_04900(adhE)
+            EBM: SG0102_06660(adhE)
+            SMOE: RGT18_19810(adhE)
+            AHQ: NMU03_09080(adhE)
+            TUR: AT726_05085 AT726_09875
+            TSG: HLK68_03795(adhE) HLK68_09715(adhE)
+            TBB: J0J69_08005(adhE) J0J69_13115(adhE)
+            TFC: T23_06490(adhE1) T23_19430(adhE)
+            TUK: VXM77_01235(adhE) VXM77_08420(adhE)
+            FIT: Fi14EGH31_24850(adhE)
+            ERM: EYR00_13315(adhE)
+            TSF: NQ543_10885(adhE)
+            CMIT: NQ499_02950(adhE)
+            LPIL: LIP_2172
+            MYG: ASO20_02665
+            ACL: ACL_0177
+            AOC: Aocu_12200(adhE2)
+            AHK: NCTC10172_00873(adhE)
+            ABRA: BN85310500(ADH2)
+            APAL: BN85406500
+            AAXA: NCTC10138_01241(adhE)
+            SCR: SCHRY_v1c06700(adhE)
+            SAPI: SAPIS_v1c08910(adhE)
+            SERI: SERIO_v1c04740(adhE)
+            STUR: STURON_0087(adhE)
+            SLL: SLITO_v1c00820(adhE)
+            SHJ: SHELI_v1c08310(adhE)
+            SCOU: SCORR_v1c00830(adhE)
+            SPRN: S100390_v1c04060(adhE)
+            SPIT: STU14_v1c04060(adhE)
+            STAB: STABA_v1c09830(adhE)
+            SGQ: SGLAD_v1c09030(adhE)
+            SCHI: SCHIN_v1c10620(adhE)
+            MBJ: KQ51_00599(adhE)
+            MGJ: MGM1_1150
+            TBM: BK010_10665
+            TBZ: BK011_05395
+            MTU: Rv3535c(hsaG)
+            MTV: RVBD_3535c
+            MTC: MT3639(mhpF)
+            MRA: MRA_3574(mhpF)
+            MTF: TBFG_13568
+            MTB: TBMG_03575
+            MTK: TBSG_03601
+            MTZ: TBXG_003550
+            MTG: MRGA327_21840
+            MTI: MRGA423_22335
+            MTE: CCDC5079_3276
+            MTUR: CFBS_3751
+            MTL: CCDC5180_3228
+            MTO: MTCTRI2_3599
+            MTD: UDA_3535c
+            MTN: ERDMAN_3879
+            MTJ: J112_19035
+            MTUB: MT7199_3597(hsaG)
+            MTUC: J113_24725
+            MTUE: J114_18905
+            MTX: M943_18175
+            MTUH: I917_24810
+            MTUL: TBHG_03475
+            MTUT: HKBT1_3736
+            MTUU: HKBT2_3745
+            MTQ: HKBS1_3748
+            MBO: BQ2027_MB3565C(hsag)
+            MBB: BCG_3599c
+            MBT: JTY_3600
+            MBM: BCGMEX_3597c
+            MBK: K60_036730
+            MBX: BCGT_3401
+            MAF: MAF_35470
+            MMIC: RN08_3911
+            MCE: MCAN_35461
+            MCQ: BN44_110027(hsaG)
+            MCV: BN43_90033(hsaG)
+            MCX: BN42_90030
+            MCZ: BN45_100030(hsaG)
+            MORY: MO_003692
+            MPA: MAP_0532
+            MAO: MAP4_3335
+            MAVI: RC58_16540
+            MAVU: RE97_16575
+            MAV: MAV_0626
+            MAVM: MAA44156_00545
+            MIT: OCO_05360 OCO_14620
+            MIA: OCU_05400 OCU_15060
+            MID: MIP_00990
+            MYO: OEM_05430
+            MCHI: AN480_02680
+            MIR: OCQ_05510
+            MMAL: CKJ54_02605
+            MLP: MLM_0771
+            MMAN: MMAN_48320
+            MSER: MTY59_24670
+            MUL: MUL_2436(mhpF) MUL_3976 MUL_4096(mhpF_1)
+            MMI: MMAR_1505(mhpF) MMAR_4110 MMAR_5022(mhpF_1)
+            MMAE: MMARE11_14050(mhpF) MMARE11_39200 MMARE11_48320(mhpF_1)
+            MLI: MULP_01623(mhpF) MULP_04274 MULP_05274(mhpF_1)
+            MPSE: MPSD_43490(mhpF) MPSD_52210
+            MSHO: MSHO_01040 MSHO_04950(mhpF_1) MSHO_21790(mhpF_2)
+            MSA: Mycsm_01982 Mycsm_05772
+            MMC: Mmcs_0197 Mmcs_4660 Mmcs_5437
+            MKM: Mkms_0206 Mkms_4748 Mkms_5834
+            MJL: Mjls_0186 Mjls_4223 Mjls_5043
+            MMM: W7S_02625
+            MKN: MKAN_11840 MKAN_22340 MKAN_22935
+            MYV: G155_01155 G155_04635 G155_08460
+            MYE: AB431_26360
+            MHAD: B586_04635
+            MDX: BTO20_24360 BTO20_31195 BTO20_35020
+            MSHG: MSG_04520(mhpF)
+            MFJ: MFLOJ_23750 MFLOJ_41020(mhpF)
+            MSTO: MSTO_44990(mhpF_1) MSTO_55730(mhpF_2)
+            MSIM: MSIM_29440(mhpF)
+            MSAK: MSAS_13460(mhpF_1) MSAS_28760(mhpF_2) MSAS_43770
+            MKU: I2456_25500
+            MLW: MJO58_19420 MJO58_24900
+            MXE: MYXE_06140(mhpF)
+            MNV: MNVI_12170
+            MPAG: C0J29_01130 C0J29_03330 C0J29_27550 C0J29_30940
+            MNM: MNVM_23960
+            MGOR: H0P51_01130 H0P51_02520 H0P51_25605
+            MCOO: MCOO_26860 MCOO_46650(mhpF)
+            MBAI: MB901379_04414
+            MSEO: MSEO_02680 MSEO_27470(mhpF_1) MSEO_34140(mhpF_2)
+            MHEK: JMUB5695_00513(mhpF)
+            MGAU: MGALJ_37990(mhpF)
+            MLJ: MLAC_00040 MLAC_47790(mhpF)
+            MBRD: MBRA_01270 MBRA_20380(mhpF)
+            MSHJ: MSHI_39060(mhpF)
+            MMAM: K3U93_22475
+            MSPG: F6B93_20290
+            MOT: LTS72_17155(adhE) LTS72_28130
+            MKY: IWGMT90018_02280(mhpF_1) IWGMT90018_56960(mhpF_2)
+            MADI: A7U43_06950 A7U43_08570
+            MWU: PT015_15355
+            MYW: BVC93_08915 BVC93_16790 BVC93_18845
+            MYJ: BCA37_03085 BCA37_26035
+            MHAF: ACEL92_03170 ACEL92_14140
+            MFG: K6L26_05670
+            MYQ: TUM20985_06940(mhpF)
+            MKR: MKOR_35800 MKOR_36610(mhpF)
+            MPAK: MIU77_02185
+            MBUG: MU0053_000433
+            MTER: 4434518_03652(mhpF_1)
+            MMIN: MMIN_05370(mhpF) MMIN_06640 MMIN_12020
+            MHIB: MHIB_23780(mhpF) MHIB_30700
+            MHER: K3U94_20780
+            MVM: MJO54_20700
+            MKK: MU0083_003432
+            MJD: JDM601_3680(mhpF_1)
+            MPAA: MKK62_02610 MKK62_17485
+            MSM: MSMEG_4149 MSMEG_5939
+            MSG: MSMEI_0269 MSMEI_4051 MSMEI_5779(mhpF)
+            MSB: LJ00_01385 LJ00_20575 LJ00_29365
+            MSN: LI99_01385 LI99_20580 LI99_29370
+            MSH: LI98_01385 LI98_20585 LI98_29375
+            MVA: Mvan_0443 Mvan_0596 Mvan_4392 Mvan_5235
+            MAUS: JN090_01730(adhE) JN090_01870 JN090_26010 JN090_26230
+            MGI: Mflv_1521
+            MSP: Mspyr1_09050
+            MCB: Mycch_1189 Mycch_1596 Mycch_4600
+            MNE: D174_24270
+            MYN: MyAD_16600 MyAD_23810
+            MFT: XA26_02520 XA26_08860 XA26_16930 XA26_21650
+            MPHL: MPHLCCUG_00294(adhE) MPHLCCUG_00566(mhpF)
+            MVQ: MYVA_5130
+            MLL: B1R94_02620 B1R94_14310 B1R94_19670 B1R94_24985
+            MRH: MycrhN_2295
+            MTHN: 4412656_04051(bphJ)
+            MHAS: MHAS_03728(mhpF_1) MHAS_03960(adhE) MHAS_04022(mhpF_2)
+            MDU: MDUV_31790 MDUV_49650(mhpF)
+            MCHT: MCHIJ_19790 MCHIJ_23130
+            MAUU: NCTC10437_01139(mhpF) NCTC10437_02745(bphJ_1) NCTC10437_05000(bphJ_2)
+            MMAG: MMAD_42130 MMAD_47990(mhpF)
+            MMOR: MMOR_12260(mhpF)
+            MFX: MFAL_33590(mhpF)
+            MAIC: MAIC_05750(mhpF_1) MAIC_22110(mhpF_2)
+            MIJ: MINS_00190(mhpF) MINS_43260
+            MALV: MALV_42710(mhpF)
+            MTY: MTOK_07650 MTOK_19350 MTOK_22750(mhpF)
+            MPSC: MPSYJ_05180 MPSYJ_16290(mhpF)
+            MARZ: MARA_21760 MARA_45350 MARA_48400
+            MGAD: MGAD_37070(mhpF)
+            MHEV: MHEL_01560(mhpF_1) MHEL_28220(mhpF_2) MHEL_40940(mhpF_3)
+            MSAR: MSAR_10550(mhpF) MSAR_18780
+            MANY: MANY_02550(mhpF_1) MANY_32610(mhpF_2) MANY_44700
+            MAUB: MAUB_26350(mhpF) MAUB_47420
+            MPOF: MPOR_01700 MPOR_53430(mhpF)
+            MPHU: MPHO_21650(mhpF_1) MPHO_44010(mhpF_2)
+            MMUC: C1S78_007400 C1S78_025285
+            MMAT: MMAGJ_34840(mhpF_1) MMAGJ_45400(mhpF_2)
+            MBOK: MBOE_04200(mhpF_1) MBOE_53420(mhpF_2)
+            MSEI: MSEDJ_01980(mhpF)
+            MFLV: NCTC10271_00509(bphJ)
+            MCEE: MCEL_38270(mhpF)
+            MBRM: L2Z93_001780
+            MMON: EWR22_21670 EWR22_25195
+            MGO: AFA91_00040 AFA91_00930 AFA91_08165 AFA91_08735 AFA91_11075 AFA91_19715
+            MHOL: K3U96_03310
+            MSEN: K3U95_25165
+            MPAE: K0O64_09020 K0O64_25855
+            MRF: MJO55_01870(adhE) MJO55_23905 MJO55_29355
+            MDF: K0O62_25475
+            MCRO: MI149_09930 MI149_26165
+            MGRO: FZ046_02635 FZ046_24420
+            MFRE: EXE63_01895 EXE63_18995 EXE63_21980
+            MFLU: HZU40_02590 HZU40_26985 HZU40_29915 HZU40_32640
+            MYH: QU592_08035 QU592_10135 QU592_27110
+            MPAT: MPNTM1_01981(mhpF)
+            MWJ: ACOI2T_04035
+            MYCE: ACRDU6_29280
+            MAB: MAB_0625 MAB_4374
+            MMV: MYCMA_0325
+            MABB: MASS_0595
+            MABL: MMASJCM_0614
+            MCHE: BB28_02995
+            MIZ: BAB75_03745 BAB75_13815
+            MSTE: MSTE_00584
+            MSAO: MYCSP_02695
+            MSAL: DSM43276_00543(mhpF)
+            MYY: RHO23_23965
+            ASD: AS9A_0171 AS9A_1019
+            CDR: CDHC03_1948(mhpF)
+            CAZ: CARG_03200
+            CII: CIMIT_11795
+            CMV: CMUST_15065
+            CAMG: CAMM_02600
+            CEE: CENDO_02770(mhpF)
+            CRF: FRC0190_02104
+            CLIZ: G7Y31_11645
+            COK: COCCU_04405(mhpF1) COCCU_04900(mhpF2)
+            CPOY: GP475_02490
+            CPSL: KBP54_01765
+            CHIN: J5O04_05645
+            CFG: CFREI_11810(mhpF)
+            CCAW: CCANI_11915(mhpF)
+            CFEU: CFELI_13985(mhpF)
+            CSUE: QP029_08275
+            CORN: BJP05_09090
+            NFA: NFA_30500 NFA_33190 NFA_4660
+            NFR: ERS450000_00750(mhpF) ERS450000_01015(bphJ_1) ERS450000_03771(bphJ_2)
+            NCY: NOCYR_0494(mhpF)
+            NBR: O3I_002625
+            NNO: NONO_c04930 NONO_c35090 NONO_c51390(mhpF)
+            NSL: BOX37_02150 BOX37_11730
+            NSR: NS506_01253(mhpF)
+            NTP: CRH09_03200 CRH09_30220
+            NOZ: DMB37_23570
+            NOD: FOH10_28775
+            NAH: F5544_02615
+            NAD: NCTC11293_01236(bphJ_1) NCTC11293_04252(mhpF) NCTC11293_04414(bphJ_2)
+            NWL: NWFMUON74_04880 NWFMUON74_37280(mhpF)
+            NIE: KV110_03005
+            NTC: KHQ06_03700 KHQ06_23925
+            NHU: H0264_03800
+            NYA: LTV02_28935
+            NGP: LTT66_15380 LTT66_28990 LTT66_34605
+            NSPU: IFM12276_01590 IFM12276_29220
+            NYU: D7D52_04460
+            NVU: V7968_10040
+            RHA: RHA1_ro00516 RHA1_ro03866 RHA1_ro04534(hsaG) RHA1_ro05800 RHA1_ro08084(bphG3) RHA1_ro09018(bphG1) RHA1_ro10116(bphG4)
+            RER: RER_07400 RER_57570
+            REY: O5Y_03595 O5Y_27510
+            REB: XU06_03835 XU06_27795
+            RQI: C1M55_04080 C1M55_29420
+            ROP: ROP_34170(cmtH) ROP_37350 ROP_44490 ROP_54060 ROP_58610 ROP_pROB02-02250
+            ROA: Pd630_LPD00985 Pd630_LPD02419 Pd630_LPD12052
+            RPY: Y013_12500 Y013_15610
+            RBY: CEJ39_02115 CEJ39_23370
+            RAV: AAT18_03895 AAT18_08170 AAT18_09390 AAT18_14195 AAT18_22075
+            RAET: JQ505_08085 JQ505_16535(adhE) JQ505_21355 JQ505_22605 JQ505_27450
+            RHW: BFN03_15230
+            RRZ: CS378_03860 CS378_11840 CS378_19555 CS378_23190 CS378_24205
+            RHQ: IM25_04125 IM25_05565
+            RHOD: AOT96_09090 AOT96_14475
+            RRT: 4535765_04742(dmpF)
+            RCR: NCTC10994_02787(dmpF)
+            RTM: G4H71_04590 G4H71_07420
+            RKO: JWS14_19330 JWS14_24460 JWS14_31720 JWS14_41335 JWS14_47120
+            RGO: KYT97_14730 KYT97_23110
+            ROZ: CBI38_00775 CBI38_04145 CBI38_14000 CBI38_22800 CBI38_27965 CBI38_30700 CBI38_32700
+            RPSK: JWS13_02200 JWS13_12190 JWS13_12605 JWS13_19025 JWS13_19640 JWS13_20465 JWS13_25440
+            RGOR: NMQ04_20275
+            RHOP: D8W71_01705
+            RHOO: RA302_03955 RA302_28190
+            RHOU: KZJ41_03885 KZJ41_08735 KZJ41_10535 KZJ41_15220(adhE) KZJ41_23505
+            RHOW: A4U64_02475 A4U64_10615 A4U64_15210 A4U64_16410 A4U64_20880
+            RHOJ: JVH1_07360 JVH1_13660 JVH1_17190 JVH1_33680 JVH1_35305
+            RHOS: QWW67_03850(adhE) QWW67_12155 QWW67_21225 QWW67_26060 QWW67_27240
+            RHOQ: QWW98_03860(adhE) QWW98_12165 QWW98_21235 QWW98_26085 QWW98_27260
+            RHOY: QNA09_01460 QNA09_05835 QNA09_06885 QNA09_11760(adhE) QNA09_19355
+            RHOH: CPI83_01365 CPI83_25140
+            RHOX: RBB84_17300 RBB84_20260
+            RHJS: OYT95_01195 OYT95_07660 OYT95_14255 OYT95_37780 OYT95_41035
+            RSF: OED52_20030
+            RHZQ: GO592_20785 GO592_27020 GO592_30210 GO592_42990
+            RHZG: BO226_18660 BO226_21830
+            RHBH: A0W34_03900 A0W34_27780
+            RHPD: U9J23_23645 U9J23_24755
+            RHON: EHW12_03850 EHW12_28610
+            RHWB: FND50_01590 FND50_04885 FND50_11300 FND50_21705
+            RHPM: E5769_06565
+            RHPC: E5720_07450
+            RHSQ: E7742_10845
+            RHWY: GFS60_00122(bphG) GFS60_00862(bphG) GFS60_03724(bphG) GFS60_06253(bphG) GFS60_07510(bphG)
+            RHDM: HFP48_03970 HFP48_08860 HFP48_10040 HFP48_14675(adhE) HFP48_22715
+            RHWQ: HUN07_03985 HUN07_23930
+            RHMM: ISO16_03845(adhE) ISO16_12115 ISO16_21160 ISO16_25690 ISO16_26865
+            RHZP: HYG77_01475 HYG77_11800 HYG77_15210 HYG77_15525 HYG77_18370 HYG77_23885 HYG77_25310
+            RHRC: P0M12_10850 P0M12_16310
+            RHNY: ACBG85_04075 ACBG85_27635
+            RHRD: RDE2_45170 RDE2_48680
+            RHDK: PST05_02540 PST05_19735 PST05_23170 PST05_29530 PST05_42810
+            RHMZ: QWU03_04485(adhE) QWU03_12805 QWU03_21890 QWU03_26735 QWU03_27915
+            RIO: ACM26Y_03380 ACM26Y_07480 ACM26Y_13240(adhE) ACM26Y_21120
+            RHDE: PSR88_02450 PSR88_19635 PSR88_23065 PSR88_29420
+            REQ: REQ_42070
+            PSOW: ABI214_10440 ABI214_23485
+            RHS: A3Q41_02908(dmpF)
+            WHR: OG579_17605
+            GBR: Gbro_0239 Gbro_0910
+            GPO: GPOL_c41180(hsaG)
+            GOR: KTR9_0811(hsaG)
+            GOQ: ACH46_00615 ACH46_11980
+            GTA: BCM27_05045 BCM27_21875
+            GOC: CXX93_11330
+            GIT: C6V83_12295
+            GRU: GCWB2_04120(mhpF1) GCWB2_17415(mhpF2)
+            GOM: D7316_02538(mhpF_1) D7316_02562(mhpF_2)
+            GAV: C5O27_00910 C5O27_10795 C5O27_14205
+            GOD: GKZ92_03920 GKZ92_12655(adhE) GKZ92_16335
+            GOS: QAD21_04065 QAD21_20915
+            GOJ: GR168_04205 GR168_19975 GR168_23120
+            GAM: GII34_11010 GII34_19580
+            GPD: GII33_03275 GII33_08535 GII33_16070 GII33_21670
+            GJI: H1R19_03995 H1R19_16280
+            GOI: LK459_05120 LK459_10070
+            GHN: MVF96_04200 MVF96_20930
+            GAMI: IHQ52_06765 IHQ52_16425(adhE)
+            GMG: NWF22_15355
+            GSI: P5P27_10800
+            GOO: HUN08_02905
+            GOP: ACE11G_07510
+            GON: Q9K23_04865 Q9K23_14150 Q9K23_17860
+            GABS: MP11Mi_29460(dmpF)
+            SPIN: KV203_17390 KV203_17520
+            TPR: Tpau_3801
+            TSM: ASU32_21620
+            TPUL: TPB0596_41370(mhpF)
+            TSD: MTP03_42780(mhpF)
+            DTM: BJL86_0686
+            DIT: C3V38_09235
+            DIZ: CT688_01920 CT688_03150
+            DPC: A6048_03095
+            DLU: A6035_03395
+            DKN: NHB83_02945
+            DCD: VYL96_03180
+            DID: GJR88_00623 GJR88_01017
+            TOY: FO059_00400
+            SCO: SCP1.300 SCP1.54c
+            SGR: SGR_565
+            SANL: KZO11_33880 KZO11_35845
+            SGRF: SGFS_010960
+            SCYE: R2B67_01910
+            SCB: SCAB_15201 SCAB_2081(bphG)
+            SSX: SACTE_4115
+            SVL: Strvi_3231
+            SHY: SHJG_1488
+            SHO: SHJGH_1319
+            SRC: M271_00325 M271_09215
+            SMAL: SMALA_6709 SMALA_7758
+            SAUO: BV401_37145
+            SSOI: I1A49_37315 I1A49_42630
+            SANT: QR300_07710 QR300_10250
+            SBH: SBI_01534 SBI_09085
+            SVE: SVEN_1359
+            SDV: BN159_1389
+            SALS: SLNWT_0148 SLNWT_6914
+            SVT: SVTN_35860
+            SLC: SL103_24890
+            STRM: M444_14910
+            SCZ: ABE83_02015
+            SRW: TUE45_pSRc_0077(adhE_2)
+            SPAV: Spa2297_32965
+            STRT: A8713_24500
+            STSI: A4E84_36450
+            SKY: D0C37_31230
+            SGM: GCM10017557_18240
+            SCAD: DN051_00515 DN051_40295
+            SGRS: V9K83_03320 V9K83_03565(adhE)
+            SLS: SLINC_7905
+            SLIB: GJU35_42060(adhE)
+            SALU: DC74_7439
+            SALL: SAZ_38400
+            SPLU: LK06_002780 LK06_029180
+            STRD: NI25_03730
+            SVU: B1H20_29070
+            SLAU: SLA_6902
+            SALF: SMD44_01841(adhE) SMD44_08162(adhE)
+            SLX: SLAV_27400(mhpF)
+            SFK: KY5_1622c
+            SNZ: DC008_00500
+            SGE: DWG14_08256(dmpF)
+            SRJ: SRO_1325
+            SVQ: N6Q81_00525(adhE)
+            SLK: SLUN_35545
+            SDX: C4B68_37445
+            SNQ: CP978_25540
+            STIR: DDW44_01590
+            SKA: CP970_34560
+            SNK: CP967_03295 CP967_06130
+            SSPO: DDQ41_10375
+            SVR: CP971_01255
+            SAQU: EJC51_46935
+            SGF: HEP81_01292
+            SSUB: CP968_25925 CP968_28045
+            SPHV: F9278_04315
+            SCHA: CP983_10655
+            SGX: H4W23_38495
+            SSPB: CP982_40190
+            SPLA: CP981_35160
+            SCYG: S1361_31835(adhE1)
+            SFEU: IM697_23975(adhE)
+            SVD: CP969_00500
+            SCAL: I6J39_28920
+            SMOB: J7W19_00575(adhE)
+            SPRA: CP972_27635
+            SROI: IAG44_01290 IAG44_02035 IAG44_04870(adhE)
+            SXN: IAG42_26615
+            SHK: J2N69_18895
+            SLF: JEQ17_43990 JEQ17_44825
+            SDEC: L3078_04185 L3078_42845(adhE)
+            SAOV: G3H79_29870(adhE) G3H79_34895(adhE)
+            SDUR: M4V62_32930(adhE)
+            SRUG: F0345_00820
+            SAKB: K1J60_00980(adhE) K1J60_43955
+            STAA: LDH80_36355
+            SNIG: HEK616_31360
+            STUB: MMF93_22410
+            SCIR: STRCI_007106 STRCI_007952(adhE)
+            SXT: KPP03845_101969(adhE) KPP03845_200128(bphJ)
+            SLON: LGI35_13880 LGI35_42275
+            SDRZ: NEH16_30260
+            STUD: STRTU_001456 STRTU_001636
+            SGK: PET44_13725
+            SCYN: N8I84_00600
+            SFIY: F0344_13460
+            SKG: KJK29_37260
+            SFP: QUY26_31890(adhE)
+            SCAY: PYS65_05565
+            KBU: Q4V64_45095
+            SPRF: K4G22_29955
+            SLUO: PS467_34485
+            SMIB: SMIR_40295(adhE)
+            STRL: HEP84_04805(adhE)
+            SCHE: QRN89_26310(adhE)
+            SCAT: P8A18_03510 P8A18_30300
+            STII: DRB96_08735 DRB96_16960
+            STIC: DRB89_06185 DRB89_17570
+            STRV: EZV63_36820
+            SMOD: POD33_23295 POD33_35965(adhE)
+            SPOF: P8A21_05595
+            STBR: ABDE16_32600 ABDE16_34465
+            SGRO: UBV09_01680(adhE)
+            STAC: ABII15_08415(adhE)
+            STVB: OH133_01975
+            SSOC: ABZO31_03330
+            SSLI: R2D22_27780
+            SCIT: V2W30_00410 V2W30_08385(adhE)
+            SFLU: ACKTSN_28140
+            SOKE: ACE1N8_27610
+            SSTO: ACE1OC_15570 ACE1OC_30135 ACE1OC_31545(adhE)
+            SLUA: AB8735_01185(adhE)
+            STRQ: CGL27_39755
+            SSEC: ABZO29_03080 ABZO29_11110(adhE) ABZO29_43130
+            SHUG: ABVG11_31535
+            STRK: R2B38_40810 R2B38_42050
+            STHP: MQE23_31570
+            STFR: SFR_6716
+            STFD: B1K54_31325
+            STPG: C1703_11930(mhpF)
+            SKOR: LUW75_21785
+            SCAF: N0X72_00780
+            SSEL: VM636_26580
+            SBON: ACNNMR_40745(adhE)
+            SBUN: ACETH9_09310(adhE)
+            STCB: C4J65_34875
+            SFIL: ACQFX6_39815(adhE)
+            STBB: ICN76_027945
+            KSK: KSE_23720 KSE_27680(adhE)
+            KAU: B6264_30505
+            KIT: CFP65_2527
+            KIS: HUT16_11825(adhE)
+            KCH: O1G21_10965(adhE)
+            KCM: ABWK59_12830 ABWK59_32790(adhE)
+            KNB: ACF9IK_35645(adhE)
+            KIC: KCMC57_up57200(adhE)
+            KPUR: ACFCLZ_37230(adhE)
+            KDR: ACQ614_03295(adhE) ACQ614_32450
+            STRI: C7M71_005335
+            PPOD: AB0761_02480
+            YIA: LO772_34595
+            EAUS: ACMXN5_33695 ACMXN5_48395(adhE)
+            PSIC: J4E96_15705(adhE)
+            PPHP: VTA80_04805(adhE)
+            MIO: AOA12_18585
+            MPAL: BO218_05460
+            MAUR: BOH66_11210
+            MHOS: CXR34_11950
+            MSF: IT882_05975(adhE)
+            MCAW: F6J84_14970
+            MICS: C1N74_05645
+            MBIN: LXM64_07180(adhE)
+            MARK: QUC20_05665(adhE)
+            MPLN: VC184_05230(adhE)
+            MLIY: RYJ27_00280
+            MICE: EHF32_05750
+            MAUG: KV397_17145
+            MSUF: KV394_04955
+            MBET: N8K70_09585(adhE)
+            MWN: QNO26_09060(adhE)
+            MICP: KY498_00745(adhE)
+            MICJ: LRQ07_17740
+            MCLI: PQV94_09115(adhE)
+            MIBD: P6897_05855(adhE)
+            MPRA: AA0Y20_08525(adhE)
+            MVD: AWU67_16680
+            AGY: ATC03_02590
+            AARC: G127AT_05525
+            AMAU: DSM26151_04190(dmpF)
+            ASOI: MTP13_01910
+            AEG: MUN74_05990
+            CART: PA27867_0904
+            CRY: B7495_04520
+            SALC: C2138_13075
+            SALD: FVA74_01600
+            PROA: H4J02_13225
+            LTR: EVS81_03265
+            HEA: HL652_17950
+            ARL: AFL94_16315
+            ARY: ATC04_01550
+            ARTP: E5206_04520 E5206_14570
+            ACIT: HPK19_02425 HPK19_10765(adhE)
+            ASUN: KG104_01720 KG104_04175
+            ARTQ: CGQ24_03840
+            ARTA: OL239_16055
+            PANY: ACPFL9_10005 ACPFL9_18475
+            ARZ: AUT26_08905
+            PSUL: AU252_17310
+            PSLS: KTR40_08340
+            GPR: JQN66_16630
+            NAE: BHE16_09160
+            PAEY: KUF55_17735
+            BHQ: BRM3_00805(adhE)
+            DVA: DAD186_05040
+            DJJ: COP05_08290
+            DHM: CYJ49_003460(adhE)
+            JDE: Jden_1798
+            XCE: Xcel_2405
+            XYL: ET495_01750 ET495_07870(adhE) ET495_08700
+            XYA: ET471_00505(adhE)
+            CET: B8281_09525
+            CCEU: CBR64_01600
+            CPRT: FIC82_008490(adhE)
+            SKE: Sked_09620
+            SANW: G7063_10595(adhE)
+            SBIL: SANBI_000952(adhE)
+            CFL: Cfla_1049
+            CFI: Celf_2832
+            CGA: Celgi_2487
+            CEZ: CBP52_00710
+            CELZ: E5225_12785(adhE)
+            CEJ: GC089_13445(adhE)
+            CELH: GXP71_01670(adhE)
+            CIRA: LFM56_13130(adhE)
+            CPAL: F1D97_07575(adhE)
+            CELC: K5O09_04650(adhE)
+            CDON: KKR89_05115(adhE)
+            CWAN: KG103_05450(adhE)
+            CFEN: KG102_03860(adhE)
+            CWN: NP075_05360(adhE)
+            CCHE: NP064_04700(adhE)
+            CXIE: NP048_05345(adhE)
+            CELE: P9841_05590(adhE)
+            CELA: REH70_08295(adhE)
+            CELN: CELD12_10020(adhE)
+            OEK: FFI11_017345(adhE)
+            PSEK: GCM125_23090(adhE)
+            ICA: Intca_1095
+            JTE: ASJ30_00100
+            JLI: EXU32_15365
+            JME: EEW87_015410
+            JAY: H7A72_00100
+            JCR: O9K63_12585
+            JAI: V1351_16160
+            JTR: V3C34_02450
+            JZH: ACQBJO_00100
+            KNO: V6K52_03540
+            OCP: NF557_14865 NF557_15620
+            AUS: IPK37_11680
+            DEM: LGT36_007945(adhE)
+            DSS: GCM25873_15190
+            DCP: RN607_03650(adhE)
+            GEZ: FE251_02440(adhE)
+            GYU: FE374_01905(adhE) FE374_15255
+            GEW: MF406_13670(adhE)
+            GPE: AA0005_16095(adhE)
+            PAUS: NCTC13651_01464(adhE_1)
+            ARUB: J5A65_03070
+            TES: BW730_08070
+            TEZ: BKM78_13780
+            TDF: H9L22_02575
+            TLA: TLA_TLA_02776(adhE)
+            RAIN: Rai3103_00285
+            PRV: G7070_02145
+            PROP: QQ658_11525 QQ658_14585(adhE)
+            AFUV: AADG42_07585
+            LSTR: ACOAMO_05795
+            NCA: Noca_1650 Noca_2150
+            NDK: I601_0558(mhpF_1) I601_3472(mhpF_2)
+            NBE: Back2_27160
+            NANO: G5V58_09740
+            NARO: CFH99_00770 CFH99_13575
+            NPI: G7071_04100 G7071_15960
+            NPC: KUV85_04270
+            NMAR: HPC71_09500 HPC71_13440
+            NFC: KG111_01310 KG111_08280
+            NBI: SHK19_11000 SHK19_12545
+            NOF: MF408_08700 MF408_08985 MF408_21010
+            NOCR: OSR43_09560
+            NOCW: ABFU82_07565 ABFU82_16680
+            NOCA: ncot_02390
+            NOCL: KM427_02060 KM427_02065 KM427_12495
+            NOCD: QJ852_03135
+            NOCQ: QI633_23515
+            NOCS: ACUP6Y_20800
+            NPK: ACJ5H2_19295 ACJ5H2_22205
+            PSIM: KR76_14490 KR76_24175
+            AEZ: C3E78_16530
+            AEB: C6I20_03240
+            AWN: NQV15_16675
+            TCU: Tcur_0535 Tcur_3471
+            ACTW: F7P10_01795
+            AGRA: AGRA3207_000997
+            AMAZ: LUW76_04915
+            ACIR: OG979_36520
+            AWS: ACN3XK_27200 ACN3XK_27370 ACN3XK_65460
+            SPIQ: OHA34_27545
+            ACTQ: OG417_34525 OG417_40165 OG417_51225
+            SRO: Sros_9114
+            NCX: Nocox_38060(mhpF)
+            NGN: LCN96_51370
+            NFS: OIE67_46785
+            MHAI: OHB01_10020
+            FRE: Franean1_2883 Franean1_4744
+            FSY: FsymDg_2037
+            FRI: FraEuI1c_4107 FraEuI1c_5354
+            NML: Namu_2344 Namu_3211 Namu_4082
+            BLAP: MVA48_07475
+            AMD: AMED_4219(mhpF)
+            AMN: RAM_21490
+            AMM: AMES_4169(mhpF)
+            AMZ: B737_4169(mhpF)
+            AOI: AORI_3690(mhpF)
+            AJA: AJAP_20720(hpdG)
+            AMQ: AMETH_2975(mhpF)
+            AMYC: CU254_20395
+            AMYB: BKN51_10925
+            AAB: A4R43_11395
+            AMYY: YIM_27905(mhpF)
+            AORI: SD37_18935
+            AACD: LWP59_14830 LWP59_38170
+            APRT: MUY14_17690
+            AROO: NQK81_00855 NQK81_04130
+            ATHM: L1857_17770
+            ARHD: VSH64_13790 VSH64_19080 VSH64_22205 VSH64_30315 VSH64_31445
+            AMOG: QRX60_29035 QRX60_35160
+            ACYN: ORV05_20450
+            ACOR: LCL61_24550 LCL61_26310 LCL61_28755
+            AMYZ: HUW46_07261(mhpF)
+            ACAB: QRX50_14480
+            ANW: QP939_26550 QP939_43160
+            AMYD: K1T34_11270 K1T34_12615 K1T34_45820
+            ABAR: AMYBAR_002777 AMYBAR_003320
+            AMYE: MJQ72_00940 MJQ72_09880
+            AMYS: CVV72_08725 CVV72_10020
+            ARHI: AB5I40_02515
+            AMYO: AB5J62_06460
+            PDX: Psed_2088 Psed_4178
+            PSEQ: AD006_28430 AD006_28730
+            PECQ: AD017_28820 AD017_29120
+            PAUT: Pdca_38530(mhpF) Pdca_49400
+            PBRO: HOP40_28545 HOP40_31860
+            PPEL: H6H00_29940
+            PSDS: K1T35_10880
+            KAL: KALB_5137
+            KUT: JJ691_07880 JJ691_11980
+            KBR: Q4V65_43150 Q4V65_45085
+            KPHY: AOZ06_42825
+            LED: BBK82_38935 BBK82_43180
+            LXR: ACRSBM_19130 ACRSBM_29865
+            LENT: JNUCC0626_04670 JNUCC0626_22685
+            ALO: CRK56592 CRK57815 CRK59600
+            PMAD: BAY61_17335
+            SACE: GIY23_13350
+            AAUR: V5P93_002938
+            CROS: N8J89_29385
+            ACTY: OG774_07870
+            UME: RM788_13230
+            STP: Strop_3526
+            SAQ: Sare_3901 Sare_4566
+            MAU: Micau_4939
+            MIL: ML5_3356
+            MICB: MicB006_2981 MicB006_3971
+            MTUA: CSH63_33395
+            MICH: FJK98_30100(adhE)
+            MTEM: GCE86_19390
+            MCAB: HXZ27_12175 HXZ27_28880(adhE)
+            VMA: VAB18032_17790 VAB18032_28751
+            MCRA: ID554_06980 ID554_07040 ID554_21665 ID554_30900
+            VER: HUT12_12155 HUT12_13565 HUT12_26060
+            MENO: Jiend_06560(mhpF) Jiend_41020
+            MCHL: PVK74_09930(adhE) PVK74_15040
+            MFEU: H1D33_00390
+            MPRN: Q3V37_13150 Q3V37_25605(adhE)
+            MHAW: RMN56_17995
+            MICF: QQG74_13335 QQG74_25595
+            MICN: WHN02_21905
+            MCYN: Q2K16_17520(adhE)
+            MUE: ACSTAZ_28270
+            VET: ACQVFL_18440 ACQVFL_24155
+            AMS: AMIS_19110 AMIS_7250
+            ACTN: L083_3437
+            AIH: Aiant_18950 Aiant_89660(adhE)
+            ACTR: Asp14428_11550 Asp14428_37220(adhE) Asp14428_49210(mhpF)
+            ACTL: L3i22_050770(adhE) L3i22_084530(mhpF)
+            ASIC: Q0Z83_065640 Q0Z83_080730(adhE)
+            AOU: ACTOB_004114 ACTOB_004816(adhE)
+            ACTE: ACTI_28040(adhE) ACTI_41140 ACTI_45940
+            AFS: AFR_23750
+            PLK: CIK06_08085 CIK06_17420 CIK06_22410
+            PFLA: Pflav_027540
+            PSUU: Psuf_010700 Psuf_068160(mhpF)
+            PRY: Prubr_10610 Prubr_51670 Prubr_59240 Prubr_63360
+            CATI: CS0771_01280
+            DVC: Dvina_23495(adhE)
+            DMAT: Dmats_19025(adhE)
+            DFU: Dfulv_20735 Dfulv_27725 Dfulv_31120(adhE) Dfulv_33590
+            DROS: Drose_16825
+            DAUR: Daura_18140(adhE)
+            DACT: KZZ52_16465 KZZ52_31210 KZZ52_31580(adhE)
+            NHY: JQS43_06610
+            CCAZ: COUCH_34625(adhE)
+            SOLW: O7608_21815(adhE) O7608_24035
+            AWL: P8A24_00945(adhE)
+            ACAS: P7079_00900(adhE)
+            ASG: FB03_05125
+            AUU: CJ184_003800(adhE)
+            ATIM: CYJ17_0000470(adhE)
+            GEU: CJ185_001505
+            VCB: CYK25_007740
+            BLO: BL1575(adh2)
+            BLJ: BLD_1704(putA2)
+            BLN: Blon_2241
+            BLON: BLIJ_2313
+            BLF: BLIF_1753
+            BLL: BLJ_1756
+            BLB: BBMN68_1612(putA2)
+            BLM: BLLJ_1684
+            BLK: BLNIAS_00281
+            BLZ: BLGT_08990
+            BLX: GS08_09115
+            BAD: BAD_0319
+            BADL: BADO_0326
+            BADO: BBMN23_0348
+            BFJ: B19861_03150(adhE)
+            BLA: BLA_0358(adh)
+            BLC: Balac_0378
+            BLT: Balat_0378
+            BBB: BIF_02099(adhE)
+            BBC: BLC1_0360
+            BNM: BALAC2494_00754
+            BLV: BalV_0363
+            BLW: W7Y_0380
+            BLS: W91_0394
+            BANI: BL12_01900(adhE)
+            BANL: BLAC_01895
+            BNI: BANAN_01985
+            BANM: EN10_01915
+            BDE: BDP_0426(adh2)
+            BDN: BBDE_0407
+            BBP: BBPR_1563(adh2)
+            BBI: BBIF_1509(adh3)
+            BBF: BBB_1544(adh)
+            BBV: HMPREF9228_1699
+            BBRU: Bbr_1645(adh2)
+            BBRE: B12L_1573(adhE)
+            BBRV: B689b_1674
+            BBRJ: B7017_1841
+            BBRC: B7019_1814
+            BBRN: B2258_1659
+            BBRS: BS27_1626(adh2)
+            BBRD: BBBR_1644
+            BAST: BAST_1355
+            BTP: D805_1455
+            BCOR: BCOR_1176
+            BII: BINDI_1102
+            BKA: AH68_01770
+            BKS: BBKW_0348
+            BCAT: BBCT_0307
+            BPSP: AH67_02055
+            BANG: BBAG_1345
+            BPSC: BBPC_0335
+            BSCA: BBSC_0502
+            BACT: AB656_06970
+            BCHO: BcFMB_04340
+            BGX: ESN35_09020(adhE)
+            BLEM: BL8807_06280(adhE) BL8807_11375(adhE)
+            BEU: BE0216_05330(adhE)
+            BSUE: BS3272_01195(adhE)
+            BAQK: QN215_07455(adhE) QN215_09875(adhE)
+            BFK: QN062_03685(adhE)
+            BCRU: ACFWT0_10130(adhE)
+            BFCA: BCSY61_05000(adhE)
+            GVG: HMPREF0421_21285
+            GVA: HMPREF0424_0254
+            GVH: HMPREF9231_0240
+            GPT: K9E43_04250(adhE)
+            GSW: K9E37_04390(adhE)
+            SIJ: SCIP_0189
+            PDO: PSDT_1346
+            BAPK: KIMH_12690(adh2_2)
+            BNK: KIM372_03450(adh2_1)
+            AOM: ABXS68_02695(adhE)
+            JCY: M6B22_02770
+            FVG: I6G91_01185(adhE)
+            APV: Apar_0629
+            OLS: Olsu_0316 Olsu_0802
+            PCAT: Pcatena_06180(adhE)
+            ATB: J4859_07845(adhE)
+            TIO: INP52_02365 INP52_05785(adhE)
+            LCAL: ATTO_11560(adhE1)
+            CGO: Corgl_1066
+            CAER: CSV91_03400
+            CSTC: LK434_03085(adhE)
+            COLL: KPC83_04610(adhE)
+            ERZ: ER308_02430
+            EUZ: DVS28_a2008 DVS28_a4507
+            RMAR: GBA65_17350
+            BSOL: FSW04_08115(adhE)
+            BALA: DSM104299_03999(bphJ) DSM104299_05643(mhpF)
+            CWO: Cwoe_0440 Cwoe_4744 Cwoe_4834
+            PARN: NBH00_20095
+            PARQ: DSM112329_00834
+            SBAE: DSM104329_01250(mhpF_1) DSM104329_02676(adhE) DSM104329_04659(mhpF_2)
+            DHI: LH044_03940
+            CYA: CYA_0473(adhE)
+            CYB: CYB_0241
+            WNA: KA717_14400(adhE)
+            CYN: Cyan7425_4050
+            TVN: NIES2134_105070
+            SLW: BRW62_11895
+            TEL: tlr0227
+            THN: NK55_00915
+            THEC: FFX45_11240(adhE)
+            THEY: JW907_03250(adhE)
+            TSQ: D3A95_00240(adhE)
+            AMR: AM1_0442
+            TSZ: OOK60_15735(adhE)
+            LET: O77CONTIG1_04148(adhE)
+            LBO: LBWT_23460
+            LEPT: JVX88_16665 JVX88_16990(adhE)
+            LEPV: J4558_00865
+            LEPB: GFS31_31170
+            LSC: KIK02_12055(adhE)
+            HHG: XM38_008890(adhE)
+            DSL: Dacsa_1752
+            PSER: ABRG53_3971
+            THEU: HPC62_18730(adhE)
+            TOG: HNI00_16895(adhE)
+            GEN: GM3709_1211
+            CAN: Cyan10605_3354
+            CSN: Cyast_0899
+            CYL: AA637_04855(adhE)
+            CYR: A5482_014275(adhE)
+            CYD: Dongsha4_12180(adhE)
+            LEP: Lepto7376_0366
+            MAR: MAE_49340
+            MPK: VL20_2768
+            MIQ: B5D77_06675
+            MVZ: myaer102_22590
+            MIBL: ACE3JL_19890(adhE)
+            MICD: ACQY1Y_21140(adhE)
+            MPRC: ACQY1X_21255(adhE)
+            HAO: PCC7418_0532
+            ENN: FRE64_01315(adhE)
+            CWA: CwatDRAFT_2453
+            CYC: PCC7424_3674
+            CYJ: Cyan7822_1604
+            PAGH: NIES204_31890
+            PPSU: NO713_00670(adhE)
+            PRUN: PCC7821_03277(adhE)
+            LFS: HFV01_03035(adhE) HFV01_13775(adhE)
+            LIX: H2674_12425(adhE) H2674_22395(adhE)
+            ARP: NIES39_L00830 NIES39_M01990
+            CSAU: ACL6C3_19005(adhE)
+            OXY: HCG48_12035(adhE)
+            OAC: Oscil6304_2900
+            PHOR: JWS08_19080(adhE)
+            PYH: NEA10_14345(adhE)
+            ONI: Osc7112_5389
+            MIC: Mic7113_1337
+            MPRO: BJP34_31685
+            GEI: GEI7407_1921
+            NPU: Npun_F2137
+            NOP: Nos7524_3130
+            NCW: NIES2107_12150
+            NOSC: L6494_02060(adhE)
+            AMAT: ACPZ3T_24620(adhE)
+            CALO: Cal7507_3911
+            CALH: IJ00_03910
+            CALS: NIES3974_05410
+            CRK: L3I90_15265(adhE)
+            RCS: NIES932_05620
+            CCUR: IAR63_06235(adhE)
+            TOQ: HCG51_08285(adhE)
+            TTQ: NIES37_48230
+            ALAX: NIES50_38320
+            PLP: Ple7327_1659
+            SCS: Sta7437_3319
+            GCY: LQF76_06475(adhE)
+            DTB: BH720_022800(adhE)
+            MBF: BHV42_03805
+            RRS: RoseRS_2572
+            RCA: Rcas_2411
+            CAU: Caur_1350
+            CHL: Chy400_1472
+            CAG: Cagg_2033
+            ATM: ANT_07220(eutE)
+            ABAT: CFX1CAM_1715
+            PSUB: Pelsub_P0764 Pelsub_P2016
+            ABAO: BEQ56_06260
+            CAP: CLDAP_40970
+            KBS: EPA93_11950
+            TTJ: TTHB247(TTHB247)
+            TTL: TtJL18_2428
+            TSC: TSC_c11560
+            THC: TCCBUS3UF1_13070
+            TOS: Theos_2474
+            TBC: A0O31_00093
+            TANT: KNN15_10810
+            TAI: Taci_0074
+            CPOR: BED41_04145 BED41_11335
+            MARN: LN42_02700
+            OCS: OF820_03890 OF820_07100(adhE)
+            FNU: FN0084
+            FNC: HMPREF0946_01798
+            FNT: HMPREF0405_01531
+            FUS: HMPREF0409_01868
+            FNE: FSDG_02309
+            FHW: RN87_01545
+            FPD: CTM68_02830
+            FVA: FV113G1_32210
+            FMO: C4N19_05355
+            FPEI: C4N17_07420
+            FCI: I6I83_01585
+            FPOL: ERS445057_02263(adhE_3)
+            IPO: Ilyop_1230
+            CSOM: MKD34_07070(adhE) MKD34_10050
+            PTRA: F9N8_06980 F9N8_08680
+            LBA: Lebu_0075 Lebu_2076
+            LOT: AXF11_05630
+            LEQ: BCB68_03385
+            LHF: JCM16775_2076 JCM16775_2445
+            LSZ: JCM16776_1554
+            LHG: JMUB5056_0037 JMUB5056_0414
+            LTE: JMUB4039_0382
+            LWD: JCM16777_1767
+            LRUG: AB8B22_00095(adhE)
+            LMES: AB8B23_02205(adhE) AB8B23_11765
+            LALA: AB8B28_00190 AB8B28_10440(adhE)
+            LGO: JCM16774_2092
+            STR: Sterm_1044 Sterm_1518
+            SMF: Smon_1052
+            SNS: VC03_05595
+            HABY: HLVA_16020(adhE)
+            HDL: HALDL1_15850
+            HNO: LT974_08830
+            HLM: DV707_09480
+            NAJ: B1756_14025 B1756_15950
+            LOKI: Lokiarch_02570(adhE_2)
+DBLINKS     ExplorEnz - The Enzyme Database: 1.2.1.10
+            IUBMB Enzyme Nomenclature: 1.2.1.10
+            ExPASy - ENZYME nomenclature database: 1.2.1.10
+            BRENDA, the Enzyme Database: 1.2.1.10
+            CAS: 9028-91-5
+///

@@ -1,0 +1,25 @@
+kegg	KEGG (Kyoto Encyclopedia of Genes and Genomes)
+	pathway        588  2026/12/25
+	brite          208  2026/12/25
+	module         583  2026/12/25
+	ko          28,675  2026/12/25
+	genes   68,594,516  2026/12/25
+	  ag         4,544  2026/12/23
+	  vg       709,037  2026/12/24
+	  vp           377  2023/08/31
+	genome      11,962  2026/12/25
+	vtax        14,664  2026/11/16
+	vgenome        359  2024/09/25
+	compound    19,717  2026/12/24
+	glycan      11,286  2026/11/10
+	reaction    12,588  2026/12/24
+	rclass       3,241  2026/12/23
+	rmodule         48  2025/08/14
+	enzyme       6,972  2026/11/30
+	network      1,633  2026/12/21
+	ntmap          155  2026/11/10
+	variant      2,015  2026/12/21
+	disease      3,143  2026/12/25
+	drug        12,937  2026/12/25
+	dgroup       2,549  2026/12/24
+	Kanehisa Laboratories

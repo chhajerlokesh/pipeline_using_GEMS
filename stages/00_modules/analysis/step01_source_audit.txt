@@ -1,0 +1,35 @@
+Stage 0 — Step 0.1 Source Audit
+================================
+Enzyme list.txt entries parsed: 49
+  By role: {'core_listed': 31, 'no_ec_or_complex': 12, 'alternative': 6}
+  By section:
+    §1 Enzymes Involved in Propionate Oxidation: 9
+    §2 Enzymes Involved in Butyrate Oxidation: 6
+    §3 Enzymes Involved in Ethanol and Acetate Oxidation: 9
+    §4 Enzymes for Mediated Interspecies Electron Transfer (MIET): 12
+    §5 Enzymes for Direct Interspecies Electron Transfer (DIET) & Electron Transport: 7
+    §6 Enzymes Involved in Methanogenesis: 6
+
+Workbook (Sheet1) enzyme entries parsed: 40
+  By role: {'core_listed': 34, 'alternative': 5, 'no_ec_or_complex': 1}
+  Skipped summary rows: 7
+  By section:
+    Propionate oxidiser: 7
+    Butyrate Oxidiser: 7
+    Ethanol/Acetate Oxidation: 8
+    Quorum sensing molecule: 2
+    Mediated interspecies electron transfer: 6
+    Direct Interspecies Electron Transfer: 4
+    Methanogenesis: 6
+
+Combined inventory rows: 89
+Distinct raw EC tokens in Enzyme list.txt: 39
+Distinct raw EC tokens in workbook: 42
+Raw EC tokens only in Enzyme list.txt: ['1.17.1.9']
+Raw EC tokens only in workbook: ['1.17.19', '2.3.1.184', '2.5.1.9', '3.5.4.25']
+
+Duplicate EC checks (workbook):
+  - Duplicate EC `2.5.1.9` in workbook section 'Ethanol/Acetate Oxidation': Riboflavin synthase subunit alpha [Sheet1!A24:C24] vs Riboflavin synthase [Sheet1!A25:C25]
+  - Duplicate EC `2.3.1.184` in workbook section 'Quorum sensing molecule': Autoinducer synthase [Sheet1!A29:C29] vs Acyl- homoserine lactone synthase [Sheet1!A30:C30]
+
+Status: Step 0.1 COMPLETE (ready for Step 0.2 stoichiometry balancing and Step 0.3 EC/KO cross-check).

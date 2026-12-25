@@ -1,0 +1,4 @@
+Source repository: https://github.com/gautammadhavi/KEGG_to_DIET_Consortium
+Commit SHA: 9b41e350cbec6ba14a590a9127be1bee44288461
+Extracted on: 2026-12-25T17:39:31Z
+Files extracted: 27 genome FASTAs (genome_data/*.fna), Enzyme list.txt, heat map 12.12.25.xlsx, Micro - organisms with KEGG Code.txt

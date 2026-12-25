@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-7.1.1.2%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-7.1.1.2&quot;]</query>
+    <num_results>3</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-24954' orgid='META' frameid='RXN-24954' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>an electron-transfer quinone</left>
+    <left>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>5</coefficient>
+    </left>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ETR-Quinols' orgid='META' frameid='ETR-Quinols' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-7.1.1.2</ec-number>
+  </Reaction>
+  <Reaction ID='META:NADH-DEHYDROG-A-RXN' orgid='META' frameid='NADH-DEHYDROG-A-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>5</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:NADH-DHI-ENZRXN' orgid='META' frameid='NADH-DHI-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:NADH-DEHYDROG-A-RXN' orgid='META' frameid='NADH-DEHYDROG-A-RXN'/>
+        </reaction>
+        <synonym datatype='string'>ubiquinone reductase</synonym>
+        <synonym datatype='string'>NADH dehydrogenase</synonym>
+        <synonym datatype='string'>respiratory-chain NADH dehydrogenase</synonym>
+        <common-name datatype='string'>NADH:ubiquinone oxidoreductase (H&lt;sup&gt;+&lt;/sup&gt;-transporting)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:NADH-DHI-CPLX' orgid='META' frameid='NADH-DHI-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1G01-4459' orgid='META' frameid='ENZRXN1G01-4459' detail='low'>
+        <reaction>
+          <Reaction resource='#META:NADH-DEHYDROG-A-RXN' orgid='META' frameid='NADH-DEHYDROG-A-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NADH:ubiquinone reductase (H&lt;small&gt;&lt;sup&gt;+&lt;/sup&gt;&lt;/small&gt;-translocating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX1G01-142' orgid='META' frameid='CPLX1G01-142'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-20169' orgid='META' frameid='ENZRXN66-20169' detail='low'>
+        <reaction>
+          <Reaction resource='#META:NADH-DEHYDROG-A-RXN' orgid='META' frameid='NADH-DEHYDROG-A-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NADH dehydrogenase (ubiquinone)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-572' orgid='META' frameid='CPLX66-572'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12369' orgid='META' frameid='ENZRXN-12369' detail='low'>
+        <reaction>
+          <Reaction resource='#META:NADH-DEHYDROG-A-RXN' orgid='META' frameid='NADH-DEHYDROG-A-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NADH-ubiquinone oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-5263' orgid='META' frameid='CPLX-5263'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-32105' orgid='META' frameid='ENZRXN-32105' detail='low'>
+        <reaction>
+          <Reaction resource='#META:NADH-DEHYDROG-A-RXN' orgid='META' frameid='NADH-DEHYDROG-A-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NADH:quinone oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-85526' orgid='META' frameid='CPLX-85526'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </right>
+    <ec-number>EC-7.1.1.2
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-21415' orgid='META' frameid='RXN-21415' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Menaquinones' orgid='META' frameid='Menaquinones' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+      <coefficient datatype='integer'>5</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+      <coefficient datatype='integer'>4</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Menaquinols' orgid='META' frameid='Menaquinols' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-7.1.1.2</ec-number>
+  </Reaction>
+</ptools-xml>

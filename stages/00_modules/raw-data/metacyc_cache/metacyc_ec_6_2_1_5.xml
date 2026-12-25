@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-6.2.1.5%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-6.2.1.5&quot;]</query>
+    <num_results>3</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:SUCCCOASYN-ENZRXN' orgid='META' frameid='SUCCCOASYN-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <synonym datatype='string'>succinate thiokinase</synonym>
+        <common-name datatype='string'>succinyl-CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:SUCCCOASYN' orgid='META' frameid='SUCCCOASYN'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1ZJJ-521' orgid='META' frameid='ENZRXN1ZJJ-521' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinyl-CoA ligase complex</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX1ZJJ-6' orgid='META' frameid='CPLX1ZJJ-6'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22640' orgid='META' frameid='ENZRXN-22640' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinyl-CoA synthetase (ADP-forming)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8842' orgid='META' frameid='CPLX-8842'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22263' orgid='META' frameid='ENZRXN-22263' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinyl-CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-18307' orgid='META' frameid='MONOMER-18307'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20264' orgid='META' frameid='ENZRXN-20264' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>Succinyl-CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX185E-39' orgid='META' frameid='CPLX185E-39'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-1902' orgid='META' frameid='ENZRXN66-1902' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate&amp;mdash;CoA ligase (ADP-forming)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7862' orgid='META' frameid='CPLX-7862'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14175' orgid='META' frameid='ENZRXN-14175' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinyl-CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7463' orgid='META' frameid='CPLX-7463'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14167' orgid='META' frameid='ENZRXN-14167' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <synonym datatype='string'>succinate thiokinase</synonym>
+        <common-name datatype='string'>succinyl-CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7458' orgid='META' frameid='CPLX-7458'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13820' orgid='META' frameid='ENZRXN-13820' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinyl-CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-12976' orgid='META' frameid='MONOMER-12976'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12435' orgid='META' frameid='ENZRXN-12435' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate-CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11928' orgid='META' frameid='MONOMER-11928'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12362' orgid='META' frameid='ENZRXN-12362' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinyl-CoA synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11861' orgid='META' frameid='MONOMER-11861'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-30488' orgid='META' frameid='ENZRXN-30488' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCCOASYN-RXN' orgid='META' frameid='SUCCCOASYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate-CoA ligase (ADP-forming)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9685' orgid='META' frameid='CPLX-9685'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <synonym datatype='string'>Succinate thiokinase</synonym>
+    <synonym datatype='string'>succinyl CoA synthesis</synonym>
+    <right>
+      <Compound resource='getxml?META:SUC-COA' orgid='META' frameid='SUC-COA'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ADP' orgid='META' frameid='ADP'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Pi' orgid='META' frameid='Pi'/>
+    </right>
+    <ec-number>EC-6.2.1.5
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-22974' orgid='META' frameid='RXN-22974' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:ADIPATE' orgid='META' frameid='ADIPATE'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-30630' orgid='META' frameid='ENZRXN-30630' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-22974' orgid='META' frameid='RXN-22974'/>
+        </reaction>
+        <common-name datatype='string'>adipate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9708' orgid='META' frameid='CPLX-9708'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-30671' orgid='META' frameid='ENZRXN-30671' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-22974' orgid='META' frameid='RXN-22974'/>
+        </reaction>
+        <common-name datatype='string'>adipate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9719' orgid='META' frameid='CPLX-9719'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-25448' orgid='META' frameid='CPD-25448'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ADP' orgid='META' frameid='ADP'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Pi' orgid='META' frameid='Pi'/>
+    </right>
+    <ec-number>EC-6.2.1.5</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-25363' orgid='META' frameid='RXN-25363' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-205' orgid='META' frameid='CPD-205'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-32320' orgid='META' frameid='ENZRXN-32320' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-25363' orgid='META' frameid='RXN-25363'/>
+        </reaction>
+        <common-name datatype='string'>pimelate--CoA ligase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9708' orgid='META' frameid='CPLX-9708'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-558' orgid='META' frameid='CPD-558'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:ADP' orgid='META' frameid='ADP'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Pi' orgid='META' frameid='Pi'/>
+    </right>
+    <ec-number>EC-6.2.1.5</ec-number>
+  </Reaction>
+</ptools-xml>

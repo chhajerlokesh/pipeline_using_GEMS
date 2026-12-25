@@ -1,0 +1,342 @@
+ENTRY       EC 1.12.7.2                 Enzyme
+NAME        ferredoxin hydrogenase;
+            H2 oxidizing hydrogenase;
+            H2 producing hydrogenase [ambiguous];
+            bidirectional hydrogenase;
+            hydrogen-lyase [ambiguous];
+            hydrogenase (ferredoxin);
+            hydrogenase I;
+            hydrogenase II;
+            hydrogenlyase [ambiguous];
+            uptake hydrogenase [ambiguous]
+CLASS       Oxidoreductases;
+            Acting on hydrogen as donor;
+            With an iron-sulfur protein as acceptor
+SYSNAME     hydrogen:ferredoxin oxidoreductase
+REACTION    H2 + 2 oxidized ferredoxin = 2 reduced ferredoxin + 2 H+ [RN:R00019]
+ALL_REAC    R00019
+SUBSTRATE   H2 [CPD:C00282];
+            oxidized ferredoxin [CPD:C00139]
+PRODUCT     reduced ferredoxin [CPD:C00138];
+            H+ [CPD:C00080]
+COMMENT     Contains iron-sulfur clusters. The enzymes from some sources contains nickel. Can use molecular hydrogen for the reduction of a variety of substances.
+HISTORY     EC 1.12.7.2 created 1961 as EC 1.98.1.1, transferred 1965 to EC 1.12.1.1, transferred 1972 to EC 1.12.7.1, transferred 1978 to EC 1.18.3.1, transferred 1984 to EC 1.18.99.1, transferred 2002 to EC 1.12.7.2
+REFERENCE   1
+  AUTHORS   Shug AL, Wilson PW, Green DE, Mahler HR.
+  TITLE     The role of molybdenum and flavin in hydrogenase.
+  JOURNAL   J Am Chem Soc 76:3355-3356 (1954)
+REFERENCE   2
+  AUTHORS   Tagawa K, Arnon DI.
+  TITLE     Ferredoxin as electron carriers in photosynthesis and in the bioogical production and consumption of hydrogen gas.
+  JOURNAL   Nature (Lond) 195:537-543 (1962)
+REFERENCE   3
+  AUTHORS   Valentine RC, Mortenson LE, Carnahan JE.
+  TITLE     The hydrogenase system of Clostridium pasteurianum.
+  JOURNAL   J Biol Chem 238:1141-1144 (1963)
+REFERENCE   4  [PMID:164247]
+  AUTHORS   Zumft WG, Mortenson LE.
+  TITLE     The nitrogen-fixing complex of bacteria.
+  JOURNAL   Biochim Biophys Acta 416:1-52 (1975)
+            DOI:10.1016/0304-4173(75)90012-9
+REFERENCE   5  [PMID:2173950]
+  AUTHORS   Adams MW.
+  TITLE     The structure and mechanism of iron-hydrogenases.
+  JOURNAL   Biochim Biophys Acta 1020:115-45 (1990)
+            DOI:10.1016/0005-2728(90)90044-5
+REFERENCE   6  [PMID:9836629]
+  AUTHORS   Peters JW, Lanzilotta WN, Lemon BJ, Seefeldt LC
+  TITLE     X-ray crystal structure of the Fe-only hydrogenase (CpI) from Clostridium pasteurianum to 1.8 angstrom resolution.
+  JOURNAL   Science 282:1853-8 (1998)
+            DOI:10.1126/science.282.5395.1853
+  SEQUENCE  [ag:AAA23248]
+ORTHOLOGY   K00532  ferredoxin hydrogenase
+            K00533  ferredoxin hydrogenase large subunit
+            K00534  ferredoxin hydrogenase small subunit
+            K06441  ferredoxin hydrogenase gamma subunit
+            K18016  membrane-bound hydrogenase subunit alpha
+            K18017  membrane-bound hydrogenase subunit beta
+            K18023  membrane-bound hydrogenase subunit mbhJ
+GENES       CAMA: F384_12650
+            TOE: QMG90_04280(nuoB)
+            SLIG: GTU79_09600(nuoB)
+            SON: SO_3920(hydA) SO_3921(hydB)
+            SHE: Shewmr4_3250 Shewmr4_3251
+            SHN: Shewana3_0710 Shewana3_0711
+            SHL: Shal_1408 Shal_1409
+            SHF: CEQ32_19975 CEQ32_19980
+            SBJ: CF168_17235 CF168_17240
+            SALG: BS332_04445
+            SCAA: TUM17387_33930(hydA) TUM17387_33940(hydB)
+            SXM: MKD32_03735(hydB) MKD32_03740(hydA)
+            SSEH: N7V09_19890(hydB)
+            SCHK: GII14_05570 GII14_19195 GII14_19200
+            SDEO: D0436_04965(hydB) D0436_04970(hydA)
+            SPSR: EGC80_02365(nuoB)
+            SHEL: JM642_03840 JM642_03845
+            SHEM: HWQ47_08335(hydA) HWQ47_08340
+            SHEN: FJD32_004040 FJD32_004045
+            FBL: Fbal_2054 Fbal_2055
+            CHIZ: HQ393_09295
+            CFON: HZU75_11905
+            LHK: LHK_02328(hydC)
+            SUTK: FG381_03575
+            SWS: I6J16_02785 I6J16_10810 I6J16_10815
+            TMUY: I5Q81_00975
+            BBAY: A4V04_04850
+            RPA: TX73_000690
+            RPC: RPC_4504
+            RPE: RPE_3860
+            RPT: Rpal_0137
+            RPX: Rpdx1_0128
+            RHOE: LRC39_00665
+            RLAC: QMO75_14150 QMO75_14155
+            BVR: BVIR_2957
+            BLAG: BLTE_01200(hydC)
+            RHC: RGUI_3846
+            SABI: PBT88_09935(nuoB)
+            RAP: RHOA_1102(hndD) RHOA_5099(nuoB)
+            AZL: AZL_b04730(nuoB)
+            ALI: AZOLI_p20532(cooL1) AZOLI_p40581(cooL2)
+            AOZ: HUE56_08720(nuoB)
+            AZS: E6C72_23495(nuoB)
+            AZP: E6C67_12845(nuoB)
+            RRU: Rru_A0321 Rru_A1422
+            RRF: F11_01620 F11_07345
+            CRX: CRECT_1405 CRECT_1406
+            SDL: Sdel_1194
+            PACO: AACT_1247
+            SINU: IMZ28_06720
+            NAM: NAMH_1060
+            NAP: C3L23_05405
+            CMED: FE773_04180 FE773_06940
+            CPAF: C6V80_06065
+            PCA: Pcar_2502(hndD-1)
+            PPD: Ppro_0594 Ppro_2783 Ppro_2791 Ppro_3524 Ppro_3525
+            DVE: DESUT3_02240
+            DDS: Ddes_1502 Ddes_1503 Ddes_1882
+            DFI: AXF13_01430 AXF13_01435 AXF13_11600
+            DPG: DESPIGER_1380 DESPIGER_1381 DESPIGER_2247
+            DEF: CNY67_02785 CNY67_09530 CNY67_09535
+            DTR: RSDT_0231(cooL)
+            DFL: DFE_1213 DFE_1214
+            PSYF: N1030_15410 N1030_15415
+            DSB: LN040_08630 LN040_08635
+            DAMI: ACEB74_03270 ACEB74_09690 ACEB74_09695
+            DELF: DESU86_0935
+            DMA: DMR_12950 DMR_12960
+            DCB: C3Y92_14580 C3Y92_14585
+            SOLI: ACP59X_07565 ACP59X_07570 ACP59X_17655 ACP59X_17660
+            DDE: Dde_0081 Dde_0082 Dde_2280 Dde_2281
+            DMS: E8L03_18925 E8L03_18930
+            DSA: Desal_1332 Desal_1333
+            DHY: DESAM_22768(hydB) DESAM_22769(hydA)
+            DAS: Daes_0301 Daes_0302 Daes_0598 Daes_0599
+            DPI: BN4_20197(cooL)
+            PPRF: DPRO_0997(hndD) DPRO_0999(hydA) DPRO_1000(hydB)
+            PSEL: GM415_17540
+            PSEF: PSDVSF_31430 PSDVSF_31440(hydA_2)
+            PPOR: JCM14722_10470(hydA)
+            PNW: SYK_30860 SYK_30870(hydA)
+            PMEN: V8V93_01515 V8V93_01520
+            DSX: GD604_04685 GD604_04690
+            DSD: GD606_03045 GD606_03050 GD606_05420 GD606_05425
+            PBIZ: LWC08_02130(nuoB) LWC08_02370(nuoB) LWC08_11100 LWC08_11105
+            DVU: DVU_1769(hydA) DVU_1770(hydB) DVU_1771(hydC) DVU_2288
+            DVL: Dvul_0967 Dvul_1384 Dvul_1385 Dvul_1386
+            DVM: DvMF_3192
+            DVG: Deval_1527 Deval_1528 Deval_1529 Deval_2122
+            CLIH: KPS_003648(nuoB)
+            TMUR: JBF11_04065(nuoB)
+            BWS: WCP94_001455 WCP94_002708 WCP94_002709 WCP94_003872 WCP94_003873
+            DOA: AXF15_03285 AXF15_03290
+            THEW: TDMWS_19700(hydB) TDMWS_19710(hydA)
+            DDU: GF1_17920
+            DAT: HRM2_26580(hydA2)
+            DWD: DSCW_39420(hydC)
+            DALK: DSCA_39340(hydC)
+            DVR: Dvar_54230 Dvar_84370
+            DEK: DSLASN_44700(hydA_1) DSLASN_44710(hydB_1) DSLASN_44720(hydA_2) DSLASN_44730(hydB_2)
+            DTI: Desti_5160 Desti_5161
+            TID: Thein_0497 Thein_0498
+            TNR: Thena_0637 Thena_1518 Thena_1519
+            FPES: NXS98_06040
+            VAI: BU251_04515
+            ORP: MOP44_23855(nuoB)
+            MSIL: METEAL_19750
+            EMI: Emin_1130
+            EPM: Dip510_001219
+            PPRX: Dip518_000751
+            EPO: Epro_0038(nuoC) Epro_0039(echE)
+            BLQ: L21SP5_01257(hycE)
+            DTE: Dester_0139 Dester_0140
+            CPO: COPRO5265_0922 COPRO5265_0933
+            TYE: THEYE_A0988 THEYE_A1725 THEYE_A1726
+            TOB: V4D31_05565 V4D31_06025 V4D31_06030
+            TAUT: V4D30_01360 V4D30_01365 V4D30_02395
+            BACI: B1NLA3E_11400
+            CAC: CA_C0028(hydA)
+            CAE: SMB_G0028(nuoG)
+            CAY: CEA_G0028(hydA)
+            CPE: CPE2346
+            CPF: CPF_2655(hydA)
+            CPR: CPR_2341(hydA)
+            CNO: NT01CX_2259
+            CBK: CLL_A0052
+            CBN: CbC4_1525
+            CBT: CLH_0034
+            CBEI: LF65_04503
+            CDY: F3K33_11495
+            CKL: CKL_2257
+            CKR: CKR_1986
+            CCB: Clocel_4097
+            CPAS: Clopa_0056
+            CPAT: CLPA_c00280
+            CPAE: CPAST_c00280
+            CSB: CLSA_c00340
+            CLT: CM240_0483
+            CBV: U729_1141
+            CBUT: ATN24_01590
+            CTYK: CTK_C05160(hydA)
+            CTAE: BGI42_00165
+            CCHV: BTM20_00205
+            CIA: BEN51_00210
+            CSEP: CP523_07965
+            CGAS: J1C67_05910
+            CCAA: KQH81_17245
+            CMAH: C1I91_09460
+            CRW: CROST_002350 CROST_028220(ndhI_1)
+            CFB: CLFE_000670 CLFE_026720(ndhI_2)
+            CAUN: CLAUR_002770(ndhI_1) CLAUR_027730
+            CNN: CNEO_0042
+            CINT: HZF06_17150
+            CLOL: ONV75_00160
+            CLOM: AXY43_08145
+            ASF: SFBM_0914
+            ASM: MOUSESFB_0852
+            ASO: SFBmNL_00989
+            ASB: RATSFB_0771
+            CALD: PWK10_07120
+            SARJ: HH195_03980 HH195_07660 HH195_10480
+            SWO: Swol_1925
+            SLP: Slip_1534
+            DCA: Desca_0343
+            TFR: BR63_06595(nuoB)
+            TJR: TherJR_2965
+            CTHM: CFE_0167(cooL)
+            PBIF: KXZ80_05610
+            TKI: TKV_c01250(ech1C)
+            CHY: CHY_1830(cooL)
+            AAUT: ACETAC_10710
+            SRI: SELR_07900(hydA) SELR_07910(hydB)
+            MANA: MAMMFC1_02408(hydA)
+            STED: SPTER_33500(hydA_2)
+            SSPH: SPSPH_030830(hydB) SPSPH_030840(hydA)
+            SOVA: SOV_39470(hydB) SOV_39480(hydA_2)
+            SSID: SPSIL_042070 SPSIL_042080(hydA_1) SPSIL_047350 SPSIL_047360(hydA_2)
+            SACV: SPACI_012560(hydA_1) SPACI_012570 SPACI_041490 SPACI_041500(hydA_2)
+            SCAO: SCACP_31190 SCACP_31200(hydA) SCACP_37330(hycG)
+            FCZ: IMF26_06215 IMF26_06220
+            ATM: ANT_22050
+            LEK: hrd7_20260
+            PBF: CFX0092_A0260
+            MARW: MNSC_05900
+            ACO: Amico_1264 Amico_1265 Amico_1266
+            AMIZ: RBH88_03880 RBH88_03885 RBH88_03890
+            TLI: Tlie_1201 Tlie_1202 Tlie_1203
+            AMO: Anamo_1448 Anamo_1449 Anamo_1450
+            PPIO: CE91St28_20420 CE91St28_20430 CE91St28_20440
+            PYY: RAH42_03875 RAH42_03880 RAH42_03885
+            ARAM: KAR29_07960 KAR29_07970(nuoB)
+            APRP: KIH16_07780 KIH16_07790(nuoB)
+            KOL: Kole_0568 Kole_0570
+            KPF: IX53_06775 IX53_06785
+            BANA: BARAN1_0180(MbhJ) BARAN1_0181(MbhK) BARAN1_0182(MbhL)
+            BIH: BIP78_0245 BIP78_0246 BIP78_0247
+            MFV: Mfer_0626
+            PFU: PF1432 PF1433 PF1434
+            PFI: PFC_06385 PFC_06390 PFC_06395
+            PHO: PH1434(PH1434) PH1435(PH1435) PH1437(PH1437)
+            PAB: PAB1890 PAB1891 PAB1892
+            PYN: PNA2_0024 PNA2_0025 PNA2_0026
+            PYA: PYCH_11320 PYCH_11330 PYCH_11340
+            PYS: Py04_1314 Py04_1315 Py04_1316
+            PYC: TQ32_09910 TQ32_09915 TQ32_09920
+            PWE: ACMFNG_10055 ACMFNG_10060 ACMFNG_10065
+            TKO: TK2089 TK2090 TK2091
+            TON: TON_1024 TON_1591 TON_1592 TON_1593
+            TGA: TGAM_0036(mbhL) TGAM_0037(mbhK) TGAM_0038(mbhJ)
+            TSI: TSIB_1284 TSIB_1285 TSIB_1286 TSIB_1298 TSIB_1299 TSIB_1300
+            TBA: TERMP_01146 TERMP_01473 TERMP_01474 TERMP_01475 TERMP_01487 TERMP_01488 TERMP_01489
+            THE: GQS_07460 GQS_07465 GQS_07470 GQS_07530 GQS_07535 GQS_07540
+            THA: TAM4_1143 TAM4_1158 TAM4_1377
+            THM: CL1_1131 CL1_1132 CL1_1133
+            TLT: OCC_08599 OCC_08604 OCC_08609 OCC_08669 OCC_08674 OCC_08679
+            THS: TES1_1204 TES1_1453 TES1_1454 TES1_1455 TES1_1467 TES1_1468 TES1_1469
+            TNU: BD01_1882 BD01_1883 BD01_1884
+            TEU: TEU_02000 TEU_02005 TEU_02010
+            TGY: X802_04245 X802_04250 X802_04255
+            THV: ADU37_CDS05850 ADU37_CDS05860 ADU37_CDS05870 ADU37_CDS05990 ADU37_CDS06000 ADU37_CDS06010
+            TCH: CHITON_1644 CHITON_1645 CHITON_1646
+            TPEP: A0127_05340 A0127_05345 A0127_05350
+            TPIE: A7C91_04180 A7C91_04185
+            TGG: A3K92_08545 A3K92_08550 A3K92_08555
+            TCE: A3L02_07790 A3L02_07795 A3L02_07800
+            TBS: A3L01_08715 A3L01_08720 A3L01_08725 A3L01_08785 A3L01_08790 A3L01_08795
+            THH: CDI07_08695 CDI07_08700 CDI07_08705 CDI07_08765 CDI07_08770 CDI07_08775
+            TSL: A3L11_02185 A3L11_02190 A3L11_02195 A3L11_02255 A3L11_02260 A3L11_02265
+            TTD: A3L14_11280 A3L14_11285 A3L14_11290 A3L14_11350 A3L14_11355 A3L14_11360
+            TPRF: A3L09_01690 A3L09_01695 A3L09_01700
+            TRL: A3L10_08195 A3L10_08200 A3L10_08205 A3L10_08265 A3L10_08270 A3L10_08275
+            TPAF: A3L08_01780 A3L08_01785 A3L08_01790
+            THY: A3L12_04505 A3L12_04510 A3L12_04515
+            TIC: FH039_00320(nuoB) FH039_00325 FH039_00330 FH039_00390 FH039_00395 FH039_00400
+            TCQ: TIRI35C_2081(mbhJ) TIRI35C_2082(mbhK) TIRI35C_2083(mbhL) TIRI35C_2095(mbhJ) TIRI35C_2096 TIRI35C_2097(mbhL)
+            THEM: FPV09_08550 FPV09_08555 FPV09_08560 FPV09_08620 FPV09_08625 FPV09_08630
+            THEI: K1720_09530 K1720_09535 K1720_09540 K1720_09600 K1720_09605 K1720_09610
+            TAGG: NF865_03840 NF865_03845 NF865_03850
+            PPAC: PAP_01140 PAP_01145 PAP_01150 PAP_01210 PAP_01215 PAP_01220
+            MHU: Mhun_2588 Mhun_2589 Mhun_2590
+            MRTJ: KHC33_03665 KHC33_03670 KHC33_03675
+            MLAA: ACKUB0_04470
+            MSTM: ACKUB1_09435 ACKUB1_09445
+            MLA: Mlab_0957 Mlab_0958 Mlab_0959
+            MPI: Mpet_1573 Mpet_1574 Mpet_1575
+            MEFW: F1737_06400 F1737_06405 F1737_06410
+            MOU: OU421_00930 OU421_00940
+            MESB: L1S32_02060 L1S32_02065 L1S32_02070
+            MFO: Metfor_0144
+            MPUM: JCM10627_13260 JCM10627_13280
+            MPD: MCP_2637
+            MEZ: Mtc_0486
+            RCI: RCIX483
+            HUT: Huta_2227 Huta_2228
+            HTI: HTIA_2018 HTIA_2019
+            HALA: Hrd1104_02775 Hrd1104_02780
+            HASV: SVXHr_2351(nuoD)
+            HABN: HBNXHr_2345(nuoD)
+            HARC: HARCEL1_02940
+            MEAM: MU439_05905 MU439_05910 MU439_05915
+            MEAE: QEN48_04235 QEN48_04240 QEN48_04245
+            ABI: Aboo_0673 Aboo_0674 Aboo_0675
+            ACF: AciM339_1163 AciM339_1164 AciM339_1165
+            SMR: Smar_0018 Smar_1063
+            DKA: DKAM_0419 DKAM_1023
+            DFD: Desfe_0340 Desfe_1141
+            DMU: Desmu_0053 Desmu_0818
+            TAG: Tagg_0051 Tagg_0624 Tagg_0625
+            TCS: IMZ38_00065 IMZ38_04530
+            IAG: Igag_1912 Igag_1913 Igag_1914
+            THG: TCELL_1276 TCELL_1277
+            PDL: Pyrde_1525
+            PABI: PABY_15190
+            TCB: TCARB_0877
+            MVJ: ACO0C9_00770 ACO0C9_01055
+            BARC: AOA65_1904(mbhK) AOA65_1922(mbhL) AOA65_1923(mbhJ)
+            OYW: OdinLCB4_005985 OdinLCB4_006015(nuoB) OdinLCB4_007150
+DBLINKS     ExplorEnz - The Enzyme Database: 1.12.7.2
+            IUBMB Enzyme Nomenclature: 1.12.7.2
+            ExPASy - ENZYME nomenclature database: 1.12.7.2
+            UM-BBD (Biocatalysis/Biodegradation Database): 1.12.7.2
+            BRENDA, the Enzyme Database: 1.12.7.2
+            CAS: 9027-05-8
+///

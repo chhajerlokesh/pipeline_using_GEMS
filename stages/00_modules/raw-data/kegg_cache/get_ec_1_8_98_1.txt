@@ -1,0 +1,145 @@
+ENTRY       EC 1.8.98.1                 Enzyme
+NAME        dihydromethanophenazine:CoB-CoM heterodisulfide reductase;
+            hdrDE (gene names);
+            CoB---CoM heterodisulfide reductase (ambiguous);
+            heterodisulfide reductase (ambiguous);
+            coenzyme B:coenzyme M:methanophenazine oxidoreductase
+CLASS       Oxidoreductases;
+            Acting on a sulfur group of donors;
+            With other, known, physiological acceptors
+SYSNAME     CoB:CoM:methanophenazine oxidoreductase
+REACTION    CoB + CoM + methanophenazine = CoM-S-S-CoB + dihydromethanophenazine [RN:R04540]
+ALL_REAC    R04540
+SUBSTRATE   CoB [CPD:C04628];
+            CoM [CPD:C03576];
+            methanophenazine [CPD:C11903]
+PRODUCT     CoM-S-S-CoB [CPD:C04832];
+            dihydromethanophenazine [CPD:C11904]
+COMMENT     This enzyme, found in methanogenic archaea that belong to the Methanosarcinales order, regenerates CoM and CoB after the action of EC 2.8.4.1, coenzyme-B sulfoethylthiotransferase. It is a membrane-bound enzyme that contains (per heterodimeric unit) two distinct b-type hemes and two [4Fe-4S] clusters. cf. EC 1.8.7.3, ferredoxin:CoB-CoM heterodisulfide reductase, EC 1.8.98.5, H2:CoB-CoM heterodisulfide,ferredoxin reductase, EC 1.8.98.6, formate:CoB-CoM heterodisulfide,ferredoxin reductase and EC 1.8.98.4, coenzyme F420:CoB-CoM heterodisulfide,ferredoxin reductase.
+HISTORY     EC 1.8.98.1 created 2003, modified 2017
+REFERENCE   1  [PMID:2121478]
+  AUTHORS   Hedderich R, Berkessel A, Thauer RK
+  TITLE     Purification and properties of heterodisulfide reductase from Methanobacterium thermoautotrophicum (strain Marburg).
+  JOURNAL   Eur J Biochem 193:255-61 (1990)
+            DOI:10.1111/j.1432-1033.1990.tb19331.x
+REFERENCE   2  [PMID:9555882]
+  AUTHORS   Abken HJ, Tietze M, Brodersen J, Baumer S, Beifuss U, Deppenmeier U.
+  TITLE     Isolation and characterization of methanophenazine and function of phenazines in membrane-bound electron transport of Methanosarcina mazei Go1.
+  JOURNAL   J Bacteriol 180:2027-32 (1998)
+            DOI:10.1128/JB.180.8.2027-2032.1998
+REFERENCE   3  [PMID:9665708]
+  AUTHORS   Simianu M, Murakami E, Brewer JM, Ragsdale SW.
+  TITLE     Purification and properties of the heme- and iron-sulfur-containing heterodisulfide reductase from Methanosarcina thermophila.
+  JOURNAL   Biochemistry 37:10027-39 (1998)
+            DOI:10.1021/bi9726483
+REFERENCE   4  [PMID:11034998]
+  AUTHORS   Murakami E, Deppenmeier U, Ragsdale SW.
+  TITLE     Characterization of the intramolecular electron transfer pathway from 2-hydroxyphenazine to the heterodisulfide reductase from Methanosarcina thermophila.
+  JOURNAL   J Biol Chem 276:2432-9 (2001)
+            DOI:10.1074/jbc.M004809200
+PATHWAY     ec00680  Methane metabolism
+            ec01100  Metabolic pathways
+            ec01120  Microbial metabolism in diverse environments
+ORTHOLOGY   K08264  heterodisulfide reductase subunit D
+            K08265  heterodisulfide reductase subunit E
+GENES       DELF: DESU86_2672
+            SOLI: ACP59X_18495 ACP59X_18800
+            DAL: Dalk_4954
+            DTO: TOL2_C26590
+            DVR: Dvar_33730
+            DTI: Desti_0745 Desti_5348 Desti_5359
+            SFU: Sfum_1801
+            DBR: Deba_2985
+            DMP: FAK_08500 FAK_17510
+            DDH: Desde_0778
+            DOR: Desor_4327
+            FWA: DCMF_14825
+            AMAJ: ACIUZZ_14295
+            TPZ: Tph_c19580
+            DBC: MFMK1_003223 MFMK1_003224
+            STED: SPTER_30050(fadF)
+            SSPH: SPSPH_028680(fadF)
+            SOVA: SOV_28470(glpC)
+            SSID: SPSIL_030490(fadF_1)
+            SACV: SPACI_036000(fadF_2)
+            GEW: MF406_18450
+            NOF: MF408_12590
+            AMAZ: LUW76_46150
+            NFS: OIE67_14060
+            PFLA: Pflav_045230
+            SBAE: DSM104329_00833(fadF_2)
+            AFU: AF_0506
+            AFG: AFULGI_00005160
+            AST: Asulf_01639
+            FPL: Ferp_0942
+            GAC: GACE_1903
+            GAH: GAH_00753
+            MBA: Mbar_A1598 Mbar_A1599
+            MBY: MSBRM_2859 MSBRM_2860
+            MBW: MSBRW_3132 MSBRW_3133
+            MBAR: MSBR2_2817 MSBR2_2818
+            MBAK: MSBR3_1887 MSBR3_1888
+            MAC: MA_0687(hdrE) MA_0688(hdrD)
+            MMA: MM_1843(hdrE) MM_1844(hdrD)
+            MMAZ: MmTuc01_1919 MmTuc01_1920
+            MMJ: MSMAS_2838 MSMAS_2839
+            MMAC: MSMAC_1591 MSMAC_1592
+            MVC: MSVAZ_2770 MSVAZ_2771
+            MEK: MSKOL_2763 MSKOL_2764
+            MLS: MSLAZ_0424 MSLAZ_0425
+            METM: MSMTP_2735 MSMTP_2736
+            MEF: MSWH1_0437 MSWH1_0438
+            MEQ: MSWHS_0448 MSWHS_0449
+            MSJ: MSSAC_0623 MSSAC_0624
+            MSZ: MSSIH_0574 MSSIH_0575
+            MSW: MSSIT_0606 MSSIT_0607
+            MTHR: MSTHT_2243 MSTHT_2244
+            MTHE: MSTHC_1036 MSTHC_1037
+            MHOR: MSHOH_3536 MSHOH_3537
+            MFZ: AOB57_004610 AOB57_004615
+            MHAB: RSJ42_00140(hdrE) RSJ42_00145(hdrD)
+            METW: AAY43_05345 AAY43_05350
+            MMAJ: ACSAZL_17355(hdrD) ACSAZL_17360(hdrE)
+            MSDS: ACSAZK_12570 ACSAZK_12575
+            MBU: Mbur_0470 Mbur_2436 Mbur_2437
+            MMET: MCMEM_0578 MCMEM_0579 MCMEM_0900
+            MELO: J7W08_00925 J7W08_00930 J7W08_03275
+            MMAP: ACR3I3_10675 ACR3I3_12380 ACR3I3_12385
+            MMH: Mmah_0146 Mmah_0632 Mmah_0633
+            MHAZ: BHR79_00205 BHR79_00210 BHR79_02695
+            MPOT: BKM01_08205 BKM01_08210
+            MEV: Metev_0541 Metev_0542 Metev_1534
+            MZH: Mzhil_0597 Mzhil_0598
+            MPY: Mpsy_0935 Mpsy_0936
+            MZI: HWN40_03860 HWN40_03865 HWN40_05290
+            MMAV: RE476_04650 RE476_06370 RE476_06375
+            MSEB: RE474_00905 RE474_02145 RE474_02150
+            MEZK: V7O59_10550 V7O59_10555 V7O59_11895
+            MHZ: Metho_1043 Metho_1505 Metho_1506
+            MEHF: MmiHf6_06590(fadF_1) MmiHf6_06600
+            MEES: MmiEs2_03520 MmiEs2_03530(fadF_1)
+            MTP: Mthe_0980 Mthe_0981
+            MCJ: MCON_3441(hdrE) MCON_3442(hdrD)
+            MHI: Mhar_0792 Mhar_0793
+            MPL: Mpal_0770 Mpal_0771
+            MELU: MTLP_04820 MTLP_11950
+            MEAM: MU439_00500
+            MEAE: QEN48_02165 QEN48_02170
+            TAR: TALC_01537
+            MAX: MMALV_16610
+            MER: MMINT_01020
+            MEAR: Mpt1_c14100(hdrD2)
+            MEUZ: KRP56_00130
+            MARC: AR505_0040
+            ACF: AciM339_1141
+            MVJ: ACO0C9_00360 ACO0C9_07260
+            BARC: AOA65_0539(hdrD_2) AOA65_0555(hdrD_3) AOA65_2237(hdrD_5)
+            BARB: AOA66_1745(hdrD_3) AOA66_1757(hdrD_4)
+            LOKI: Lokiarch_00520(hdrD_1) Lokiarch_10620(hdrD_5) Lokiarch_19710(hdrD_6) Lokiarch_23220 Lokiarch_23520(hdrD_7) Lokiarch_26320(hdrD_9) Lokiarch_40880(hdrD_11)
+            LOB: NEF87_004857
+            PSYT: DSAG12_01123 DSAG12_02413 DSAG12_02953
+DBLINKS     ExplorEnz - The Enzyme Database: 1.8.98.1
+            IUBMB Enzyme Nomenclature: 1.8.98.1
+            ExPASy - ENZYME nomenclature database: 1.8.98.1
+            BRENDA, the Enzyme Database: 1.8.98.1
+///

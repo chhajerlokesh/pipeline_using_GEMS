@@ -1,0 +1,11 @@
+Stage 0 — Step 0.6 Verbatim Membership Rule Audit
+=================================================
+Verbatim rule lines written: 6
+Required verbatim clauses verified: 9/9
+Module rows written with header: 8 (M1-M7 with M6a/M6b)
+Files written:
+  - output/step06_membership_rule_verbatim.md
+  - output/step06_module_table_with_rule_header.csv
+  - output/step06_module_table_with_rule_header.md
+
+OVERALL STATUS: PASS

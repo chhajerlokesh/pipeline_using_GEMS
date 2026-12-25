@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-2.5.1.9%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-2.5.1.9&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RIBOFLAVIN-SYN-RXN' orgid='META' frameid='RIBOFLAVIN-SYN-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:DIMETHYL-D-RIBITYL-LUMAZINE' orgid='META' frameid='DIMETHYL-D-RIBITYL-LUMAZINE'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:RIBOFLAVIN-SYN-ENZRXN' orgid='META' frameid='RIBOFLAVIN-SYN-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RIBOFLAVIN-SYN-RXN' orgid='META' frameid='RIBOFLAVIN-SYN-RXN'/>
+        </reaction>
+        <synonym datatype='string'>6,7-dimethyl-8-(1-D-ribityl)lumazine:6,7-dimethyl-8- (1-D-ribityl)lumazine 2,3-butanediyltransferase</synonym>
+        <common-name datatype='string'>riboflavin synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-3952' orgid='META' frameid='CPLX0-3952'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNQT-10453' orgid='META' frameid='ENZRXNQT-10453' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RIBOFLAVIN-SYN-RXN' orgid='META' frameid='RIBOFLAVIN-SYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>riboflavin synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLXQT-28' orgid='META' frameid='CPLXQT-28'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16087' orgid='META' frameid='ENZRXN-16087' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RIBOFLAVIN-SYN-RXN' orgid='META' frameid='RIBOFLAVIN-SYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>riboflaving synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX8J2-122' orgid='META' frameid='CPLX8J2-122'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-16072' orgid='META' frameid='ENZRXN-16072' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RIBOFLAVIN-SYN-RXN' orgid='META' frameid='RIBOFLAVIN-SYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>riboflavin synthase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7776' orgid='META' frameid='CPLX-7776'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-76' orgid='META' frameid='ENZRXN3O-76' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RIBOFLAVIN-SYN-RXN' orgid='META' frameid='RIBOFLAVIN-SYN-RXN'/>
+        </reaction>
+        <common-name datatype='string'>riboflavine synthetase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7782' orgid='META' frameid='CPLX-7782'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:AMINO-RIBOSYLAMINO-1H-3H-PYR-DIONE' orgid='META' frameid='AMINO-RIBOSYLAMINO-1H-3H-PYR-DIONE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:RIBOFLAVIN' orgid='META' frameid='RIBOFLAVIN'/>
+    </right>
+    <ec-number>EC-2.5.1.9
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

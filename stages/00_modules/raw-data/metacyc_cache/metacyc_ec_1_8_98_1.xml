@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.8.98.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.8.98.1&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:1.8.98.1-RXN' orgid='META' frameid='1.8.98.1-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-1281' orgid='META' frameid='CPD-1281'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CoM' orgid='META' frameid='CoM'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:CPD-7323' orgid='META' frameid='CPD-7323'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-361' orgid='META' frameid='ENZRXN-361' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.8.98.1-RXN' orgid='META' frameid='1.8.98.1-RXN'/>
+        </reaction>
+        <common-name datatype='string'>dihydromethanophenazine:CoB-CoM heterodisulfide reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-321' orgid='META' frameid='CPLX-321'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-1282' orgid='META' frameid='CPD-1282'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:DIHYDROMETHANOPHENAZINE' orgid='META' frameid='DIHYDROMETHANOPHENAZINE'/>
+    </right>
+    <ec-number>EC-1.8.98.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

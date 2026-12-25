@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.1.1.37%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.1.1.37&quot;]</query>
+    <num_results>2</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:DIIODOPHENYLPYRUVATE-REDUCTASE-RXN' orgid='META' frameid='DIIODOPHENYLPYRUVATE-REDUCTASE-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:DIIODO-HYDROXYPHENYL-LACTATE' orgid='META' frameid='DIIODO-HYDROXYPHENYL-LACTATE'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:DIIODO-4-HYDROXYPHENYLPYRUVATE' orgid='META' frameid='DIIODO-4-HYDROXYPHENYLPYRUVATE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.37
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:MAL' orgid='META' frameid='MAL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:MALATE-DEH-ENZRXN' orgid='META' frameid='MALATE-DEH-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <synonym datatype='string'>malate oxidoreductase</synonym>
+        <synonym datatype='string'>L-malate oxidoreductase</synonym>
+        <synonym datatype='string'>L-malate:NAD(+) oxidoreductase</synonym>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MALATE-DEHASE' orgid='META' frameid='MALATE-DEHASE'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1ZJJ-5200' orgid='META' frameid='ENZRXN1ZJJ-5200' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CT_376-MONOMER' orgid='META' frameid='CT_376-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22204' orgid='META' frameid='ENZRXN-22204' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <synonym datatype='string'>cytosolic malate dehydrogenase</synonym>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-18271' orgid='META' frameid='MONOMER-18271'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-19644' orgid='META' frameid='ENZRXN66-19644' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7322' orgid='META' frameid='CPLX-7322'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20872' orgid='META' frameid='ENZRXN-20872' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase (NAD)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17671' orgid='META' frameid='MONOMER-17671'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20416' orgid='META' frameid='ENZRXN-20416' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17400' orgid='META' frameid='MONOMER-17400'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20427' orgid='META' frameid='ENZRXN-20427' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase (NAD)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AT3G47520-MONOMER' orgid='META' frameid='AT3G47520-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20428' orgid='META' frameid='ENZRXN-20428' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase (NAD)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17411' orgid='META' frameid='MONOMER-17411'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20429' orgid='META' frameid='ENZRXN-20429' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase (NAD)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17412' orgid='META' frameid='MONOMER-17412'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20411' orgid='META' frameid='ENZRXN-20411' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-17398' orgid='META' frameid='MONOMER-17398'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNQT-9430' orgid='META' frameid='ENZRXNQT-9430' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AT2G22780-MONOMER' orgid='META' frameid='AT2G22780-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNQT-7084' orgid='META' frameid='ENZRXNQT-7084' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AT1G53240-MONOMER' orgid='META' frameid='AT1G53240-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNQT-7074' orgid='META' frameid='ENZRXNQT-7074' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AT5G09660-MONOMER' orgid='META' frameid='AT5G09660-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-1241' orgid='META' frameid='ENZRXN66-1241' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:HS07366-MONOMER' orgid='META' frameid='HS07366-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13938' orgid='META' frameid='ENZRXN-13938' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7353' orgid='META' frameid='CPLX-7353'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13890' orgid='META' frameid='ENZRXN-13890' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7320' orgid='META' frameid='CPLX-7320'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12466' orgid='META' frameid='ENZRXN-12466' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:G185E-5411-MONOMER' orgid='META' frameid='G185E-5411-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12429' orgid='META' frameid='ENZRXN-12429' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11922' orgid='META' frameid='MONOMER-11922'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12360' orgid='META' frameid='ENZRXN-12360' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11859' orgid='META' frameid='MONOMER-11859'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-4305' orgid='META' frameid='ENZRXN-4305' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MALATE-DEH-RXN' orgid='META' frameid='MALATE-DEH-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase (NAD-linked)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-3501' orgid='META' frameid='CPLX-3501'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <synonym datatype='string'>malate dehydrogenation</synonym>
+    <right>
+      <Compound resource='getxml?META:OXALACETIC_ACID' orgid='META' frameid='OXALACETIC_ACID'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.1.1.37
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

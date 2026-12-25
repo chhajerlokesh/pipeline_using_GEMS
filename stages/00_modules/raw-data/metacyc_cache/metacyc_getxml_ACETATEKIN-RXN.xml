@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/getxml?META:ACETATEKIN-RXN'><metadata><url>http://BioCyc.org/</url>
+<service_name>getxml</service_name>
+<query>META:ACETATEKIN-RXN</query>
+<num_results>1</num_results>
+<PGDB orgid='META' version='30.1'><species datatype='string'>MetaCyc</species>
+</PGDB>
+</metadata>
+<Reaction ID='META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN' detail='low'><parent><Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/></parent>
+<parent><Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/></parent>
+<left><Compound resource='getxml?META:ATP' orgid='META' frameid='ATP'/></left>
+<left><Compound resource='getxml?META:ACET' orgid='META' frameid='ACET'/></left>
+<enzymatic-reaction><Enzymatic-Reaction ID='META:ACETATEKINA-ENZRXN' orgid='META' frameid='ACETATEKINA-ENZRXN' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:ACETATEKINA-MONOMER' orgid='META' frameid='ACETATEKINA-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:GARTSIDE-ENZRXN' orgid='META' frameid='GARTSIDE-ENZRXN' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:GARTRANSFORMYL2-MONOMER' orgid='META' frameid='GARTRANSFORMYL2-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-26650' orgid='META' frameid='ENZRXN-26650' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-20612' orgid='META' frameid='MONOMER-20612'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-26157' orgid='META' frameid='ENZRXN-26157' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:STM2469-MONOMER' orgid='META' frameid='STM2469-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-26156' orgid='META' frameid='ENZRXN-26156' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:STM2468-MONOMER' orgid='META' frameid='STM2468-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXNIO2-2837' orgid='META' frameid='ENZRXNIO2-2837' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:GIO2-1257-MONOMER' orgid='META' frameid='GIO2-1257-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-14348' orgid='META' frameid='ENZRXN-14348' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-13473' orgid='META' frameid='MONOMER-13473'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-14169' orgid='META' frameid='ENZRXN-14169' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-13304' orgid='META' frameid='MONOMER-13304'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-14162' orgid='META' frameid='ENZRXN-14162' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-13297' orgid='META' frameid='MONOMER-13297'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-13985' orgid='META' frameid='ENZRXN-13985' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetatokinase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-13133' orgid='META' frameid='MONOMER-13133'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-331' orgid='META' frameid='ENZRXN-331' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-9' orgid='META' frameid='MONOMER-9'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-2923' orgid='META' frameid='ENZRXN-2923' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-603' orgid='META' frameid='MONOMER-603'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-2745' orgid='META' frameid='ENZRXN-2745' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>AK</synonym>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:CPLX-1870' orgid='META' frameid='CPLX-1870'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-1784' orgid='META' frameid='ENZRXN-1784' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:ACKCLTH-MONOMER' orgid='META' frameid='ACKCLTH-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-481' orgid='META' frameid='ENZRXN-481' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:CPLX-441' orgid='META' frameid='CPLX-441'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-264' orgid='META' frameid='ENZRXN-264' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:ACEKINPROP-MONOMER' orgid='META' frameid='ACEKINPROP-MONOMER'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-102' orgid='META' frameid='ENZRXN-102' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<synonym datatype='string'>acetokinase</synonym>
+<synonym datatype='string'>ATP:acetate phosphotransferase</synonym>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:CPLX-101' orgid='META' frameid='CPLX-101'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-30273' orgid='META' frameid='ENZRXN-30273' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-21789' orgid='META' frameid='MONOMER-21789'/></enzyme>
+</Enzymatic-Reaction>
+<Enzymatic-Reaction ID='META:ENZRXN-31560' orgid='META' frameid='ENZRXN-31560' detail='low'><reaction><Reaction resource='#META:ACETATEKIN-RXN' orgid='META' frameid='ACETATEKIN-RXN'/></reaction>
+<common-name datatype='string'>acetate kinase</common-name>
+<enzyme><Protein resource='getxml?META:MONOMER-124511' orgid='META' frameid='MONOMER-124511'/></enzyme>
+</Enzymatic-Reaction>
+</enzymatic-reaction>
+<right><Compound resource='getxml?META:ADP' orgid='META' frameid='ADP'/></right>
+<right><Compound resource='getxml?META:ACETYL-P' orgid='META' frameid='ACETYL-P'/></right>
+<ec-number>EC-2.7.2.15</ec-number>
+<ec-number>EC-2.7.2.1<official>T</official>
+</ec-number>
+</Reaction>
+</ptools-xml>

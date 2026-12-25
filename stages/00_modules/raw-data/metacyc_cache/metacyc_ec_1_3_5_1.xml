@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.3.5.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.3.5.1&quot;]</query>
+    <num_results>12</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-24067' orgid='META' frameid='RXN-24067' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PLASTOQUINONE' orgid='META' frameid='PLASTOQUINONE' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN2PN3-2057' orgid='META' frameid='ENZRXN2PN3-2057' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-24067' orgid='META' frameid='RXN-24067'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX2PN3-58' orgid='META' frameid='CPLX2PN3-58'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-31502' orgid='META' frameid='ENZRXN-31502' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-24067' orgid='META' frameid='RXN-24067'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX1YI0-18' orgid='META' frameid='CPLX1YI0-18'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Plastoquinols' orgid='META' frameid='Plastoquinols' class='true'/>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-25859' orgid='META' frameid='RXN-25859' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Menaquinones' orgid='META' frameid='Menaquinones' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <right>
+      <Compound resource='getxml?META:Menaquinols' orgid='META' frameid='Menaquinols' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-14971' orgid='META' frameid='RXN-14971' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>an electron-transfer quinone</left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN2O6K-1575' orgid='META' frameid='ENZRXN2O6K-1575' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14971' orgid='META' frameid='RXN-14971'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX2O6K-24' orgid='META' frameid='CPLX2O6K-24'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1ZJJ-62' orgid='META' frameid='ENZRXN1ZJJ-62' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14971' orgid='META' frameid='RXN-14971'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase complex</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX1ZJJ-5' orgid='META' frameid='CPLX1ZJJ-5'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1G01-563' orgid='META' frameid='ENZRXN1G01-563' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14971' orgid='META' frameid='RXN-14971'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX1G01-44' orgid='META' frameid='CPLX1G01-44'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-24875' orgid='META' frameid='ENZRXN-24875' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14971' orgid='META' frameid='RXN-14971'/>
+        </reaction>
+        <synonym datatype='string'>succinate:ubiquinone oxidoreductase</synonym>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-5301' orgid='META' frameid='CPLX-5301'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-24874' orgid='META' frameid='ENZRXN-24874' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14971' orgid='META' frameid='RXN-14971'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase (quinone)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX3O-742' orgid='META' frameid='CPLX3O-742'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:ETR-Quinols' orgid='META' frameid='ETR-Quinols' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-14963' orgid='META' frameid='RXN-14963' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Rhodoquinones' orgid='META' frameid='Rhodoquinones' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22227' orgid='META' frameid='ENZRXN-22227' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-14963' orgid='META' frameid='RXN-14963'/>
+        </reaction>
+        <synonym datatype='string'>fumarate oxidoreductase</synonym>
+        <common-name datatype='string'>fumarate reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8764' orgid='META' frameid='CPLX-8764'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Rhodoquinols' orgid='META' frameid='Rhodoquinols' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN2S1Y-20' orgid='META' frameid='RXN2S1Y-20' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-12118' orgid='META' frameid='CPD-12118'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <right>
+      <Compound resource='getxml?META:CPD-9733' orgid='META' frameid='CPD-9733'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-15378' orgid='META' frameid='RXN-15378' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-9612' orgid='META' frameid='CPD-9612'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-31217' orgid='META' frameid='ENZRXN-31217' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-15378' orgid='META' frameid='RXN-15378'/>
+        </reaction>
+        <common-name datatype='string'>succinate:caldariellaquinone oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-85429' orgid='META' frameid='CPLX-85429'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-15301' orgid='META' frameid='CPD-15301'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN1YI0-14' orgid='META' frameid='RXN1YI0-14' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+    </left>
+    <left>
+      <Compound resource='getxml?META:PLASTOQUINONE' orgid='META' frameid='PLASTOQUINONE' class='true'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN490-4428' orgid='META' frameid='ENZRXN490-4428' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN1YI0-14' orgid='META' frameid='RXN1YI0-14'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX490-3584' orgid='META' frameid='CPLX490-3584'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN2PN3-1579' orgid='META' frameid='ENZRXN2PN3-1579' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN1YI0-14' orgid='META' frameid='RXN1YI0-14'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX2PN3-58' orgid='META' frameid='CPLX2PN3-58'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN1YI0-1029' orgid='META' frameid='ENZRXN1YI0-1029' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN1YI0-14' orgid='META' frameid='RXN1YI0-14'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX1YI0-18' orgid='META' frameid='CPLX1YI0-18'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-OUT' orgid='META' frameid='CCO-OUT'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Plastoquinols' orgid='META' frameid='Plastoquinols' class='true'/>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:SUCCINATE-DEHYDROGENASE-UBIQUINONE6-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE6-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:UBIQUINONE-6' orgid='META' frameid='UBIQUINONE-6'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <synonym datatype='string'>fumarate reduction</synonym>
+    <synonym datatype='string'>succinate dehydrogenation</synonym>
+    <synonym datatype='string'>succinate oxidation</synonym>
+    <synonym datatype='string'>Fumarate reductase</synonym>
+    <synonym datatype='string'>Fumarate dehydrogenase</synonym>
+    <synonym datatype='string'>Fumaric hydrogenase</synonym>
+    <synonym datatype='string'>Succinic dehydrogenase</synonym>
+    <right>
+      <Compound resource='getxml?META:UBIQUINOL-30' orgid='META' frameid='UBIQUINOL-30'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-24835' orgid='META' frameid='RXN-24835' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:UBIQUINONE-8' orgid='META' frameid='UBIQUINONE-8'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <right>
+      <Compound resource='getxml?META:CPD-9956' orgid='META' frameid='CPD-9956'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:R601-RXN' orgid='META' frameid='R601-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Menaquinols' orgid='META' frameid='Menaquinols' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:FUMARATE-REDN-ENZRXN' orgid='META' frameid='FUMARATE-REDN-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:R601-RXN' orgid='META' frameid='R601-RXN'/>
+        </reaction>
+        <synonym datatype='string'>QFR</synonym>
+        <synonym datatype='string'>menaquinol-fumarate oxidoreductase</synonym>
+        <synonym datatype='string'>FrdABCD</synonym>
+        <common-name datatype='string'>fumarate reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:FUMARATE-REDUCTASE' orgid='META' frameid='FUMARATE-REDUCTASE'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN2O6K-1576' orgid='META' frameid='ENZRXN2O6K-1576' detail='low'>
+        <reaction>
+          <Reaction resource='#META:R601-RXN' orgid='META' frameid='R601-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX2O6K-24' orgid='META' frameid='CPLX2O6K-24'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12431' orgid='META' frameid='ENZRXN-12431' detail='low'>
+        <reaction>
+          <Reaction resource='#META:R601-RXN' orgid='META' frameid='R601-RXN'/>
+        </reaction>
+        <common-name datatype='string'>fumarate reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11924' orgid='META' frameid='MONOMER-11924'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12361' orgid='META' frameid='ENZRXN-12361' detail='low'>
+        <reaction>
+          <Reaction resource='#META:R601-RXN' orgid='META' frameid='R601-RXN'/>
+        </reaction>
+        <common-name datatype='string'>fumarate reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-11860' orgid='META' frameid='MONOMER-11860'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-1507' orgid='META' frameid='ENZRXN-1507' detail='low'>
+        <reaction>
+          <Reaction resource='#META:R601-RXN' orgid='META' frameid='R601-RXN'/>
+        </reaction>
+        <common-name datatype='string'>fumarate reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLXI-41' orgid='META' frameid='CPLXI-41'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Menaquinones' orgid='META' frameid='Menaquinones' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:SUCCINATE-OXN-ENZRXN' orgid='META' frameid='SUCCINATE-OXN-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate:quinone oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-8160' orgid='META' frameid='CPLX0-8160'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN3O-89' orgid='META' frameid='ENZRXN3O-89' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase (ubiquinone)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX3O-742' orgid='META' frameid='CPLX3O-742'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-3177' orgid='META' frameid='ENZRXN66-3177' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN'/>
+        </reaction>
+        <synonym datatype='string'>succinate-coenzyme Q reductase</synonym>
+        <synonym datatype='string'>succinate dehydrogenase</synonym>
+        <common-name datatype='string'>succinate-ubiquinone reductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX66-9' orgid='META' frameid='CPLX66-9'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13818' orgid='META' frameid='ENZRXN-13818' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-7307' orgid='META' frameid='CPLX-7307'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-8981' orgid='META' frameid='ENZRXN-8981' detail='low'>
+        <reaction>
+          <Reaction resource='#META:SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN' orgid='META' frameid='SUCCINATE-DEHYDROGENASE-UBIQUINONE-RXN'/>
+        </reaction>
+        <synonym datatype='string'>succinate:ubiquinone oxidoreductase</synonym>
+        <common-name datatype='string'>succinate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-5301' orgid='META' frameid='CPLX-5301'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-21393' orgid='META' frameid='RXN-21393' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-9720' orgid='META' frameid='CPD-9720'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:SUC' orgid='META' frameid='SUC'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <right>
+      <Compound resource='getxml?META:CPD-12126' orgid='META' frameid='CPD-12126'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FUM' orgid='META' frameid='FUM'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.3.5.1</ec-number>
+  </Reaction>
+</ptools-xml>

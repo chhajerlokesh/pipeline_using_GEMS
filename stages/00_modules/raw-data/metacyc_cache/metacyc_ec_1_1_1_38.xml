@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.1.1.38%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.1.1.38&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:1.1.1.39-RXN' orgid='META' frameid='1.1.1.39-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Composite-Reactions' orgid='META' frameid='Composite-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:MAL' orgid='META' frameid='MAL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:NAD' orgid='META' frameid='NAD'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:MALIC-NAD-ENZRXN' orgid='META' frameid='MALIC-NAD-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.1.1.39-RXN' orgid='META' frameid='1.1.1.39-RXN'/>
+        </reaction>
+        <synonym datatype='string'>pyruvic-malic carboxylase</synonym>
+        <synonym datatype='string'>(S)-malate:NAD+ oxdireductase (oxaloacetate decarboxylating)</synonym>
+        <synonym datatype='string'>malic enzyme, NAD-linked</synonym>
+        <synonym datatype='string'>malate dehydrogenase, NAD-requiring</synonym>
+        <common-name datatype='string'>malate dehydrogenase (oxaloacetate-decarboxylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MALIC-NAD-CPLX' orgid='META' frameid='MALIC-NAD-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN490-320' orgid='META' frameid='ENZRXN490-320' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.1.1.39-RXN' orgid='META' frameid='1.1.1.39-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase (oxaloacetate decarboxylating)</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:SYNPCC7942_1297-MONOMER' orgid='META' frameid='SYNPCC7942_1297-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-23983' orgid='META' frameid='ENZRXN-23983' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.1.1.39-RXN' orgid='META' frameid='1.1.1.39-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9003' orgid='META' frameid='CPLX-9003'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-22250' orgid='META' frameid='ENZRXN-22250' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.1.1.39-RXN' orgid='META' frameid='1.1.1.39-RXN'/>
+        </reaction>
+        <common-name datatype='string'>NAD&lt;sup&gt;+&lt;/sup&gt;-dependent malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-8768' orgid='META' frameid='CPLX-8768'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-21746' orgid='META' frameid='ENZRXN-21746' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.1.1.39-RXN' orgid='META' frameid='1.1.1.39-RXN'/>
+        </reaction>
+        <common-name datatype='string'>malate dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:YKL029C-MONOMER' orgid='META' frameid='YKL029C-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PYRUVATE' orgid='META' frameid='PYRUVATE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CARBON-DIOXIDE' orgid='META' frameid='CARBON-DIOXIDE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:NADH' orgid='META' frameid='NADH'/>
+    </right>
+    <ec-number>EC-1.1.1.38
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

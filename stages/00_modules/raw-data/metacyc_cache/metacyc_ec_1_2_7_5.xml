@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.2.7.5%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.2.7.5&quot;]</query>
+    <num_results>5</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-21605' orgid='META' frameid='RXN-21605' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:BUTANAL' orgid='META' frameid='BUTANAL'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-ferredoxins' orgid='META' frameid='Oxidized-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <right>
+      <Compound resource='getxml?META:BUTYRIC_ACID' orgid='META' frameid='BUTYRIC_ACID'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <coefficient datatype='integer'>3</coefficient>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Reduced-ferredoxins' orgid='META' frameid='Reduced-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-1.2.7.5</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-21602' orgid='META' frameid='RXN-21602' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:FORMALDEHYDE' orgid='META' frameid='FORMALDEHYDE'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-ferredoxins' orgid='META' frameid='Oxidized-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-29533' orgid='META' frameid='ENZRXN-29533' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-21602' orgid='META' frameid='RXN-21602'/>
+        </reaction>
+        <common-name datatype='string'>formaldehyde:ferredoxin oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9521' orgid='META' frameid='CPLX-9521'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:FORMATE' orgid='META' frameid='FORMATE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <coefficient datatype='integer'>3</coefficient>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Reduced-ferredoxins' orgid='META' frameid='Reduced-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-1.2.7.5</ec-number>
+  </Reaction>
+  <Reaction ID='META:1.2.7.5-RXN' orgid='META' frameid='1.2.7.5-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Aldehydes' orgid='META' frameid='Aldehydes' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-ferredoxins' orgid='META' frameid='Oxidized-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-29532' orgid='META' frameid='ENZRXN-29532' detail='low'>
+        <reaction>
+          <Reaction resource='#META:1.2.7.5-RXN' orgid='META' frameid='1.2.7.5-RXN'/>
+        </reaction>
+        <common-name datatype='string'>aldehyde ferredoxin oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-9520' orgid='META' frameid='CPLX-9520'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:Carboxylates' orgid='META' frameid='Carboxylates' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <coefficient datatype='integer'>3</coefficient>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Reduced-ferredoxins' orgid='META' frameid='Reduced-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-1.2.7.5
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-24531' orgid='META' frameid='RXN-24531' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-1772' orgid='META' frameid='CPD-1772'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:Oxidized-ferredoxins' orgid='META' frameid='Oxidized-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <right>
+      <Compound resource='getxml?META:GLY' orgid='META' frameid='GLY'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <coefficient datatype='integer'>3</coefficient>
+    </right>
+    <right>
+      <Protein resource='getxml?META:Reduced-ferredoxins' orgid='META' frameid='Reduced-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <ec-number>EC-1.2.7.5</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN-21606' orgid='META' frameid='RXN-21606' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-665' orgid='META' frameid='CPD-665'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <left>an oxidized electron carrier</left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-30895' orgid='META' frameid='ENZRXN-30895' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-21606' orgid='META' frameid='RXN-21606'/>
+        </reaction>
+        <common-name datatype='string'>1-propanal oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-85579' orgid='META' frameid='CPLX-85579'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROPIONATE' orgid='META' frameid='PROPIONATE'/>
+    </right>
+    <right>a reduced two electron carrier</right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.2.7.5</ec-number>
+  </Reaction>
+</ptools-xml>

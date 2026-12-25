@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-3.5.4.27%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-3.5.4.27&quot;]</query>
+    <num_results>2</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:3.5.4.27-RXN' orgid='META' frameid='3.5.4.27-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:METHENYLTETRAHYDROMETHANOPTERIN' orgid='META' frameid='METHENYLTETRAHYDROMETHANOPTERIN'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN26TB-96' orgid='META' frameid='ENZRXN26TB-96' detail='low'>
+        <reaction>
+          <Reaction resource='#META:3.5.4.27-RXN' orgid='META' frameid='3.5.4.27-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methenyltetrahydromethanopterin cyclohydrolase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:AF_RS09720-MONOMER' orgid='META' frameid='AF_RS09720-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-4121' orgid='META' frameid='ENZRXN-4121' detail='low'>
+        <reaction>
+          <Reaction resource='#META:3.5.4.27-RXN' orgid='META' frameid='3.5.4.27-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methenyltetrahydromethanopterin cyclohydrolase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-3321' orgid='META' frameid='CPLX-3321'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-662' orgid='META' frameid='ENZRXN-662' detail='low'>
+        <reaction>
+          <Reaction resource='#META:3.5.4.27-RXN' orgid='META' frameid='3.5.4.27-RXN'/>
+        </reaction>
+        <synonym datatype='string'>methenyltetrahydromethanopterin cyclohydrolase</synonym>
+        <synonym datatype='string'>N&lt;SUP&gt;5&lt;/SUP&gt;,N&lt;SUP&gt;10&lt;/SUP&gt;-methenyltetrahydromethanopterin cyclohydrolase</synonym>
+        <synonym datatype='string'>5,10-methenyltetrahydromethanopterin 10-hydrolase (decyclizing)</synonym>
+        <synonym datatype='string'>methenyl-H&lt;SUB&gt;4&lt;/SUB&gt;MPT cyclohydrolase</synonym>
+        <common-name datatype='string'>methenyltetrahydromethanopterin cyclohydrolase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-601' orgid='META' frameid='CPLX-601'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:FORMYL-THMPT' orgid='META' frameid='FORMYL-THMPT'/>
+    </right>
+    <ec-number>EC-3.5.4.27
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+  <Reaction ID='META:MCHMBARK-RXN' orgid='META' frameid='MCHMBARK-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:CPD-11' orgid='META' frameid='CPD-11'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-401' orgid='META' frameid='ENZRXN-401' detail='low'>
+        <reaction>
+          <Reaction resource='#META:MCHMBARK-RXN' orgid='META' frameid='MCHMBARK-RXN'/>
+        </reaction>
+        <common-name datatype='string'>methenyl-H&lt;SUB&gt;4&lt;/SUB&gt;SPT cyclohydrolase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-361' orgid='META' frameid='CPLX-361'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-22' orgid='META' frameid='CPD-22'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-3.5.4.27</ec-number>
+  </Reaction>
+</ptools-xml>

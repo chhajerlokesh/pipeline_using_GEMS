@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.2.7.12%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.2.7.12&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN' orgid='META' frameid='FORMYLMETHANOFURAN-DEHYDROGENASE-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Protein resource='getxml?META:Oxidized-ferredoxins' orgid='META' frameid='Oxidized-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </left>
+    <left>
+      <Compound resource='getxml?META:Formyl-methanofurans' orgid='META' frameid='Formyl-methanofurans' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:WATER' orgid='META' frameid='WATER'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN26TB-100' orgid='META' frameid='ENZRXN26TB-100' detail='low'>
+        <reaction>
+          <Reaction resource='#META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN' orgid='META' frameid='FORMYLMETHANOFURAN-DEHYDROGENASE-RXN'/>
+        </reaction>
+        <common-name datatype='string'>formylmethanofuran dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX26TB-9' orgid='META' frameid='CPLX26TB-9'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-642' orgid='META' frameid='ENZRXN-642' detail='low'>
+        <reaction>
+          <Reaction resource='#META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN' orgid='META' frameid='FORMYLMETHANOFURAN-DEHYDROGENASE-RXN'/>
+        </reaction>
+        <synonym datatype='string'>FMD</synonym>
+        <synonym datatype='string'>formylmethanofuran:(acceptor) oxidoreductase</synonym>
+        <common-name datatype='string'>formylmethanofuran dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-562' orgid='META' frameid='CPLX-562'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-641' orgid='META' frameid='ENZRXN-641' detail='low'>
+        <reaction>
+          <Reaction resource='#META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN' orgid='META' frameid='FORMYLMETHANOFURAN-DEHYDROGENASE-RXN'/>
+        </reaction>
+        <synonym datatype='string'>FMD</synonym>
+        <synonym datatype='string'>formylmethanofuran:(acceptor) oxidoreductase</synonym>
+        <common-name datatype='string'>formylmethanofuran dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-561' orgid='META' frameid='CPLX-561'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-422' orgid='META' frameid='ENZRXN-422' detail='low'>
+        <reaction>
+          <Reaction resource='#META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN' orgid='META' frameid='FORMYLMETHANOFURAN-DEHYDROGENASE-RXN'/>
+        </reaction>
+        <synonym datatype='string'>formylmethanofuran:(acceptor) oxidoreductase</synonym>
+        <common-name datatype='string'>formylmethanofuran dehydrogenase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-381' orgid='META' frameid='CPLX-381'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Protein resource='getxml?META:Reduced-ferredoxins' orgid='META' frameid='Reduced-ferredoxins' class='true'/>
+      <coefficient datatype='integer'>2</coefficient>
+    </right>
+    <right>
+      <Compound resource='getxml?META:Methanofurans' orgid='META' frameid='Methanofurans' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CARBON-DIOXIDE' orgid='META' frameid='CARBON-DIOXIDE'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.2.7.12
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

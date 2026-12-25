@@ -1,0 +1,6 @@
+{
+  "url": "https://websvc.biocyc.org/xmlquery?query=%5Bx%3Ax%3C-META%5E%5EReactions%2Cx%5EEC-Number%3D%22EC-1.3.5.1%22%5D&detail=low",
+  "query": "[x:x<-META^^Reactions,x^EC-Number=\"EC-1.3.5.1\"]",
+  "status": 200,
+  "retrieved_utc": "2026-12-25T16:15:21.349255+00:00"
+}

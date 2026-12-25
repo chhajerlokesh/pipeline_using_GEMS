@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-2.3.1.8%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-2.3.1.8&quot;]</query>
+    <num_results>1</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Chemical-Reactions' orgid='META' frameid='Chemical-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Small-Molecule-Reactions' orgid='META' frameid='Small-Molecule-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Pi' orgid='META' frameid='Pi'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:ACETYL-COA' orgid='META' frameid='ACETYL-COA'/>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:PHOSACETYLTRANS-ENZRXN' orgid='META' frameid='PHOSACETYLTRANS-ENZRXN' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:PHOSACETYLTRANS-CPLX' orgid='META' frameid='PHOSACETYLTRANS-CPLX'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN0-7425' orgid='META' frameid='ENZRXN0-7425' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX0-7912' orgid='META' frameid='CPLX0-7912'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-31559' orgid='META' frameid='ENZRXN-31559' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-124510' orgid='META' frameid='MONOMER-124510'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXNIO2-3212' orgid='META' frameid='ENZRXNIO2-3212' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:GIO2-991-MONOMER' orgid='META' frameid='GIO2-991-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-20183' orgid='META' frameid='ENZRXN-20183' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:STM2047-MONOMER' orgid='META' frameid='STM2047-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-18226' orgid='META' frameid='ENZRXN-18226' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-15908' orgid='META' frameid='MONOMER-15908'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14347' orgid='META' frameid='ENZRXN-14347' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13471' orgid='META' frameid='MONOMER-13471'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14170' orgid='META' frameid='ENZRXN-14170' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13305' orgid='META' frameid='MONOMER-13305'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-14161' orgid='META' frameid='ENZRXN-14161' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13296' orgid='META' frameid='MONOMER-13296'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13986' orgid='META' frameid='ENZRXN-13986' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphotransacetylase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13134' orgid='META' frameid='MONOMER-13134'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-13920' orgid='META' frameid='ENZRXN-13920' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphotransacetylase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-13062' orgid='META' frameid='MONOMER-13062'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-12915' orgid='META' frameid='ENZRXN-12915' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphotransacetylase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-12291' orgid='META' frameid='MONOMER-12291'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-3741' orgid='META' frameid='ENZRXN-3741' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-3661' orgid='META' frameid='MONOMER-3661'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-330' orgid='META' frameid='ENZRXN-330' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-8' orgid='META' frameid='MONOMER-8'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-2922' orgid='META' frameid='ENZRXN-2922' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:MONOMER-602' orgid='META' frameid='MONOMER-602'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-2744' orgid='META' frameid='ENZRXN-2744' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>PTA</synonym>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-1869' orgid='META' frameid='CPLX-1869'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-1783' orgid='META' frameid='ENZRXN-1783' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:CPLX-1303' orgid='META' frameid='CPLX-1303'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-482' orgid='META' frameid='ENZRXN-482' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphate acetyltransferase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphotransacetylase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:PTAMSARC-MONOMER' orgid='META' frameid='PTAMSARC-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-263' orgid='META' frameid='ENZRXN-263' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:PTAPROP-MONOMER' orgid='META' frameid='PTAPROP-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN-101' orgid='META' frameid='ENZRXN-101' detail='low'>
+        <reaction>
+          <Reaction resource='#META:PHOSACETYLTRANS-RXN' orgid='META' frameid='PHOSACETYLTRANS-RXN'/>
+        </reaction>
+        <synonym datatype='string'>PTA</synonym>
+        <synonym datatype='string'>phosphotransacetylase</synonym>
+        <synonym datatype='string'>phosphoacylase</synonym>
+        <synonym datatype='string'>acetyl-CoA:orthophosphate acetyltransferase</synonym>
+        <common-name datatype='string'>phosphate acetyltransferase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:PTACLOS-MONOMER' orgid='META' frameid='PTACLOS-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:ACETYL-P' orgid='META' frameid='ACETYL-P'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:CO-A' orgid='META' frameid='CO-A'/>
+    </right>
+    <ec-number>EC-2.3.1.8
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

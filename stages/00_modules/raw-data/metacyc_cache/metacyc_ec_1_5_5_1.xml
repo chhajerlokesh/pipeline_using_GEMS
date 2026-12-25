@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ptools-xml ptools-version='30.0' xml:base='http://BioCyc.org/xmlquery?%5bx:x%3c-META^^Reactions,x^EC-Number=%22EC-1.5.5.1%22%5d'>
+  <metadata>
+    <url>http://BioCyc.org/</url>
+    <service_name>xmlquery</service_name>
+    <query>[x:x&lt;-META^^Reactions,x^EC-Number=&quot;EC-1.5.5.1&quot;]</query>
+    <num_results>3</num_results>
+    <PGDB orgid='META' version='30.1'>
+      <species datatype='string'>MetaCyc</species>
+    </PGDB>
+  </metadata>
+  <Reaction ID='META:RXN-25030' orgid='META' frameid='RXN-25030' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:UBIQUINONE-10' orgid='META' frameid='UBIQUINONE-10'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:ETF-Reduced' orgid='META' frameid='ETF-Reduced' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <enzymatic-reaction>
+      <Enzymatic-Reaction ID='META:ENZRXN66-963' orgid='META' frameid='ENZRXN66-963' detail='low'>
+        <reaction>
+          <Reaction resource='#META:RXN-25030' orgid='META' frameid='RXN-25030'/>
+        </reaction>
+        <common-name datatype='string'>electron transfer flavoprotein-ubiquinone oxidoreductase</common-name>
+        <enzyme>
+          <Protein resource='getxml?META:HS10326-MONOMER' orgid='META' frameid='HS10326-MONOMER'/>
+        </enzyme>
+      </Enzymatic-Reaction>
+    </enzymatic-reaction>
+    <right>
+      <Compound resource='getxml?META:CPD-9958' orgid='META' frameid='CPD-9958'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Protein resource='getxml?META:ETF-Oxidized' orgid='META' frameid='ETF-Oxidized' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.5.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:1.5.5.1-RXN-YEAST' orgid='META' frameid='1.5.5.1-RXN-YEAST' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Protein resource='getxml?META:ETF-Reduced' orgid='META' frameid='ETF-Reduced' class='true'/>
+    </left>
+    <left>
+      <Compound resource='getxml?META:UBIQUINONE-6' orgid='META' frameid='UBIQUINONE-6'/>
+    </left>
+    <right>
+      <Protein resource='getxml?META:ETF-Oxidized' orgid='META' frameid='ETF-Oxidized' class='true'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:UBIQUINOL-30' orgid='META' frameid='UBIQUINOL-30'/>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+    </right>
+    <ec-number>EC-1.5.5.1</ec-number>
+  </Reaction>
+  <Reaction ID='META:RXN66-550' orgid='META' frameid='RXN66-550' detail='low'>
+    <parent>
+      <Reaction resource='getxml?META:Electron-Transfer-Reactions' orgid='META' frameid='Electron-Transfer-Reactions' class='true'/>
+    </parent>
+    <parent>
+      <Reaction resource='getxml?META:Protein-Modification-Reactions' orgid='META' frameid='Protein-Modification-Reactions' class='true'/>
+    </parent>
+    <left>
+      <Compound resource='getxml?META:Ubiquinones' orgid='META' frameid='Ubiquinones' class='true'/>
+    </left>
+    <left>
+      <Protein resource='getxml?META:ETF-Reduced' orgid='META' frameid='ETF-Reduced' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </left>
+    <right>
+      <Compound resource='getxml?META:Ubiquinols' orgid='META' frameid='Ubiquinols' class='true'/>
+    </right>
+    <right>
+      <Protein resource='getxml?META:ETF-Oxidized' orgid='META' frameid='ETF-Oxidized' class='true'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <right>
+      <Compound resource='getxml?META:PROTON' orgid='META' frameid='PROTON'/>
+      <compartment>
+        <cco resource='getxml?META:CCO-IN' orgid='META' frameid='CCO-IN'/>
+      </compartment>
+    </right>
+    <ec-number>EC-1.5.5.1
+      <official>T</official>
+    </ec-number>
+  </Reaction>
+</ptools-xml>

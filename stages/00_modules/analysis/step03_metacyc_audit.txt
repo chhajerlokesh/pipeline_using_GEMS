@@ -1,0 +1,25 @@
+Stage 0 — Step 0.3 MetaCyc Cross-Check Audit
+============================================
+Run timestamp (UTC):  2026-12-25T16:16:24.329868+00:00
+MetaCyc PGDB version: 30.1
+Cache directory:      stages/00_modules/raw-data/metacyc_cache/
+API stats:            live_queries=32, cache_hits=17
+Unique ECs queried:   49
+KEGG vs MetaCyc agreement counts: {'AGREE_ACTIVE': 44, 'AGREE_TRANSFER_OR_TYPO': 5, 'CHECK_MANUALLY': 0}
+
+Note on 2.7.2.1: xmlquery '=' matched only the first slot value; verified directly via getxml?id=META:ACETATEKIN-RXN (cached as metacyc_getxml_ACETATEKIN-RXN.xml), which carries both EC-2.7.2.15 and EC-2.7.2.1.
+
+Edge-case ECs (KEGG vs MetaCyc):
+  - raw=1.10.2.2 curr=7.1.1.8 [TRANSFERRED_UPDATED] | MetaCyc raw_hits=0 curr_hits=7 rxns=META:RXN-15829;META:RXN-15816;META:RXN-18584;META:RXN-24947;META:1.10.2.2-RXN;META:RXN-25133;META:RXN-14107 names='ubiquinol--cytochrome-c reductase | ubiquinol&mdash;[NapC cytochrome] reductase | quinol&mdash;cytochrome-<em>c</em> reductase' -> AGREE_TRANSFER_OR_TYPO
+  - raw=1.17.1.9 curr=1.17.1.9 [VERIFIED_ACTIVE_WITH_KO] | MetaCyc raw_hits=1 curr_hits=1 rxns=META:1.2.1.2-RXN names='formate dehydrogenase' -> AGREE_ACTIVE
+  - raw=1.17.19 curr=1.17.1.9 [TYPO_CORRECTED] | MetaCyc raw_hits=0 curr_hits=1 rxns=META:1.2.1.2-RXN names='formate dehydrogenase' -> AGREE_TRANSFER_OR_TYPO
+  - raw=1.2.1.2 curr=1.17.1.9 [TRANSFERRED_UPDATED] | MetaCyc raw_hits=0 curr_hits=1 rxns=META:1.2.1.2-RXN names='formate dehydrogenase' -> AGREE_TRANSFER_OR_TYPO
+  - raw=1.2.99.2 curr=1.2.7.4 [TRANSFERRED_UPDATED] | MetaCyc raw_hits=0 curr_hits=1 rxns=META:1.2.7.4-RXN names='carbon-monoxide dehydrogenase' -> AGREE_TRANSFER_OR_TYPO
+  - raw=1.2.99.5 curr=1.2.7.12 [TRANSFERRED_UPDATED] | MetaCyc raw_hits=0 curr_hits=1 rxns=META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN names='formylmethanofuran dehydrogenase' -> AGREE_TRANSFER_OR_TYPO
+  - raw=1.2.99.6 curr=1.2.99.6 [VERIFIED_ACTIVE_NO_KO] | MetaCyc raw_hits=7 curr_hits=7 rxns=META:RXN-23192;META:RXN-21604;META:RXN-21607;META:RXN-25648;META:RXN-21603;META:CARBOXYLATE-REDUCTASE-RXN;META:RXN-23193 names='phenylacetaldehyde oxidoreductase | crotonaldehyde oxidoreductase | glutaraldehyde oxidoreductase' -> AGREE_ACTIVE
+  - raw=1.3.1.109 curr=1.3.1.109 [VERIFIED_ACTIVE_NO_KO] | MetaCyc raw_hits=1 curr_hits=1 rxns=META:RXN-16834 names='butanoyl-CoA dehydrogenase (NAD<small><sup>+</sup></small>, ferredoxin)' -> AGREE_ACTIVE
+  - raw=1.2.7.12 curr=1.2.7.12 [VERIFIED_ACTIVE_WITH_KO] | MetaCyc raw_hits=1 curr_hits=1 rxns=META:FORMYLMETHANOFURAN-DEHYDROGENASE-RXN names='formylmethanofuran dehydrogenase' -> AGREE_ACTIVE
+  - raw=1.2.7.4 curr=1.2.7.4 [VERIFIED_ACTIVE_WITH_KO] | MetaCyc raw_hits=1 curr_hits=1 rxns=META:1.2.7.4-RXN names='carbon-monoxide dehydrogenase' -> AGREE_ACTIVE
+  - raw=7.1.1.8 curr=7.1.1.8 [VERIFIED_ACTIVE_WITH_KO] | MetaCyc raw_hits=7 curr_hits=7 rxns=META:RXN-15829;META:RXN-15816;META:RXN-18584;META:RXN-24947;META:1.10.2.2-RXN;META:RXN-25133;META:RXN-14107 names='ubiquinol--cytochrome-c reductase | ubiquinol&mdash;[NapC cytochrome] reductase | quinol&mdash;cytochrome-<em>c</em> reductase' -> AGREE_ACTIVE
+
+Status: Step 0.3 MetaCyc cross-check COMPLETE.

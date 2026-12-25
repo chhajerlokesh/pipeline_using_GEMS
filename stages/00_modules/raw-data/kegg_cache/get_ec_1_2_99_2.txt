@@ -1,0 +1,8 @@
+ENTRY       EC 1.2.99.2       Obsolete  Enzyme
+NAME        Transferred to 1.2.7.4
+CLASS       Oxidoreductases;
+            Acting on the aldehyde or oxo group of donors;
+            With unknown physiological acceptors
+COMMENT     Transferred entry: carbon-monoxide dehydrogenase (acceptor). Now EC 1.2.7.4, carbon-monoxide dehydrogenase (ferredoxin)
+HISTORY     EC 1.2.99.2 created 1982, modified 1990, modified 2003, deleted 2016
+///
