@@ -434,7 +434,7 @@ flowchart TD
         O13_3["analysis/step03_checkm2_audit.txt (PASS with caveats logged)"]
     end
 
-    NEXT13["Proceed to Steps 1.4-1.7 (Taxonomy, FastANI, TYGS, Reconciliation)"]
+    NEXT13["Proceed to Step 1.4 (NCBI + GTDB REST API)"]
 
     S13_TITLE --> I13_1
     S13_TITLE --> I13_2
@@ -453,31 +453,139 @@ flowchart TD
 
 ---
 
-## Stage 1 — Steps 1.4–1.7: Taxonomy, FastANI, TYGS & Reconciliation (STAGE 1 COMPLETE)
+## Stage 1 — Step 1.4: Taxonomy & Domain Placement (NCBI E-utilities + GTDB REST API)
 
 ```mermaid
 flowchart TD
-    S17_TITLE["STAGE 1 - STEPS 1.4-1.7: Resolve Species and Lock Master 27-Row Inventory"]
+    S14_TITLE["STAGE 1 - STEP 1.4: Taxonomy and Domain Placement (27/27 PASS)"]
 
-    subgraph IN17 ["INPUTS"]
-        I17_1["step03_qc_merged.tsv (Steps 1.1-1.3 QC table)"]
-        I17_2["NCBI E-utilities + GTDB REST API (cached JSONs)"]
-        I17_3["5 GTDB representative FASTAs + FastANI 1.34 Docker"]
+    subgraph IN14 ["INPUTS"]
+        I14_1["step03_qc_merged.tsv (27 primary nuccore accessions + local CheckM2)"]
+        I14_2["NCBI E-utilities (elink/esummary) and GTDB REST API"]
     end
 
-    subgraph DO17 ["WHAT WAS DONE (code/stage01/)"]
-        P17_1["1.4: Map 27/27 nuccore -> NCBI Assembly + GTDB taxonomy (15 Bacteria, 12 Archaea; 0 bp diff)"]
-        P17_2["1.5: FastANI 1.34 on 5 non-rep genomes (98.41-99.96% PASS) + metz vs mth (<80%)"]
-        P17_3["1.6: Flag metz (unnamed species cluster) honestly for TYGS web dDDH"]
-        P17_4["1.7: Lock 27 unique codes and names (refr->rfr, mcj, mthr, ckl, ppu/smar GTDB notes)"]
+    subgraph DO14 ["WHAT WAS DONE (code/stage01/stage01_step04_gtdb_api.py)"]
+        P14_1["1. Map 27/27 nuccore accessions to NCBI Assembly (GCF_/GCA_), TaxID, and type status"]
+        P14_2["2. Query GTDB /genome/{acc}/card and cache all raw JSONs locally"]
+        P14_3["3. Verify domain split (15 Bacteria, 12 Archaea), 0 bp diff on all 27, and cross-check sfu CheckM2 (4.99% vs 4.92%)"]
+    end
+
+    subgraph OUT14 ["OUTPUTS (stages/01_genomes/)"]
+        O14_1["raw-data/gtdb_ncbi_cache/ (cached JSON + UTC metadata)"]
+        O14_2["output/step04_taxonomy_gtdb_ncbi.tsv and .md (27 rows)"]
+        O14_3["analysis/step04_gtdb_api_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT14["Proceed to Step 1.5 (FastANI 1.34)"]
+
+    S14_TITLE --> I14_1
+    S14_TITLE --> I14_2
+    I14_1 --> P14_1
+    I14_2 --> P14_1
+    P14_1 --> P14_2
+    P14_2 --> P14_3
+    P14_3 --> O14_1
+    P14_3 --> O14_2
+    P14_3 --> O14_3
+    O14_2 --> NEXT14
+    O14_3 --> NEXT14
+```
+
+---
+
+## Stage 1 — Step 1.5: Average Nucleotide Identity (FastANI 1.34)
+
+```mermaid
+flowchart TD
+    S15_TITLE["STAGE 1 - STEP 1.5: Average Nucleotide Identity (FastANI 1.34 via Docker)"]
+
+    subgraph IN15 ["INPUTS"]
+        I15_1["27 query genomes (21 already GTDB species representatives = 100% self-rep)"]
+        I15_2["5 downloaded GTDB representative FASTAs (mfi, mth, pae, ppu, smar; 22.4 MB)"]
+        I15_3["Container: quay.io/biocontainers/fastani:1.34--hb66fcc3_7"]
+    end
+
+    subgraph DO15 ["WHAT WAS DONE (code/stage01/stage01_step05_fastani.sh)"]
+        P15_1["1. Run FastANI on 5 non-representative genomes vs GTDB reps (98.41-99.96% PASS)"]
+        P15_2["2. Test unnamed cluster metz vs mth type strain (NA_BELOW_80)"]
+    end
+
+    subgraph OUT15 ["OUTPUTS (stages/01_genomes/)"]
+        O15_1["output/step05_fastani/pairs.tsv and fastani_results.tsv (6 pairs)"]
+        O15_2["analysis/step05_fastani_audit.txt (26/27 PASS; metz routed to Step 1.6)"]
+    end
+
+    NEXT15["Proceed to Step 1.6 (TYGS screening)"]
+
+    S15_TITLE --> I15_1
+    S15_TITLE --> I15_2
+    S15_TITLE --> I15_3
+    I15_1 --> P15_1
+    I15_2 --> P15_1
+    I15_3 --> P15_1
+    P15_1 --> P15_2
+    P15_2 --> O15_1
+    P15_2 --> O15_2
+    O15_1 --> NEXT15
+    O15_2 --> NEXT15
+```
+
+---
+
+## Stage 1 — Step 1.6: Digital DNA–DNA Hybridisation Screening (TYGS)
+
+```mermaid
+flowchart TD
+    S16_TITLE["STAGE 1 - STEP 1.6: TYGS (dDDH) Screening for Failed FastANI Strains"]
+
+    subgraph IN16 ["INPUTS"]
+        I16_1["step05_fastani/fastani_results.tsv and GTDB species designations"]
+    end
+
+    subgraph DO16 ["WHAT WAS DONE (code/stage01/stage01_step07_reconcile.py)"]
+        P16_1["1. Exclude 26/27 passing strains from TYGS requirement"]
+        P16_2["2. Flag metz (GCA_003584625.1, <80% ANI vs mth) as PENDING_TYGS_WEB (no fabricated dDDH)"]
+    end
+
+    subgraph OUT16 ["OUTPUTS (stages/01_genomes/)"]
+        O16_1["output/step06_tygs_candidates.tsv (1 row: metz)"]
+        O16_2["analysis/step06_tygs_audit.txt (LOGGED_PENDING_OPTIONAL_WEB_RUN)"]
+    end
+
+    NEXT16["Proceed to Step 1.7 (Reconcile names and codes)"]
+
+    S16_TITLE --> I16_1
+    I16_1 --> P16_1
+    P16_1 --> P16_2
+    P16_2 --> O16_1
+    P16_2 --> O16_2
+    O16_1 --> NEXT16
+    O16_2 --> NEXT16
+```
+
+---
+
+## Stage 1 — Step 1.7: Reconcile Names, Codes & Master 27-Row Inventory (STAGE 1 COMPLETE)
+
+```mermaid
+flowchart TD
+    S17_TITLE["STAGE 1 - STEP 1.7: Master Genome Inventory Reconciliation"]
+
+    subgraph IN17 ["INPUTS"]
+        I17_1["step03_qc_merged.tsv (1.1-1.3 QC)"]
+        I17_2["step04_taxonomy_gtdb_ncbi.tsv (1.4 taxonomy)"]
+        I17_3["step05_fastani/fastani_results.tsv (1.5 ANI)"]
+    end
+
+    subgraph DO17 ["WHAT WAS DONE (code/stage01/stage01_step07_reconcile.py)"]
+        P17_1["1. Lock 27 unique canonical codes (refr->rfr) and reconciled names (mcj, mthr, ckl)"]
+        P17_2["2. Retain GTDB reclassification notes side-by-side (ppu, smar, ckl, metz) and sfu 4.99% note"]
+        P17_3["3. Assign annotation/model route per strain (15 bacterial, 12 archaeal)"]
     end
 
     subgraph OUT17 ["OUTPUTS (stages/01_genomes/)"]
-        O17_1["output/step04_taxonomy_gtdb_ncbi.tsv and .md (cached API metadata)"]
-        O17_2["output/step05_fastani/fastani_results.tsv (FastANI 1.34)"]
-        O17_3["output/step06_tygs_candidates.tsv (metz flagged, no fabricated dDDH)"]
-        O17_4["output/step07_master_genome_inventory.tsv and .md (27-row master table)"]
-        O17_5["analysis/step07_stage1_completion_audit.txt (STAGE 1 COMPLETE - PASS)"]
+        O17_1["output/step07_master_genome_inventory.tsv and .md (27-row master table)"]
+        O17_2["analysis/step07_stage1_completion_audit.txt (STAGE 1 COMPLETE - PASS)"]
     end
 
     NEXT17["NEXT STAGE: Stage 2 (Annotate genomes, capability matrix, carrier sets C_m, Stop-check A)"]
@@ -487,17 +595,13 @@ flowchart TD
     S17_TITLE --> I17_3
     I17_1 --> P17_1
     I17_2 --> P17_1
-    I17_3 --> P17_2
+    I17_3 --> P17_1
     P17_1 --> P17_2
     P17_2 --> P17_3
-    P17_3 --> P17_4
-    P17_4 --> O17_1
-    P17_4 --> O17_2
-    P17_4 --> O17_3
-    P17_4 --> O17_4
-    P17_4 --> O17_5
-    O17_4 --> NEXT17
-    O17_5 --> NEXT17
+    P17_3 --> O17_1
+    P17_3 --> O17_2
+    O17_1 --> NEXT17
+    O17_2 --> NEXT17
 ```
 
 ---
@@ -536,7 +640,16 @@ flowchart TD
 | **1.3** | **Inputs** | 27 `.fna` files; CheckM2 DB (`databases/checkm2/`, MD5 verified); `checkm2:1.1.0--pyhdfd78af_3` |
 | **1.3** | **Script** | `code/stage01/stage01_step03_checkm2.sh` (`--threads 2 --lowmem`) |
 | **1.3** | **Outputs** | `output/step03_checkm2/quality_report.tsv`; `step03_qc_merged.tsv` & `.md`; `analysis/step03_checkm2_audit.txt` (**27/27 PASS, 1 borderline `sfu` 4.99%**) |
-| **1.4–1.7** | **Inputs** | `step03_qc_merged.tsv`; NCBI E-utilities + GTDB REST API; 5 GTDB rep FASTAs + `fastani:1.34--hb66fcc3_7` |
-| **1.4–1.7** | **Scripts** | `stage01_step04_gtdb_api.py`, `stage01_step05_fastani.sh`, `stage01_step07_reconcile.py` |
-| **1.4–1.7** | **Outputs** | `step04_taxonomy_gtdb_ncbi.tsv`, `step05_fastani/fastani_results.tsv`, `step06_tygs_candidates.tsv`, `step07_master_genome_inventory.tsv` & `.md`; `step07_stage1_completion_audit.txt` (**STAGE 1 COMPLETE — PASS**) |
+| **1.4** | **Inputs** | `step03_qc_merged.tsv`; NCBI E-utilities + GTDB REST API |
+| **1.4** | **Script** | `code/stage01/stage01_step04_gtdb_api.py` (cached raw JSONs for offline replay) |
+| **1.4** | **Outputs** | `raw-data/gtdb_ncbi_cache/`; `step04_taxonomy_gtdb_ncbi.tsv` & `.md`; `analysis/step04_gtdb_api_audit.txt` (**27/27 PASS**) |
+| **1.5** | **Inputs** | 21 GTDB self-reps; 5 GTDB rep FASTAs (`mfi`, `mth`, `pae`, `ppu`, `smar`) + `metz` vs `mth`; `fastani:1.34--hb66fcc3_7` |
+| **1.5** | **Script** | `code/stage01/stage01_step05_fastani.sh` |
+| **1.5** | **Outputs** | `output/step05_fastani/pairs.tsv` & `fastani_results.tsv`; `analysis/step05_fastani_audit.txt` (**26/27 PASS; `metz` <80%**) |
+| **1.6** | **Inputs** | `step05_fastani/fastani_results.tsv`; GTDB species designations |
+| **1.6** | **Script** | `code/stage01/stage01_step07_reconcile.py` |
+| **1.6** | **Outputs** | `output/step06_tygs_candidates.tsv` (`metz`); `analysis/step06_tygs_audit.txt` (**PENDING_TYGS_WEB**) |
+| **1.7** | **Inputs** | `step03_qc_merged.tsv`; `step04_taxonomy_gtdb_ncbi.tsv`; `step05_fastani/fastani_results.tsv` |
+| **1.7** | **Script** | `code/stage01/stage01_step07_reconcile.py` |
+| **1.7** | **Outputs** | `output/step07_master_genome_inventory.tsv` & `.md` (27 rows); `analysis/step07_stage1_completion_audit.txt` (**STAGE 1 COMPLETE — PASS**) |
 | **Next** | **Stage 2** | Annotate genomes, build capability matrix & carrier sets `C_m` (**Stop-check A**) |

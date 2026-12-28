@@ -1,0 +1,11 @@
+Stage 1 — Step 1.6 TYGS (dDDH) Screening Audit
+==============================================
+Rule: Triggered only for strains failing FastANI >95% to a named species representative.
+Strains passing Step 1.5 (TYGS not required): 26/27
+Strains routed to TYGS web (https://tygs.dsmz.de/): 1/27
+
+  - metz (metz_genome.fna, GCA_003584625.1): GTDB=s__Methanothermobacter_A sp003584625 | FastANI=<80.00 vs mth_ref_GCF_000008645.1.fna (0/0) | dDDH=PENDING_TYGS_WEB
+
+Note: No dDDH value was fabricated. Upload metz_genome.fna to https://tygs.dsmz.de/ if a formal
+  named species boundary is required for Stage 12.
+OVERALL STATUS: LOGGED_PENDING_OPTIONAL_WEB_RUN (metz)

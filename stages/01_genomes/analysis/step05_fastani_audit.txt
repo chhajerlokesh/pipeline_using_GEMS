@@ -1,0 +1,17 @@
+Stage 1 — Step 1.5 FastANI 1.34 Verification Audit
+==================================================
+Container image: quay.io/biocontainers/fastani:1.34--hb66fcc3_7
+Threshold:       >95.0% ANI to a named species representative
+Self-representative genomes in GTDB (100%): 21/27 (cgt, ckl, dpr, dsy, gme, gsu, mac, mba, mbg, mcj, mhu, mma, mmp, mthr, mvc, pth, rfr, sat, sfu, son, swo)
+FastANI pairs executed via Docker:          6 (5 non-rep GTDB reps + metz vs mth)
+
+Pair results (query -> ref | ANI% | matched/total fragments):
+  - mfi_genome.fna -> mfi_ref_GCF_029848115.1.fna | ANI=98.4115 | frags=694/831
+  - mth_genome.fna -> mth_ref_GCF_000008645.1.fna | ANI=99.9612 | frags=583/583
+  - pae_genome.fna -> pae_ref_GCF_001457615.1.fna | ANI=99.2882 | frags=2022/2088
+  - ppu_genome.fna -> ppu_ref_GCF_021283545.2.fna | ANI=99.6961 | frags=1889/2061
+  - smar_genome.fna -> smar_ref_GCF_029962605.1.fna | ANI=98.6436 | frags=1585/1773
+  - metz_genome.fna -> mth_ref_GCF_000008645.1.fna | ANI=NA_BELOW_80 | frags=0/0
+
+Verdict: 26/27 PASS (>95% ANI or official GTDB species representative); 1 flagged (metz <80% vs mth -> Step 1.6).
+OVERALL STATUS: PASS (metz routed to Step 1.6)
