@@ -1,0 +1,13 @@
+mac	Methanosarcina acetivorans
+T00080	4540 proteins, 1841 proteins with KOs
+	1200 RNAs, 10 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

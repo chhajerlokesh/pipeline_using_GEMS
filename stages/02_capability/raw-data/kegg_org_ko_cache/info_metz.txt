@@ -1,0 +1,12 @@
+metz	Methanothermobacter sp. MT-2
+T05694	1604 proteins, 977 proteins with KOs
+	897 RNAs, 43 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid

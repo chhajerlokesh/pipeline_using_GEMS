@@ -1,0 +1,13 @@
+pth	Pelotomaculum thermopropionicum
+T00519	2920 proteins, 1557 proteins with KOs
+	1229 RNAs, 57 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

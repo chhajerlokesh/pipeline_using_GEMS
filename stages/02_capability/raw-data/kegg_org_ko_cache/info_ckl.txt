@@ -1,0 +1,13 @@
+ckl	Clostridium kluyveri DSM 555
+T00564	3913 proteins, 1857 proteins with KOs
+	1352 RNAs, 81 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

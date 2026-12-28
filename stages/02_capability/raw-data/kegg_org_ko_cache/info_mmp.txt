@@ -1,0 +1,13 @@
+mmp	Methanococcus maripaludis S2
+T00164	1722 proteins, 1097 proteins with KOs
+	968 RNAs, 50 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

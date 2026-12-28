@@ -1,0 +1,13 @@
+gme	Geobacter metallireducens
+T00295	3568 proteins, 1863 proteins with KOs
+	1471 RNAs, 72 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

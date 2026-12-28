@@ -1,0 +1,12 @@
+mfi	Methanobacterium formicicum DSM1535
+T03743	2409 proteins, 1199 proteins with KOs
+	996 RNAs, 50 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid

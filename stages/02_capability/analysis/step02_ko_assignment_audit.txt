@@ -1,0 +1,14 @@
+Stage 2 — Step 2.2 KO Assignment Audit (KEGG link/ko API)
+=========================================================
+Genomes mapped:                  27/27
+Total gene->KO pairs cached:     50468
+Exact/synonym strain matches:    21/27
+Same-species different strains:  6/27 (['cgt', 'dsy', 'mba', 'mfi', 'mma', 'mmp'])
+
+Limitations logged:
+  - Uses KEGG link/ko API instead of local KofamScan exec_annotation (-f detail-tsv HMM scores not generated).
+  - 6 strains differ between KEGG deposit and local FASTA (dsy, mfi, mmp, mma, mba, cgt); run KofamKOALA
+    web (https://www.genome.jp/tools/kofamkoala/) or local KofamScan on their PGAP .faa files for exact hits.
+  - For the 12 archaea, PGAP vs Prodigal marker comparison awaits exact .faa KofamScan if desired.
+
+OVERALL STATUS: PASS_WITH_CAVEATS (27/27 mapped; 6 diff-strain flagged)

@@ -1,0 +1,13 @@
+swo	Syntrophomonas wolfei
+T00396	2504 proteins, 1375 proteins with KOs
+	1096 RNAs, 68 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

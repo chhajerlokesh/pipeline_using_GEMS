@@ -1,0 +1,16 @@
+Stage 2 — Step 2.4 Electron-Transfer & Motif Screen Audit
+=========================================================
+Proteomes scanned:                  27/27
+Total electron-transfer hits:       1171
+Multiheme cytochrome hits (>=3):    234
+Short aromatic PilA candidates:     41 (ckl=4, dsy=3, gme=3, gsu=3, mac=4, mhu=3, mma=2, mth=1, pae=1, ppu=1, rfr=1, sat=6, sfu=5, smar=3, son=1)
+Top multiheme (>=5 CxxCH) strains:  gsu=53 (max 27), gme=41 (max 27), rfr=16 (max 11), son=11 (max 10), dpr=7 (max 11)
+Hypothetical proteins (CxxCH>=2):   30 (candidates for optional Step 2.5 ColabFold)
+
+Positive-control sanity check:
+  Known exoelectrogens gsu, gme, son should dominate multiheme counts (>=5 CxxCH).
+
+Note: HMM profiles (e.g. dedicated PilA/OmcS HMMs) and ColabFold/Foldseek (Steps 2.5-2.6 / Stage 10)
+  can refine candidates further; sequence motifs do NOT prove electrical conductivity.
+
+OVERALL STATUS: PASS

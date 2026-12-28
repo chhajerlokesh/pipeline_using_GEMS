@@ -1,0 +1,13 @@
+ppu	Pseudomonas putida KT2440
+T00114	5564 proteins, 3033 proteins with KOs
+	2330 RNAs, 165 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

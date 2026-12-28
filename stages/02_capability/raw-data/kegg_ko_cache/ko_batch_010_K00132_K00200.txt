@@ -1,0 +1,3814 @@
+ENTRY       K00132                      KO
+SYMBOL      E1.2.1.10
+NAME        acetaldehyde dehydrogenase (acetylating) [EC:1.2.1.10]
+PATHWAY     map00620  Pyruvate metabolism
+            map00650  Butanoate metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+REACTION    R00228  acetaldehyde:NAD+ oxidoreductase (CoA-acetylating)
+            R01172  butanal:NAD+ oxidoreductase (CoA-acylating)
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09101 Carbohydrate metabolism
+               00620 Pyruvate metabolism
+                K00132  E1.2.1.10; acetaldehyde dehydrogenase (acetylating)
+               00650 Butanoate metabolism
+                K00132  E1.2.1.10; acetaldehyde dehydrogenase (acetylating)
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.10  acetaldehyde dehydrogenase (acetylating)
+                 K00132  E1.2.1.10; acetaldehyde dehydrogenase (acetylating)
+DBLINKS     GO: 0008774
+GENES       ECP: ECP_4603
+            EOC: CE10_4245
+            ECI: UTI89_C4967
+            ELU: UM146_22060
+            KPR: KPR_0824
+            KVA: Kvar_4517
+            KPE: KPK_4880
+            KVQ: SP68_17830
+            KQU: AVR78_07590
+            KOX: KOX_09785
+            KOE: A225_0659
+            KOY: J415_27960
+            KOK: KONIH1_03505
+            KOC: AB185_32675
+            EAE: EAE_10085
+            EAR: CCG31973
+            KLL: BJF97_04045
+            KLW: DA718_25015
+            KGR: JJJ10_24460
+            KPAS: LUW96_10010
+            KLC: K7H21_24635
+            KLM: BWI76_03590
+            REE: electrica_04426(adhE_5)
+            KLP: GUC22_23690
+            KLX: GQR96_02870
+            ROR: RORB6_15735
+            RPLN: B1209_23705
+            RAO: DSD31_22525
+            RTG: NCTC13098_06484(adhE_3)
+            EBT: EBL_c07490
+            KAS: KATP_29110
+            KLU: K7B04_14130
+            KCY: RIN60_14295
+            KGN: GY169_15055
+            YRE: HEC60_11535
+            IZH: FEM41_20665
+            EBU: CUC76_12240
+            SMAF: D781_0480
+            SFG: AV650_06370
+            SRZ: AXX16_0066
+            SERM: CLM71_02390
+            SRHZ: FO014_07600
+            SERU: OK023_01300
+            SERV: KGP17_02730
+            ERWI: GN242_15585
+            PMR: PMI2719
+            PMIB: BB2000_2719
+            PVG: CRN77_06045
+            PHAU: PH4a_05135
+            PROT: BTA34_14860
+            PCOL: F1325_17065
+            PCIB: F9282_17425
+            PPEE: I6G31_11535
+            PAPP: QQS39_16705
+            PRON: LG402_18600
+            XBO: XBJ1_0406
+            XBV: XBW1_4373
+            PRG: RB151_038890(adhE_4)
+            PALA: CO695_06840
+            PHEI: NCTC12003_03422(adhE_3)
+            PRQ: CYG50_19270
+            PRJ: NCTC6933_03480(adhE_3)
+            PHAG: PZ638_17680
+            PZJ: QS795_015265
+            PXH: ACE2AL_17575
+            PLAZ: ACIH2S_16995
+            PROV: ABE954_19110
+            MWI: MNY66_01695
+            VFU: vfu_A00330
+            VEU: IXK98_07255
+            VIC: SNR28_22360 SNR28_22425
+            PGH: FH974_04420
+            PATE: NNL38_10105
+            MYA: MORIYA_2242 MORIYA_2254
+            ENG: O2T12_24445
+            AHA: AHA_1333(eutE)
+            AHY: AHML_07245
+            AHD: AI20_12505
+            AHR: V428_07465
+            AHP: V429_07470
+            AHJ: V469_16030
+            AHI: VU14_16030
+            AAJ: BOQ57_06485
+            AALL: I6G90_11525
+            AEJ: E5E97_11320
+            ABES: IU367_15310
+            AERO: CK910_21600
+            AERZ: E5E96_14170
+            AOJ: ACPDZI_06445
+            AFQ: AFA_06560
+            AAQU: D3M96_08290
+            RHF: EUB48_20675
+            VEI: Veis_0660
+            LIH: L63ED372_00186(adhE_1)
+            KMN: HW532_07145
+            BSEP: HAP48_0048955
+            BBRA: QA636_27485
+            RUA: D1823_08255
+            RUT: FIU92_05000(adhE)
+            ROM: EI983_13905
+            ROH: FIU89_05095(adhE)
+            PAED: G5B38_12670
+            THAS: C6Y53_13075
+            EBLA: JGUZn3_01940(adhE)
+            DDS: Ddes_1356 Ddes_1360
+            DEF: CNY67_08920
+            DFK: ACF3NB_03610 ACF3NB_03630
+            PSYF: N1030_14330
+            DSB: LN040_10140
+            DLG: GTC18478_17480
+            DDE: Dde_3279 Dde_3283
+            DSA: Desal_0471
+            DHY: DESAM_21357
+            PSEL: GM415_17795
+            PBIZ: LWC08_03600
+            DGL: LA52FAK_42060
+            DEK: DSLASN_11350 DSLASN_11630 DSLASN_12110
+            PBAP: Pla133_41390(adhE)
+            SFEO: Poly30_20210(adhE)
+            UAM: UABAM_00108 UABAM_04096
+            UHL: UABHE_002666 UABHE_005301
+            SUS: Acid_0382
+            ABAC: LuPra_03465(adhE)
+            LUB: TBR22_A25570
+            CTS: Ctha_1060
+            RLO: GQ464_005740
+            MRO: MROS_0357
+            BMET: BMMGA3_02605(adhE1) BMMGA3_02610(adhE2)
+            BACO: OXB_1303 OXB_1765
+            BACA: FAY30_21545
+            NTGC: AB3U99_03075
+            BMQ: BMQ_3679(eutE)
+            BMD: BMD_3662(eutE)
+            BON: A361_13795
+            CFIR: NAF01_12685
+            CPSS: M5V91_07495
+            CYX: ACR42H_13525
+            OJD: NP439_03830
+            LSP: Bsph_2103
+            LGY: T479_08275
+            LYS: LBYS11_07500
+            LYB: C3943_09530
+            LYZ: DCE79_07495
+            LPAK: GDS87_08610
+            LAGR: FJQ98_09110
+            LMAC: I6G82_09170 I6G82_10445
+            LYC: FH508_0008870
+            LCAP: ICJ70_15430 ICJ70_16725
+            LIU: OU989_07430
+            LLB: R6U77_17030
+            LYQ: MY533_07070
+            LYO: NV349_07780
+            LYI: AAJG31_05875
+            LXN: ACQCPS_08060
+            LYR: AB9L17_07995
+            HMN: HM131_05470
+            VIG: BKP57_14165 BKP57_16060
+            VNE: CFK40_04630
+            VPN: A21D_00370(adhE_1)
+            VPT: KBP50_13900 KBP50_15775
+            APAK: AP3564_14095
+            ACOP: RI196_09005
+            PASA: BAOM_3170
+            PSYB: KD050_10215
+            PSYU: ACEPXG_18620
+            NMK: CHR53_16755 CHR53_16875
+            NCM: QNK12_17465 QNK12_19090
+            NPG: AA0X95_14005
+            BBAD: K7T73_18285
+            RPHO: AA0X71_00795
+            PNH: V1497_05650
+            GTM: GT3921_09505
+            GWC: GWCH70_0573
+            GMC: GY4MC1_3213
+            GEJ: A0V43_07755
+            GTH: Geoth_3234
+            PTL: AOT13_06465
+            PTB: DER53_07465 DER53_07480
+            PARG: PspKH34_31480
+            PCAL: BV455_03429(adhE)
+            LMO: lmo1179
+            LMN: LM5578_1252
+            LMY: LM5923_1205
+            LMT: LMRG_00625
+            LMOC: LMOSLCC5850_1169(eutE)
+            LMOE: BN418_1383
+            LMOB: BN419_1381
+            LMOD: LMON_1172
+            LMOW: AX10_14400
+            LMOQ: LM6179_01486
+            LMR: LMR479A_1200
+            LMF: LMOf2365_1189
+            LMC: Lm4b_01184
+            LMOG: BN389_11980(adhE)
+            LMP: MUO_06090
+            LMOL: LMOL312_1167(eutE)
+            LMOZ: LM1816_08323
+            LMOX: AX24_03280
+            LMH: LMHCC_1471
+            LMQ: LMM7_1185(eutE)
+            LML: lmo4a_1162(eutE)
+            LMG: LMKG_01752
+            LMS: LMLG_1082
+            LMJ: LMOG_00547
+            LMW: LMOSLCC2755_1172(eutE)
+            LMX: LMOSLCC2372_1176(eutE)
+            LMZ: LMOSLCC2482_1219(eutE)
+            LMON: LMOSLCC2376_1131(eutE)
+            LMOS: LMOSLCC7179_1147(eutE)
+            LMOO: LMOSLCC2378_1185(eutE)
+            LMOY: LMOSLCC2479_1176(eutE)
+            LMOT: LMOSLCC2540_1158(eutE)
+            LMOA: LMOATCC19117_1180(eutE)
+            LMOK: CQ02_06060
+            LMV: Y193_09840
+            LIN: lin1143
+            LWE: lwe1137
+            LSG: lse_1058(eutE)
+            LIV: LIV_1111
+            LIW: AX25_05995
+            LMAR: LAX80_005475
+            LIWA: QJV29_005690
+            BTHS: CNY62_00185 CNY62_11195
+            BCAM: ACJYYY_06710
+            BBE: BBR47_56250
+            BLR: BRLA_c025380(adhE_1) BRLA_c026770(adhE_3)
+            BFM: BP422_23730
+            BAGR: BA6348_04315 BA6348_25065
+            BRW: GOP56_05225 GOP56_05915
+            BCHS: JNE38_24240 JNE38_29465
+            BPAB: PSE45_21730 PSE45_26645
+            BBOR: RFB14_01075 RFB14_13235
+            BRUM: NDK47_26160
+            BREH: HP435_22220 HP435_27210
+            BREP: M655_001980 M655_023750
+            BGEL: AAFJ72_20470
+            PLV: ERIC2_c11010(adhE1)
+            PDH: B9T62_20520
+            PBK: Back11_59760
+            PTHI: NDS46_14810 NDS46_24730
+            PDY: QJQ58_07160 QJQ58_27380
+            PMAE: LMZ02_30885
+            PSPN: L1F29_01045
+            PKP: SK3146_01374(adhE_1)
+            PELG: ACJ7K1_21430
+            PAZR: PAJ34TS1_35700
+            PLIR: ACKGJP_17250
+            ANX: ACH33_10375
+            ATHE: K3F53_08600
+            ANEU: PP175_14230
+            COH: EAV92_05515
+            CCHL: FPL14_22125
+            KYR: CVV65_12985
+            PDG: BCM40_03710
+            SPSY: AZE41_20455
+            SPOR: SporoP33_08460
+            SPOP: SporoP37_08910
+            SURE: SporoP32a_08890
+            SPAE: E2C16_15630
+            SPOO: J3U78_17325
+            SURL: BI350_03495
+            PANC: E2636_15975
+            SPYO: STAB901_00375
+            SSA: SSA_0523
+            SDG: SDE12394_09955
+            SDA: GGS_1819(adh2)
+            SDQ: SDSE167_0065 SDSE167_2073
+            STK: STP_0041
+            SIE: SCIM_0644
+            SIK: K710_0240
+            SIQ: DQ08_01150
+            SIO: DW64_01145
+            SIZ: SI82_01400
+            SIP: N597_05105
+            SRQ: SR187_4435
+            SRAT: FY406_07995
+            SMEN: SAMEA4412692_0343(adhE_2) SAMEA4412692_2068(sucD) SAMEA4412692_2079(adhE_4)
+            SINS: PW252_06580
+            LDL: LBU_1457
+            EFA: EF1624
+            EFL: EF62_2006(eutE)
+            EFI: OG1RF_11340
+            EFD: EFD32_1363
+            EFS: EFS1_1384
+            EFN: DENG_01794
+            EFQ: DR75_627
+            EMU: EMQU_2205
+            ESS: ATZ33_04235 ATZ33_06395
+            EGV: EGCR1_04790
+            EAV: EH197_02970 EH197_15355
+            ERAF: J9537_16375
+            EDS: PML78_10240
+            ERX: ATZ35_12935 ATZ35_14930
+            ECLW: A5888_000472
+            EPAL: A5821_000992
+            EDUN: A5889_000663 A5889_002680
+            EMD: DOK79_000350
+            VPI: BW732_05565 BW732_10225
+            VCP: H9L18_11680
+            VHY: G7082_08980
+            VLC: G314FT_01650(adhE_1)
+            VIE: OL234_07245
+            ABAE: CL176_08825
+            FCT: NRE15_10520
+            CML: BN424_441(eutE)
+            CDJ: BFC22_04810
+            JDA: BW727_100369(adhE_2)
+            CPE: CPE0902
+            CPF: CPF_0895
+            CTC: CTC_01441 CTC_02172(eutE)
+            CTET: BN906_01594 BN906_02360(eutE)
+            CNO: NT01CX_0488
+            CBO: CBO2108(eutE) CBO2119
+            CBA: CLB_2045(eutE) CLB_2056
+            CBH: CLC_2050(eutE) CLC_2061
+            CBY: CLM_2316(eutE) CLM_2327
+            CBL: CLK_1561(eutE) CLK_1572
+            CBK: CLL_A1452 CLL_A1465
+            CBB: CLD_2522 CLD_2533(eutE)
+            CBI: CLJ_B2312(eutE) CLJ_B2323
+            CBN: CbC4_1726 CbC4_1735
+            CBT: CLH_1375 CLH_1388
+            CBF: CLI_2151(eutE) CLI_2162
+            CBM: CBF_2135(eutE) CBF_2146
+            CBJ: H04402_02113 H04402_02124
+            CKL: CKL_1074 CKL_1076
+            CKR: CKR_0977 CKR_0979
+            CLJ: CLJU_c11960 CLJU_c39730
+            CAH: CAETHG_1819 CAETHG_3287
+            CBV: U729_808
+            CSQ: CSCA_1619 CSCA_4495
+            CLD: CLSPO_c21210(adhE2)
+            CCK: Ccar_18975
+            CCHV: BTM20_11015
+            CARG: RSJ17_13575 RSJ17_18880
+            CDRK: B9W14_11205 B9W14_22520
+            CSEP: CP523_12480
+            CFER: D4Z93_07670
+            CGAS: J1C67_01540
+            CLOS: DMR38_06050 DMR38_16245 DMR38_19810
+            CCAA: KQH81_05825 KQH81_10415
+            CTAG: LL095_06540 LL095_06700
+            CLOO: RCG18_13790 RCG18_22745
+            CCAK: ACFLKC_09295
+            HHW: NCTC503_00603(eutE_1) NCTC503_01826(eutE_2)
+            CALD: PWK10_10395
+            CRS: FQB35_03285 FQB35_10060
+            CRAS: KVH43_06785
+            OCW: OW730_14510
+            OSE: KDK92_10690 KDK92_10745 KDK92_15980
+            HLQ: ACHF1L_04190 ACHF1L_04245
+            FPLA: A4U99_02265 A4U99_13295
+            RGV: NQ502_05390 NQ502_07585
+            INT: RX717_01735
+            DSY: DSY0406 DSY4993 DSY5007
+            DHD: Dhaf_0356 Dhaf_4892 Dhaf_4906
+            DDH: Desde_0354 Desde_4185 Desde_4198
+            DNS: ACHOLT_19625
+            DESD: AusDCA_3707
+            DOR: Desor_1634 Desor_1912 Desor_5408
+            DAI: Desaci_1569 Desaci_1582
+            DMI: Desmer_1603 Desmer_1753 Desmer_4378 Desmer_4390
+            DRM: Dred_1305 Dred_3266
+            DRU: Desru_2076 Desru_2092
+            DFG: B0537_00245 B0537_00315
+            FWA: DCMF_11515
+            TJR: TherJR_0047
+            AMAJ: ACIUZZ_05370
+            ACAG: ACIZ62_08010
+            IBU: IB211_02638c
+            BYL: A4V09_06235
+            BLAU: DQQ01_02440
+            BPRO: PMF13cell1_04116(adhE_3)
+            BCOC: BLCOC_31300(adhE_2)
+            BLIQ: INP51_02460
+            BLAR: LC508_03770
+            CPY: Cphy_1416 Cphy_1428 Cphy_2642
+            LACY: A4V08_24200
+            CSH: Closa_1500 Closa_4007
+            LXA: OW255_01780
+            LSIA: VIG27_15975
+            ACEL: acsn021_25460
+            CASP: NQ535_03270 NQ535_08275
+            MFOR: NQ534_11015
+            HHJ: NQ487_06680
+            CLE: Clole_4088
+            CEW: EKH84_01695
+            CBAR: PATL70BA_2494
+            CSPO: QNI18_02580
+            AMIJ: EQM06_03515 EQM06_11380
+            AMIC: Ami3637_00890 Ami3637_03390
+            ABUT: Ami103574_05705 Ami103574_09535 Ami103574_13360
+            AHAD: FRZ06_12280 FRZ06_12445
+            AMT: Amet_0259 Amet_3824
+            AOE: Clos_0801 Clos_2387
+            CACE: CACET_c04020 CACET_c30080
+            CFM: BJL90_00650 BJL90_07695 BJL90_15485
+            GFE: Gferi_15880
+            PBIF: KXZ80_05240
+            CDF: CD630_19170(eutE)
+            PDC: CDIF630_02121(eutE)
+            CDC: CD196_1792
+            CDL: CDR20291_1838
+            PDF: CD630DERM_19170(eutE)
+            TMY: TEMA_11670(adhE_1)
+            TEB: T8CH_2100(adhE)
+            THYR: P4S50_06710
+            CST: CLOST_0251
+            ANOT: ANDSL2_02380(adhE)
+            TPZ: Tph_c06970(adhE)
+            HPK: Hprae_0281
+            AVG: I6H45_07850
+            AOB: I6H46_01805
+            TIZ: RBU61_05840
+            SEDZ: JYG23_13270
+            MHW: ACT01_04870
+            STED: SPTER_38740(adhE_1) SPTER_38900(adhE_2)
+            SSID: SPSIL_048460(adhE_2)
+            SACV: SPACI_043990(adhE_3) SPACI_046140(adhE_4)
+            SMAW: SMWOGL2_02240(adhE_2) SMWOGL2_34540(adhE_3)
+            SRHA: SRRS_46880(adhE_4)
+            SSPR: JCM13218_30580
+            MARZ: MARA_45350
+            MPOF: MPOR_01700
+            ROZ: CBI38_32700
+            RPSK: JWS13_19640
+            RHJS: OYT95_01195
+            RHZP: HYG77_25310
+            GOQ: ACH46_00615
+            XYL: ET495_08700
+            PAUS: NCTC13651_01464(adhE_1)
+            ARUB: J5A65_03070
+            TES: BW730_08070
+            TEZ: BKM78_13780
+            TDF: H9L22_02575
+            TLA: TLA_TLA_02776(adhE)
+            PROP: QQ658_11525
+            NOF: MF408_08700
+            NML: Namu_2344
+            PDX: Psed_2088
+            PAUT: Pdca_49400
+            PBRO: HOP40_28545
+            OLS: Olsu_0316
+            TIO: INP52_02365
+            LEPT: JVX88_16665
+            CWA: CwatDRAFT_2453
+            MPRO: BJP34_31685
+            ATM: ANT_07220(eutE)
+            ABAT: CFX1CAM_1715
+            PSUB: Pelsub_P0764
+            TAI: Taci_0074
+            CPOR: BED41_04145
+            OCS: OF820_03890
+            FNU: FN0084
+            FNC: HMPREF0946_01798
+            FNT: HMPREF0405_01531
+            FUS: HMPREF0409_01868
+            FNE: FSDG_02309
+            FHW: RN87_01545
+            FPD: CTM68_02830
+            FVA: FV113G1_32210
+            FPEI: C4N17_07420
+            FCI: I6I83_01585
+            FPOL: ERS445057_02263(adhE_3)
+            CSOM: MKD34_10050
+            PTRA: F9N8_06980 F9N8_08680
+            LBA: Lebu_0075
+            LHF: JCM16775_2445
+            LHG: JMUB5056_0037
+            LMES: AB8B23_11765
+            LALA: AB8B28_00190
+            STR: Sterm_1044
+REFERENCE   PMID:7458347
+  AUTHORS   Smith LT, Kaplan NO.
+  TITLE     Purification, properties, and kinetic mechanism of coenzyme A-linked aldehyde dehydrogenase from Clostridium kluyveri.
+  JOURNAL   Arch Biochem Biophys 203:663-75 (1980)
+            DOI:10.1016/0003-9861(80)90224-6
+REFERENCE   PMID:18218779
+  AUTHORS   Seedorf H, Fricke WF, Veith B, Bruggemann H, Liesegang H, Strittmatter A, Miethke M, Buckel W, Hinderberger J, Li F, Hagemeier C, Thauer RK, Gottschalk G.
+  TITLE     The genome of Clostridium kluyveri, a strict anaerobe with unique metabolic features.
+  JOURNAL   Proc Natl Acad Sci U S A 105:2128-33 (2008)
+            DOI:10.1073/pnas.0711093105
+///
+
+ENTRY       K00149                      KO
+SYMBOL      ALDH9A1
+NAME        aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]
+PATHWAY     map00010  Glycolysis / Gluconeogenesis
+            map00053  Ascorbate and aldarate metabolism
+            map00071  Fatty acid degradation
+            map00280  Valine, leucine and isoleucine degradation
+            map00310  Lysine degradation
+            map00330  Arginine and proline metabolism
+            map00340  Histidine metabolism
+            map00380  Tryptophan metabolism
+            map00410  beta-Alanine metabolism
+            map00561  Glycerolipid metabolism
+            map00620  Pyruvate metabolism
+            map01100  Metabolic pathways
+            map01110  Biosynthesis of secondary metabolites
+            map01120  Microbial metabolism in diverse environments
+            map04936  Alcoholic liver disease
+MODULE      M00135  GABA biosynthesis, eukaryotes, putrescine => GABA
+REACTION    R00631  aldehyde:NAD+ oxidoreductase
+            R00710  acetaldehyde:NAD+ oxidoreductase
+            R00904  3-aminopropanal:NAD+ oxidoreductase
+            R01752  D-glyceraldehyde:NAD+ oxidoreductase
+            R01986  4-aminobutyraldehyde:NAD+ oxidoreductase
+            R02549  4-aminobutanal:NAD+ 1-oxidoreductase
+            R02678  indole-3-acetaldehyde:NAD+ oxidoreductase
+            R02940  2-propyn-1-al:NAD+ oxidoreductase
+            R02957  D-glucuronolactone:NAD+ oxidoreductase
+            R03283  4-trimethylammoniobutanal:NAD+ 1-oxidoreductase
+            R03869  (S)-methylmalonate semialdehyde:NAD+ oxidoreductase
+            R04065  imidazole acetaldehyde:NAD+ oxidoreductase
+            R04506  3alpha,7alpha-dihydroxy-5beta-cholestan-26-al:NAD+ oxidoreductase
+            R04903  5-hydroxyindoleacetaldehyde:NAD+ oxidoreductase
+            R05050  N4-acetylaminobutanal:NAD+ oxidoreductase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09101 Carbohydrate metabolism
+               00010 Glycolysis / Gluconeogenesis
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00053 Ascorbate and aldarate metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00620 Pyruvate metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+              09103 Lipid metabolism
+               00071 Fatty acid degradation
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00561 Glycerolipid metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+              09105 Amino acid metabolism
+               00280 Valine, leucine and isoleucine degradation
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00310 Lysine degradation
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00330 Arginine and proline metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00340 Histidine metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+               00380 Tryptophan metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+              09106 Metabolism of other amino acids
+               00410 beta-Alanine metabolism
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+             09160 Human Diseases
+              09167 Endocrine and metabolic disease
+               04936 Alcoholic liver disease
+                K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.1  With NAD+ or NADP+ as acceptor
+                1.2.1.3  aldehyde dehydrogenase (NAD+)
+                 K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+                1.2.1.47  4-trimethylammoniobutyraldehyde dehydrogenase
+                 K00149  ALDH9A1; aldehyde dehydrogenase family 9 member A1
+DBLINKS     GO: 0047105 0004029
+GENES       HSA: 223(ALDH9A1)
+            PTR: 457478(ALDH9A1)
+            PPS: 100993750(ALDH9A1)
+            GGO: 101154127(ALDH9A1)
+            PON: 100173126(ALDH9A1)
+            PPYG: 129033470(ALDH9A1)
+            NLE: 100594899(ALDH9A1)
+            HMH: 116473299(ALDH9A1)
+            SSYN: 134733979(ALDH9A1)
+            MCC: 695383(ALDH9A1)
+            MCF: 102139794(ALDH9A1)
+            MTHB: 126941794
+            MNI: 105492964(ALDH9A1)
+            CSAB: 103230676(ALDH9A1)
+            CATY: 105598281(ALDH9A1)
+            PANU: 101016128 116268495(ALDH9A1)
+            TGE: 112608179(ALDH9A1)
+            MLEU: 105539613(ALDH9A1)
+            RRO: 104670179(ALDH9A1)
+            RBB: 108538368(ALDH9A1)
+            TFN: 117074300(ALDH9A1)
+            PTEH: 111539280(ALDH9A1)
+            CANG: 105505518(ALDH9A1)
+            CJC: 100385191(ALDH9A1)
+            SBQ: 101041228(ALDH9A1)
+            CIMI: 108308298(ALDH9A1)
+            ANAN: 105728501(ALDH9A1)
+            CSYR: 103273649(ALDH9A1)
+            MMUR: 105860496(ALDH9A1)
+            LCAT: 123634927(ALDH9A1)
+            ERUF: 138390918(ALDH9A1)
+            PCOQ: 105806446(ALDH9A1)
+            OGA: 100940587(ALDH9A1)
+            MMU: 56752(Aldh9a1)
+            MCAL: 110291593(Aldh9a1)
+            MPAH: 110321543(Aldh9a1)
+            RNO: 64040(Aldh9a1)
+            MCOC: 116103062(Aldh9a1)
+            ANU: 117716148(Aldh9a1)
+            ASYL: 127697407(Aldh9a1)
+            MMIU: 308425555(ALDH9A1)
+            MUN: 110551797(Aldh9a1)
+            CGE: 100758951(Aldh9a1)
+            MAUA: 101838319(Aldh9a1)
+            PROB: 127223537(Aldh9a1)
+            PLEU: 114689914(Aldh9a1) 114694603 114695271
+            PMAV: 102913414(Aldh9a1)
+            MORG: 121455143(Aldh9a1)
+            MFOT: 126511267
+            AAMP: 119827527(Aldh9a1)
+            CNL: 130874372(Aldh9a1)
+            NGI: 103746122(Aldh9a1)
+            HGL: 101717741(Aldh9a1)
+            CPOC: 100732288(Aldh9a1)
+            CCAN: 109693621(Aldh9a1)
+            DORD: 105989613(Aldh9a1)
+            DSP: 122106062(Aldh9a1)
+            DMER: 138835701(Aldh9a1)
+            PLOP: 125360268(Aldh9a1)
+            NCAR: 124962313
+            SVUL: 306642285(ALDH9A1)
+            MMMA: 107147436(Aldh9a1)
+            ITI: 101956916(Aldh9a1)
+            SCIL: 308651446(ALDH9A1)
+            MAVE: 308264853(ALDH9A1)
+            OCU: 100354540
+            OPI: 101524250(ALDH9A1)
+            OCZ: 121171509(ALDH9A1)
+            TUP: 102490252(ALDH9A1)
+            GVR: 103595312(ALDH9A1)
+            CFA: 478991(ALDH9A1)
+            CLUD: 112643080(ALDH9A1)
+            VVP: 112914316(ALDH9A1)
+            VLG: 121471727(ALDH9A1)
+            NPO: 129515354(ALDH9A1)
+            AML: 100478544(ALDH9A1)
+            UMR: 103658223(ALDH9A1)
+            UAH: 113268692(ALDH9A1)
+            UAR: 123800139(ALDH9A1)
+            ELK: 111151106
+            LLV: 125086052
+            MPUF: 101670514(ALDH9A1)
+            MNP: 132025732(ALDH9A1)
+            MLK: 131815098(ALDH9A1)
+            NVS: 122918401(ALDH9A1)
+            MMAQ: 308356263(ALDH9A1)
+            ORO: 101369155(ALDH9A1)
+            EJU: 114210485(ALDH9A1)
+            ZCA: 113933528(ALDH9A1)
+            MLX: 118014052(ALDH9A1)
+            MANO: 123845908(ALDH9A1)
+            NSU: 110588170(ALDH9A1)
+            LWW: 102729065(ALDH9A1)
+            FCA: 101080506(ALDH9A1)
+            PYU: 121020938(ALDH9A1)
+            PCOO: 112864770(ALDH9A1)
+            PBG: 122476213(ALDH9A1)
+            PVIV: 125155854(ALDH9A1)
+            LRUF: 124509924
+            LGF: 123586352(ALDH9A1)
+            AJU: 106965587
+            PTG: 102951347(ALDH9A1)
+            PPAD: 109276686 109276687(ALDH9A1)
+            PUC: 125925933
+            PLEZ: 122211470(ALDH9A1)
+            HHV: 120223223(ALDH9A1)
+            CCRU: 144228231(ALDH9A1)
+            BTA: 537539(ALDH9A1)
+            BOM: 102268762(ALDH9A1)
+            BIU: 109577815(ALDH9A1)
+            BJV: 133237573(ALDH9A1)
+            BBUB: 102402462(ALDH9A1)
+            BKE: 129656568(ALDH9A1)
+            BBIS: 104997306(ALDH9A1)
+            CHX: 102174989(ALDH9A1)
+            OAS: 101109411(ALDH9A1)
+            BTAX: 128044457(ALDH9A1) 128045524
+            CSUM: 138072933(ALDH9A1)
+            ODA: 120855495(ALDH9A1)
+            CCAD: 122429812(ALDH9A1)
+            MREE: 136176333(ALDH9A1)
+            OVR: 110144632(ALDH9A1)
+            MBEZ: 129541305(ALDH9A1)
+            SSC: 100153809(ALDH9A1)
+            CFR: 102516577(ALDH9A1)
+            CBAI: 105068048(ALDH9A1)
+            CDK: 105092715(ALDH9A1)
+            VPC: 102541141(ALDH9A1)
+            BACU: 103018805(ALDH9A1)
+            BMUS: 118899147(ALDH9A1)
+            LVE: 103080404(ALDH9A1)
+            OOR: 101290165(ALDH9A1)
+            LALB: 132511207(ALDH9A1)
+            GMF: 115847961(ALDH9A1)
+            DDP: 132439008(ALDH9A1)
+            SCOO: 307190303(ALDH9A1)
+            PCRS: 137219624(ALDH9A1)
+            DLE: 111169235(ALDH9A1)
+            PCAD: 102978670(ALDH9A1)
+            PSIU: 116754267(ALDH9A1)
+            PPHC: 136126269(ALDH9A1)
+            NASI: 112397715(ALDH9A1)
+            HAMP: 307049184(ALDH9A1)
+            ECB: 100060577(ALDH9A1)
+            EPZ: 103547344(ALDH9A1)
+            EAI: 106831128(ALDH9A1)
+            MYB: 102242624(ALDH9A1)
+            MYD: 102768395(ALDH9A1)
+            MMYO: 118672934(ALDH9A1)
+            MLF: 102428549(ALDH9A1)
+            MDT: 132220656(ALDH9A1)
+            MYUM: 138996369(ALDH9A1)
+            PKL: 118721740(ALDH9A1)
+            EFUS: 103296559(ALDH9A1)
+            POTS: 308237763(ALDH9A1)
+            MNA: 107537941(ALDH9A1)
+            DRO: 112298789(ALDH9A1)
+            SHON: 118979265(ALDH9A1)
+            AJM: 119065427(ALDH9A1)
+            PDIC: 114512161(ALDH9A1)
+            PHAS: 123818508(ALDH9A1)
+            MMF: 118637299(ALDH9A1)
+            PPAM: 129082069(ALDH9A1)
+            HAI: 109385009(ALDH9A1)
+            RFQ: 117014975(ALDH9A1)
+            RHII: 308487756(ALDH9A1)
+            PALE: 102890956(ALDH9A1)
+            PGIG: 120617722(ALDH9A1)
+            PVP: 105301520(ALDH9A1)
+            RAY: 107512731(ALDH9A1)
+            MJV: 108402717(ALDH9A1)
+            TOD: 119241361(ALDH9A1)
+            SARA: 101548414(ALDH9A1)
+            SFUM: 130018804(ALDH9A1)
+            SETR: 126013406(ALDH9A1)
+            LAV: 100654610(ALDH9A1)
+            TMU: 101357831
+            ETF: 101660372(ALDH9A1)
+            DNM: 101425023(ALDH9A1)
+            MDO: 100016819(ALDH9A1)
+            GAS: 123245877(ALDH9A1)
+            SHR: 100932529(ALDH9A1)
+            AFZ: 127562963
+            PCW: 110202730(ALDH9A1)
+            TVP: 118846363(ALDH9A1)
+            PBRV: 138166217(ALDH9A1)
+            MLAO: 141512721(ALDH9A1)
+            OAA: 100076925(ALDH9A1)
+            TACU: 119938311(ALDH9A1)
+            GGA: 424405(ALDH9A1)
+            PCOC: 116230466(ALDH9A1)
+            MGP: 100546048(ALDH9A1)
+            CJO: 107317241(ALDH9A1)
+            TPAI: 128072499(ALDH9A1)
+            LMUT: 125693339(ALDH9A1)
+            NMEL: 110402617(ALDH9A1)
+            APLA: 101799816(ALDH9A1)
+            AACU: 137859997(ALDH9A1)
+            OJA: 118170696(ALDH9A1)
+            BCLA: 308446932(ALDH9A1)
+            ACYG: 106047784(ALDH9A1)
+            ABRC: 308198847(ALDH9A1)
+            CATA: 118243559(ALDH9A1)
+            AFUL: 116492081(ALDH9A1)
+            TGU: 100225645(ALDH9A1)
+            LSR: 110478928(ALDH9A1)
+            VMC: 128811572(ALDH9A1)
+            VCHA: 128791984(ALDH9A1)
+            AIB: 137479082(ALDH9A1)
+            SCAN: 103823370(ALDH9A1)
+            PMOA: 120512203(ALDH9A1)
+            OTC: 121344258(ALDH9A1)
+            PRUF: 121359756(ALDH9A1)
+            ATRC: 139594130(ALDH9A1)
+            MATE: 118689377(ALDH9A1)
+            MAEN: 136559833(ALDH9A1)
+            GFR: 102035153(ALDH9A1)
+            FAB: 101805672(ALDH9A1)
+            OMA: 130256170(ALDH9A1)
+            PHI: 102099646(ALDH9A1)
+            PMAJ: 107208324(ALDH9A1)
+            CCAE: 111932630(ALDH9A1)
+            CCW: 104695470(ALDH9A1)
+            CBRC: 103612514(ALDH9A1)
+            ACOE: 138114369(ALDH9A1)
+            ETL: 114063532(ALDH9A1)
+            ZAB: 102074492(ALDH9A1)
+            ZLE: 135450781(ALDH9A1)
+            ACHL: 103806597(ALDH9A1)
+            SVG: 106852270(ALDH9A1)
+            MMEA: 130583591(ALDH9A1)
+            LCAI: 146434141(ALDH9A1)
+            HRT: 120756289(ALDH9A1)
+            SATI: 136364746(ALDH9A1)
+            CFAI: 136294406(ALDH9A1)
+            CCIC: 134046691(ALDH9A1)
+            NNT: 104402409(ALDH9A1)
+            SHAB: 115611874(ALDH9A1)
+            POCC: 134155265(ALDH9A1)
+            PECH: 308223631(ALDH9A1)
+            FPG: 101920083(ALDH9A1)
+            FCH: 102058365(ALDH9A1)
+            FRS: 119155561(ALDH9A1)
+            CCRI: 104163762(ALDH9A1)
+            ACUN: 113482682(ALDH9A1)
+            ANOC: 141960805(ALDH9A1)
+            SURA: 141946697(ALDH9A1)
+            TALA: 104368445(ALDH9A1)
+            ACHC: 115348812(ALDH9A1)
+            HALD: 104316564(ALDH9A1)
+            HLE: 104840644(ALDH9A1)
+            AGEN: 126042168
+            HHAR: 128147711(ALDH9A1)
+            BBUT: 142035878(ALDH9A1)
+            GCL: 127018915
+            CSTI: 104560212(ALDH9A1)
+            LDI: 104341112(ALDH9A1)
+            MNB: 103778612(ALDH9A1)
+            DPUB: 104301538(ALDH9A1)
+            PPUS: 135177768(ALDH9A1)
+            IIN: 128969329(ALDH9A1)
+            AVIT: 104270405(ALDH9A1)
+            BRHI: 104496263(ALDH9A1)
+            EGZ: 104132054(ALDH9A1)
+            NNI: 104010385(ALDH9A1)
+            PLEC: 309591433(ALDH9A1)
+            PCRI: 104033069(ALDH9A1)
+            PCAO: 104051486(ALDH9A1)
+            PARX: 142058930(ALDH9A1)
+            PADL: 103914112(ALDH9A1)
+            AFOR: 103893982(ALDH9A1)
+            FGA: 104078039(ALDH9A1)
+            CBOR: 142085125(ALDH9A1)
+            GSTE: 104259204(ALDH9A1)
+            CBOY: 140654014(ALDH9A1)
+            MAME: 142412541(ALDH9A1)
+            CLV: 102087254(ALDH9A1)
+            CNIC: 135996765(ALDH9A1)
+            NMAY: 308043231(ALDH9A1)
+            MUI: 104543235(ALDH9A1)
+            PGUU: 104470352(ALDH9A1)
+            PLET: 104627477(ALDH9A1)
+            EHS: 104504155(ALDH9A1)
+            CMAC: 104474432(ALDH9A1)
+            CUCA: 104058350(ALDH9A1)
+            PCUR: 138723543(ALDH9A1)
+            TEO: 104375266(ALDH9A1)
+            BREG: 104630005(ALDH9A1)
+            GAME: 129209267(ALDH9A1)
+            OHA: 104333710(ALDH9A1)
+            ACAR: 104528703(ALDH9A1)
+            CEUR: 306723655(ALDH9A1)
+            CPEA: 104392904(ALDH9A1)
+            HEK: 139799393(ALDH9A1)
+            CVF: 104293413(ALDH9A1)
+            RTD: 128913600(ALDH9A1)
+            CRID: 134519354(ALDH9A1)
+            LMIC: 141747053(ALDH9A1)
+            NARQ: 141467188(ALDH9A1)
+            AAM: 106494013(ALDH9A1)
+            AROW: 112975020(ALDH9A1)
+            NPD: 112950395(ALDH9A1)
+            TGT: 104578432(ALDH9A1)
+            DNE: 112983696(ALDH9A1)
+            SCAM: 104142675(ALDH9A1)
+            ASN: 102375346(ALDH9A1)
+            AMJ: 102576324(ALDH9A1)
+            CPOO: 109307135(ALDH9A1)
+            GGN: 109305349(ALDH9A1)
+            PSS: 102457679(ALDH9A1)
+            CIZ: 142017851(ALDH9A1)
+            CMY: 102933952(ALDH9A1)
+            CCAY: 125641070(ALDH9A1)
+            LKP: 140915873(ALDH9A1)
+            NDS: 141992182(ALDH9A1)
+            DCC: 119859999(ALDH9A1)
+            CPIC: 101934924(ALDH9A1)
+            TST: 117881335(ALDH9A1)
+            EOB: 135882514(ALDH9A1)
+            CABI: 116839902(ALDH9A1)
+            MRV: 120370350(ALDH9A1)
+            EMQ: 137142991(ALDH9A1)
+            ACS: 100555336(aldh9a1)
+            ASAO: 132774302(ALDH9A1)
+            PVT: 110089732(ALDH9A1)
+            SUND: 121929230
+            PBI: 103056986(ALDH9A1)
+            PMUR: 107301157(ALDH9A1)
+            CTIG: 120300230(ALDH9A1)
+            TSR: 106553466(ALDH9A1)
+            PGUT: 117661250(ALDH9A1)
+            PCAE: 139314897
+            APRI: 131194855
+            PTEX: 113448144(ALDH9A1)
+            NSS: 113425065 113425084
+            VKO: 123028003(ALDH9A1)
+            PMUA: 114598470(ALDH9A1)
+            PRAF: 128415159(ALDH9A1)
+            ZVI: 118078513(ALDH9A1)
+            HCG: 128323775(ALDH9A1)
+            GJA: 107106980 107118664(ALDH9A1)
+            STOW: 125433300(ALDH9A1)
+            EMC: 129324783 129324901 129330169
+            XLA: 379229(aldh9a1.S)
+            XTR: 448752(aldh9a1)
+            NPR: 108798628(ALDH9A1)
+            RTEM: 120945531(ALDH9A1)
+            ACAT: 141103350(ALDH9A1)
+            PADS: 140336786(ALDH9A1)
+            BBUF: 120990494(ALDH9A1)
+            BGAR: 122938711(ALDH9A1)
+            DTC: 141066687(ALDH9A1)
+            HSQ: 130275525(ALDH9A1)
+            PCOB: 134957975(ALDH9A1)
+            PWL: 138292755(ALDH9A1)
+            MUO: 115471969(ALDH9A1)
+            GSH: 117367636(ALDH9A1)
+            DRE: 100005587(aldh9a1a.1) 100006238(aldh9a1a.2) 399481(aldh9a1b)
+            DAES: 130233608 130233609 130240819(aldh9a1b)
+            SRX: 107719265(aldh9a1) 107731138 107745793
+            SANH: 107668102 107681718 107695268
+            SGH: 107549103(aldh9a1) 107585917 107593789
+            CCAR: 109061928(aldh9a1a.1) 109093818(aldh9a1b)
+            CAUA: 113046048 113069931 113107227
+            CGIB: 127951035 127963451 128018744
+            PTET: 122350862 122360208(aldh9a1b)
+            LROH: 127169692(aldh9a1a.1) 127180362(aldh9a1b)
+            GRF: 141286771(aldh9a1a.1) 141345033(aldh9a1b)
+            OMC: 131526279(aldh9a1b) 131545954(aldh9a1a.1)
+            PPRM: 120471402(aldh9a1b) 120482966 120483018(aldh9a1a.1)
+            RKG: 130086192(aldh9a1a.1) 130096956(aldh9a1b)
+            SCEP: 307161120(aldh9a1b) 307173694(aldh9a1a.1)
+            PPHX: 306998269(aldh9a1b) 307011918(aldh9a1a.1)
+            MAMB: 125250605(aldh9a1b) 125279352(aldh9a1a.1)
+            CIDE: 127501951 127517564
+            CERY: 137003107(aldh9a1b) 137026346(aldh9a1a.1)
+            MASI: 127414608 127424099 127441089 127442640
+            TROS: 130554689(aldh9a1b) 130568025
+            TDW: 130417688(aldh9a1b) 130439923(aldh9a1a.1)
+            MANU: 129414195 129414196 129442685(aldh9a1b) 141348942 141363312
+            PDAB: 135729279(aldh9a1a.1) 135729294 135750121(aldh9a1b)
+            IPU: 100304680(aldh9a1a.1) 108267615(aldh9a1b)
+            IFU: 128607960(aldh9a1a.1) 128609742(aldh9a1b)
+            PHYP: 113534319(aldh9a1) 113540404
+            SMEO: 124387435(aldh9a1b) 124400405(aldh9a1a.1)
+            TFD: 113649154(aldh9a1b) 113655774(aldh9a1a.1)
+            TVC: 132848237(aldh9a1b) 132853470(aldh9a1a.1)
+            CGAR: 128530035(aldh9a1a.1) 128530409(aldh9a1b)
+            NGRA: 132891253(aldh9a1b) 132893204(aldh9a1a.1)
+            TRN: 134312139(aldh9a1b) 134318191(aldh9a1a.1)
+            AMEX: 103023076(aldh9a1b) 125806057(aldh9a1a.1)
+            CMAO: 118813734(aldh9a1a.1) 118826290(aldh9a1b)
+            EEE: 113570097 113581120
+            CHAR: 105891333(aldh9a1b) 105900887 105900888
+            SPIL: 134070500(aldh9a1b) 134102647 134102650
+            ASAD: 121678498(aldh9a1b) 121724938 121724939
+            TRU: 101062653(aldh9a1b) 101068320
+            TFS: 130528117 130538401(aldh9a1b)
+            TNG: GSTEN00001095G001 GSTEN00012851G001 GSTEN00013360G001
+            NCC: 104949684 104957497(aldh9a1)
+            TBEN: 117488682(aldh9a1b) 117491002(aldh9a1a.1)
+            CGOB: 115006566(aldh9a1) 115022391
+            PGEO: 117445033 117462240(aldh9a1b)
+            GACU: 117545470(aldh9a1b) 117559030(aldh9a1a.1)
+            EMAC: 134866593(aldh9a1b) 134869107(aldh9a1a.1)
+            ELY: 117254436 117254503 117272275(aldh9a1b)
+            EFO: 125895315 125895316 125902067(aldh9a1b)
+            PLEP: 121941337 121951599(aldh9a1b)
+            SLUC: 116039685 116045793(aldh9a1b)
+            SVIT: 144526836(aldh9a1b) 144527061
+            ECRA: 117953527 117953994(aldh9a1b)
+            ESP: 116696438 116699766
+            PFLV: 114564803 114567870
+            PFLT: 120563116 120568282(aldh9a1b)
+            GAT: 120815650(aldh9a1b) 120823514 120823517
+            PPUG: 119209085(aldh9a1b) 119216616(aldh9a1a.1)
+            AFB: 129094263(aldh9a1a.1) 129112635(aldh9a1b)
+            CLUM: 117730125(aldh9a1a.1) 117746252(aldh9a1b)
+            PSWI: 130194001(aldh9a1a.1) 130198570(aldh9a1b)
+            CANA: 137779597(aldh9a1b) 137793710(aldh9a1a.1)
+            TBU: 306738982(aldh9a1a.1) 306753261(aldh9a1b)
+            CVE: 137866026(aldh9a1b) 137870548(aldh9a1a.1)
+            AMIR: 142955907(aldh9a1b) 142967872(aldh9a1a.1)
+            MSAM: 119901224 119902372(aldh9a1b) 119915248
+            SCHU: 122877642 122887538(aldh9a1b)
+            EARM: 139287485(aldh9a1a.1) 139296519(aldh9a1b)
+            CUD: 121512793(aldh9a1a.1) 121520033(aldh9a1b)
+            SPUL: 138607339(aldh9a1a.1) 138611469(aldh9a1b)
+            LMIX: 132958227(aldh9a1a.1) 132978883(aldh9a1b)
+            HTC: 141788973 141804352(aldh9a1b)
+            ALAT: 119011614(aldh9a1b) 119029163(aldh9a1a.1)
+            ASTR: 137599119(aldh9a1a.1) 137611913
+            PKLU: 139203011 139214014(aldh9a1b)
+            LCO: 104921743 104935074
+            AMMM: 307254771(LOC307254771) 307255316(aldh9a1b)
+            MZE: 101480450(aldh9a1b) 101486789 106676834
+            ONL: 100703463 100707441 102082725 109194280 109196929
+            OAU: 116331995(aldh9a1b) 116334433(aldh9a1a.1) 116334435 116334439
+            OLA: 100049493(aldh9a1) 101155544
+            OML: 112147259(aldh9a1b) 112150670(aldh9a1a.1)
+            CSAI: 133453074(aldh9a1b) 133457960
+            XMA: 102221886 102234230
+            XCO: 114145904 114151030
+            XHE: 116721132 116726383
+            PRET: 103463999(aldh9a1a.1) 103479006(aldh9a1b)
+            PFOR: 103139831(aldh9a1) 103140077
+            PLAI: 106936229(aldh9a1) 106954306
+            PMEI: 106928206(aldh9a1a.1) 106930841(aldh9a1b)
+            GAF: 122838345(aldh9a1a.1) 122841585(aldh9a1b)
+            PPRL: 129362015(aldh9a1b) 129379695(aldh9a1a.1)
+            CVG: 107083604 107091527(aldh9a1)
+            CTUL: 119776054(aldh9a1b) 119787723(aldh9a1a.1)
+            GMU: 124869680(aldh9a1b) 124873311(aldh9a1a.1)
+            NFU: 107384405 107387362
+            KMR: 108238305(aldh9a1b) 108246250(aldh9a1a.1)
+            ALIM: 106527178 106529303(aldh9a1)
+            NWH: 119415014(aldh9a1b) 119430681
+            LTU: 140269270(aldh9a1b) 140305788 140312427
+            TBT: 306758341(aldh9a1b)
+            MCEP: 125009774(aldh9a1a.1) 125010532(aldh9a1b)
+            AOCE: 111576143(aldh9a1a.1) 111587224(aldh9a1b)
+            EJA: 138199063(aldh9a1a.1) 138207389(aldh9a1b)
+            BFRE: 138633317(aldh9a1b) 138633469(aldh9a1a.1)
+            LCF: 108878969(aldh9a1a.1) 108883809(aldh9a1b)
+            CSEM: 103395824 103398401
+            POV: 109625726(aldh9a1) 109643918
+            SSEN: 122774348(aldh9a1b) 122780333(aldh9a1a.1)
+            SSOE: 131458513(aldh9a1b) 131466122(aldh9a1a.1)
+            HHIP: 117759770(aldh9a1a.1) 117778156(aldh9a1b)
+            HSP: 118117824(aldh9a1b) 118121327(aldh9a1a.1)
+            PPLT: 128448458(aldh9a1a.1) 128454089(aldh9a1b)
+            SMAU: 118310541(aldh9a1b) 118317948(aldh9a1a.1)
+            SDU: 111228945 111231960
+            SLAL: 111662617(aldh9a1) 111670534
+            XGL: 120790502(aldh9a1a.1) 120799386(aldh9a1b)
+            HCQ: 109516943 109521205
+            SSCV: 125975329 125985388
+            SBIA: 133503009(aldh9a1a.1) 133510408(aldh9a1b)
+            PEE: 133406426(aldh9a1a.1) 133412149(aldh9a1b)
+            PTAO: 133480294(aldh9a1a.1) 133488619(aldh9a1b)
+            BPEC: 110154734(aldh9a1) 110173534
+            ENY: 140353684(aldh9a1a.1) 140356304(aldh9a1b) 140372678
+            BSPL: 114844019(aldh9a1b) 114853357(aldh9a1a.1)
+            SJO: 128361753(aldh9a1a.1) 128369091(aldh9a1b)
+            SSCO: 133984320(aldh9a1a.1) 133990261(aldh9a1b)
+            TTY: 137188307(aldh9a1a.1) 137193847(aldh9a1b)
+            GMH: 115549678 115555758(aldh9a1)
+            ZFA: 307231209(aldh9a1a.1) 307237598(aldh9a1b)
+            SASA: 100195073(aldh9a1)
+            STRU: 115157269(aldh9a1b) 115158685(aldh9a1a.1)
+            OTW: 112251350(aldh9a1a.1) 112260713(aldh9a1b)
+            OMY: 110524695(aldh9a1a.1)
+            OGO: 123996681(aldh9a1a.1) 124009501(aldh9a1b)
+            ONE: 115108629(aldh9a1) 115114631
+            OKI: 109874841 109902815
+            OKE: 118393555(aldh9a1a.1) 118401913(aldh9a1b)
+            OMM: 135511846(aldh9a1b) 135513136(aldh9a1a.1)
+            OCLA: 139387332 139409447
+            SALP: 111956650 111975454
+            SNH: 120054983(aldh9a1a.1) 120056049(aldh9a1b)
+            SFON: 129810786(aldh9a1a.1) 129813815(aldh9a1b)
+            CCLU: 121533848 121535589(aldh9a1b)
+            ELS: 105021913 105030670(aldh9a1)
+            OEP: 134012841 134036045(aldh9a1b)
+            SFM: 108935320 108935571
+            PKI: 111834917(aldh9a1)
+            AANG: 118225547(aldh9a1a.1)
+            AROT: 135253868(aldh9a1a.1)
+            CCOG: 133127503(aldh9a1a.1)
+            LOC: 102690012(aldh9a1)
+            PSPA: 121326944
+            ARUT: 117414144
+            PSEX: 120515228(aldh9a1a.1)
+            LCM: 102350441(ALDH9A1)
+            CMK: 103180031(aldh9a1a.1)
+            RTP: 109934140(aldh9a1a.1)
+            CPLA: 122554585
+            CPUN: 140479653(aldh9a1a.1)
+            HOC: 132818970(aldh9a1a.1)
+            SCAU: 119964866
+            LERI: 129701198(aldh9a1a.1)
+            HAKA: 140737235
+            PMRN: 116944976(ALDH9A1)
+            LRJ: 133341845(ALDH9A1)
+            MGLT: 137432805(ALDH9A1)
+            BFO: 118422089
+            BBEL: 109466188
+            CIN: 100175707
+            AMEN: 145913225(LOC145913225)
+            SCLV: 120327504
+            CLEP: 143469793
+            SPU: 115918585 580956 583864
+            LPIC: 129277163 129278319
+            LVG: 121429090 121429151
+            AJJ: 139963390 139963556
+            APLC: 110988120(LOC110988120)
+            PMIN: 119720729
+            ARUN: 117302874
+            AAMU: 139948431
+            AFIL: 140166571
+            AJC: 117106271
+            SKO: 100373270
+            PFLL: 139114435
+            SGRE: 126364944
+            IEL: 124158770(LOC124158770)
+            HAMR: 139691806
+            DPX: DAPPUDRAFT_302871
+            DMK: 116918997
+            DPZ: 124344155
+            DCAR: 130703588
+            LSM: 121116498
+            TCF: 131890186
+            PVM: 113817093
+            PJA: 122249287(LOC122249287)
+            PCHN: 125024670
+            PMOO: 119579016
+            HAME: 121858672
+            PCLA: 123751131 123767126
+            CQD: 128701165
+            PTRU: 123515200
+            SPRM: 135093019
+            ESN: 126985858
+            MNZ: 135226539
+            MRJ: 136832278
+            PORN: 139759889
+            CBRM: 145398966
+            OOT: 143022425
+            HAZT: 108664939
+            PPOI: 119110450 119110456
+            DSV: 119442151
+            DALB: 135917001
+            RSAN: 119387793 119397029
+            CSCU: 111642601
+            CVS: 136969160
+            PTEP: 107456012
+            ABRU: 129981061
+            UDV: 129222163
+            SDM: 118198540(LOC118198540)
+            LPOL: 106468030
+            CEL: CELE_F42G9.5(alh-11) CELE_Y69F12A.2(alh-12)
+            CBR: CBG_09190(Cbr-alh-12) CBG_15207(Cbr-alh-11)
+            CRQ: GCK72_009036 GCK72_011875
+            NAI: NECAME_04500 NECAME_09317
+            BMY: BM_BM4035(Bma-alh-11)
+            LOA: LOAG_02927
+            HRO: HELRODRAFT_112795
+            LGI: LOTGIDRAFT_139335
+            PVUL: 126832027
+            PCAN: 112564937
+            LSAX: 138982054
+            BARL: 143275282
+            BGT: 106072008
+            GAE: 121381337
+            HRF: 124146729
+            HRJ: 124264878
+            HASI: 137256118
+            HCRA: 139464850
+            CRG: 105326193
+            CANU: 128162343
+            CVN: 111112920 111115614
+            OED: 130050972
+            MYI: 110463364
+            PMAX: 117344030
+            AIRR: 138314650
+            YBA: 132553623 132565211
+            MCAF: 127731074
+            MMER: 123531280 128546597
+            RPHI: 132752550
+            DPOL: 127877684
+            MAEA: 128228880
+            OBI: 106875644
+            OSN: 115225913
+            LJP: 135477483
+            LAK: 106174689(LOC106174689)
+            SMM: Smp_210440
+            SHX: MS3_00009869(ALDH9A1_3)
+            OVI: T265_08551
+            LLON: 135500272
+            WSB: 137395212
+            NVE: 5497838 5505711
+            EPA: 110231719
+            ATEN: 116300320
+            ADF: 107327307
+            AMIL: 114969260
+            AMUA: 136930866
+            MCAZ: 138021286
+            MFOO: 137993075
+            PDAM: 113684365
+            SPIS: 111332314
+            OPG: 144664032(LOC144664032)
+            DGT: 114518896
+            XEN: 124439653
+            HMG: 100205388(LOC100205388)
+            HSY: 130612661
+            RES: 135693315
+            TAD: TRIADDRAFT_21102
+            CCLM: 134191072
+REFERENCE   PMID:10702312
+  AUTHORS   Vaz FM, Fouchier SW, Ofman R, Sommer M, Wanders RJ
+  TITLE     Molecular and biochemical characterization of rat gamma-trimethylaminobutyraldehyde dehydrogenase and evidence for the involvement of human aldehyde dehydrogenase 9 in carnitine biosynthesis.
+  JOURNAL   J Biol Chem 275:7390-4 (2000)
+            DOI:10.1074/jbc.275.10.7390
+  SEQUENCE  [rno:64040]
+///
+
+ENTRY       K00192                      KO
+SYMBOL      cdhA
+NAME        anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit alpha [EC:1.2.7.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00422  Acetyl-CoA pathway, CO2 => acetyl-CoA
+REACTION    R07157  carbon-monoxide,water:ferredoxin oxidoreductase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00192  cdhA; anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit alpha
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.4  anaerobic carbon monoxide dehydrogenase
+                 K00192  cdhA; anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit alpha
+DBLINKS     COG: COG1152
+            GO: 0043885
+GENES       DAU: Daud_0105
+            MJA: MJ_0153
+            MFE: Mefer_0203
+            MVU: Metvu_1187
+            MFS: MFS40622_0120
+            MIF: Metin_1030
+            MJH: JH146_0004
+            MESG: MLAUSG7_1297(cdhA)
+            MESA: MLASG1_0903(cdhA)
+            MIG: Metig_1381
+            MMP: MMP0985(cdhA)
+            MMQ: MmarC5_0805
+            MMX: MmarC6_1673
+            MMZ: MmarC7_0227
+            MMD: GYY_05750
+            MMAK: MMKA1_10980(cdhA) MMKA1_11410(cdhA)
+            MMAO: MMOS7_10770(cdhA)
+            MMAD: MMJJ_00060
+            MAE: Maeo_0475 Maeo_1174
+            MVN: Mevan_0311
+            MMVI: ACS5L2_04590(cdhA)
+            MOK: Metok_0747
+            MEAX: Mjas_03600(cdhA)
+            METF: CFE53_02830(cdhA)
+            MTH: MTH_1708
+            MMG: MTBMA_c02870(cdhA1) MTBMA_c14200(cdhA2) MTBMA_c14210(cdhA3)
+            MWO: MWSIV6_0249(cdhA1) MWSIV6_0986(cdhA3)
+            METC: MTCT_1561
+            METE: tca_00999 tca_01655
+            METK: FVF72_03125(cdhA) FVF72_06415 FVF72_06420
+            MTHM: FZP57_01125(cdhA)
+            METJ: FZP68_03850
+            MARO: MarbSA_08810
+            MEL: Metbo_0462
+            MEW: MSWAN_1934
+            METH: MBMB1_1565(cdhA)
+            MFC: BRM9_0801(cdhA)
+            MFI: DSM1535_0763(cdhA)
+            MCUB: MCBB_1821(cdhA)
+            MSUB: BK009_06810
+            METN: BK008_02455
+            METT: CIT01_07270(cdhA)
+            METO: CIT02_10120(cdhA)
+            MEME: HYG87_06525 HYG87_07900(cdhA)
+            MFEG: GCM10025860_01030
+            MEER: NKF70_04640(cdhA)
+            MRID: FGU46_07070(cdhA)
+            MEAC: ACBM69_05945(cdhA)
+            MFV: Mfer_0527
+            MSOC: JCM10723_02270(cdhA)
+            MKA: MK0717(cdhA_1) MK0719(cdhA_1)
+            AFU: AF_1100 AF_2397
+            AFG: AFULGI_00011970 AFULGI_00026580
+            AVE: Arcve_1121
+            AST: Asulf_02029
+            FPL: Ferp_0731
+            GAC: GACE_0359
+            GAH: GAH_01139
+            MBA: Mbar_A0204 Mbar_A0434
+            MBY: MSBRM_0628 MSBRM_2755
+            MBW: MSBRW_0567 MSBRW_0792
+            MBAR: MSBR2_1750 MSBR2_2713
+            MBAK: MSBR3_2715 MSBR3_2955
+            MAC: MA_1016(cdhA) MA_3860(cdhA) MA_4399(cdhA)
+            MMA: MM_0684 MM_2089
+            MMAZ: MmTuc01_0700
+            MMJ: MSMAS_0630 MSMAS_2596
+            MMAC: MSMAC_0632 MSMAC_1824
+            MVC: MSVAZ_0995 MSVAZ_3017
+            MEK: MSKOL_0967 MSKOL_3020
+            MLS: MSLAZ_0649
+            METM: MSMTP_0687 MSMTP_0695 MSMTP_1309
+            MEF: MSWH1_0796
+            MEQ: MSWHS_0848
+            MSJ: MSSAC_3454 MSSAC_3597 MSSAC_4086
+            MSZ: MSSIH_2982 MSSIH_3137 MSSIH_3621
+            MSW: MSSIT_3039 MSSIT_3208 MSSIT_3674
+            MTHR: MSTHT_2340
+            MTHE: MSTHC_0940
+            MHOR: MSHOH_0739 MSHOH_3260
+            MFZ: AOB57_003735(cdhA)
+            MHAB: RSJ42_01790(cdhA) RSJ42_12460(cdhA)
+            METW: AAY43_05885
+            MMAJ: ACSAZL_02655(cdhA) ACSAZL_10170(cdhA) ACSAZL_22150(cdhA)
+            MSDS: ACSAZK_06245(cdhA) ACSAZK_06285(cdhA) ACSAZK_17205(cdhA)
+            MBU: Mbur_0858
+            MMET: MCMEM_0990
+            MELO: J7W08_03300(cdhA)
+            MMAP: ACR3I3_00845(cdhA) ACR3I3_09890(cdhA)
+            MSEL: KDK67_10045(cdhA)
+            MMH: Mmah_1166
+            MHAZ: BHR79_07705
+            MPOT: BKM01_03950
+            MEV: Metev_0426
+            MZH: Mzhil_1137
+            MPY: Mpsy_2895
+            MZI: HWN40_08225(cdhA)
+            MMAV: RE476_02125(cdhA)
+            MSEB: RE474_12020(cdhA)
+            MEZK: V7O59_14880(cdhA)
+            MHZ: Metho_0975
+            MTP: Mthe_0292
+            MCJ: MCON_1332(cdhA)
+            MHI: Mhar_0789 Mhar_2328
+            MHU: Mhun_0690
+            MRTJ: KHC33_09830(cdhA)
+            MBN: Mboo_1373
+            MFO: Metfor_1721
+            RCI: LRC456(cdhA)
+            MJK: N2V74_06575(cdhA)
+            MELU: MTLP_07180
+            BARC: AOA65_0464(cdhA2)
+            BARB: AOA66_1428(cdhA2)
+            AG: AAC44650(cdhA)
+REFERENCE   PMID:8955306
+  AUTHORS   Maupin-Furlow JA, Ferry JG
+  TITLE     Analysis of the CO dehydrogenase/acetyl-coenzyme A synthase operon of Methanosarcina thermophila.
+  JOURNAL   J Bacteriol 178:6849-56 (1996)
+            DOI:10.1128/JB.178.23.6849-6856.1996
+  SEQUENCE  [ag:AAC44650]
+///
+
+ENTRY       K00193                      KO
+SYMBOL      cdhC
+NAME        acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit beta [EC:2.3.1.169]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00422  Acetyl-CoA pathway, CO2 => acetyl-CoA
+REACTION    R09096  
+            R10219  
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00193  cdhC; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit beta
+            Enzymes [BR:ko01000]
+             2. Transferases
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.169  CO-methylating acetyl-CoA synthase
+                 K00193  cdhC; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit beta
+DBLINKS     COG: COG1614
+            GO: 0043884
+GENES       DAU: Daud_0111
+            MJA: MJ_0152 MJ_0156
+            MFE: Mefer_0200
+            MVU: Metvu_0967 Metvu_1184
+            MFS: MFS40622_0117 MFS40622_0121
+            MIF: Metin_0081 Metin_1228
+            MJH: JH146_0001 JH146_0005
+            MESG: MLAUSG7_0548(cdhC) MLAUSG7_1300(cdhC)
+            MESA: MLASG1_0247(cdhC) MLASG1_0900(cdhC)
+            MIG: Metig_1378 Metig_1382
+            MMP: MMP0983(cdhB)
+            MMQ: MmarC5_0803
+            MMX: MmarC6_1675
+            MMZ: MmarC7_0225
+            MMD: GYY_05740
+            MMAK: MMKA1_11390(cdhC)
+            MMAO: MMOS7_10750(cdhC)
+            MMAD: MMJJ_00080
+            MAE: Maeo_1171
+            MVN: Mevan_0309
+            MMVI: ACS5L2_04580(cdhC)
+            MOK: Metok_0742 Metok_0743
+            MEAX: Mjas_03580(cdhC) Mjas_03585(acsB)
+            METF: CFE53_00285(cdhC) CFE53_03765(cdhC)
+            MTH: MTH_1710
+            MMG: MTBMA_c02890(cdhC)
+            MWO: MWSIV6_0251(cdhC)
+            METC: MTCT_1563
+            METE: tca_01657
+            METK: FVF72_03115(cdhC)
+            MTHM: FZP57_01135(cdhC)
+            METJ: FZP68_06140(cdhC)
+            MARO: MarbSA_08790
+            MEL: Metbo_0464
+            MEW: MSWAN_1932
+            METH: MBMB1_1563(cdhC)
+            MFC: BRM9_0799(cdhC)
+            MFI: DSM1535_0761(cdhC)
+            MCUB: MCBB_1819(cdhC)
+            MSUB: BK009_06800
+            METN: BK008_02445
+            METT: CIT01_07280(cdhC)
+            METO: CIT02_10130(cdhC)
+            MEME: HYG87_07910(cdhC)
+            MFEG: GCM10025860_01010
+            MEER: NKF70_04630(cdhC)
+            MRID: FGU46_07080(cdhC)
+            MEAC: ACBM69_05955(cdhC)
+            MFV: Mfer_0525
+            MSOC: JCM10723_02250(cdhC)
+            MKA: MK0720(cdhC)
+            AFU: AF_0379
+            AFG: AFULGI_00003790
+            AVE: Arcve_1123
+            AST: Asulf_02027 Asulf_02202
+            FPL: Ferp_0733 Ferp_0929
+            GAC: GACE_0357 GACE_1720
+            GAH: GAH_00919 GAH_01141
+            MBA: Mbar_A0202 Mbar_A0432
+            MBY: MSBRM_0626 MSBRM_2757
+            MBW: MSBRW_0569 MSBRW_0794
+            MBAR: MSBR2_1752 MSBR2_2715
+            MBAK: MSBR3_2713 MSBR3_2953
+            MAC: MA_1014(cdhC) MA_3862(cdhC)
+            MMA: MM_0686 MM_2087
+            MMAZ: MmTuc01_0702
+            MMJ: MSMAS_0628 MSMAS_2598
+            MMAC: MSMAC_0630 MSMAC_1822
+            MVC: MSVAZ_0993 MSVAZ_3015
+            MEK: MSKOL_0965 MSKOL_3022
+            MLS: MSLAZ_0647
+            METM: MSMTP_0685 MSMTP_0693
+            MEF: MSWH1_0794
+            MEQ: MSWHS_0846
+            MSJ: MSSAC_3456 MSSAC_3599
+            MSZ: MSSIH_2984 MSSIH_3139
+            MSW: MSSIT_3042 MSSIT_3210
+            MTHR: MSTHT_2338
+            MTHE: MSTHC_0942
+            MHOR: MSHOH_0737 MSHOH_3262
+            MFZ: AOB57_003745(cdhC)
+            MHAB: RSJ42_01800(cdhC) RSJ42_12470(cdhC)
+            METW: AAY43_05875
+            MMAJ: ACSAZL_02645(cdhC) ACSAZL_10180(cdhC)
+            MSDS: ACSAZK_06255(cdhC) ACSAZK_06295(cdhC)
+            MBU: Mbur_0860
+            MMET: MCMEM_0992
+            MELO: J7W08_03310(cdhC)
+            MMAP: ACR3I3_09880(cdhC)
+            MSEL: KDK67_10035(cdhC)
+            MMH: Mmah_1168
+            MHAZ: BHR79_07695
+            MPOT: BKM01_03940
+            MEV: Metev_0424
+            MZH: Mzhil_1135
+            MPY: Mpsy_2893
+            MZI: HWN40_08235(cdhC)
+            MMAV: RE476_02135(cdhC)
+            MSEB: RE474_12030(cdhC)
+            MEZK: V7O59_14870(cdhC)
+            MHZ: Metho_0977
+            MEHF: MmiHf6_01230
+            MEES: MmiEs2_08400
+            MTP: Mthe_0290
+            MCJ: MCON_1330(cdhC) MCON_1942(cdhC)
+            MHI: Mhar_0791 Mhar_2326
+            MHU: Mhun_0688
+            MRTJ: KHC33_09840(cdhC)
+            MBG: BN140_2375(acsB)
+            MEMA: MMAB1_3162
+            MBN: Mboo_1196 Mboo_1371
+            MFO: Metfor_1453 Metfor_1719
+            MPL: Mpal_0803
+            RCI: LRC459(cdhC)
+            MELU: MTLP_05360
+            MER: MMINT_19140
+            BARC: AOA65_0452(cdhC2)
+            BARB: AOA66_1430(cdhC2)
+            LOB: NEF87_001879
+            AG: AAC44652(cdhC)
+REFERENCE   PMID:8955306
+  AUTHORS   Maupin-Furlow JA, Ferry JG
+  TITLE     Analysis of the CO dehydrogenase/acetyl-coenzyme A synthase operon of Methanosarcina thermophila.
+  JOURNAL   J Bacteriol 178:6849-56 (1996)
+            DOI:10.1128/JB.178.23.6849-6856.1996
+  SEQUENCE  [ag:AAC44652]
+///
+
+ENTRY       K00194                      KO
+SYMBOL      cdhD, acsD
+NAME        acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta [EC:2.1.1.245]
+PATHWAY     map00680  Methane metabolism
+            map00720  Other carbon fixation pathways
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00377  Reductive acetyl-CoA pathway (Wood-Ljungdahl pathway)
+            M00422  Acetyl-CoA pathway, CO2 => acetyl-CoA
+REACTION    R09096  
+            R10219  
+            R10243  
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00720 Other carbon fixation pathways
+                K00194  cdhD, acsD; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta
+               00680 Methane metabolism
+                K00194  cdhD, acsD; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta
+            Enzymes [BR:ko01000]
+             2. Transferases
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.245  5-methyltetrahydrosarcinapterin---corrinoid/iron-sulfur protein Co-methyltransferase
+                 K00194  cdhD, acsD; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta
+DBLINKS     COG: COG2069
+GENES       DLM: DPPLL_26610
+            DGL: LA52FAK_11080
+            DBK: DGMP_17910
+            DOL: Dole_3186
+            DAL: Dalk_0679
+            DAT: HRM2_16690(cdhD)
+            DTO: TOL2_C11830(cdhD)
+            DOV: DSCO28_59750
+            DWD: DSCW_28510
+            DALK: DSCA_26700
+            DVR: Dvar_69800
+            DML: Dmul_30830(cdhD)
+            DLI: dnl_32620(cdhD)
+            DMM: dnm_013290(cdhD)
+            DEK: DSLASN_16740
+            DAO: Desac_1965
+            DTI: Desti_5164
+            SFU: Sfum_2567
+            DAX: FDQ92_06250
+            DBR: Deba_0243
+            DMP: FAK_42030
+            KST: KSMBR1_1320(acsD)
+            BROC: IPI25_11055
+            BPIT: BPIT_02190
+            JET: L3J17_07125
+            VAI: BU251_04950
+            TPI: TREPR_3066
+            TAZ: TREAZ_1647
+            TYE: THEYE_A1472
+            TOB: V4D31_06830
+            TAUT: V4D30_05220
+            DTP: JZK55_05460
+            CLJ: CLJU_c37580
+            CAH: CAETHG_1611(acsD)
+            CSQ: CSCA_4548
+            CCK: Ccar_18800
+            CDRK: B9W14_22265
+            CLOS: DMR38_18735
+            CLOO: RCG18_05045(acsD)
+            HLQ: ACHF1L_12965(acsD)
+            RUM: CK1_12660
+            RGV: NQ502_01495(acsD)
+            DSY: DSY1648
+            DHD: Dhaf_2793
+            DDH: Desde_2251
+            DDL: Desdi_1917
+            DMT: DESME_07350
+            DNS: ACHOLT_13750
+            DESD: AusDCA_1694
+            DELO: DESULF6_22000
+            DOR: Desor_3269
+            DAI: Desaci_2970
+            DMI: Desmer_2531
+            DED: DHBDCA_p227(acsD)
+            DEC: DCF50_p287(acsD)
+            DRS: DEHRE_00720
+            DEHA: AAH944_00410(acsD)
+            PTH: PTH_1003(CdhD)
+            DAE: Dtox_1275
+            DKU: Desku_1488
+            FWA: DCMF_05845
+            AACX: DEACI_2515
+            PHOS: ABFY19_08995
+            TJR: TherJR_1160
+            DGI: Desgi_2048
+            DESL: ABDB91_07875
+            ELM: ELI_3606
+            EMT: CPZ25_018690
+            ELIM: B2M23_08385
+            AWO: Awo_c10710(acsD)
+            AWI: CHL1_002706
+            AMAJ: ACIUZZ_15225(acsD)
+            ACAG: ACIZ62_14345(acsD)
+            ALKA: J0B03_11250
+            CTHM: CFE_1662
+            ROB: CK5_28670
+            BYL: A4V09_05465
+            BHAN: CGC63_07965
+            BLAU: DQQ01_09720
+            BPRO: PMF13cell1_04282(acsD)
+            BCOC: BLCOC_33100(acsD)
+            BLAB: EYS05_16720
+            BLIQ: INP51_05960
+            BWX: NQ550_13505(acsD)
+            BMAS: LK422_06260
+            BLAR: LC508_02770
+            BLUI: Blut17040_19200(acsD)
+            BHV: BLHYD_15420(acsD)
+            QDO: H9Q78_01465
+            WHJ: H9Q79_03160
+            MFOR: NQ534_19155(acsD)
+            AHAD: FRZ06_02590
+            AMT: Amet_2025
+            CACE: CACET_c10290(acsD)
+            CFM: BJL90_11120
+            GFE: Gferi_06330
+            PBIF: KXZ80_13915
+            PSOR: RSJ16_15725
+            CDF: CD630_07250
+            PDC: CDIF630_00841(acsD)
+            CDC: CD196_0671
+            CDL: CDR20291_0652
+            PDF: CD630DERM_07250
+            ROC: HF520_11275
+            RIL: CRIB_2162
+            RHOM: FRIFI_2469
+            TEM: JW646_10880
+            TGC: L0P85_16880(acsD)
+            TMY: TEMA_26080(acsD)
+            TPET: TPHSE_37310(acsD)
+            TVT: TVTCOM_36110(acsD)
+            TEB: T8CH_0658
+            THYR: P4S50_13885(acsD)
+            IBR: NQ514_13100(acsD)
+            CST: CLOST_1168
+            ANOT: ANDSL2_11630(acsD)
+            DAU: Daud_0114 Daud_0875
+            TKI: TKV_c19850(acsD)
+            CHY: CHY_1226(acsD)
+            ADG: Adeg_0340
+            TPZ: Tph_c15140(acsD)
+            AAUT: ACETAC_10550
+            DTF: ACPV0M_03315
+            MTA: Moth_1198
+            MTHO: MOTHE_c11740(acsD)
+            MTHZ: MOTHA_c12610(acsD)
+            MHUI: MHLNE_12650(acsD)
+            NCJ: MCACP_13720(acsD)
+            DBC: MFMK1_002339
+            TEP: TepRe1_0558
+            TAE: TepiRe1_0610(acsD)
+            BACG: D2962_12370
+            TOC: Toce_0810
+            NCD: ACONDI_02973(acsD)
+            AAR: Acear_1300
+            MANA: MAMMFC1_00472(acsD)
+            STED: SPTER_13720(acsD)
+            SSPH: SPSPH_013920(acsD)
+            SOVA: SOV_14290(acsD)
+            SSID: SPSIL_019360(acsD)
+            SACV: SPACI_019080(acsD_1) SPACI_034810(acsD_2)
+            SCAO: SCACP_12910(acsD)
+            CALK: HUE98_15610
+            DET: DET0667(acsD-1) DET0701(acsD-2)
+            DEH: cbdbA654(acsD)
+            DEB: DehaBAV1_0636
+            DEV: DhcVS_605(cdhD)
+            DEG: DehalGT_0598
+            DMC: btf_623(acsD)
+            DMD: dcmb_669(acsD)
+            DMG: GY50_0592(cdhD)
+            DMX: X792_03235
+            DMY: X793_02980
+            DMZ: X794_02730
+            DUC: UCH007_05850(acsD)
+            DLY: Dehly_0816
+            DFO: Dform_00913(cdhD|acsD)
+            DETH: HX448_06195
+            DLF: V8247_08630
+            MJA: MJ_0113
+            MFE: Mefer_0823
+            MVU: Metvu_1052
+            MFS: MFS40622_0986
+            MIF: Metin_1344
+            MJH: JH146_0755
+            MESG: MLAUSG7_0009(cdhD)
+            MESA: MLASG1_1027(cdhD)
+            MIG: Metig_1085
+            MMP: MMP0981(cdhD)
+            MMQ: MmarC5_0801
+            MMX: MmarC6_1677
+            MMZ: MmarC7_0223
+            MMD: GYY_05730
+            MMAK: MMKA1_11370(cdhD)
+            MMAO: MMOS7_10730(cdhD)
+            MMAD: MMJJ_00100(acsD)
+            MAE: Maeo_0210
+            MVN: Mevan_0307
+            MMVI: ACS5L2_04570(cdhD)
+            MOK: Metok_0141
+            MEAX: Mjas_06135(cdhD)
+            METF: CFE53_01055(cdhD)
+            MTH: MTH_1712
+            MMG: MTBMA_c02910(cdhD)
+            MWO: MWSIV6_0253(cdhD)
+            METC: MTCT_1565
+            METE: tca_01659(acsD)
+            METK: FVF72_03105
+            MTHM: FZP57_01145
+            METJ: FZP68_06150
+            MARO: MarbSA_08770
+            MEL: Metbo_0466
+            MEW: MSWAN_1930
+            METH: MBMB1_1561(cdhD)
+            MFC: BRM9_0797(cdhD)
+            MFI: DSM1535_0759(cdhD)
+            MCUB: MCBB_1817(cdhD)
+            MSUB: BK009_06790
+            METN: BK008_02435
+            METT: CIT01_07290(cdhD)
+            METO: CIT02_10140(cdhD)
+            MEME: HYG87_07920
+            MFEG: GCM10025860_00990
+            MEER: NKF70_04620(cdhD)
+            MRID: FGU46_07090
+            MEAC: ACBM69_05965(cdhD)
+            MFV: Mfer_0523
+            MSOC: JCM10723_02230(cdhD)
+            MKA: MK0722(cdhD)
+            AFU: AF_0377
+            AFG: AFULGI_00003770
+            AVE: Arcve_1125
+            AST: Asulf_02025
+            FPL: Ferp_0735
+            GAC: GACE_0355
+            GAH: GAH_01143
+            MBA: Mbar_A0200 Mbar_A0430
+            MBY: MSBRM_0624 MSBRM_2759
+            MBW: MSBRW_0571 MSBRW_0796
+            MBAR: MSBR2_1755 MSBR2_2717
+            MBAK: MSBR3_2711 MSBR3_2951
+            MAC: MA_1012(cdhD) MA_3864(cdhD)
+            MMA: MM_0688 MM_2085
+            MMAZ: MmTuc01_2153
+            MMJ: MSMAS_0626 MSMAS_2600
+            MMAC: MSMAC_0628 MSMAC_1820
+            MVC: MSVAZ_0991 MSVAZ_3013
+            MEK: MSKOL_0963 MSKOL_3024
+            MLS: MSLAZ_0645
+            METM: MSMTP_0683 MSMTP_0691
+            MEF: MSWH1_0792
+            MEQ: MSWHS_0844
+            MSJ: MSSAC_3459 MSSAC_3601
+            MSZ: MSSIH_2987 MSSIH_3141
+            MSW: MSSIT_3045 MSSIT_3213
+            MTHR: MSTHT_2336
+            MTHE: MSTHC_0944
+            MHOR: MSHOH_0735 MSHOH_3264
+            MFZ: AOB57_003755(cdhD)
+            MHAB: RSJ42_01810(cdhD) RSJ42_12480(cdhD)
+            METW: AAY43_05865
+            MMAJ: ACSAZL_02635(cdhD) ACSAZL_10190(cdhD)
+            MSDS: ACSAZK_06265(cdhD) ACSAZK_06305(cdhD)
+            MBU: Mbur_0862
+            MMET: MCMEM_0994
+            MELO: J7W08_03320(cdhD)
+            MMAP: ACR3I3_09870(cdhD)
+            MSEL: KDK67_10025(cdhD)
+            MMH: Mmah_1170
+            MHAZ: BHR79_07685
+            MPOT: BKM01_03930
+            MEV: Metev_0422
+            MZH: Mzhil_1133
+            MPY: Mpsy_2891
+            MZI: HWN40_08245(cdhD)
+            MMAV: RE476_02145(cdhD)
+            MSEB: RE474_12040(cdhD)
+            MEZK: V7O59_14860(cdhD)
+            MHZ: Metho_0979
+            MEHF: MmiHf6_01240
+            MEES: MmiEs2_08410
+            MTP: Mthe_0288
+            MCJ: MCON_1326(cdhD)
+            MHI: Mhar_2323
+            MHU: Mhun_0687
+            MRTJ: KHC33_09845(cdhD)
+            MLAA: ACKUB0_04450
+            MBG: BN140_2374(acsD)
+            MEMA: MMAB1_3161
+            MCHK: MchiMG62_09130
+            MRC: R6Y96_05885
+            MFK: E2N92_11685
+            MBN: Mboo_1195 Mboo_1370
+            MFO: Metfor_1454 Metfor_1718
+            MESK: METHP_02004
+            MPL: Mpal_0804
+            RCI: LRC461(cdhD)
+            MELU: MTLP_05390(cdhD)
+            MER: MMINT_19130
+            BARC: AOA65_0451(cdhD)
+            BARB: AOA66_1431(cdhD)
+            LOB: NEF87_003955
+            AG: AAA93167(cdhD)
+REFERENCE   PMID:8955306
+  AUTHORS   Maupin-Furlow JA, Ferry JG
+  TITLE     Analysis of the CO dehydrogenase/acetyl-coenzyme A synthase operon of Methanosarcina thermophila.
+  JOURNAL   J Bacteriol 178:6849-56 (1996)
+            DOI:10.1128/JB.178.23.6849-6856.1996
+  SEQUENCE  [ag:AAA93167]
+///
+
+ENTRY       K00195                      KO
+SYMBOL      cdhB
+NAME        anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit epsilon
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00422  Acetyl-CoA pathway, CO2 => acetyl-CoA
+REACTION    R07157  carbon-monoxide,water:ferredoxin oxidoreductase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00195  cdhB; anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit epsilon
+DBLINKS     COG: COG1880
+GENES       ROO: G5S37_21600
+            DAU: Daud_0106
+            MJA: MJ_0154
+            MFE: Mefer_0202
+            MVU: Metvu_1186
+            MFS: MFS40622_0119
+            MIF: Metin_1031
+            MJH: JH146_0003
+            MESG: MLAUSG7_1298(cdhB)
+            MESA: MLASG1_0902(cdhB)
+            MIG: Metig_1380
+            MMP: MMP0984(cdh)
+            MMQ: MmarC5_0804
+            MMX: MmarC6_1674
+            MMZ: MmarC7_0226
+            MMD: GYY_05745
+            MMAK: MMKA1_10970(cdhB) MMKA1_11400(cdhB)
+            MMAO: MMOS7_10760(cdhB)
+            MMAD: MMJJ_00070
+            MAE: Maeo_0474 Maeo_1173
+            MVN: Mevan_0310
+            MMVI: ACS5L2_04585(cdhB)
+            MOK: Metok_0746
+            MEAX: Mjas_03595
+            METF: CFE53_02825
+            MTH: MTH_1709
+            MMG: MTBMA_c02880(cdhB1) MTBMA_c14190(cdhB2)
+            MWO: MWSIV6_0250(cdhB_1) MWSIV6_0989(cdhB_3)
+            METC: MTCT_1562
+            METE: tca_00998 tca_01656
+            METK: FVF72_03120 FVF72_06425
+            MTHM: FZP57_01130 FZP57_04720(cdhB)
+            METJ: FZP68_03855 FZP68_06135
+            MARO: MarbSA_08800
+            MEL: Metbo_0463
+            MEW: MSWAN_1933
+            METH: MBMB1_1564(cdhB)
+            MFC: BRM9_0800(cdhB)
+            MFI: DSM1535_0762(cdhB)
+            MCUB: MCBB_1820(cdhB)
+            MSUB: BK009_06805
+            METN: BK008_02450
+            METT: CIT01_07275
+            METO: CIT02_10125
+            MEME: HYG87_06530(cdhB) HYG87_07905
+            MFEG: GCM10025860_01020
+            MEER: NKF70_04635(cdhB)
+            MRID: FGU46_07075(cdhB)
+            MEAC: ACBM69_05950(cdhB)
+            MFV: Mfer_0526
+            MSOC: JCM10723_02260(cdhB)
+            MKA: MK0718(cdhB)
+            AFU: AF_1101 AF_2398
+            AFG: AFULGI_00011980 AFULGI_00026590
+            AVE: Arcve_1122
+            AST: Asulf_02028
+            FPL: Ferp_0732
+            GAC: GACE_0358
+            GAH: GAH_01140
+            MBA: Mbar_A0203 Mbar_A0433
+            MBY: MSBRM_0627 MSBRM_2756
+            MBW: MSBRW_0568 MSBRW_0793
+            MBAR: MSBR2_1751 MSBR2_2714
+            MBAK: MSBR3_2714 MSBR3_2954
+            MAC: MA_1015(cdhB) MA_3861(cdhB)
+            MMA: MM_0685 MM_2088
+            MMAZ: MmTuc01_0701
+            MMJ: MSMAS_0629 MSMAS_2597
+            MMAC: MSMAC_0631 MSMAC_1823
+            MVC: MSVAZ_0994 MSVAZ_3016
+            MEK: MSKOL_0966 MSKOL_3021
+            MLS: MSLAZ_0648
+            METM: MSMTP_0686 MSMTP_0694 MSMTP_1310
+            MEF: MSWH1_0795
+            MEQ: MSWHS_0847
+            MSJ: MSSAC_3455 MSSAC_3598
+            MSZ: MSSIH_2983 MSSIH_3138
+            MSW: MSSIT_3041 MSSIT_3209
+            MTHR: MSTHT_2339
+            MTHE: MSTHC_0941
+            MHOR: MSHOH_0738 MSHOH_3261
+            MFZ: AOB57_003740(cdhB)
+            MHAB: RSJ42_01795(cdhB) RSJ42_12465(cdhB)
+            METW: AAY43_05880
+            MMAJ: ACSAZL_02650(cdhB) ACSAZL_10175(cdhB)
+            MSDS: ACSAZK_06250(cdhB) ACSAZK_06290(cdhB) ACSAZK_17210(cdhB)
+            MBU: Mbur_0859
+            MMET: MCMEM_0991
+            MELO: J7W08_03305(cdhB)
+            MMAP: ACR3I3_09885(cdhB)
+            MSEL: KDK67_10040(cdhB)
+            MMH: Mmah_1167
+            MHAZ: BHR79_07700
+            MPOT: BKM01_03945
+            MEV: Metev_0425
+            MZH: Mzhil_1136
+            MPY: Mpsy_2894
+            MZI: HWN40_08230(cdhB)
+            MMAV: RE476_02130(cdhB)
+            MSEB: RE474_12025(cdhB)
+            MEZK: V7O59_14875(cdhB)
+            MHZ: Metho_0976
+            MTP: Mthe_0291
+            MCJ: MCON_1331(cdhB)
+            MHI: Mhar_0790 Mhar_2327
+            MHU: Mhun_0689
+            MRTJ: KHC33_09835(cdhB)
+            MBN: Mboo_1372
+            MFO: Metfor_1720
+            MESK: METHP_00062
+            MPUM: JCM10627_07910(cdhB)
+            RCI: LRC458(cdhB)
+            MJK: N2V74_06580(cdhB)
+            MELU: MTLP_07170
+            BARC: AOA65_0453(cdhB)
+            BARB: AOA66_1429(cdhB)
+            LOKI: Lokiarch_15810(cdhB2)
+            AG: AAC44651(cdhB)
+REFERENCE   PMID:8955306
+  AUTHORS   Maupin-Furlow JA, Ferry JG
+  TITLE     Analysis of the CO dehydrogenase/acetyl-coenzyme A synthase operon of Methanosarcina thermophila.
+  JOURNAL   J Bacteriol 178:6849-56 (1996)
+            DOI:10.1128/JB.178.23.6849-6856.1996
+  SEQUENCE  [ag:AAC44651]
+///
+
+ENTRY       K00196                      KO
+SYMBOL      cooF
+NAME        anaerobic carbon-monoxide dehydrogenase iron sulfur subunit
+PATHWAY     map00633  Nitrotoluene degradation
+            map00680  Methane metabolism
+            map00720  Other carbon fixation pathways
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+REACTION    R07157  carbon-monoxide,water:ferredoxin oxidoreductase
+            R08034  
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00720 Other carbon fixation pathways
+                K00196  cooF; anaerobic carbon-monoxide dehydrogenase iron sulfur subunit
+               00680 Methane metabolism
+                K00196  cooF; anaerobic carbon-monoxide dehydrogenase iron sulfur subunit
+              09111 Xenobiotics biodegradation and metabolism
+               00633 Nitrotoluene degradation
+                K00196  cooF; anaerobic carbon-monoxide dehydrogenase iron sulfur subunit
+DBLINKS     COG: COG1142
+GENES       CAMA: F384_12625
+            TOE: QMG90_04305
+            SLIG: GTU79_09635
+            AVN: Avin_04500(cooF)
+            AVL: AvCA_04500(cooF)
+            AVD: AvCA6_04500(cooF)
+            ACX: Achr_4460(cooF)
+            SCHK: GII14_05595
+            SPSR: EGC80_02390
+            MAH: MEALZ_0764
+            MBUR: EQU24_17605
+            TWN: L2Y54_08070
+            NAX: HC341_10835
+            SEDS: AAY24_06510
+            MARL: HH196_06685
+            EBA: ebA5004
+            ABRE: pbN1_05710
+            APET: ToN1_41790
+            RBH: B4966_01400
+            AZO: azo2931
+            AOA: dqs_3071
+            AZA: AZKH_1615
+            AZI: AzCIB_1092
+            AZD: CDA09_08010
+            AZR: CJ010_18315
+            TMZ: Tmz1t_2812
+            THU: AC731_009580
+            THAU: C4PIVTH_2477
+            THAG: CKCBHOJB_02536(padI)
+            AZQ: G3580_13880
+            ACOM: CEW83_09230
+            ZPA: C3497_01010
+            ACOG: HWD57_07505
+            RPC: RPC_4499
+            SABI: PBT88_09960
+            RRU: Rru_A1426
+            RRF: F11_07365
+            MAGX: XM1_2181
+            MAG: amb2921
+            VSU: P3M64_12115
+            HTL: HPTL_1472
+            SSEI: FJR45_05185
+            SMUL: SMUL_1306
+            SHAL: SHALO_1293
+            SULS: Sdiek1_1365
+            SULT: FA592_03285
+            SINU: IMZ28_06735
+            CMED: FE773_06920
+            HMR: Hipma_1488
+            DAV: DESACE_00670 DESACE_06235 DESACE_08745
+            GSU: GSU1238 GSU2096(cooF)
+            GSK: KN400_1211 KN400_2119(cooF)
+            GME: Gmet_1755
+            GPI: GPICK_09930
+            GAO: A2G06_10645
+            GBZ: JZM60_09740 JZM60_14750 JZM60_15475
+            GEF: FO488_13205
+            GEV: GSVR_27570
+            GEC: GEO60473_16560
+            GUR: Gura_0616 Gura_2493
+            GEO: Geob_1048(cooF) Geob_3278
+            TAMM: GEAMG1_1060
+            GBM: Gbem_0071(cooF)
+            GER: KP004_09100 KP004_20865
+            GSUB: KP001_06080 KP001_15485
+            GNT: KP003_20805
+            GPL: M1B72_11695 M1B72_20995
+            GSB: GSUB_09750
+            PCA: Pcar_0059(cooF-2) Pcar_0887(cooF-1)
+            PEF: A7E78_09760
+            DVE: DESUT3_02290
+            DDS: Ddes_1887
+            DFI: AXF13_11625
+            DPG: DESPIGER_2241
+            DTR: RSDT_0226(cooF)
+            PSYF: N1030_04335
+            DSB: LN040_02185
+            DAMI: ACEB74_02795
+            DGG: DGI_2741
+            DDE: Dde_0476
+            DSA: Desal_1631
+            DHY: DESAM_22046 DESAM_22496(hydN)
+            DAF: Desaf_3077
+            DAS: Daes_1525
+            DPI: BN4_20191(cooF)
+            DEJ: AWY79_11915
+            PPRF: DPRO_0386
+            PSEL: GM415_00355 GM415_13910
+            DDN: DND132_0487
+            PSEF: PSDVSF_04420
+            PPOR: JCM14722_02510
+            PNW: SYK_05950
+            PTHE: LF599_00140 LF599_09610
+            PMEN: V8V93_12285
+            DSX: GD604_08990
+            DSD: GD606_18535
+            PBIZ: LWC08_02395
+            DVU: DVU_2293(cooF)
+            DVL: Dvul_0962
+            DVM: DvMF_3187
+            DVG: Deval_2127
+            CLIH: KPS_003643
+            TMUR: JBF11_04090
+            BWS: WCP94_001460
+            FUN: YSD1_31800
+            DBA: Dbac_2008
+            DRT: Dret_1841
+            ECOM: QTN59_02730
+            EAJ: Q3M24_14555
+            ELAX: KKHLCK_06220
+            ESD: SD837_10135
+            ELGW: WGN25_10185
+            DAT: HRM2_33760 HRM2_43430
+            DTO: TOL2_C00440 TOL2_C04240 TOL2_C04270 TOL2_C38120(cooF)
+            DOV: DSCO28_32370 DSCO28_44760(cooF)
+            DWD: DSCW_41590
+            DALK: DSCA_24840 DSCA_27600 DSCA_62320
+            DVR: Dvar_13150 Dvar_78480 Dvar_78520
+            DML: Dmul_02410(hydN) Dmul_19110(cooF)
+            DLI: dnl_20650
+            DMM: dnm_058860
+            SFU: Sfum_2874
+            DMP: FAK_30010 FAK_39650
+            KST: KSMBR1_2434(cooF)
+            BROC: IPI25_08500
+            BPIT: BPIT_31940
+            JET: L3J17_04340
+            SBU: SpiBuddy_0111
+            SGP: SpiGrapes_1810
+            SASS: MUG09_00545
+            TBE: Trebr_0676
+            TAZ: TREAZ_1534
+            TAQU: KDW03_02750
+            LMAG: BREVNS_1584
+            MSEA: METESE_01080
+            EPM: Dip510_001075
+            EPO: Epro_0363
+            ETI: RSTT_138
+            RSD: TGRD_159
+            TAM: Theam_0999
+            DTE: Dester_0418 Dester_0523
+            TTK: TST_0011
+            CPO: COPRO5265_1587
+            DDF: DEFDS_0246
+            FSI: Flexsi_1402
+            DTH: DICTH_0169
+            ALAM: RT761_00181(cooF)
+            TVX: QBE54_03805
+            CSAH: ACPT9Q_03685
+            GMC: GY4MC1_1808
+            GTH: Geoth_1876
+            PTL: AOT13_13400
+            EMS: P3T75_03625
+            CPE: CPE1796
+            CPF: CPF_2051(narB)
+            CPR: CPR_1766(narB)
+            CBO: CBO1332
+            CBA: CLB_1360
+            CBH: CLC_1370
+            CBY: CLM_1507
+            CBL: CLK_0776
+            CBB: CLD_3225
+            CBI: CLJ_B1447
+            CBF: CLI_1427
+            CBM: CBF_1403
+            CBJ: H04402_01402
+            CLJ: CLJU_c09100 CLJU_c22510 CLJU_c23720
+            CCB: Clocel_2586
+            CLB: Clo1100_0798
+            CSR: Cspa_c21130 Cspa_c30140
+            CPAS: Clopa_1483
+            CPAT: CLPA_c34380(cooF)
+            CPAE: CPAST_c34380(cooF)
+            CSB: CLSA_c26520
+            CAH: CAETHG_0436 CAETHG_3004
+            CSQ: CSCA_0539 CSCA_1515 CSCA_2752
+            CLD: CLSPO_c13530
+            CCK: Ccar_01025 Ccar_07135 Ccar_11675
+            CBUT: ATN24_12840
+            CEU: A7L45_20545
+            CCHV: BTM20_07745
+            CARG: RSJ17_07125
+            CDRK: B9W14_05785 B9W14_11695 B9W14_15840
+            CSEP: CP523_15620
+            CLOS: DMR38_04280 DMR38_11675 DMR38_12180
+            CMAH: C1I91_10770
+            CGEL: psyc5s11_25110
+            CTAG: LL095_00520
+            CLOL: ONV75_12445
+            CLOO: RCG18_17235
+            CCAK: ACFLKC_06220
+            HHW: NCTC503_01566(cooF)
+            SARJ: HH195_10475 HH195_10495
+            HLQ: ACHF1L_00400
+            RHER: EHE19_004755
+            RPAY: P0092_04620
+            CCEL: CCDG5_0793
+            EHA: Ethha_2302
+            RCH: RUM_02430
+            RGV: NQ502_15325
+            CAML: H6X83_09385
+            CARL: PXC00_10060
+            PALM: RBG61_00740
+            HMB: ACI0CA_06425
+            ESR: ES1_07080
+            ESU: EUS_23830
+            CAPR: EQM14_00800
+            CFEM: HCR03_15485
+            INT: RX717_04705
+            SWO: Swol_1832 Swol_1834
+            SLP: Slip_1564
+            DSY: DSY0978 DSY1992 DSY2629 DSY4443
+            DHD: Dhaf_0881 Dhaf_2063 Dhaf_3155 Dhaf_3791
+            DDH: Desde_2609 Desde_3263
+            DDL: Desdi_0654
+            DELO: DESULF6_39770
+            DOR: Desor_0106 Desor_3510 Desor_5081
+            DAI: Desaci_0261
+            DMI: Desmer_1791
+            DCA: Desca_0348 Desca_1942
+            PTH: PTH_0486(HycB) PTH_0609(HycB)
+            DFG: B0537_06120
+            DAE: Dtox_2328 Dtox_2934
+            DKU: Desku_0532 Desku_0620 Desku_2786
+            TFR: BR63_01130 BR63_01155 BR63_06570 BR63_09170
+            FWA: DCMF_16845
+            AACX: DEACI_1163 DEACI_1342
+            PHOS: ABFY19_02125
+            TJR: TherJR_0713 TherJR_1938 TherJR_2508 TherJR_2960
+            DGI: Desgi_2377 Desgi_3079 Desgi_3959
+            DESL: ABDB91_09115
+            ELM: ELI_3686 ELI_4198
+            EMT: CPZ25_011215 CPZ25_018335
+            ELIM: B2M23_05655
+            AWO: Awo_c19060 Awo_c25230
+            AWI: CHL1_001820
+            AMAJ: ACIUZZ_09010
+            ACAG: ACIZ62_09020
+            ACAE: HYG86_14085
+            CTHM: CFE_0172 CFE_1618
+            CTH: Cthe_0199
+            CTX: Clo1313_2034
+            BYL: A4V09_05815 A4V09_14840
+            BHAN: CGC63_04510 CGC63_06530
+            BLAU: DQQ01_10200 DQQ01_12100
+            BPRO: PMF13cell1_02126(ydhY_1) PMF13cell1_02406(dmsB_1) PMF13cell1_04202(dmsB_3)
+            BCOC: BLCOC_14870(soeB) BLCOC_25520(ydhY) BLCOC_32190(dmsB)
+            BLAR: LC508_03350 LC508_11565
+            BHV: BLHYD_10760(padI)
+            CHYL: CE91St63_07000
+            LXA: OW255_01075
+            LSIA: VIG27_16930
+            RGN: RGna_12245
+            CBOL: CGC65_03950
+            CASP: NQ535_04630 NQ535_13580
+            QDO: H9Q78_02990
+            WHJ: H9Q79_03490
+            AMIC: Ami3637_14440
+            ABUT: Ami103574_09480
+            AHAD: FRZ06_03715
+            AMT: Amet_3158 Amet_3765
+            CACE: CACET_c16210
+            CFM: BJL90_13815 BJL90_18880
+            GFE: Gferi_16245 Gferi_24860
+            PBIF: KXZ80_14955
+            CDF: CD630_01750
+            PDC: CDIF630_00297
+            CDC: CD196_0189
+            CDL: CDR20291_0176
+            PDF: CD630DERM_01750
+            RHOM: FRIFI_2657
+            PHX: KGNDJEFE_00544(padI)
+            TEM: JW646_03335
+            TGC: L0P85_04970
+            TMY: TEMA_00060(padI)
+            TPET: TPHSE_11900(padI)
+            TVT: TVTCOM_11790(padI)
+            TEB: T8CH_3031(padI)
+            IBR: NQ514_02300
+            CMIU: B1H56_02030
+            TTE: TTE1707(HybA)
+            TEX: Teth514_0560
+            THX: Thet_0615
+            TIT: Thit_1268
+            TMT: Tmath_1318
+            TBO: Thebr_1699
+            TPD: Teth39_1659
+            TWI: Thewi_0374 Thewi_0719
+            TKI: TKV_c20110(cooF)
+            THEZ: OEI98_000720
+            CHY: CHY_0086(cooF1) CHY_0735(cooF2) CHY_1713 CHY_1825(cooF3)
+            TPZ: Tph_c05720(ygfS) Tph_c08570
+            GEK: kuro4_15900 kuro4_16300
+            TTM: Tthe_0616
+            TTO: Thethe_00613
+            TXY: Thexy_0512
+            TSH: Tsac_1233
+            THED: SAMN05660242_2309
+            AAUT: ACETAC_04430 ACETAC_10655
+            MAS: Mahau_1708
+            MTA: Moth_1291
+            MTHO: MOTHE_c12740(cooF)
+            MTHZ: MOTHA_c13600(cooF)
+            MHUI: MHLNE_13600(cooF)
+            NCJ: MCACP_04650(padI) MCACP_14890(cooF) MCACP_22500(dmsB_7)
+            DBC: MFMK1_001370 MFMK1_003127
+            TEP: TepRe1_0547
+            TAE: TepiRe1_0597(cooF)
+            BACG: D2962_04815 D2962_12420
+            TOC: Toce_0382 Toce_0799
+            NTH: Nther_2056
+            NCD: ACONDI_01151(cooF) ACONDI_02003
+            HALS: D7D81_07950
+            IFN: GM661_05405
+            AAR: Acear_0984 Acear_1826
+            HHL: Halha_1239
+            MPEC: B9O19_01279
+            CAZO: G3A45_00245
+            MANA: MAMMFC1_02735(cooF)
+            STED: SPTER_01620(cooF_1)
+            SSID: SPSIL_054710(cooF)
+            SCAO: SCACP_37280(cooF)
+            TSG: HLK68_10935
+            TBB: J0J69_00860
+            CALK: HUE98_07140 HUE98_10165
+            CSC: Csac_0401 Csac_0545 Csac_0579 Csac_0968
+            ATE: Athe_0820 Athe_2359
+            COB: COB47_0757 COB47_2129
+            CHD: Calhy_0158 Calhy_0240 Calhy_1867
+            COW: Calow_0667 Calow_2087
+            CKI: Calkr_0176 Calkr_1891 Calkr_2404
+            CLC: Calla_0062 Calla_1293 Calla_2154
+            CKN: Calkro_0175 Calkro_1833
+            CCHA: ELD05_10060 ELD05_12165
+            CDIA: CaldiYA01_01650 CaldiYA01_16520
+            CNAG: OTJ99_000736 OTJ99_002180
+            CMOR: OTK00_000295 OTK00_000331 OTK00_000673
+            CDAN: SOJ16_000814 SOJ16_002493
+            DET: DET1133
+            DEH: cbdbA1061
+            DEB: DehaBAV1_0962
+            DEV: DhcVS_951
+            DEG: DehalGT_0916
+            DMC: btf_1034
+            DMD: dcmb_1018
+            DMG: GY50_0966
+            DMX: X792_05315
+            DMY: X793_05110
+            DMZ: X794_04770
+            DUC: UCH007_09120(hydN)
+            DLY: Dehly_0992
+            DEW: DGWBC_0687(cooF)
+            DFO: Dform_01063
+            DETH: HX448_06930
+            DLF: V8247_01045
+            CPOR: BED41_06290
+            AMO: Anamo_1466
+            TMA: TM0396
+            TMM: Tmari_0393
+            TMI: THEMA_02750
+            TMW: THMA_0401
+            TMQ: THMB_0401
+            TMX: THMC_0401
+            TPT: Tpet_0524
+            TNP: Tnap_0188
+            TRQ: TRQ2_0538
+            TNA: CTN_0273
+            THQ: T2812B_02755
+            THZ: CELL2_02765
+            THR: TRQ7_02870
+            FUL: C4N20_08020
+            FMO: C4N19_10975
+            CSOM: MKD34_09265
+            MJA: MJ_0264 MJ_0265
+            MFE: Mefer_0881 Mefer_0882
+            MVU: Metvu_1161 Metvu_1162 Metvu_1185
+            MFS: MFS40622_0478 MFS40622_0479
+            MIF: Metin_0080 Metin_1341 Metin_1342
+            MJH: JH146_0002 JH146_0159 JH146_0160
+            MESG: MLAUSG7_1632 MLAUSG7_1633
+            MESA: MLASG1_1039 MLASG1_1040
+            MIG: Metig_0289 Metig_1357 Metig_1358 Metig_1379
+            MMP: MMP1502(porF) MMP1503(porE)
+            MMQ: MmarC5_0074 MmarC5_0075
+            MMX: MmarC6_1171 MmarC6_1172
+            MMZ: MmarC7_0746 MmarC7_0747
+            MMD: GYY_08350 GYY_08355
+            MMAK: MMKA1_17260(porF) MMKA1_17270(porE)
+            MMAO: MMOS7_16080(porF) MMOS7_16090(porE)
+            MMAD: MMJJ_13350(hyfA_2) MMJJ_13360(cooF)
+            MAE: Maeo_1285 Maeo_1286
+            MVN: Mevan_0811 Mevan_0812
+            MVO: Mvol_1072 Mvol_1073
+            MMVI: ACS5L2_07215 ACS5L2_07220
+            MOK: Metok_0938 Metok_0939
+            MEAX: Mjas_05170 Mjas_05175
+            METF: CFE53_05955 CFE53_05960
+            MTH: MTH_1736 MTH_1737
+            MMG: MTBMA_c03110 MTBMA_c03120
+            MWO: MWSIV6_0276 MWSIV6_0277
+            MTEE: MTTB_14590 MTTB_14600
+            METC: MTCT_1586 MTCT_1587
+            METE: tca_01000(cooF_1) tca_01682(cooF_3) tca_01683(hyfA)
+            METZ: METMT2_1549 METMT2_1550
+            METK: FVF72_02985 FVF72_02990
+            MTHM: FZP57_01265 FZP57_01270
+            METJ: FZP68_06275 FZP68_06280
+            MRU: mru_0552(porE) mru_0553(porF)
+            MSI: Msm_0561
+            MEB: Abm4_1436(porE) Abm4_1437(porF)
+            MMIL: sm9_0403(porE)
+            MEYE: TL18_02100
+            MOL: YLM1_0218 YLM1_0219
+            MARO: MarbSA_08580 MarbSA_08590
+            METV: K4897_03375
+            MINE: ACMC9J_06430
+            MEL: Metbo_0485 Metbo_0486
+            MEW: MSWAN_1909 MSWAN_1910
+            METH: MBMB1_1542 MBMB1_1543
+            MFC: BRM9_0773(porE) BRM9_0774(porF)
+            MFI: DSM1535_0734 DSM1535_0735
+            MCUB: MCBB_1791 MCBB_1792
+            MSUB: BK009_06680 BK009_06685
+            METN: BK008_02325 BK008_02330
+            METT: CIT01_07410 CIT01_07415
+            METO: CIT02_10245 CIT02_10250
+            MEME: HYG87_08035 HYG87_08040
+            MFEG: GCM10025860_00720 GCM10025860_00730
+            MEER: NKF70_04510 NKF70_04515
+            MRID: FGU46_07185 FGU46_07190
+            MEAC: ACBM69_06070 ACBM69_06075
+            MFV: Mfer_0264 Mfer_0265
+            MSOC: JCM10723_12840 JCM10723_12850
+            MKA: MK0084
+            AFU: AF_0950
+            AFG: AFULGI_00010400
+            AST: Asulf_00014
+            FPL: Ferp_2563
+            TON: TON_1017
+            TGA: TGAM_0823
+            TSI: TSIB_1627
+            TBA: TERMP_01154
+            THE: GQS_04550
+            THA: TAM4_1054 TAM4_766
+            THS: TES1_1212
+            TGY: X802_05890
+            TBS: A3L01_08240
+            THH: CDI07_01375 CDI07_07340
+            TSL: A3L11_01590 A3L11_05140
+            TPRF: A3L09_01365 A3L09_03560
+            TRL: A3L10_07630
+            TIC: FH039_03275
+            THEI: K1720_00765
+            MBA: Mbar_A3526
+            MBY: MSBRM_2316
+            MBW: MSBRW_1208
+            MBAR: MSBR2_0096
+            MBAK: MSBR3_0094
+            MAC: MA_3283(cooF)
+            MMA: MM_0122
+            MMAZ: MmTuc01_0130
+            MMJ: MSMAS_1211
+            MMAC: MSMAC_2549
+            MVC: MSVAZ_2290
+            MEK: MSKOL_2295
+            MLS: MSLAZ_1464
+            METM: MSMTP_1178
+            MEQ: MSWHS_3010
+            MSJ: MSSAC_1637
+            MSZ: MSSIH_1232
+            MSW: MSSIT_1290
+            MTHR: MSTHT_0127
+            MTHE: MSTHC_0601
+            MHOR: MSHOH_2497
+            MFZ: AOB57_001830
+            MHAB: RSJ42_03885
+            METW: AAY43_13220
+            MMAJ: ACSAZL_05440
+            MSDS: ACSAZK_16510
+            MTP: Mthe_1340
+            MCJ: MCON_2866
+            MHI: Mhar_1629
+            MHU: Mhun_1271
+            MRTJ: KHC33_06765
+            MPL: Mpal_0841
+            MEZ: Mtc_2234
+            MER: MMINT_02510
+            TCB: TCARB_0869
+            ASC: ASAC_0693
+            ACIA: SE86_00625
+            CLG: Calag_0831
+            KCR: Kcr_0761
+            BARC: AOA65_0447(hmeA_2)
+REFERENCE   PMID:11024270
+  AUTHORS   Gonzalez JM, Robb FT
+  TITLE     Genetic analysis of Carboxydothermus hydrogenoformans carbon monoxide dehydrogenase genes cooF and cooS.
+  JOURNAL   FEMS Microbiol Lett 191:243-7 (2000)
+            DOI:10.1111/j.1574-6968.2000.tb09346.x
+  SEQUENCE  [chy:CHY_0086]
+///
+
+ENTRY       K00197                      KO
+SYMBOL      cdhE, acsC
+NAME        acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit gamma [EC:2.1.1.245]
+PATHWAY     map00680  Methane metabolism
+            map00720  Other carbon fixation pathways
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00377  Reductive acetyl-CoA pathway (Wood-Ljungdahl pathway)
+            M00422  Acetyl-CoA pathway, CO2 => acetyl-CoA
+REACTION    R09096  
+            R10219  
+            R10243  
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00720 Other carbon fixation pathways
+                K00197  cdhE, acsC; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit gamma
+               00680 Methane metabolism
+                K00197  cdhE, acsC; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit gamma
+            Enzymes [BR:ko01000]
+             2. Transferases
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.245  5-methyltetrahydrosarcinapterin---corrinoid/iron-sulfur protein Co-methyltransferase
+                 K00197  cdhE, acsC; acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit gamma
+DBLINKS     COG: COG1456
+GENES       DSF: UWK_03161
+            DLM: DPPLL_26580
+            DGL: LA52FAK_11110
+            DAK: DaAHT2_0824
+            DBK: DGMP_17870
+            DDU: GF1_14220
+            ECOM: QTN59_00705(acsC)
+            EAJ: Q3M24_13035(acsC)
+            ESD: SD837_08555(acsC)
+            ELGW: WGN25_12490(acsC)
+            EAQ: LDFHOB_06865(acsC)
+            THIV: MDB5_08520
+            DOL: Dole_3183
+            DAL: Dalk_0682
+            DAT: HRM2_16650(cdhE)
+            DTO: TOL2_C11800(cdhE)
+            DOV: DSCO28_59720
+            DWD: DSCW_28540
+            DALK: DSCA_26730
+            DESB: BuS5_02607
+            DVR: Dvar_48440 Dvar_69830
+            DML: Dmul_30860(cdhE)
+            DLI: dnl_32600(cdhE)
+            DMM: dnm_013340(cdhE)
+            DEK: DSLASN_16770
+            DAO: Desac_1968
+            DTI: Desti_0230
+            SFU: Sfum_2564
+            DAX: FDQ92_06235
+            DBR: Deba_0239
+            DMP: FAK_42000
+            TID: Thein_2182
+            TOP: TOPB45_0393
+            TCM: HL41_07620
+            THET: F1847_08570
+            CTHI: THC_1763
+            TAV: G4V39_01650
+            TMAI: FVE67_00225
+            KST: KSMBR1_1323(acsC_1)
+            BROC: IPI25_11070
+            BPIT: BPIT_02230
+            JET: L3J17_07140
+            VAI: BU251_04965
+            TPI: TREPR_3065
+            TAZ: TREAZ_1645
+            TYE: THEYE_A1471
+            TOB: V4D31_06835(acsC)
+            TAUT: V4D30_05215(acsC)
+            DTP: JZK55_05470
+            DHR: LGS26_01910
+            CLJ: CLJU_c37570
+            CAH: CAETHG_1610(acsC)
+            CSQ: CSCA_4549
+            CCK: Ccar_18795
+            CDRK: B9W14_22260
+            CLOS: DMR38_18730
+            CLOO: RCG18_05040(acsC)
+            HLQ: ACHF1L_12960(acsC)
+            RUM: CK1_12650
+            RGV: NQ502_01490(acsC)
+            DSY: DSY1651
+            DHD: Dhaf_2796
+            DDH: Desde_2254
+            DDL: Desdi_1920
+            DMT: DESME_07335
+            DNS: ACHOLT_13735(acsC)
+            DESD: AusDCA_1691
+            DELO: DESULF6_22030(acsC)
+            DOR: Desor_3272
+            DAI: Desaci_2973
+            DMI: Desmer_2534
+            DED: DHBDCA_p226(acsC)
+            DEC: DCF50_p286(acsC)
+            DRS: DEHRE_00715
+            DEHA: AAH944_00405(acsC)
+            DEHT: AB3489_00315(acsC)
+            PTH: PTH_1001(CdhE)
+            DAE: Dtox_1272
+            DKU: Desku_1490
+            FWA: DCMF_05860
+            AACX: DEACI_2513
+            PHOS: ABFY19_09000(acsC)
+            TJR: TherJR_1159
+            DGI: Desgi_2050
+            DESL: ABDB91_07885(acsC)
+            ELM: ELI_3605
+            EMT: CPZ25_018695
+            ELIM: B2M23_08390
+            AWO: Awo_c10720(acsC)
+            AWI: CHL1_002705
+            AMAJ: ACIUZZ_15220(acsC)
+            ACAG: ACIZ62_14340(acsC)
+            ALKA: J0B03_11255
+            CTHM: CFE_1664
+            ROB: CK5_28660
+            BYL: A4V09_05470
+            BHAN: CGC63_07960
+            BLAU: DQQ01_09715
+            BPRO: PMF13cell1_04281(acsC)
+            BCOC: BLCOC_33090(acsC)
+            BLAB: EYS05_16715
+            BLIQ: INP51_05965
+            BWX: NQ550_13500(acsC)
+            BMAS: LK422_06265
+            BLAR: LC508_02775
+            BLUI: Blut17040_19190(acsC)
+            BHV: BLHYD_15430(acsC)
+            QDO: H9Q78_01460
+            WHJ: H9Q79_03165
+            MFOR: NQ534_19160(acsC)
+            AHAD: FRZ06_02575
+            AMT: Amet_2026
+            CACE: CACET_c10300(acsC)
+            CFM: BJL90_11125
+            GFE: Gferi_06325
+            PBIF: KXZ80_13910
+            PSOR: RSJ16_15720
+            CDF: CD630_07260
+            PDC: CDIF630_00842(acsC)
+            CDC: CD196_0672
+            CDL: CDR20291_0653
+            PDF: CD630DERM_07260
+            ROC: HF520_11270
+            RIL: CRIB_2161
+            RHOM: FRIFI_2468
+            TEM: JW646_10885
+            TGC: L0P85_16875(acsC)
+            TMY: TEMA_26070(acsC)
+            TPET: TPHSE_37300(acsC)
+            TVT: TVTCOM_36100(acsC)
+            TEB: T8CH_0659
+            THYR: P4S50_13880(acsC)
+            IBR: NQ514_13095(acsC)
+            CST: CLOST_1169
+            ANOT: ANDSL2_11640(acsC)
+            DAU: Daud_0112 Daud_0872
+            TKI: TKV_c19840(acsC)
+            CHY: CHY_1223(acsC)
+            ADG: Adeg_0337
+            TPZ: Tph_c15160(acsC)
+            AAUT: ACETAC_10545
+            DTF: ACPV0M_03300(acsC)
+            MTA: Moth_1201
+            MTHO: MOTHE_c11770(acsC1)
+            MTHZ: MOTHA_c12640(acsC1)
+            MHUI: MHLNE_12680(acsC)
+            NCJ: MCACP_13750(acsC)
+            DBC: MFMK1_002342
+            TEP: TepRe1_0559
+            TAE: TepiRe1_0611(acsC)
+            BACG: D2962_12365
+            TOC: Toce_0811
+            NCD: ACONDI_02972(acsC_2)
+            AAR: Acear_1303
+            MANA: MAMMFC1_00475(acsC)
+            STED: SPTER_13690(acsC)
+            SSPH: SPSPH_013890(acsC)
+            SOVA: SOV_14260(acsC)
+            SSID: SPSIL_019330(acsC)
+            SACV: SPACI_019050(acsC_1) SPACI_034820(acsC_2)
+            SCAO: SCACP_12880(acsC)
+            CALK: HUE98_15615
+            DET: DET0665(acsC-1) DET0699(acsC-2)
+            DEH: cbdbA651(acsC)
+            DEB: DehaBAV1_0634
+            DEV: DhcVS_603(cdhE)
+            DEG: DehalGT_0596
+            DMC: btf_621(acsC)
+            DMD: dcmb_667(acsC)
+            DMG: GY50_0590(cdhE)
+            DMX: X792_03225
+            DMY: X793_02970
+            DMZ: X794_02720
+            DUC: UCH007_05830(acsC)
+            DLY: Dehly_0818
+            DEW: DGWBC_1387
+            DFO: Dform_00888(cdhE|acsC) Dform_00915(cdhE|acsC)
+            DETH: HX448_06205
+            DLF: V8247_08640(acsC)
+            MJA: MJ_0112
+            MFE: Mefer_0824
+            MVU: Metvu_1053
+            MFS: MFS40622_0985
+            MIF: Metin_1345
+            MJH: JH146_0756
+            MESG: MLAUSG7_0010(cdhE)
+            MESA: MLASG1_1026(cdhE)
+            MIG: Metig_1086
+            MMP: MMP0980(cdh)
+            MMQ: MmarC5_0800
+            MMX: MmarC6_1678
+            MMZ: MmarC7_0222
+            MMD: GYY_05725
+            MMAK: MMKA1_11360(cdhE)
+            MMAO: MMOS7_10720(cdhE)
+            MMAD: MMJJ_00110(acsC)
+            MAE: Maeo_0211
+            MVN: Mevan_0306
+            MMVI: ACS5L2_04565(acsC)
+            MOK: Metok_0142
+            MEAX: Mjas_06130(acsC)
+            METF: CFE53_01060
+            MTH: MTH_1713
+            MMG: MTBMA_c02920(cdhE)
+            MWO: MWSIV6_0254(cdhE)
+            METC: MTCT_1566
+            METE: tca_01660(acsC_2)
+            METK: FVF72_03100
+            MTHM: FZP57_01150
+            METJ: FZP68_06155
+            MARO: MarbSA_08760
+            MEL: Metbo_0467
+            MEW: MSWAN_1929
+            METH: MBMB1_1560(cdhE)
+            MFC: BRM9_0796(cdhE)
+            MFI: DSM1535_0758(cdhE)
+            MCUB: MCBB_1816(cdhE)
+            MSUB: BK009_06785
+            METN: BK008_02430
+            METT: CIT01_07295
+            METO: CIT02_10145
+            MEME: HYG87_07925
+            MFEG: GCM10025860_00980
+            MEER: NKF70_04615(acsC)
+            MRID: FGU46_07095
+            MEAC: ACBM69_05970(acsC)
+            MFV: Mfer_0522
+            MSOC: JCM10723_02220(acsC)
+            MKA: MK0723(cdhE)
+            AFU: AF_0376
+            AFG: AFULGI_00003760
+            AVE: Arcve_1126
+            AST: Asulf_02024
+            FPL: Ferp_0736
+            GAC: GACE_0354
+            GAH: GAH_01144
+            MBA: Mbar_A0199 Mbar_A0429
+            MBY: MSBRM_0623 MSBRM_2760
+            MBW: MSBRW_0572 MSBRW_0797
+            MBAR: MSBR2_1756 MSBR2_2718
+            MBAK: MSBR3_2710 MSBR3_2950
+            MAC: MA_1011(cdhE) MA_3865(cdhE)
+            MMA: MM_0689 MM_2084
+            MMAZ: MmTuc01_2152
+            MMJ: MSMAS_0625 MSMAS_2601
+            MMAC: MSMAC_0627 MSMAC_1818
+            MVC: MSVAZ_0990 MSVAZ_3012
+            MEK: MSKOL_0962 MSKOL_3025
+            MLS: MSLAZ_0644
+            METM: MSMTP_0682 MSMTP_0690
+            MEF: MSWH1_0791
+            MEQ: MSWHS_0843
+            MSJ: MSSAC_3460 MSSAC_3602 MSSAC_3603
+            MSZ: MSSIH_2988 MSSIH_3142
+            MSW: MSSIT_3046 MSSIT_3214
+            MTHR: MSTHT_2335
+            MTHE: MSTHC_0945
+            MHOR: MSHOH_0734 MSHOH_3265
+            MFZ: AOB57_003760
+            MHAB: RSJ42_01815(acsC) RSJ42_12485(acsC)
+            METW: AAY43_05860
+            MMAJ: ACSAZL_02630(acsC) ACSAZL_10195(acsC)
+            MSDS: ACSAZK_06270(acsC) ACSAZK_06310(acsC)
+            MBU: Mbur_0863
+            MMET: MCMEM_0995
+            MELO: J7W08_03325
+            MMAP: ACR3I3_09865(acsC)
+            MSEL: KDK67_10020
+            MMH: Mmah_1171
+            MHAZ: BHR79_07680
+            MPOT: BKM01_03925
+            MEV: Metev_0421
+            MZH: Mzhil_1132
+            MPY: Mpsy_2890
+            MZI: HWN40_08250
+            MMAV: RE476_02150(acsC)
+            MSEB: RE474_12045(acsC)
+            MEZK: V7O59_14855(acsC)
+            MHZ: Metho_0980
+            MEHF: MmiHf6_01250(acsC)
+            MEES: MmiEs2_08420(acsC)
+            MTP: Mthe_0287
+            MCJ: MCON_1325(cdhE)
+            MHI: Mhar_2322
+            MHU: Mhun_0686
+            MRTJ: KHC33_09850
+            MLAA: ACKUB0_04445(acsC)
+            MBG: BN140_2373(acsC)
+            MEMA: MMAB1_3159(acsC)
+            MCHK: MchiMG62_09120
+            MRC: R6Y96_05890(acsC)
+            MFK: E2N92_11680
+            MBN: Mboo_1194 Mboo_1369
+            MFO: Metfor_1455 Metfor_1717
+            MESK: METHP_02003
+            MPL: Mpal_0805
+            RCI: LRC463(cdhE)
+            MELU: MTLP_05400
+            MER: MMINT_19120
+            BARC: AOA65_0450(cdhE1)
+            BARB: AOA66_1432(cdhE1)
+            LOB: NEF87_004234
+            AG: AAA93168(cdhE)
+REFERENCE   PMID:8955306
+  AUTHORS   Maupin-Furlow JA, Ferry JG
+  TITLE     Analysis of the CO dehydrogenase/acetyl-coenzyme A synthase operon of Methanosarcina thermophila.
+  JOURNAL   J Bacteriol 178:6849-56 (1996)
+            DOI:10.1128/JB.178.23.6849-6856.1996
+  SEQUENCE  [ag:AAA93168]
+///
+
+ENTRY       K00198                      KO
+SYMBOL      cooS, acsA
+NAME        anaerobic carbon-monoxide dehydrogenase catalytic subunit [EC:1.2.7.4]
+PATHWAY     map00633  Nitrotoluene degradation
+            map00680  Methane metabolism
+            map00720  Other carbon fixation pathways
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00377  Reductive acetyl-CoA pathway (Wood-Ljungdahl pathway)
+REACTION    R07157  carbon-monoxide,water:ferredoxin oxidoreductase
+            R08034  
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00720 Other carbon fixation pathways
+                K00198  cooS, acsA; anaerobic carbon-monoxide dehydrogenase catalytic subunit
+               00680 Methane metabolism
+                K00198  cooS, acsA; anaerobic carbon-monoxide dehydrogenase catalytic subunit
+              09111 Xenobiotics biodegradation and metabolism
+               00633 Nitrotoluene degradation
+                K00198  cooS, acsA; anaerobic carbon-monoxide dehydrogenase catalytic subunit
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.4  anaerobic carbon monoxide dehydrogenase
+                 K00198  cooS, acsA; anaerobic carbon-monoxide dehydrogenase catalytic subunit
+DBLINKS     COG: COG1151
+            GO: 0043885
+GENES       CAMA: F384_12620
+            TOE: QMG90_04310(cooS)
+            SLIG: GTU79_09640(cooS)
+            AVN: Avin_04490(cooS)
+            AVL: AvCA_04490(cooS)
+            AVD: AvCA6_04490(cooS)
+            ACX: Achr_4450(cooS)
+            SCHK: GII14_05600(cooS)
+            SPSR: EGC80_02395(cooS)
+            TMB: Thimo_0223
+            NPV: OHM77_01955(cooS)
+            RPC: RPC_4498
+            RLAC: QMO75_13075
+            SABI: PBT88_09965(cooS)
+            RRU: Rru_A1427
+            RRF: F11_07370
+            CCV: CCV52592_1131(codH)
+            CCO: CCC13826_0236(codH)
+            CGRA: CGRAC_1999
+            SULT: FA592_03290(cooS)
+            GSU: GSU2098(cooS)
+            GME: Gmet_1902(cooS)
+            GPI: GPICK_01000 GPICK_11385
+            GBZ: JZM60_09735(cooS) JZM60_15465(cooS)
+            GEV: GSVR_24640
+            GEC: GEO60473_15420(cooS)
+            GUR: Gura_0618
+            GEO: Geob_0362(cooS-1) Geob_1046(cooS-2)
+            GBM: Gbem_0072(cooS-2) Gbem_1736(cooS-1)
+            GER: KP004_20870(cooS)
+            GSUB: KP001_15480(cooS)
+            GNT: KP003_20810(cooS)
+            GPL: M1B72_20990(cooS)
+            GSB: GSUB_09760
+            PCA: Pcar_0057(cooS-2) Pcar_0888(cooS-1)
+            PEF: A7E78_09750
+            DEU: DBW_0138
+            DVE: DESUT3_02300
+            DES: DSOUD_1182(cooS)
+            DDS: Ddes_0382
+            DEF: CNY67_12835(cooS)
+            DFK: ACF3NB_09280(cooS)
+            DFL: DFE_2686
+            PSYF: N1030_14405(cooS)
+            DSB: LN040_10065(cooS) LN040_11210(cooS) LN040_11220
+            DMA: DMR_25780
+            DCB: C3Y92_11905(cooS)
+            DDE: Dde_3028
+            DMS: E8L03_07465(cooS)
+            DSA: Desal_2508
+            DAF: Desaf_2842
+            DAS: Daes_0529
+            DPI: BN4_11760(cooS) BN4_20190(cooS)
+            DEJ: AWY79_01565 AWY79_06530 AWY79_06540
+            PPRF: DPRO_1606(cooS) DPRO_3530
+            DDN: DND132_2520
+            PSEF: PSDVSF_24750(cooS)
+            PPOR: JCM14722_28790(cooS)
+            PNW: SYK_25290(cooS)
+            PTHE: LF599_01455(cooS)
+            PMEN: V8V93_03145(cooS) V8V93_03160 V8V93_03690(cooS)
+            DSX: GD604_08985(cooS)
+            DSD: GD606_18530(cooS)
+            PBIZ: LWC08_02100(cooS) LWC08_04395(cooS)
+            DVU: DVU_2098(cooS)
+            DVL: Dvul_1133
+            DVM: DvMF_2233
+            DVG: Deval_1949
+            CLIH: KPS_002595(cooS)
+            DBA: Dbac_0934
+            DRT: Dret_1234
+            DSF: UWK_01293 UWK_03164
+            DLM: DPPLL_25950(cooS_1) DPPLL_26600(cooS_2)
+            DGL: LA52FAK_11090(cooS) LA52FAK_11150(cooS) LA52FAK_29070(cooS)
+            DAK: DaAHT2_0337 DaAHT2_0827
+            DBK: DGMP_17830(cooS_1) DGMP_17900(cooS_2)
+            DDU: GF1_01790(cooS_1) GF1_14190(cooS_2)
+            ECOM: QTN59_00690(cooS) QTN59_02735(cooS)
+            EAJ: Q3M24_13015(cooS) Q3M24_14560(cooS)
+            ELAX: KKHLCK_06215(cooS)
+            ESD: SD837_08540(cooS) SD837_10140(cooS)
+            ELGW: WGN25_10175(cooS) WGN25_12505(cooS)
+            EAQ: LDFHOB_06900(cooS)
+            THIV: MDB5_08490(cooS_1) MDB5_25820(cooS_2)
+            DOL: Dole_1461 Dole_3185
+            DAL: Dalk_0680 Dalk_2379
+            DAT: HRM2_16670(cdhA) HRM2_41010(cdh1) HRM2_43440(cdh2)
+            DTO: TOL2_C00990(cdh1) TOL2_C11820(cdhA) TOL2_C38110(cooS)
+            DOV: DSCO28_32360(cooS_1) DSCO28_36040(cooS_2) DSCO28_44770 DSCO28_59740(cooS_3)
+            DWD: DSCW_28520(cooS_1) DSCW_41580(cooS_2) DSCW_47510(cooS_3)
+            DALK: DSCA_26710(cooS_1) DSCA_27610(cooS_2) DSCA_28100(cooS_3)
+            DESB: BuS5_02609
+            DVR: Dvar_13160 Dvar_67310 Dvar_67320 Dvar_69810
+            DML: Dmul_09300(cooS1) Dmul_19100(cooS2) Dmul_30840(cdhA)
+            DLI: dnl_13210(cdhA) dnl_20660(cooS)
+            DMM: dnm_013300(cdhA1) dnm_058880(cooS) dnm_066390(cdhA2)
+            DEK: DSLASN_16750(cooS_1) DSLASN_29000(cooS_2) DSLASN_47710(cooS_3)
+            DAO: Desac_0166 Desac_1966 Desac_2050
+            DTI: Desti_0232
+            SFU: Sfum_2566 Sfum_2875
+            DAX: FDQ92_02155(cooS) FDQ92_06245(cooS)
+            DBR: Deba_0241
+            DMP: FAK_40980(cooS) FAK_42020(cooS)
+            TID: Thein_1422 Thein_2190
+            TOP: TOPB45_0398
+            CTHI: THC_1754
+            TAV: G4V39_00810(cooS) G4V39_01690(cooS)
+            TMAI: FVE67_00270(cooS)
+            TNR: Thena_0036
+            TACI: TDSAC_0035
+            KST: KSMBR1_1326(cdh_acsA) KSMBR1_3765(acsA_2)
+            BROC: IPI25_11085(cooS)
+            BPIT: BPIT_02260
+            JET: L3J17_07160(cooS)
+            TPI: TREPR_3069(cooS)
+            TAZ: TREAZ_1535(cooS_2) TREAZ_1650(cooS_1)
+            TOH: BCB71_06635(cooS)
+            CPC: Cpar_1193
+            CPH: Cpha266_0149
+            PROS: CHL67_00350
+            PROW: OO006_00250
+            PROI: OO005_00240
+            PMX: PERMA_0106(cooS)
+            TAM: Theam_1337
+            DTE: Dester_0417 Dester_0833
+            DIN: Selin_2012
+            DTP: JZK55_05490(cooS)
+            DHR: LGS26_01950(cooS)
+            BBEV: BBEV_2326(cooS1)
+            BBAM: RJD24_10570(cooS)
+            GMC: GY4MC1_1807
+            GTH: Geoth_1875
+            PTL: AOT13_13405
+            PDU: PDUR_14040
+            PSOP: KP014_17220(cooS)
+            CAC: CA_C0116 CA_C2498
+            CAE: SMB_G0117(cooS) SMB_G2533
+            CAY: CEA_G0117 CEA_G2512
+            CTC: CTC_01156
+            CTET: BN906_01229
+            CNO: NT01CX_0669(cooS)
+            CBO: CBO1331 CBO2218
+            CBA: CLB_1359 CLB_2157
+            CBH: CLC_1369
+            CBY: CLM_1506 CLM_2421
+            CBL: CLK_0775 CLK_1658
+            CBB: CLD_2358 CLD_3226
+            CBI: CLJ_B1446 CLJ_B2428
+            CBN: CbC4_2402(cooS)
+            CBF: CLI_1426 CLI_2267
+            CBM: CBF_1402 CBF_2255
+            CBJ: H04402_01401 H04402_02230
+            CBE: Cbei_3020 Cbei_5054
+            CBZ: Cbs_3020 Cbs_5054
+            CBEI: LF65_03401 LF65_05731
+            CDY: F3K33_15405(cooS) F3K33_25905(cooS)
+            CKL: CKL_2148
+            CKR: CKR_1887
+            CLJ: CLJU_c09110(cooS1) CLJU_c17910(cooS2) CLJU_c37670(codH)
+            CCB: Clocel_0365 Clocel_1516 Clocel_2587 Clocel_4231
+            CLB: Clo1100_1430 Clo1100_3687
+            CSR: Cspa_c16740(cooS1) Cspa_c21120(cooS2) Cspa_c57670(cooS3)
+            CPAS: Clopa_0057 Clopa_1484 Clopa_2128 Clopa_3232
+            CPAT: CLPA_c05080(cooS) CLPA_c34390(cooS1)
+            CPAE: CPAST_c05080(cooS) CPAST_c34390(cooS1)
+            CSB: CLSA_c11710(cooS1) CLSA_c14830(cooS2)
+            CAH: CAETHG_3005(cooS) CAETHG_3899(cooS)
+            CLT: CM240_0400
+            CSQ: CSCA_1153 CSCA_1513 CSCA_3645 CSCA_4539
+            CLD: CLSPO_c13520(cooS1) CLSPO_c22620(cooS2)
+            CCK: Ccar_07140 Ccar_08590 Ccar_18845 Ccar_23090
+            CTYK: CTK_C21760(cooS)
+            CEU: A7L45_14975
+            CARG: RSJ17_07130 RSJ17_07755
+            CDRK: B9W14_01390 B9W14_11700 B9W14_13030 B9W14_22310
+            CCOH: SAMEA4530647_0946(cooS1_1)
+            CLOS: DMR38_04285(cooS) DMR38_08960(cooS) DMR38_18780(cooS) DMR38_21405(cooS)
+            CMAH: C1I91_10775(cooS) C1I91_16460(cooS)
+            CRW: CROST_003140(cooS1) CROST_009140
+            CFB: CLFE_039580(cooS2) CLFE_045400(cooS1)
+            CAUN: CLAUR_020030(cooS2) CLAUR_026960(cooS1)
+            CTAG: LL095_00515(cooS)
+            CTHD: CDO33_08275(cooS)
+            CLOM: AXY43_03120 AXY43_13715
+            CLOO: RCG18_05090(cooS) RCG18_17230(cooS)
+            CCAK: ACFLKC_06215(cooS) ACFLKC_07405(cooS)
+            HHW: NCTC503_01567(cooS1)
+            SARJ: HH195_01185(cooS)
+            HLQ: ACHF1L_09395(cooS) ACHF1L_13010(cooS)
+            CCE: Ccel_0438 Ccel_2918
+            RHER: EHE19_006575(cooS)
+            RPAY: P0092_07465(cooS) P0092_19815(cooS)
+            CSS: Cst_c19650(cooS1)
+            CSD: Clst_1883
+            RAL: Rumal_3736
+            RUM: CK1_12690
+            RGV: NQ502_01510(cooS) NQ502_15320(cooS)
+            PETR: QKW49_06145(cooS)
+            DSY: DSY1653 DSY2630 DSY4173 DSY4442
+            DHD: Dhaf_0882 Dhaf_1166 Dhaf_2798 Dhaf_3792
+            DDH: Desde_1134 Desde_2256 Desde_3264
+            DDL: Desdi_0655 Desdi_0934 Desdi_1922
+            DMT: DESME_03525 DESME_07325
+            DNS: ACHOLT_13725(cooS) ACHOLT_19335(cooS)
+            DESD: AusDCA_1689 AusDCA_3147
+            DELO: DESULF6_22050(cooS_1) DESULF6_36970(cooS_2) DESULF6_39760(cooS_3)
+            SGY: Sgly_2814
+            DOR: Desor_0421 Desor_3274 Desor_4181 Desor_4446
+            DAI: Desaci_0260 Desaci_0709 Desaci_2975
+            DMI: Desmer_0456 Desmer_1790 Desmer_2536 Desmer_3209 Desmer_3478
+            DED: DHBDCA_p230(cooS1)
+            DEC: DCF50_p290(cooS1)
+            DRS: DEHRE_00735
+            DEHA: AAH944_00425(cooS)
+            DEHT: AB3489_00335(cooS)
+            DCA: Desca_0349 Desca_1148 Desca_1990
+            DRM: Dred_0652
+            DRU: Desru_0859 Desru_3320
+            DFG: B0537_03940
+            DAE: Dtox_1270 Dtox_2327 Dtox_2933 Dtox_3780
+            DKU: Desku_1492 Desku_2150 Desku_2787
+            TFR: BR63_06565(cooS)
+            FWA: DCMF_02985 DCMF_05870 DCMF_16840
+            AACX: DEACI_0147 DEACI_1162 DEACI_2511
+            PHOS: ABFY19_00480 ABFY19_01570(cooS)
+            DPK: JCM17209_06560(cooS)
+            TJR: TherJR_1157 TherJR_1937 TherJR_2144 TherJR_2959
+            DGI: Desgi_0522 Desgi_1185 Desgi_2052 Desgi_2753 Desgi_3080
+            DESL: ABDB91_07895(cooS) ABDB91_11410(cooS) ABDB91_16210(cooS)
+            HCV: FTV88_2859 FTV88_3326
+            ELM: ELI_3603
+            EMT: CPZ25_018705(cooS)
+            ELIM: B2M23_08400
+            AWO: Awo_c10740(acsA) Awo_c19050(cooS)
+            AWI: CHL1_001821(cooS) CHL1_002703(cooS)
+            AMAJ: ACIUZZ_09005(cooS) ACIUZZ_15210(cooS)
+            ACAG: ACIZ62_09015(cooS) ACIZ62_14330(cooS)
+            ALKA: J0B03_11230(cooS)
+            ACAE: HYG86_07690(cooS) HYG86_14090(cooS)
+            HFV: R50_0939(cooS)
+            CTHM: CFE_0163 CFE_0173 CFE_0653 CFE_1617 CFE_1666 CFE_1919
+            CTH: Cthe_2801
+            CTX: Clo1313_0390
+            CCL: Clocl_0520 Clocl_0806
+            ROB: CK5_28700
+            BYL: A4V09_05450 A4V09_05810
+            BHAN: CGC63_06525(cooS) CGC63_07980(cooS)
+            BLAU: DQQ01_10205(cooS)
+            BPRO: PMF13cell1_00639(cooS1_1) PMF13cell1_04203(cooS) PMF13cell1_04285(cooS1_2)
+            BCOC: BLCOC_29830(cooS1_1) BLCOC_32200(cooS) BLCOC_33130(cooS1_2)
+            BLAB: EYS05_16735(cooS)
+            BLIQ: INP51_05945(cooS)
+            BWX: NQ550_13525(cooS)
+            BMAS: LK422_06245(cooS)
+            BLAR: LC508_02755(cooS) LC508_03345(cooS) LC508_10485(cooS)
+            BLUI: Blut17040_19240(cooS)
+            BHV: BLHYD_10750(cooS1_1) BLHYD_15380(cooS1_2) BLHYD_31740(cooS1_3)
+            LACY: A4V08_01520
+            CHYL: CE91St63_06990
+            CSH: Closa_0921
+            LXA: OW255_01080(cooS) OW255_13590(cooS)
+            LSIA: VIG27_16925(cooS)
+            LGG: QJR73_11450(cooS)
+            EHL: EHLA_2243
+            ACEL: acsn021_07870
+            RGN: RGna_12250(cooS)
+            CBOL: CGC65_03955(cooS) CGC65_24000(cooS)
+            CASP: NQ535_04635(cooS)
+            ECLF: QMP25_09340(cooS)
+            QDO: H9Q78_01480(cooS) H9Q78_02995(cooS)
+            WHJ: H9Q79_03145(cooS) H9Q79_03495(cooS)
+            MFOR: NQ534_19140(cooS)
+            AHB: bsdtb5_25690
+            STOM: QU660_06420(cooS)
+            LBX: lbkm_0343
+            WUK: R9X45_20840(cooS)
+            WBD: R9X47_07980(cooS)
+            AMIJ: EQM06_02755(cooS)
+            AMIC: Ami3637_03990(cooS) Ami3637_14435
+            ABUT: Ami103574_08595(cooS) Ami103574_09485
+            AHAD: FRZ06_02565(cooS) FRZ06_03720(cooS) FRZ06_05555(cooS)
+            AMT: Amet_1177 Amet_2016 Amet_3764
+            CACE: CACET_c09110(acsA1) CACET_c10200(acsA2) CACET_c16200 CACET_c26140(acsA3)
+            CFM: BJL90_04040 BJL90_08730 BJL90_10555 BJL90_11075 BJL90_13810 BJL90_18885
+            GFE: Gferi_05255 Gferi_06375 Gferi_11835 Gferi_24855
+            PBIF: KXZ80_13960(cooS) KXZ80_14960(cooS)
+            PSOR: RSJ16_15770
+            CDF: CD630_01740(cooS) CD630_07160(cooS1)
+            PDC: CDIF630_00296 CDIF630_00832(cooS)
+            CDC: CD196_0188 CD196_0661(cooS)
+            CDL: CDR20291_0175 CDR20291_0643(cooS)
+            PDF: CD630DERM_01740(cooS) CD630DERM_07160(cooS1)
+            ROC: HF520_11320(cooS)
+            RIL: CRIB_2171
+            RHOM: FRIFI_1555 FRIFI_2478 FRIFI_2658
+            PHX: KGNDJEFE_00543(cooS)
+            TEM: JW646_03340(cooS) JW646_10835(cooS) JW646_19155(cooS)
+            TGC: L0P85_04965(cooS) L0P85_16925(cooS)
+            TMY: TEMA_00050(cooS) TEMA_26170(acsA)
+            TPET: TPHSE_11890(cooS1) TPHSE_37400(acsA)
+            TVT: TVTCOM_05220(cooS2) TVTCOM_11780(cooS1_1) TVTCOM_16010(cooS1_2) TVTCOM_36200(acsA)
+            TEB: T8CH_0649(cooS) T8CH_1211(cooS) T8CH_3032(cooS)
+            THYR: P4S50_13930(cooS)
+            IBR: NQ514_02295(cooS) NQ514_13145(cooS)
+            CST: CLOST_1160
+            ANOT: ANDSL2_11550(acsA)
+            DAU: Daud_0870
+            TTE: TTE1708
+            TKI: TKV_c08080(cooS) TKV_c20100(acsA)
+            CHY: CHY_0034(cooSV) CHY_0085(cooSII) CHY_0736(cooSIV) CHY_1824(cooSI)
+            ADG: Adeg_0335
+            TPZ: Tph_c05730(cooS1) Tph_c15180(acsB)
+            AAUT: ACETAC_02795(cooS) ACETAC_10650(cooS)
+            DTF: ACPV0M_03290(cooS) ACPV0M_06650(cooS)
+            MTA: Moth_1203 Moth_1972
+            MTHO: MOTHE_c11790 MOTHE_c20130(cooS1)
+            MTHZ: MOTHA_c12660 MOTHA_c20910(cooS1)
+            MHUI: MHLNE_12700(acsA)
+            NCJ: MCACP_13770(acsA) MCACP_21770(cooS1) MCACP_22510(cooS2_2)
+            DBC: MFMK1_000383(cooS) MFMK1_001371(cooS) MFMK1_002344(cooS) MFMK1_002513(cooS)
+            TEP: TepRe1_0548
+            TAE: TepiRe1_0598(cooS)
+            BACG: D2962_12415(cooS)
+            TOC: Toce_0335 Toce_0761 Toce_0800
+            NTH: Nther_0860
+            NCD: ACONDI_00123(cooS2) ACONDI_01147(cooS1) ACONDI_02970
+            HALS: D7D81_07270(cooS) D7D81_07945(cooS)
+            IFN: GM661_04805(cooS) GM661_05400(cooS)
+            AAR: Acear_0983 Acear_1305
+            HHL: Halha_1234
+            CAD: Curi_c06440(cooS)
+            CAZO: G3A45_00240(cooS)
+            TIS: P3962_01825(cooS)
+            VPR: Vpar_0209
+            VAT: B7L28_00930
+            VRM: 44547418_00230(cooS2)
+            VDN: NCTC11831_00196(cooS1)
+            VNK: VEIT17_01990
+            VRG: OKW85_01120(cooS)
+            VOR: VEIS_01950
+            MMAX: LCQ47_06945(cooS)
+            SSG: Selsp_2016
+            PUF: UFO1_0648 UFO1_2774
+            PFT: JBW_00105 JBW_04289
+            MANA: MAMMFC1_00477 MAMMFC1_00822(cooS) MAMMFC1_02734(cooS2)
+            STED: SPTER_01630 SPTER_04690(cooS2_1) SPTER_06840(cooS2_2) SPTER_13670
+            SSPH: SPSPH_008210(cooS1_1) SPSPH_010530(cooS1_2) SPSPH_013870
+            SOVA: SOV_14240 SOV_30560(cooS2)
+            SSID: SPSIL_019310 SPSIL_033400(cooS1) SPSIL_054700(cooS2)
+            SACV: SPACI_012240(cooS1) SPACI_019030 SPACI_034770(cooS2)
+            SCAO: SCACP_07220(cooS2) SCACP_07420(cooS1_1) SCACP_12860 SCACP_37270(cooS1_2) SCACP_40470(cooS1_3)
+            CALK: HUE98_10145(cooS) HUE98_15625(cooS) HUE98_15635(cooS)
+            CSC: Csac_0400
+            CHD: Calhy_0239
+            CKI: Calkr_0175
+            CLC: Calla_2155
+            CDAN: SOJ16_002586(cooS)
+            CPOR: BED41_06285
+            MJA: MJ_0728
+            MVU: Metvu_0628
+            MFS: MFS40622_1444
+            MJH: JH146_1155
+            MESG: MLAUSG7_0241(cooS)
+            MESA: MLASG1_1434(cooS)
+            MIG: Metig_0288 Metig_0357
+            MVO: Mvol_0200
+            MKA: MK0536
+            AFU: AF_1849
+            AFG: AFULGI_00021030
+            AST: Asulf_01231
+            FPL: Ferp_2369 Ferp_2562
+            GAC: GACE_0127
+            GAH: GAH_01577
+            TON: TON_1018
+            TGA: TGAM_0824(cooS)
+            TBA: TERMP_01153
+            THA: TAM4_1067 TAM4_582
+            THS: TES1_1211
+            TGY: X802_05885
+            TBS: A3L01_08235
+            THH: CDI07_07345(cooS)
+            TSL: A3L11_01585
+            TPRF: A3L09_01360
+            TRL: A3L10_07625
+            MBA: Mbar_A3525 Mbar_A3717
+            MBY: MSBRM_1052 MSBRM_2317
+            MBW: MSBRW_1019 MSBRW_1209
+            MBAR: MSBR2_0095 MSBR2_1359
+            MBAK: MSBR3_0095
+            MAC: MA_1309(cooS) MA_3282(cooS)
+            MMA: MM_0121 MM_2301
+            MMAZ: MmTuc01_0129 MmTuc01_2347
+            MMJ: MSMAS_1212 MSMAS_2399
+            MMAC: MSMAC_2048 MSMAC_2550
+            MVC: MSVAZ_2289 MSVAZ_2495
+            MEK: MSKOL_2294 MSKOL_2507
+            MLS: MSLAZ_0996 MSLAZ_1465
+            METM: MSMTP_0809 MSMTP_1179
+            MEF: MSWH1_2253
+            MEQ: MSWHS_2820 MSWHS_3011
+            MSJ: MSSAC_0985
+            MSZ: MSSIH_0886
+            MSW: MSSIT_0920
+            MTHR: MSTHT_0128
+            MTHE: MSTHC_0600
+            MHOR: MSHOH_2496 MSHOH_3023 MSHOH_3042
+            MHAB: RSJ42_03880(cooS)
+            METW: AAY43_13215
+            MMAJ: ACSAZL_05445(cooS) ACSAZL_14260(cooS)
+            MSDS: ACSAZK_05580(cooS) ACSAZK_16515(cooS)
+            MPY: Mpsy_0694
+            MZI: HWN40_01045(cooS)
+            MMAV: RE476_10120(cooS)
+            MSEB: RE474_06710(cooS)
+            MEZK: V7O59_06010(cooS)
+            MHZ: Metho_1412
+            MTP: Mthe_1216 Mthe_1341
+            MCJ: MCON_2865(cooS)
+            MHI: Mhar_1630
+            MHU: Mhun_1272
+            MRTJ: KHC33_06770(cooS) KHC33_13060(cooS)
+            MLAA: ACKUB0_16045(cooS)
+            MSTM: ACKUB1_12630(cooS)
+            MBG: BN140_2260(cooS)
+            MEMA: MMAB1_2986(cooS)
+            MCHK: MchiMG62_13740(cooS)
+            MPI: Mpet_0907
+            MEND: L6E24_05895(cooS)
+            MEFW: F1737_05325(cooS) F1737_06810(cooS)
+            MAQE: RJ40_02225(cooS)
+            MFK: E2N92_01250(cooS)
+            MESB: L1S32_10345(cooS) L1S32_11700(cooS)
+            MBN: Mboo_0884
+            MPL: Mpal_0842
+            MPUM: JCM10627_03990(cooS)
+            HAHS: HSRCO_0891(cooS)
+            SAIM: K0C01_08745(cooS)
+            HDS: HSR122_2762
+            HDF: AArcSl_0878(cooS)
+            HAAA: AArcCO_2650(cooS)
+            MEAM: MU439_06845(cooS)
+            MEAE: QEN48_03310(cooS)
+            MEAR: Mpt1_c02980
+            MEUZ: KRP56_03685(cooS)
+            PARE: PYJP_17370(cooS)
+            TCB: TCARB_0870
+            KCR: Kcr_0762
+            MVJ: ACO0C9_05930(cooS)
+            BARC: AOA65_1716(cdhA)
+REFERENCE   PMID:11024270
+  AUTHORS   Gonzalez JM, Robb FT
+  TITLE     Genetic analysis of Carboxydothermus hydrogenoformans carbon monoxide dehydrogenase genes cooF and cooS.
+  JOURNAL   FEMS Microbiol Lett 191:243-7 (2000)
+            DOI:10.1111/j.1574-6968.2000.tb09346.x
+  SEQUENCE  [chy:CHY_0085]
+REFERENCE   PMID:12386327
+  AUTHORS   Doukov TI, Iverson TM, Seravalli J, Ragsdale SW, Drennan CL
+  TITLE     A Ni-Fe-Cu center in a bifunctional carbon monoxide dehydrogenase/acetyl-CoA synthase.
+  JOURNAL   Science 298:567-72 (2002)
+            DOI:10.1126/science.1075843
+  SEQUENCE  [mta:Moth_1203]
+///
+
+ENTRY       K00200                      KO
+SYMBOL      fwdA, fmdA
+NAME        formylmethanofuran dehydrogenase subunit A [EC:1.2.7.12]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00567  Methanogenesis, CO2 => methane
+REACTION    R03015  formylmethanofuran:ferredoxin oxidoreductase
+            R08060  
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00200  fwdA, fmdA; formylmethanofuran dehydrogenase subunit A
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.2  Acting on the aldehyde or oxo group of donors
+               1.2.7  With an iron-sulfur protein as acceptor
+                1.2.7.12  formylmethanofuran dehydrogenase
+                 K00200  fwdA, fmdA; formylmethanofuran dehydrogenase subunit A
+DBLINKS     COG: COG1229
+            GO: 0018493
+GENES       MCA: MCA2319 MCA2859
+            METU: GNH96_03550
+            MMEO: OOT43_14035 OOT43_17040
+            MEEF: JWZ97_17395
+            MMT: Metme_0669
+            MDN: JT25_013500
+            MDH: AYM39_03085
+            MKO: MKLM6_0658
+            METL: U737_16710 U737_20585
+            MPAD: KEF85_01270
+            MELL: IVG45_11255 IVG45_17725
+            MRP: NM686_006680 NM686_019550
+            MMOT: QZJ86_03535
+            MEEP: JWZ98_15495 JWZ98_18880
+            MEEC: PL263_00390 PL263_11490
+            MEUP: QC632_06010 QC632_17040
+            MSTA: ACP4CD_11075
+            MAH: MEALZ_0829 MEALZ_1263(fhcA)
+            MBUR: EQU24_08920 EQU24_16910
+            MPSY: CEK71_00115
+            MMAI: sS8_3399
+            MSZE: MSZNOR_2921(fhcA)
+            MGRD: ACR2R6_17385
+            MMOB: F6R98_03260
+            MEIN: methR_P2637
+            MOZ: MoryE10_28930(fwdA)
+            MISZ: MishRS11D_09910(fwdA)
+            MESL: KKZ03_06765 KKZ03_08415 KKZ03_12110
+            MECH: Q9L42_009125
+            MLAU: ACEPPP_12135
+            MEIY: MIN45_P1470
+            MCAU: MIT9_P1576 MIT9_P1921
+            MEJ: Q7A_1714 Q7A_286
+            MEC: Q7C_1964 Q7C_759
+            MPIN: LGT42_001490
+            MMAF: GCM100_14920(fwdA) GCM100_27670
+            MTHA: VSX76_02700 VSX76_11435
+            TIG: THII_2554
+            BLEP: AL038_15295
+            NOC: Noc_0024
+            NHL: Nhal_0014
+            NWA: Nwat_0022
+            NWR: E3U44_04040
+            NTT: TAO_0009
+            TSY: THSYN_31570
+            NTG: NSCAC_0007(fhcA)
+            SEDS: AAY24_01715
+            COX: E0W60_32000
+            BUG: BC1001_3972
+            BGF: BC1003_5430
+            BYI: BYI23_B014220
+            BUQ: AC233_22155
+            BURT: BTHE68_38690(fwdA)
+            BXE: Bxe_B2462(fhcA)
+            BXB: DR64_4789
+            BPH: Bphy_5934 Bphy_6505
+            BGE: BC1002_3199
+            BPX: BUPH_00556
+            BCAI: K788_0001569 K788_0007402
+            PSPW: BJG93_19515
+            PARA: BTO02_23525
+            PARB: CJU94_31070
+            PHS: C2L64_21755 C2L64_38185
+            PTER: C2L65_26240 C2L65_34180
+            PGP: CUJ91_21375
+            PCJ: CUJ87_23545
+            PTS: CUJ90_27945
+            PGIS: I6I06_22590
+            PEW: KZJ38_24955
+            PDIO: PDMSB3_0603.1(fhcA)
+            PSAA: QEN71_32705 QEN71_34025
+            PKF: RW095_18680
+            PPAI: E1956_20520
+            PHUN: U0042_02435
+            PLAD: PPGU16_69770(fwdA)
+            PAZZ: PBP221_72280
+            PADD: ACOCG7_11055
+            PAPG: PPGU19_065100(fwdA_1) PPGU19_083620(fwdA_2)
+            BUO: BRPE64_BCDS01300
+            CABK: NK8_41600
+            BUE: BRPE67_BCDS01190
+            TCAR: U0034_17410
+            VAP: Vapar_3066
+            VPD: VAPA_1c31310
+            MPT: Mpe_A2624
+            METP: C1M51_15020
+            RGE: RGE_40400(fhcA)
+            SMIO: CATMQ487_35810(fwdA)
+            LCH: Lcho_3135
+            ATER: MW290_07050
+            AON: DEH84_18930
+            METR: BSY238_3297
+            MFA: Mfla_1663
+            MMB: Mmol_0861
+            MEH: M301_0912
+            MEI: Msip34_1507
+            MEP: MPQ_1570(fwdA)
+            MBAC: BN1209_0742(fhcA)
+            MEU: ACJ67_06820
+            MMEC: FIU01_05420
+            MEDZ: MTDW_16000
+            MPAU: ZMTM_11790(fwdA)
+            SPLB: SFPGR_26030(fwdA)
+            AZA: AZKH_p0241(fhcA)
+            AZD: CDA09_11520
+            THU: AC731_004910
+            THAU: C4PIVTH_3711(fhcA)
+            THK: CCZ27_13185
+            THAG: CKCBHOJB_02567(fhcA)
+            THAJ: AAG895_13010
+            DDZ: DSYM_25640
+            MCI: Mesci_4254
+            MCIC: A4R28_05785
+            MESW: A9K65_023590
+            MOH: IHQ72_13905
+            MMEI: LRP31_14035
+            MEOR: ACIU1A_03890
+            MEAA: ACG873_04785
+            PHT: BLM14_23760
+            PMEL: LLE53_018395
+            RGA: RGR602_PC01562(fwdA)
+            NPM: QEO92_19190
+            XAU: Xaut_1795
+            XDI: EZH22_07530
+            STAR: G3545_09750
+            LNE: FZC33_09310
+            SNO: Snov_0756
+            ANC: GBB76_00780
+            APRA: G3A50_16525
+            APOL: K9D25_20160
+            AQI: J5J86_17175
+            MEA: Mex_1p1757(fhcA)
+            MDI: METDI2509(fhcA)
+            MEX: Mext_1826
+            MCH: Mchl_2161
+            MPO: Mpop_1777
+            MZA: B2G69_16790
+            METQ: MSPGM_18640
+            MTHC: JCM10893A_19660
+            MRD: Mrad2831_0525
+            MET: M446_5775
+            MNO: Mnod_5999
+            MOR: MOC_0680
+            META: Y590_08745
+            MAQU: Maq22A_c16445(fhcA)
+            MPHY: MCBMB27_00102
+            MEE: DA075_05680
+            METD: C0214_10500
+            METX: A3862_28325
+            METI: DK427_18420
+            MMES: MMSR116_16665
+            MTEA: DK419_10770
+            MIND: mvi_45850
+            MOG: MMB17_20050
+            MTAD: M6G65_13690
+            MECL: CLZ_08265
+            MFUJ: ABC766_06650
+            MENI: GU700_08265
+            MENS: LOK46_02855
+            MBRC: EBB05_12050
+            MSL: Msil_2401
+            MTUN: MTUNDRAET4_2738(fhcA)
+            MLG: CWB41_06015
+            MEHY: MHY1_02184(fhcA)
+            MEDK: QEV83_11695
+            MPOL: RZS28_14045
+            BBAI: CU048_00755
+            HDN: Hden_1610
+            HDT: HYPDE_29923
+            HMC: HYPMC_1888(fhcA)
+            HNI: W911_13335
+            HYPH: HNF_3948(fhcA)
+            FIL: BN1229_v1_1879(fhcA)
+            FIY: BN1229_v1_1882(fhcA)
+            MCG: GL4_1793
+            METG: HT051_10150
+            MSC: BN69_0585
+            MBRY: B1812_13890 B1812_16140
+            MROS: EHO51_08985 EHO51_19090 EHO51_19140
+            MHEY: H2LOC_018915 H2LOC_020795
+            MPAR: F7D14_18750
+            MIWA: SS37A_26190
+            MESZ: LNB28_16090
+            MECI: RVU70_01110
+            MEMC: OGR47_12440 OGR47_21100
+            MTW: CQW49_03830
+            MECQ: MSC49_09100 MSC49_09110
+            MSPR: MSP5_002439 MSP5_002440
+            MYSS: Ms3S1_07650
+            CMET: K6K41_25505
+            PLEO: OHA_1_00510(fhcA)
+            HDI: HDIA_2305(fhcA)
+            AALA: IGS74_05805
+            AALM: LUX29_06560
+            AUZ: Sa4125_38470
+            AUB: LXB15_01010
+            JIE: OH818_26060
+            JAV: OXU80_18170
+            MFLG: ABS361_01775
+            GBE: GbCGDNIH1_0779
+            GBH: GbCGDNIH2_0779
+            GBC: GbCGDNIH3_0779
+            GBS: GbCGDNIH4_0779
+            ALI: AZOLI_p10691(fwdA1) AZOLI_p10894(fwdA2)
+            ABS: AZOBR_p270088(fwdA)
+            ABQ: ABAZ39_25440
+            ABF: AMK58_22360
+            ATI: AL072_27055
+            AHU: A6A40_18495 A6A40_28895
+            AZT: TSH58p_01175
+            AZM: DM194_17100
+            AOZ: HUE56_08945
+            AARE: D3093_24990
+            AZS: E6C72_18270 E6C72_22435
+            AZP: E6C67_07195
+            SOLI: ACP59X_03795
+            DAO: Desac_1100
+            RBA: RB9834(fwdA)
+            RHOI: PSR62_04075
+            PSL: Psta_0063
+            PIR: VN12_00235(fhcA)
+            RUL: UC8_09140(fhcA)
+            RML: FF011L_54300(fhcA)
+            MFF: MFFC18_37520(fhcA)
+            ROL: CA51_11990(fhcA)
+            RUV: EC9_12740(fhcA)
+            RCF: Poly24_09800(fhcA)
+            AHEL: Q31a_04490(fhcA)
+            LCRE: Pla8534_30090(fhcA_1) Pla8534_57260(fhcA_2)
+            AAGG: ETAA8_26970(fhcA)
+            AAQD: NA78x_002135
+            BVO: Pan97_18580(fhcA)
+            BREM: PSR63_02180
+            RLC: K227x_49360(fhcA)
+            SMAM: Mal15_58930(fhcA)
+            SNEP: Enr13x_27240(fhcA)
+            SMAE: TBK1r_22030(fhcA)
+            SBER: SV7mr_32110(fhcA)
+            NOVI: SH528x_007049
+            KFM: SH139x_004915
+            CCOP: Mal65_10720(fhcA)
+            CSPN: ACLV6H_03160
+            LPAV: PLANPX_5112
+            LLH: I41_46270(fhcA)
+            AMUC: Pan181_07630(fhcA)
+            AEK: SH292x_000670
+            PND: Pla175_10860(fhcA)
+            AMOB: HG15A2_01050(fhcA)
+            BGOK: Pr1d_43030(fhcA)
+            PLM: Plim_1687
+            PEH: Spb1_25380(fhcA)
+            PBS: Plabr_2831
+            PLS: VT03_03470(fhcA)
+            PLH: VT85_05445(fhcA)
+            FMR: Fuma_04482(fhcA)
+            GMR: GmarT_38790(fhcA)
+            GIM: F1728_26865
+            GPN: Pan110_37150(fhcA)
+            GFM: Enr17x_39400(fhcA)
+            GAZ: Pan241w_38810(fhcA)
+            GAW: V144x_22240(fhcA)
+            GAX: Pan161_39530(fhcA)
+            MRI: Mal4_34320(fhcA)
+            SDYN: Mal52_21260(fhcA)
+            PLON: Pla110_21890(fhcA)
+            TPOL: Mal48_45230(fhcA)
+            CCOS: Pan44_06140(fhcA)
+            PVAR: SH412_000759
+            SCHL: QJS52_23190
+            SSPE: ACGY09_06515
+            GES: VT84_26835(fhcA)
+            GOG: C1280_18910
+            GMS: SOIL9_09740
+            TIM: GMBLW1_11210
+            LRS: PX52LOC_07050
+            FTJ: FTUN_2376
+            ULI: ETAA1_28600(fhcA_1) ETAA1_48450(fhcA_2)
+            TSPH: KIH39_13065
+            IPA: Isop_0524
+            SACI: Sinac_1240
+            SING: V5E97_39160
+            PBOR: BSF38_00167(fhcA)
+            AGV: OJF2_59250(fhcA)
+            TPLA: ElP_67060(fhcA)
+            KNV: Pan216_20260(fhcA)
+            CMIC: caldi_15550
+            FWA: DCMF_03900
+            DESL: ABDB91_01385
+            HAS: Halsa_0944
+            AMO: Anamo_1143
+            APRP: KIH16_10095
+            MOX: DAMO_0458(fhcA)
+            MJA: MJ_1169
+            MFE: Mefer_0155
+            MVU: Metvu_0799
+            MFS: MFS40622_0802 MFS40622_1782
+            MIF: Metin_1132
+            MJH: JH146_0673 JH146_1420
+            MESG: MLAUSG7_0781(fwdA)
+            MESA: MLASG1_0412(fwdA)
+            MIG: Metig_0320 Metig_0472
+            MMP: MMP0509(fmdA) MMP1248(fwdA)
+            MMQ: MmarC5_0343 MmarC5_1451
+            MMX: MmarC6_0382 MmarC6_1425
+            MMZ: MmarC7_0494 MmarC7_1530
+            MMD: GYY_03965 GYY_07075
+            MMAK: MMKA1_05540(fmdA) MMKA1_10870(fwdA) MMKA1_14740(fwdA)
+            MMAO: MMOS7_05490(fmdA) MMOS7_13560(fwdA)
+            MMAD: MMJJ_15970(fhcA)
+            MAE: Maeo_0083 Maeo_1443
+            MVN: Mevan_0562 Mevan_1662
+            MVO: Mvol_0741 Mvol_0874
+            MMVI: ACS5L2_02190 ACS5L2_05925(fwdA)
+            MOK: Metok_0871
+            MEAX: Mjas_04420(fwdA)
+            METF: CFE53_06090
+            MTH: MTH_1557
+            MMG: MTBMA_c01430(fwdA)
+            MWO: MWSIV6_0098(fwdA)
+            MTEE: MTTB_15400
+            METC: MTCT_1422
+            METE: tca_01506(fhcA)
+            METZ: METMT2_0020
+            METK: FVF72_03835
+            MTHM: FZP57_00410
+            METJ: FZP68_05420
+            MST: Msp_0244(fwdA)
+            METB: AW729_05965
+            MEIS: PXD04_05000
+            MRU: mru_0344(fwdA)
+            MSI: Msm_1413
+            MEB: Abm4_0142(fwdA)
+            MMIL: sm9_2173(fwdA)
+            MEYE: TL18_00985
+            MOL: YLM1_0040
+            MARO: MarbSA_13650
+            METV: K4897_04225
+            MINE: ACMC9J_05550
+            MEL: Metbo_2509
+            MEW: MSWAN_0127
+            METH: MBMB1_0114(fwdA)
+            MFC: BRM9_0178(fwdA)
+            MFI: DSM1535_1496(fwdA)
+            MCUB: MCBB_0129(fwdA)
+            MSUB: BK009_10365
+            METN: BK008_05995
+            METT: CIT01_06290
+            METO: CIT02_06450
+            MEME: HYG87_07105
+            MFEG: GCM10025860_09110
+            MEER: NKF70_07330
+            MRID: FGU46_04435
+            MEAC: ACBM69_02095(fwdA)
+            MFV: Mfer_0979
+            MSOC: JCM10723_06830
+            MKA: MK1529(fwdA)
+            AFU: AF_1930
+            AFG: AFULGI_00021890
+            AVE: Arcve_0372 Arcve_1115
+            AST: Asulf_01600
+            FPL: Ferp_0603
+            GAC: GACE_0464
+            GAH: GAH_01158
+            MBA: Mbar_A1289
+            MBY: MSBRM_0391 MSBRM_0640 MSBRM_0648
+            MBW: MSBRW_3435
+            MBAR: MSBR2_1727 MSBR2_1737 MSBR2_1990
+            MBAK: MSBR3_0156 MSBR3_2178
+            MAC: MA_0306(fmdA) MA_0833(fwdA) MA_4175(fmdA)
+            MMA: MM_1566(fmdA) MM_1979
+            MMAZ: MmTuc01_1629 MmTuc01_2059
+            MMJ: MSMAS_2701 MSMAS_3102
+            MMAC: MSMAC_1719 MSMAC_3121
+            MVC: MSVAZ_0451 MSVAZ_2687 MSVAZ_3308
+            MEK: MSKOL_0437 MSKOL_2691 MSKOL_3268
+            MLS: MSLAZ_0263 MSLAZ_2625
+            METM: MSMTP_2610 MSMTP_2998
+            MEF: MSWH1_0217 MSWH1_2574
+            MEQ: MSWHS_0228 MSWHS_2464
+            MSJ: MSSAC_0296 MSSAC_0769 MSSAC_3898
+            MSZ: MSSIH_0256 MSSIH_0713 MSSIH_3427
+            MSW: MSSIT_0261 MSSIT_0741 MSSIT_3500
+            MTHR: MSTHT_1271 MSTHT_1766
+            MTHE: MSTHC_1525 MSTHC_2015
+            MHOR: MSHOH_3384 MSHOH_3823
+            MFZ: AOB57_008020 AOB57_009865
+            MHAB: RSJ42_00930 RSJ42_17355
+            METW: AAY43_00215 AAY43_02745
+            MMAJ: ACSAZL_00820 ACSAZL_16560 ACSAZL_19025
+            MSDS: ACSAZK_11370 ACSAZK_13300
+            MBU: Mbur_0284(fmdA)
+            MMET: MCMEM_0846
+            MELO: J7W08_02460
+            MMAP: ACR3I3_10895
+            MSEL: KDK67_06330
+            MMH: Mmah_1268
+            MHAZ: BHR79_07195
+            MPOT: BKM01_03445
+            MEV: Metev_1749
+            MZH: Mzhil_0204
+            MPY: Mpsy_2760(fmdA)
+            MZI: HWN40_08860
+            MMAV: RE476_01315
+            MSEB: RE474_11005
+            MEZK: V7O59_00850
+            MHZ: Metho_0729
+            MTP: Mthe_1097
+            MCJ: MCON_0241(fmdA)
+            MHI: Mhar_0374 Mhar_1286
+            MHU: Mhun_1982 Mhun_1989 Mhun_2109
+            MRTJ: KHC33_05100 KHC33_05180 KHC33_14510 KHC33_15030
+            MLAA: ACKUB0_00325 ACKUB0_06485
+            MSTM: ACKUB1_03245 ACKUB1_03405 ACKUB1_03870
+            MLA: Mlab_0245 Mlab_0574
+            MEM: Memar_0371 Memar_0619 Memar_1188
+            MBG: BN140_1256(fwdA1) BN140_1527(fwdA3) BN140_1732(fwdA5)
+            MEMA: MMAB1_1585(fwdA) MMAB1_1961(fwdA) MMAB1_2227
+            MCHK: MchiMG62_04970 MchiMG62_07480 MchiMG62_13510
+            MSUM: OH143_00155 OH143_08560 OH143_09815
+            MRC: R6Y96_02620 R6Y96_02965 R6Y96_09060
+            MPI: Mpet_1632 Mpet_2435 Mpet_2467
+            MEND: L6E24_09305 L6E24_09320
+            MEFW: F1737_00685 F1737_00700
+            MAQE: RJ40_02845 RJ40_06065
+            MFK: E2N92_02705 E2N92_06195
+            MOU: OU421_03560 OU421_12010
+            MESB: L1S32_03880 L1S32_07160
+            MANQ: L1994_01160 L1994_01180
+            MBN: Mboo_0876 Mboo_1472
+            MFO: Metfor_0636 Metfor_0656 Metfor_0685
+            MESK: METHP_00382 METHP_01130 METHP_01152 METHP_01481
+            MPL: Mpal_0202 Mpal_2234
+            MPUM: JCM10627_05490 JCM10627_05590 JCM10627_12840
+            MPD: MCP_1572(fwdA-1) MCP_2764(fwdA-2)
+            MEZ: Mtc_2469(fwdA)
+            RCI: RCIX600(fwdA-1) RRC262(fwdA-2)
+            MJK: N2V74_00595 N2V74_05265
+            MELU: MTLP_12000
+            BARC: AOA65_2056
+            LOKI: Lokiarch_43940(fhcA)
+REFERENCE   PMID:8575452
+  AUTHORS   Hochheimer A, Schmitz RA, Thauer RK, Hedderich R
+  TITLE     The tungsten formylmethanofuran dehydrogenase from Methanobacterium thermoautotrophicum contains sequence motifs characteristic for enzymes containing molybdopterin dinucleotide.
+  JOURNAL   Eur J Biochem 234:910-20 (1995)
+            DOI:10.1111/j.1432-1033.1995.910_a.x
+  SEQUENCE  [mmg:MTBMA_c01430]
+REFERENCE   PMID:8617280
+  AUTHORS   Vorholt JA, Vaupel M, Thauer RK
+  TITLE     A polyferredoxin with eight [4Fe-4S] clusters as a subunit of molybdenum formylmethanofuran dehydrogenase from Methanosarcina barkeri.
+  JOURNAL   Eur J Biochem 236:309-17 (1996)
+            DOI:10.1111/j.1432-1033.1996.t01-1-00309.x
+  SEQUENCE  [mba:Mbar_A1289]
+///

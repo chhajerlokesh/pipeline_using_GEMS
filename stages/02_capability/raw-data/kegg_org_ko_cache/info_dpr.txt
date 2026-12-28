@@ -1,0 +1,13 @@
+dpr	Desulfobulbus propionicus
+T01413	3283 proteins, 1776 proteins with KOs
+	1397 RNAs, 57 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

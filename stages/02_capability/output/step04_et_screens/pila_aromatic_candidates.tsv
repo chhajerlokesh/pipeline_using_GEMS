@@ -1,0 +1,42 @@
+strain_code	domain	locus_tag	protein_id	length_aa	aromatic_count	aromatic_pct	has_prepilin_motif	has_pilin_anno	tier	is_hypothetical	product
+ckl	d__Bacteria	CKL_RS05940	WP_012101588.1	136	13	9.56	yes	no	prepilin_motif_aromatic	no	type II secretion system protein
+ckl	d__Bacteria	CKL_RS05945	WP_012101589.1	149	16	10.74	yes	no	prepilin_motif_aromatic	no	type II secretion system protein
+ckl	d__Bacteria	CKL_RS06945	WP_012101799.1	122	18	14.75	yes	no	prepilin_motif_aromatic	no	YraN family protein
+ckl	d__Bacteria	CKL_RS05950	WP_242652537.1	156	22	14.10	yes	yes	annotated_pilin_aromatic	no	type IV pilus modification PilV family protein
+dsy	d__Bacteria	DHAF_RS25985	WP_005810521.1	51	6	11.76	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+dsy	d__Bacteria	DHAF_RS17615	WP_015944644.1	127	15	11.81	no	yes	annotated_pilin_aromatic	no	type IV pilus modification PilV family protein
+dsy	d__Bacteria	DHAF_RS18670	WP_015944758.1	121	11	9.09	yes	no	prepilin_motif_aromatic	no	YraN family protein
+gme	d__Bacteria	GMET_RS19160	WP_004511668.1	69	8	11.59	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein
+gme	d__Bacteria	GMET_RS09350	WP_004511989.1	134	13	9.70	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein
+gme	d__Bacteria	GMET_RS03680	WP_004514451.1	132	15	11.36	yes	yes	annotated_pilin_aromatic	no	type IV pilus modification PilV family protein
+gsu	d__Bacteria	GS_RS00620	WP_010940795.1	116	11	9.48	yes	no	prepilin_motif_aromatic	no	VOC family protein
+gsu	d__Bacteria	GS_RS05965	WP_010941853.1	127	18	14.17	yes	no	prepilin_motif_aromatic	no	HsmA family protein
+gsu	d__Bacteria	GS_RS08870	WP_010942420.1	137	13	9.49	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein
+mac	d__Archaea	MA_RS07770	WP_011021511.1	158	18	11.39	yes	no	prepilin_motif_aromatic	no	F420H2 dehydrogenase subunit FpoC
+mac	d__Archaea	MA_RS16875	WP_011023167.1	126	19	15.08	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+mac	d__Archaea	MA_RS28960	WP_011023481.1	99	10	10.10	no	yes	annotated_pilin_aromatic	no	type IV pilin
+mac	d__Archaea	MA_RS22220	WP_011024138.1	142	16	11.27	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+mhu	d__Archaea	MHUN_RS00815	WP_011447229.1	120	19	15.83	yes	no	prepilin_motif_aromatic	no	DUF3147 family protein
+mhu	d__Archaea	MHUN_RS14115	WP_011449652.1	147	16	10.88	no	yes	annotated_pilin_aromatic	no	type IV pilin
+mhu	d__Archaea	MHUN_RS09630	WP_048067423.1	90	15	16.67	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+mma	d__Archaea	MSMAS_RS10575	WP_011034643.1	100	13	13.00	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+mma	d__Archaea	MSMAS_RS01755	WP_048046295.1	101	12	11.88	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+mth	d__Archaea	ISG35_RS09200	WP_048061337.1	61	6	9.84	no	yes	annotated_pilin_aromatic	no	Flp family type IVb pilin
+pae	d__Bacteria	PA0914	NP_249605.1	130	13	10.00	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+ppu	d__Bacteria	ACE11L_RS11935	WP_003250230.1	90	11	12.22	yes	no	prepilin_motif_aromatic	no	DUF2160 domain-containing protein
+rfr	d__Bacteria	RFER_RS03935	WP_041790133.1	60	6	10.00	no	yes	annotated_pilin_aromatic	no	Flp family type IVb pilin
+sat	d__Bacteria	SYN_RS06145	WP_011417205.1	54	7	12.96	no	yes	annotated_pilin_aromatic	no	Flp family type IVb pilin
+sat	d__Bacteria	SYN_RS09525	WP_011417895.1	139	13	9.35	yes	no	prepilin_motif_aromatic	no	pilus assembly FimT family protein
+sat	d__Bacteria	SYN_RS16930	WP_011418175.1	127	13	10.24	yes	no	prepilin_motif_aromatic	no	prepilin-type N-terminal cleavage/methylation domain-containing protein
+sat	d__Bacteria	SYN_RS05235	WP_041584762.1	151	16	10.60	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+sat	d__Bacteria	SYN_RS06120	WP_148202507.1	140	15	10.71	no	yes	annotated_pilin_aromatic	no	TadE/TadG family type IV pilus assembly protein
+sat	d__Bacteria	SYN_RS15790	WP_148202519.1	128	12	9.38	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein
+sfu	d__Bacteria	SFUM_RS04795	WP_011697791.1	160	20	12.50	yes	no	prepilin_motif_aromatic	yes	hypothetical protein
+sfu	d__Bacteria	SFUM_RS07740	WP_011698355.1	160	19	11.88	no	yes	annotated_pilin_aromatic	no	TadE/TadG family type IV pilus assembly protein
+sfu	d__Bacteria	SFUM_RS18950	WP_041441010.1	153	17	11.11	yes	no	prepilin_motif_aromatic	no	pilus assembly FimT family protein
+sfu	d__Bacteria	SFUM_RS23875	WP_086014334.1	147	14	9.52	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein
+sfu	d__Bacteria	SFUM_RS23955	WP_153307217.1	144	15	10.42	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein
+smar	d__Bacteria	SM39_RS02160	WP_041033667.1	156	16	10.26	yes	no	prepilin_motif_aromatic	no	prepilin-type N-terminal cleavage/methylation domain-containing protein
+smar	d__Bacteria	SM39_RS24690	WP_080335488.1	117	13	11.11	no	yes	annotated_pilin_aromatic	no	type IV conjugative transfer system pilin TraA
+smar	d__Bacteria	SM39_RS24745	WP_231898178.1	143	13	9.09	no	yes	annotated_pilin_aromatic	no	type-F conjugative transfer system pilin assembly protein TrbC
+son	d__Bacteria	SO_RS04005	WP_011071144.1	123	14	11.38	yes	yes	annotated_pilin_aromatic	no	type IV pilin protein

@@ -1,0 +1,13 @@
+dsy	Desulfitobacterium hafniense Y51
+T00333	5060 proteins, 2474 proteins with KOs
+	1620 RNAs, 77 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

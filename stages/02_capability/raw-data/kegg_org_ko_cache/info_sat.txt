@@ -1,0 +1,13 @@
+sat	Syntrophus aciditrophicus
+T00346	3168 proteins, 1580 proteins with KOs
+	1258 RNAs, 51 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

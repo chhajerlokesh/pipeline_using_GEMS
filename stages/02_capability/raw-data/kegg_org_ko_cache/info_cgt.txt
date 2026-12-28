@@ -1,0 +1,13 @@
+cgt	Corynebacterium glutamicum R
+T00501	3238 proteins, 1613 proteins with KOs
+	1345 RNAs,  RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

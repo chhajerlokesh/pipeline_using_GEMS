@@ -31,6 +31,8 @@ databases/
 *.cram
 *.gbff
 *.gbk
+*.gff3
+*.gff
 *.gz
 *.bz2
 *.zip

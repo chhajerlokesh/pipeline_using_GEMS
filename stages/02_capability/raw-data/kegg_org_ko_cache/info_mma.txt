@@ -1,0 +1,13 @@
+mma	Methanosarcina mazei Go1
+T00082	3371 proteins, 1570 proteins with KOs
+	1150 RNAs, 67 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

@@ -1,0 +1,13 @@
+mhu	Methanospirillum hungatei
+T00325	3139 proteins, 1443 proteins with KOs
+	1049 RNAs, 66 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

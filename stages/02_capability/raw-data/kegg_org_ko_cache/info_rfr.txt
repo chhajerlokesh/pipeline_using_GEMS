@@ -1,0 +1,13 @@
+rfr	Rhodoferax ferrireducens
+T00334	4418 proteins, 2598 proteins with KOs
+	1968 RNAs, 60 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

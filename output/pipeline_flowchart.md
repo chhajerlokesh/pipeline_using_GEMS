@@ -588,7 +588,7 @@ flowchart TD
         O17_2["analysis/step07_stage1_completion_audit.txt (STAGE 1 COMPLETE - PASS)"]
     end
 
-    NEXT17["NEXT STAGE: Stage 2 (Annotate genomes, capability matrix, carrier sets C_m, Stop-check A)"]
+    NEXT17["Proceed to Stage 2 (Annotate, KO map, ET motif screens)"]
 
     S17_TITLE --> I17_1
     S17_TITLE --> I17_2
@@ -602,6 +602,186 @@ flowchart TD
     P17_3 --> O17_2
     O17_1 --> NEXT17
     O17_2 --> NEXT17
+```
+
+---
+
+## Stage 2 — Step 2.1: Genome Annotation (NCBI PGAP + Prodigal Comparison)
+
+```mermaid
+flowchart TD
+    S21_TITLE["STAGE 2 - STEP 2.1: Gene Prediction and Naming (27/27 PASS)"]
+
+    subgraph IN21 ["INPUTS"]
+        I21_1["step04_taxonomy_gtdb_ncbi.tsv (NCBI FTP paths)"]
+        I21_2["step07_master_genome_inventory.tsv (15 Bacteria, 12 Archaea)"]
+        I21_3["Stage 1 Prodigal .faa files (27 genomes from CheckM2)"]
+    end
+
+    subgraph DO21 ["WHAT WAS DONE (code/stage02/stage02_step01_pgap_and_prodigal.py)"]
+        P21_1["1. Download official NCBI PGAP/GenBank .faa, .gff3, and .gbff for all 27 assemblies"]
+        P21_2["2. Symlink and compare Prodigal CDS counts for all 27 genomes (12/12 Archaea paired)"]
+        P21_3["3. Compute protein count, hypothetical %, and PGAP-minus-Prodigal diff"]
+    end
+
+    subgraph OUT21 ["OUTPUTS (stages/02_capability/)"]
+        O21_1["output/step01_annotations/pgap/ (27 .faa, .gff3, .gbff — gitignored)"]
+        O21_2["output/step01_annotation_summary.tsv and .md (27 rows)"]
+        O21_3["analysis/step01_annotation_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT21["Proceed to Step 2.2 (KO assignment)"]
+
+    S21_TITLE --> I21_1
+    S21_TITLE --> I21_2
+    S21_TITLE --> I21_3
+    I21_1 --> P21_1
+    I21_2 --> P21_1
+    I21_3 --> P21_2
+    P21_1 --> P21_3
+    P21_2 --> P21_3
+    P21_3 --> O21_1
+    P21_3 --> O21_2
+    P21_3 --> O21_3
+    O21_2 --> NEXT21
+    O21_3 --> NEXT21
+```
+
+---
+
+## Stage 2 — Step 2.2: Whole-Genome Gene → KO Assignment (`KEGG link/ko` Mapper)
+
+```mermaid
+flowchart TD
+    S22_TITLE["STAGE 2 - STEP 2.2: Whole-Genome KO Assignment (27/27 Mapped)"]
+
+    subgraph IN22 ["INPUTS"]
+        I22_1["step07_master_genome_inventory.tsv (27 strain codes)"]
+        I22_2["KEGG REST API /info and /link/ko (all 27 are KEGG reference genomes)"]
+        I22_3["databases/kofamscan/ko_list (28,560 entries downloaded)"]
+    end
+
+    subgraph DO22 ["WHAT WAS DONE (code/stage02/stage02_step02_kegg_ko_mapper.py)"]
+        P22_1["1. Sample KofamScan profiles.tar.gz speed (237 KB/s, ~2 h) -> pivot to KEGG link/ko API"]
+        P22_2["2. Fetch and cache 50,468 gene->KO pairs across all 27 genomes (mapper TSV format)"]
+        P22_3["3. Audit KEGG strain vs local FASTA deposit (21 exact/synonym; 6 diff-strain flagged)"]
+    end
+
+    subgraph OUT22 ["OUTPUTS (stages/02_capability/)"]
+        O22_1["raw-data/kegg_org_ko_cache/ (cached raw KEGG responses)"]
+        O22_2["output/step02_ko_assignment/*.mapper.tsv (27 files, 50,468 pairs)"]
+        O22_3["output/step02_ko_summary.tsv and .md (strain match audit)"]
+        O22_4["analysis/step02_ko_assignment_audit.txt (PASS_WITH_CAVEATS)"]
+    end
+
+    NEXT22["Proceed to Step 2.3 (Confirm marker KO dictionary)"]
+
+    S22_TITLE --> I22_1
+    S22_TITLE --> I22_2
+    S22_TITLE --> I22_3
+    I22_1 --> P22_2
+    I22_2 --> P22_1
+    P22_1 --> P22_2
+    P22_2 --> P22_3
+    P22_3 --> O22_1
+    P22_3 --> O22_2
+    P22_3 --> O22_3
+    P22_3 --> O22_4
+    O22_2 --> NEXT22
+    O22_4 --> NEXT22
+```
+
+---
+
+## Stage 2 — Step 2.3: Confirm KO IDs for Stage 0 ECs & PDF Marker Table
+
+```mermaid
+flowchart TD
+    S23_TITLE["STAGE 2 - STEP 2.3: Confirmed Marker KO Dictionary (220/220 PASS)"]
+
+    subgraph IN23 ["INPUTS"]
+        I23_1["Stage 0 step05_marker_sets.tsv (201 KOs from verified ECs)"]
+        I23_2["PDF Stage 2 starting table (19 extra KOs: HdrABC, EtfAB, PilA, Rnf, Cdh, Frd, Hyd)"]
+        I23_3["KEGG REST API batch /get/ko (cached offline)"]
+    end
+
+    subgraph DO23 ["WHAT WAS DONE (code/stage02/stage02_step03_confirm_kos.py)"]
+        P23_1["1. Batch-fetch all 220 unique marker KOs from KEGG and cache raw responses"]
+        P23_2["2. Verify 220/220 active symbols and definitions (0 missing)"]
+        P23_3["3. Flag subtle KEGG subunit naming differences (Cdh K00194-97, FrhD K00442, HdrA2B2C2, hyaB/A)"]
+    end
+
+    subgraph OUT23 ["OUTPUTS (stages/02_capability/)"]
+        O23_1["raw-data/kegg_ko_cache/ (cached batch responses)"]
+        O23_2["output/step03_confirmed_marker_kos.tsv (220 rows)"]
+        O23_3["output/step03_marker_ko_list.txt (220 KO IDs)"]
+        O23_4["analysis/step03_ko_lookup_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT23["Proceed to Step 2.4 (Electron-transfer and motif screens)"]
+
+    S23_TITLE --> I23_1
+    S23_TITLE --> I23_2
+    S23_TITLE --> I23_3
+    I23_1 --> P23_1
+    I23_2 --> P23_1
+    I23_3 --> P23_1
+    P23_1 --> P23_2
+    P23_2 --> P23_3
+    P23_3 --> O23_1
+    P23_3 --> O23_2
+    P23_3 --> O23_3
+    P23_3 --> O23_4
+    O23_2 --> NEXT23
+    O23_4 --> NEXT23
+```
+
+---
+
+## Stage 2 — Step 2.4: Electron-Transfer & Motif Screens (All 27 Proteomes)
+
+```mermaid
+flowchart TD
+    S24_TITLE["STAGE 2 - STEP 2.4: Electron-Transfer and Motif Screens (1,171 Hits)"]
+
+    subgraph IN24 ["INPUTS"]
+        I24_1["27 NCBI PGAP protein FASTAs (.faa) and matching GFF3 locus-tag maps"]
+        I24_2["step07_master_genome_inventory.tsv"]
+    end
+
+    subgraph DO24 ["WHAT WAS DONE (code/stage02/stage02_step04_et_screens.py)"]
+        P24_1["1. Map every protein_id to its real genomic locus_tag via GFF3"]
+        P24_2["2. Count exact CxxCH motifs per protein (234 hits >=3; gsu=53, gme=41, rfr=16, son=11 >=5)"]
+        P24_3["3. Screen 40-160 aa aromatic-rich (>=9% F+W+Y) PilA/prepilin candidates (41 hits)"]
+        P24_4["4. Scan PGAP products for Rnf, hydrogenases, FDH, outer-surface cyt, cyt b, Fe-S oxred"]
+        P24_5["5. Flag 30 hypothetical proteins with CxxCH>=2 for optional Step 2.5 ColabFold"]
+    end
+
+    subgraph OUT24 ["OUTPUTS (stages/02_capability/)"]
+        O24_1["output/step04_et_screens/electron_transfer_screen_all_hits.tsv (1,171 hits)"]
+        O24_2["output/step04_et_screens/multiheme_cxxch_candidates.tsv (234 hits)"]
+        O24_3["output/step04_et_screens/pila_aromatic_candidates.tsv (41 hits)"]
+        O24_4["output/step04_et_screens/et_screen_strain_summary.tsv and .md (27 strains)"]
+        O24_5["analysis/step04_et_screens_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT24["NEXT: Steps 2.5-2.6 (optional ColabFold/Foldseek) and Steps 2.7-2.8 (Capability matrix, C_m, Stop-check A)"]
+
+    S24_TITLE --> I24_1
+    S24_TITLE --> I24_2
+    I24_1 --> P24_1
+    I24_2 --> P24_1
+    P24_1 --> P24_2
+    P24_1 --> P24_3
+    P24_1 --> P24_4
+    P24_2 --> P24_5
+    P24_2 --> O24_2
+    P24_3 --> O24_3
+    P24_4 --> O24_1
+    P24_5 --> O24_4
+    P24_5 --> O24_5
+    O24_4 --> NEXT24
+    O24_5 --> NEXT24
 ```
 
 ---
@@ -652,4 +832,16 @@ flowchart TD
 | **1.7** | **Inputs** | `step03_qc_merged.tsv`; `step04_taxonomy_gtdb_ncbi.tsv`; `step05_fastani/fastani_results.tsv` |
 | **1.7** | **Script** | `code/stage01/stage01_step07_reconcile.py` |
 | **1.7** | **Outputs** | `output/step07_master_genome_inventory.tsv` & `.md` (27 rows); `analysis/step07_stage1_completion_audit.txt` (**STAGE 1 COMPLETE — PASS**) |
-| **Next** | **Stage 2** | Annotate genomes, build capability matrix & carrier sets `C_m` (**Stop-check A**) |
+| **2.1** | **Inputs** | `step04_taxonomy_gtdb_ncbi.tsv` (FTP paths); `step07_master_genome_inventory.tsv`; Stage 1 Prodigal `.faa` |
+| **2.1** | **Script** | `code/stage02/stage02_step01_pgap_and_prodigal.py` |
+| **2.1** | **Outputs** | `output/step01_annotations/pgap/` (27 `.faa`/`.gff3`/`.gbff`, gitignored); `step01_annotation_summary.tsv` & `.md`; `analysis/step01_annotation_audit.txt` (**27/27 PASS**) |
+| **2.2** | **Inputs** | `step07_master_genome_inventory.tsv`; KEGG REST API `/link/ko/<org>`; `databases/kofamscan/ko_list` |
+| **2.2** | **Script** | `code/stage02/stage02_step02_kegg_ko_mapper.py` (cached raw KEGG responses) |
+| **2.2** | **Outputs** | `output/step02_ko_assignment/*.mapper.tsv` (50,468 pairs); `step02_ko_summary.tsv` & `.md`; `analysis/step02_ko_assignment_audit.txt` (**27/27 mapped; 6 diff-strain flagged**) |
+| **2.3** | **Inputs** | Stage 0 `step05_marker_sets.tsv` (201 KOs); PDF Stage 2 extra KOs (19 KOs); KEGG batch `/get/ko` |
+| **2.3** | **Script** | `code/stage02/stage02_step03_confirm_kos.py` (cached raw KEGG responses) |
+| **2.3** | **Outputs** | `output/step03_confirmed_marker_kos.tsv` (220/220); `step03_marker_ko_list.txt`; `analysis/step03_ko_lookup_audit.txt` (**PASS**) |
+| **2.4** | **Inputs** | 27 PGAP `.faa` + GFF3 locus-tag maps; `step07_master_genome_inventory.tsv` |
+| **2.4** | **Script** | `code/stage02/stage02_step04_et_screens.py` (stdlib Python motif + annotation screens) |
+| **2.4** | **Outputs** | `output/step04_et_screens/` (1,171 total hits, 234 `CxxCH≥3`, 41 PilA candidates); `analysis/step04_et_screens_audit.txt` (**PASS**) |
+| **Next** | **2.5–2.8** | Optional ColabFold/Foldseek (2.5–2.6); capability matrix, carrier sets `C_m`, **Stop-check A** (2.7–2.8) |

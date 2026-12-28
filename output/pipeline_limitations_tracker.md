@@ -166,4 +166,47 @@ Tracks real data issues, methodological limitations, and open caveats for every 
 
 ## Stage 1 Status: **COMPLETE (7 / 7 steps logged; `metz` flagged for optional TYGS)**
 
-Next stage to append: **Stage 2 (`02_capability` — annotation, KofamScan, capability matrix, `C_m`, Stop-check A)** *(pending)*.
+---
+
+## Stage 2 — Step 2.1: Genome Annotation (NCBI PGAP + Prodigal)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.1-1 | Used official **NCBI PGAP / GenBank** annotations (26 RefSeq PGAP + 1 GenBank `metz`) instead of running **Bakta** locally (~30–40 GB bacteria-centred DB) | **Partially** | Optional Bakta Web | NCBI PGAP natively handles both Bacteria and Archaea (low hypothetical % across nearly all strains); Bakta Web can be run optionally for any bacterial genome. |
+| 2.1-2 | **`pae`** (`40.5%`), **`pth`** (`31.3%`), and **`metz`** (`30.4%`) have higher hypothetical-protein fractions in PGAP | **Partially** | Step 2.4–2.6 & Stage 10 | Functional KOs (Step 2.2), motif scans (Step 2.4), and optional ColabFold/Foldseek (Steps 2.5–2.6 / Stage 10) recover electron-transfer candidates from hypotheticals. |
+| 2.1-3 | PGAP vs. Prodigal CDS comparison for the **12 Archaea** shows Prodigal calls slightly more short ORFs (e.g., `mac` −257, `mba` −244, `mcj` −160, `mvc` −150, `mma` −151) | **Yes** | Step 2.7 (or KofamScan) | Both `.faa` sets are saved side by side; verify marker completeness on the 12 archaea in Step 2.7–2.8. |
+
+---
+
+## Stage 2 — Step 2.2: Whole-Genome KO Assignment (`KEGG link/ko` Mapper)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.2-1 | Used `https://rest.kegg.jp/link/ko/<org>` (50,468 gene→KO pairs) instead of local **KofamScan `exec_annotation`** (`-f detail-tsv` HMM bitscores/E-values) because `profiles.tar.gz` (1.57 GB) downloaded at only `~237 KB/s` (~2 h) | **Yes (optional)** | KofamKOALA web / local KofamScan | `ko_list` (28,560 entries) is already cached in `databases/kofamscan/`; run KofamKOALA web (`genome.jp/tools/kofamkoala/`) or local KofamScan later if HMM bitscores are required. |
+| 2.2-2 | **6 genomes are same-species, DIFFERENT strains in KEGG** vs. our local FASTAs: `dsy` (Y51 vs DCB-2), `mfi` (DSM1535 vs Mb9), `mmp` (S2 vs DSM 2067), `mma` (Go1 vs S-6), `mba` (Fusaro vs MS), `cgt` (R vs ATCC 13032) | **Yes** | KofamKOALA web / PGAP check | Explicitly flagged as `SAME_SPECIES_DIFF_STRAIN` in `step02_ko_summary.tsv`; cross-check their marker hits against **exact local PGAP `.faa`/`.gff3`** and/or run KofamKOALA on those 6 before finalizing carrier sets `C_m` (especially `mba`, `mma`, `mfi`, `mmp`). |
+| 2.2-3 | Locus-tag prefixes in KEGG `link/ko` use KEGG's locus naming (may differ from newer RefSeq `RS_` tags in `step01_annotations/pgap/`) | **Minor** | Step 2.7 | Preserve KEGG locus tags cleanly alongside PGAP `old_locus_tag` cross-references where needed. |
+
+---
+
+## Stage 2 — Step 2.3: Confirmed KEGG KO Dictionary
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.3-1 | Subtle subunit naming differences caught between PDF starting table (pp. 7–8) and current KEGG: `K00194–K00197` (`cdhD/B/cooF/cdhE`), `K00442` (`frhD`, not `frhB`), `K03388–K03390` (`hdrA2/B2/C2`, EC `1.8.7.3/1.8.98.4–6`), `K06281–K06282` (`hyaB/hyaA`, EC `1.12.99.6`) | **RESOLVED** | Step 2.3 | Exact live KEGG symbols & definitions saved in `step03_confirmed_marker_kos.tsv` (`220/220` confirmed). |
+| 2.3-2 | Multi-word KEGG `/find/ko/` searches returned `0` hits in script (single-word follow-up confirmed `K14110` `ehbA`, `K18005` `hoxF`, `K07782` `sdiA` LuxR) | **Yes** | Stage 2.7 & Stage 3.6 | Use targeted single-word KO lookups or dedicated HMMs for QS receptors (LuxR) and degraders (lactonase/acylase) in Stage 3.6. |
+
+---
+
+## Stage 2 — Step 2.4: Electron-Transfer & Motif Screens
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.4-1 | Motif counts (`CxxCH`) and aromatic PilA rules (`40–160 aa`, `F+W+Y ≥ 9%`) identify **candidate** proteins only — they do **not** prove electrical conductivity | **No (by design)** | Stage 10 & Stage 12 (#5) | Optional ColabFold/Foldseek (Stage 10) checks fold plausibility only; real conductivity requires bench Measurement #5. |
+| 2.4-2 | Annotation keyword patterns (`outer_surface_cytochrome`, `pila_aromatic_candidates`) produce minor false positives (e.g., `1` outer-cyt keyword match in some methanogens from generic text, and short aromatic prepilin-motif matches in `mhu`/`pae`/`ppu`/`smar`) | **Yes** | Step 2.7 & Stage 10 | Manually inspect `electron_transfer_screen_all_hits.tsv` and `pila_aromatic_candidates.tsv`, and require `multiheme CxxCH ≥ 5` / KO / Foldseek confirmation for DIET calls. |
+| 2.4-3 | Dedicated external HMM profiles (e.g., curated PilA / OmcS / cytochrome HMMs) and BLASTp against known conductive proteins were not yet run | **Yes (optional)** | Step 2.5–2.6 / Stage 10 | `30` hypothetical proteins with `CxxCH ≥ 2` and `41` PilA candidates are already extracted with locus tags ready for HMM/ColabFold/Foldseek refinement. |
+
+---
+
+## Stage 2 Status: **Steps 2.1–2.4 COMPLETE (`2.5–2.8` pending)**
+
+Next steps to append: **Steps 2.5–2.6 (optional ColabFold/Foldseek)** and **Steps 2.7–2.8 (strain × module capability matrix, carrier sets `C_m`, Stop-check A)** *(pending)*.

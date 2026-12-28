@@ -1,0 +1,28 @@
+strain_code	canonical_organism_name	domain	annotation_route	ncbi_assembly_acc	annotation_source	has_pgap_faa	has_gff3	has_gbff	pgap_protein_count	pgap_hypothetical_count	pgap_hypothetical_pct	prodigal_cds_count	pgap_minus_prodigal	selected_for_step22_provisional
+cgt	Corynebacterium glutamicum	d__Bacteria	bacterial	GCF_000011325.1	RefSeq_PGAP	yes	yes	yes	2941	487	16.6	3071	-130	PGAP
+ckl	Clostridium kluyveri	d__Bacteria	bacterial	GCF_000016505.1	RefSeq_PGAP	yes	yes	yes	3794	578	15.2	3973	-179	PGAP
+dpr	Desulfobulbus propionicus	d__Bacteria	bacterial	GCF_000186885.1	RefSeq_PGAP	yes	yes	yes	3319	463	13.9	3332	-13	PGAP
+dsy	Desulfitobacterium hafniense	d__Bacteria	bacterial	GCF_000021925.1	RefSeq_PGAP	yes	yes	yes	4854	553	11.4	4924	-70	PGAP
+gme	Geobacter metallireducens	d__Bacteria	bacterial	GCF_000012925.1	RefSeq_PGAP	yes	yes	yes	3521	428	12.2	3595	-74	PGAP
+gsu	Geobacter sulfurreducens	d__Bacteria	bacterial	GCF_000007985.2	RefSeq_PGAP	yes	yes	yes	3375	340	10.1	3417	-42	PGAP
+mac	Methanosarcina acetivorans	d__Archaea	archaeal	GCF_000007345.1	RefSeq_PGAP	yes	yes	yes	4627	1085	23.4	4884	-257	PGAP
+mba	Methanosarcina barkeri	d__Archaea	archaeal	GCF_000970025.1	RefSeq_PGAP	yes	yes	yes	3590	676	18.8	3834	-244	PGAP
+mbg	Methanoculleus bourgensis	d__Archaea	archaeal	GCF_000304355.2	RefSeq_PGAP	yes	yes	yes	2629	430	16.4	2674	-45	PGAP
+mcj	Methanothrix soehngenii	d__Archaea	archaeal	GCF_000204415.1	RefSeq_PGAP	yes	yes	yes	2889	600	20.8	3049	-160	PGAP
+metz	Methanothermobacter sp. MT-2	d__Archaea	archaeal	GCA_003584625.1	GenBank	yes	yes	yes	1604	487	30.4	1596	8	PGAP
+mfi	Methanobacterium formicicum	d__Archaea	archaeal	GCF_001458655.1	RefSeq_PGAP	yes	yes	yes	2393	315	13.2	2417	-24	PGAP
+mhu	Methanospirillum hungatei	d__Archaea	archaeal	GCF_000013445.1	RefSeq_PGAP	yes	yes	yes	3315	632	19.1	3415	-100	PGAP
+mma	Methanosarcina mazei	d__Archaea	archaeal	GCF_000970205.1	RefSeq_PGAP	yes	yes	yes	3407	623	18.3	3558	-151	PGAP
+mmp	Methanococcus maripaludis	d__Archaea	archaeal	GCF_002945325.1	RefSeq_PGAP	yes	yes	yes	1815	273	15.0	1819	-4	PGAP
+mth	Methanothermobacter thermautotrophicus	d__Archaea	archaeal	GCF_027554905.1	RefSeq_PGAP	yes	yes	yes	1806	223	12.3	1819	-13	PGAP
+mthr	Methanosarcina thermophila	d__Archaea	archaeal	GCF_000969885.1	RefSeq_PGAP	yes	yes	yes	2707	431	15.9	2712	-5	PGAP
+mvc	Methanosarcina vacuolata	d__Archaea	archaeal	GCF_000969905.1	RefSeq_PGAP	yes	yes	yes	3587	652	18.2	3737	-150	PGAP
+pae	Pseudomonas aeruginosa	d__Bacteria	bacterial	GCF_000006765.1	RefSeq_PGAP	yes	yes	yes	5572	2255	40.5	5681	-109	PGAP
+ppu	Pseudomonas putida	d__Bacteria	bacterial	GCF_042159195.1	RefSeq_PGAP	yes	yes	yes	5449	556	10.2	5589	-140	PGAP
+pth	Pelotomaculum thermopropionicum	d__Bacteria	bacterial	GCF_000010565.1	RefSeq_PGAP	yes	yes	yes	2819	882	31.3	3001	-182	PGAP
+rfr	Rhodoferax ferrireducens	d__Bacteria	bacterial	GCF_000013605.1	RefSeq_PGAP	yes	yes	yes	4539	559	12.3	4580	-41	PGAP
+sat	Syntrophus aciditrophicus	d__Bacteria	bacterial	GCF_000013405.1	RefSeq_PGAP	yes	yes	yes	2838	411	14.5	2931	-93	PGAP
+sfu	Syntrophobacter fumaroxidans	d__Bacteria	bacterial	GCF_000014965.1	RefSeq_PGAP	yes	yes	yes	3906	525	13.4	4154	-248	PGAP
+smar	Serratia marcescens	d__Bacteria	bacterial	GCF_000828775.1	RefSeq_PGAP	yes	yes	yes	4939	320	6.5	4889	50	PGAP
+son	Shewanella oneidensis	d__Bacteria	bacterial	GCF_000146165.2	RefSeq_PGAP	yes	yes	yes	4214	405	9.6	4595	-381	PGAP
+swo	Syntrophomonas wolfei	d__Bacteria	bacterial	GCF_000014725.1	RefSeq_PGAP	yes	yes	yes	2584	314	12.2	2657	-73	PGAP

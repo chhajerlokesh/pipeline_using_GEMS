@@ -1,0 +1,14 @@
+pae	Pseudomonas aeruginosa PAO1
+T00035	5572 proteins, 3416 proteins with KOs
+	2626 RNAs, 106 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-geneid
+	ncbi-proteinid
+	uniprot

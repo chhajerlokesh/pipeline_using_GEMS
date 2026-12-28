@@ -1,0 +1,1172 @@
+strain_code	locus_tag	protein_id	feature	score	length_aa	product
+cgt	CGL_RS01900	WP_003855465.1	cytochrome_b_quinone	PGAP_product_match	257	succinate dehydrogenase cytochrome b subunit
+cgt	CGL_RS10870	WP_003856609.1	cytochrome_b_quinone	PGAP_product_match	539	cytochrome bc1 complex cytochrome b subunit
+cgt	CGL_RS02665	WP_011013707.1	formate_dehydrogenase	PGAP_product_match	305	formate dehydrogenase accessory sulfurtransferase FdhD
+cgt	CGL_RS03755	WP_011013867.1	outer_surface_cytochrome	PGAP_product_match	226	two-component system response regulator MtrA
+cgt	CGL_RS15845	WP_011015416.1	cytochrome_b_quinone	PGAP_product_match	579	cytochrome b/b6 domain-containing protein
+cgt	CGL_RS02675	WP_011265574.1	formate_dehydrogenase	PGAP_product_match	762	molybdenum-dependent formate dehydrogenase FdhF
+cgt	CGL_RS14695	WP_034983375.1	cytochrome_b_quinone	PGAP_product_match	81	cytochrome b/b6 domain-containing protein
+ckl	CKL_RS00575	WP_011988713.1	hydrogenase	PGAP_product_match	81	TM1266 family iron-only hydrogenase system putative regulator
+ckl	CKL_RS00685	WP_011988737.1	hydrogenase	PGAP_product_match	447	[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein
+ckl	CKL_RS02975	WP_011989174.1	hydrogenase	PGAP_product_match	347	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+ckl	CKL_RS04120	WP_011989407.1	hydrogenase	PGAP_product_match	457	[FeFe] hydrogenase, group A
+ckl	CKL_RS05940	WP_012101588.1	pila_aromatic_candidate	9.56%_arom_prepilin_motif_aromatic	136	type II secretion system protein
+ckl	CKL_RS05945	WP_012101589.1	pila_aromatic_candidate	10.74%_arom_prepilin_motif_aromatic	149	type II secretion system protein
+ckl	CKL_RS06240	WP_012101654.1	rnf_complex	PGAP_product_match	193	electron transport complex protein RnfA
+ckl	CKL_RS06945	WP_012101799.1	pila_aromatic_candidate	14.75%_arom_prepilin_motif_aromatic	122	YraN family protein
+ckl	CKL_RS10965	WP_012102579.1	hydrogenase	PGAP_product_match	639	[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein
+ckl	CKL_RS11065	WP_012102599.1	hydrogenase	PGAP_product_match	580	ferredoxin hydrogenase
+ckl	CKL_RS11410	WP_012102674.1	hydrogenase	PGAP_product_match	413	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+ckl	CKL_RS14590	WP_012103340.1	iron_sulfur_oxidoreductase	PGAP_product_match	393	2-ketoisovalerate ferredoxin oxidoreductase subunit alpha
+ckl	CKL_RS18650	WP_012104141.1	hydrogenase	PGAP_product_match	475	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+ckl	CKL_RS05950	WP_242652537.1	pila_aromatic_candidate	14.10%_arom_annotated_pilin_aromatic	156	type IV pilus modification PilV family protein
+dpr	DESPR_RS00055	WP_015722753.1	hydrogenase	PGAP_product_match	141	hydrogenase iron-sulfur subunit
+dpr	DESPR_RS00065	WP_015722755.1	hydrogenase	PGAP_product_match	488	Ni/Fe hydrogenase subunit alpha
+dpr	DESPR_RS00070	WP_015722756.1	hydrogenase	PGAP_product_match	168	hydrogenase maturation protease
+dpr	DESPR_RS00285	WP_015722798.1	iron_sulfur_oxidoreductase	PGAP_product_match	350	2-oxoacid:ferredoxin oxidoreductase subunit beta
+dpr	DESPR_RS00370	WP_015722815.1	iron_sulfur_oxidoreductase	PGAP_product_match	603	indolepyruvate ferredoxin oxidoreductase subunit alpha
+dpr	DESPR_RS01135	WP_015722972.1	multiheme_cxxch	4_motifs	132	cytochrome c3 family protein
+dpr	DESPR_RS01445	WP_015723029.1	multiheme_cxxch	3_motifs	123	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ
+dpr	DESPR_RS03055	WP_015723346.1	multiheme_cxxch	5_motifs	176	cytochrome c3 family protein
+dpr	DESPR_RS04265	WP_015723579.1	multiheme_cxxch	11_motifs	590	hypothetical protein
+dpr	DESPR_RS05780	WP_015723876.1	multiheme_cxxch	7_motifs	635	cytochrome c3 family protein
+dpr	DESPR_RS06365	WP_015723987.1	multiheme_cxxch	3_motifs	100	cytochrome c3 family protein
+dpr	DESPR_RS06735	WP_015724056.1	hydrogenase	PGAP_product_match	535	hydrogenase iron-sulfur subunit
+dpr	DESPR_RS06750	WP_015724059.1	iron_sulfur_oxidoreductase	PGAP_product_match	282	2-oxoacid:ferredoxin oxidoreductase subunit beta
+dpr	DESPR_RS06860	WP_015724082.1	multiheme_cxxch	4_motifs	121	cytochrome c3 family protein
+dpr	DESPR_RS06940	WP_015724099.1	iron_sulfur_oxidoreductase	PGAP_product_match	579	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+dpr	DESPR_RS06970	WP_015724105.1	multiheme_cxxch	9_motifs	491	hypothetical protein
+dpr	DESPR_RS07980	WP_015724294.1	hydrogenase	PGAP_product_match	683	[FeFe] hydrogenase, group A
+dpr	DESPR_RS07990	WP_015724296.1	hydrogenase	PGAP_product_match	416	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+dpr	DESPR_RS08000	WP_015724298.1	hydrogenase	PGAP_product_match	579	[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein
+dpr	DESPR_RS08695	WP_015724433.1	hydrogenase	PGAP_product_match	140	hydrogenase iron-sulfur subunit
+dpr	DESPR_RS08705	WP_015724435.1	hydrogenase	PGAP_product_match	449	Ni/Fe hydrogenase subunit alpha
+dpr	DESPR_RS08720	WP_015724438.1	hydrogenase	PGAP_product_match	92	HypC/HybG/HupF family hydrogenase formation chaperone
+dpr	DESPR_RS08725	WP_015724439.1	hydrogenase	PGAP_product_match	373	hydrogenase formation protein HypD
+dpr	DESPR_RS08730	WP_015724440.1	hydrogenase	PGAP_product_match	338	hydrogenase expression/formation protein HypE
+dpr	DESPR_RS08735	WP_015724441.1	hydrogenase	PGAP_product_match	128	hydrogenase maturation nickel metallochaperone HypA/HybF
+dpr	DESPR_RS08740	WP_015724442.1	hydrogenase	PGAP_product_match	236	hydrogenase nickel incorporation protein HypB
+dpr	DESPR_RS08810	WP_015724457.1	iron_sulfur_oxidoreductase	PGAP_product_match	280	2-oxoacid:ferredoxin oxidoreductase subunit beta
+dpr	DESPR_RS17265	WP_015724477.1	hydrogenase	PGAP_product_match	142	hydrogenase maturation protease
+dpr	DESPR_RS08915	WP_015724478.1	hydrogenase	PGAP_product_match	502	nickel-dependent hydrogenase large subunit
+dpr	DESPR_RS09465	WP_015724587.1	hydrogenase	PGAP_product_match	477	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+dpr	DESPR_RS09480	WP_015724590.1	hydrogenase	PGAP_product_match	533	[FeFe] hydrogenase, group A
+dpr	DESPR_RS09795	WP_015724655.1	multiheme_cxxch	4_motifs	130	cytochrome c3 family protein
+dpr	DESPR_RS09845	WP_015724665.1	multiheme_cxxch	4_motifs	498	ammonia-forming cytochrome c nitrite reductase
+dpr	DESPR_RS09850	WP_015724666.1	multiheme_cxxch	4_motifs	170	cytochrome c nitrite reductase small subunit
+dpr	DESPR_RS10300	WP_015724756.1	hydrogenase	PGAP_product_match	238	bidirectional hydrogenase complex protein HoxU
+dpr	DESPR_RS10310	WP_015724758.1	hydrogenase	PGAP_product_match	475	Ni/Fe hydrogenase subunit alpha
+dpr	DESPR_RS10400	WP_015724777.1	iron_sulfur_oxidoreductase	PGAP_product_match	576	aldehyde ferredoxin oxidoreductase family protein
+dpr	DESPR_RS18785	WP_015724886.1	multiheme_cxxch	6_motifs	239	c(7)-type cytochrome triheme domain-containing protein
+dpr	DESPR_RS11765	WP_015725027.1	cytochrome_b_quinone	PGAP_product_match	218	succinate dehydrogenase cytochrome b subunit
+dpr	DESPR_RS12650	WP_015725188.1	multiheme_cxxch	5_motifs	408	multiheme c-type cytochrome (seleno)protein ExtKL
+dpr	DESPR_RS12650	WP_015725188.1	outer_surface_cytochrome	PGAP_product_match	408	multiheme c-type cytochrome (seleno)protein ExtKL
+dpr	DESPR_RS12735	WP_015725204.1	cytochrome_b_quinone	PGAP_product_match	288	cytochrome b N-terminal domain-containing protein
+dpr	DESPR_RS13675	WP_015725385.1	multiheme_cxxch	8_motifs	851	c-type cytochrome
+dpr	DESPR_RS16080	WP_015725858.1	hydrogenase	PGAP_product_match	503	hydrogenase large subunit
+dpr	DESPR_RS16685	WP_015725975.1	hydrogenase	PGAP_product_match	364	hydrogenase small subunit
+dpr	DESPR_RS16690	WP_015725976.1	hydrogenase	PGAP_product_match	343	hydrogenase 2 operon protein HybA
+dpr	DESPR_RS16695	WP_015725977.1	hydrogenase	PGAP_product_match	566	nickel-dependent hydrogenase large subunit
+dpr	DESPR_RS16700	WP_015725978.1	hydrogenase	PGAP_product_match	164	HyaD/HybD family hydrogenase maturation endopeptidase
+dpr	DESPR_RS08680	WP_043769896.1	hydrogenase	PGAP_product_match	186	hydrogenase maturation protease
+dpr	DESPR_RS07995	WP_169701566.1	hydrogenase	PGAP_product_match	437	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+dpr	DESPR_RS03805	WP_245529482.1	hydrogenase	PGAP_product_match	638	hydrogenase iron-sulfur subunit
+dsy	DHAF_RS04050	WP_005808601.1	hydrogenase	PGAP_product_match	375	hydrogenase small subunit
+dsy	DHAF_RS04045	WP_005808602.1	hydrogenase	PGAP_product_match	467	nickel-dependent hydrogenase large subunit
+dsy	DHAF_RS01380	WP_005810493.1	multiheme_cxxch	3_motifs	147	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ
+dsy	DHAF_RS25985	WP_005810521.1	pila_aromatic_candidate	11.76%_arom_prepilin_motif_aromatic	51	hypothetical protein
+dsy	DHAF_RS18120	WP_005810715.1	hydrogenase	PGAP_product_match	73	HypC/HybG/HupF family hydrogenase formation chaperone
+dsy	DHAF_RS18115	WP_005810717.1	hydrogenase	PGAP_product_match	367	hydrogenase formation protein HypD
+dsy	DHAF_RS18110	WP_005810719.1	hydrogenase	PGAP_product_match	330	hydrogenase expression/formation protein HypE
+dsy	DHAF_RS18100	WP_005810724.1	multiheme_cxxch	4_motifs	480	ammonia-forming cytochrome c nitrite reductase subunit c552
+dsy	DHAF_RS18095	WP_005810727.1	multiheme_cxxch	3_motifs	166	cytochrome c3 family protein
+dsy	DHAF_RS16810	WP_005811165.1	hydrogenase	PGAP_product_match	240	Ni/Fe-hydrogenase, b-type cytochrome subunit
+dsy	DHAF_RS13715	WP_005811610.1	hydrogenase	PGAP_product_match	207	Ni/Fe-hydrogenase, b-type cytochrome subunit
+dsy	DHAF_RS19595	WP_005811924.1	formate_dehydrogenase	PGAP_product_match	236	formate dehydrogenase subunit gamma
+dsy	DHAF_RS05175	WP_005813485.1	formate_dehydrogenase	PGAP_product_match	266	formate dehydrogenase accessory sulfurtransferase FdhD
+dsy	DHAF_RS24625	WP_005815169.1	hydrogenase	PGAP_product_match	225	hydrogenase nickel incorporation protein HypB
+dsy	DHAF_RS21140	WP_005816361.1	multiheme_cxxch	4_motifs	161	cytochrome c nitrite reductase small subunit
+dsy	DHAF_RS21315	WP_005816420.1	formate_dehydrogenase	PGAP_product_match	227	formate dehydrogenase subunit gamma
+dsy	DHAF_RS21405	WP_005816453.1	hydrogenase	PGAP_product_match	218	hydrogenase
+dsy	DHAF_RS12590	WP_005816603.1	multiheme_cxxch	6_motifs	194	cytochrome c3 family protein
+dsy	DHAF_RS16315	WP_011460064.1	hydrogenase	PGAP_product_match	517	nickel-dependent hydrogenase large subunit
+dsy	DHAF_RS16800	WP_011460190.1	hydrogenase	PGAP_product_match	359	hydrogenase small subunit
+dsy	DHAF_RS18140	WP_011460365.1	multiheme_cxxch	6_motifs	353	cytochrome c3 family protein
+dsy	DHAF_RS21135	WP_011460825.1	multiheme_cxxch	4_motifs	447	ammonia-forming cytochrome c nitrite reductase subunit c552
+dsy	DHAF_RS21310	WP_011460848.1	formate_dehydrogenase	PGAP_product_match	268	formate dehydrogenase accessory protein FdhE domain-containing protein
+dsy	DHAF_RS24630	WP_011462320.1	hydrogenase	PGAP_product_match	114	hydrogenase maturation nickel metallochaperone HypA
+dsy	DHAF_RS01110	WP_015942627.1	cytochrome_b_quinone	PGAP_product_match	131	cytochrome b family protein
+dsy	DHAF_RS04090	WP_015943050.1	hydrogenase	PGAP_product_match	424	[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein
+dsy	DHAF_RS04995	WP_015943139.1	hydrogenase	PGAP_product_match	454	monomeric [FeFe] hydrogenase
+dsy	DHAF_RS24985	WP_015943406.1	formate_dehydrogenase	PGAP_product_match	893	formate dehydrogenase subunit alpha
+dsy	DHAF_RS10225	WP_015943817.1	iron_sulfur_oxidoreductase	PGAP_product_match	600	aldehyde ferredoxin oxidoreductase family protein
+dsy	DHAF_RS13710	WP_015944203.1	hydrogenase	PGAP_product_match	164	HyaD/HybD family hydrogenase maturation endopeptidase
+dsy	DHAF_RS13720	WP_015944204.1	hydrogenase	PGAP_product_match	518	nickel-dependent hydrogenase large subunit
+dsy	DHAF_RS13725	WP_015944205.1	hydrogenase	PGAP_product_match	362	hydrogenase small subunit
+dsy	DHAF_RS16805	WP_015944569.1	hydrogenase	PGAP_product_match	570	nickel-dependent hydrogenase large subunit
+dsy	DHAF_RS17615	WP_015944644.1	pila_aromatic_candidate	11.81%_arom_annotated_pilin_aromatic	127	type IV pilus modification PilV family protein
+dsy	DHAF_RS18670	WP_015944758.1	pila_aromatic_candidate	9.09%_arom_prepilin_motif_aromatic	121	YraN family protein
+dsy	DHAF_RS18815	WP_015944772.1	multiheme_cxxch	4_motifs	155	cytochrome c3 family protein
+dsy	DHAF_RS19600	WP_015944880.1	multiheme_cxxch	5_motifs	211	cytochrome c3 family protein
+dsy	DHAF_RS21325	WP_015945141.1	formate_dehydrogenase	PGAP_product_match	1016	formate dehydrogenase-N subunit alpha
+dsy	DHAF_RS21395	WP_015945149.1	hydrogenase	PGAP_product_match	551	hydrogenase large subunit
+dsy	DHAF_RS21400	WP_015945150.1	hydrogenase	PGAP_product_match	499	hydrogenase 4 subunit F
+dsy	DHAF_RS21970	WP_015945198.1	formate_dehydrogenase	PGAP_product_match	251	formate dehydrogenase subunit gamma
+dsy	DHAF_RS23070	WP_015945352.1	hydrogenase	PGAP_product_match	527	[FeFe] hydrogenase, group A
+dsy	DHAF_RS04040	WP_041271916.1	cytochrome_b_quinone	PGAP_product_match	248	cytochrome b/b6 domain-containing protein
+dsy	DHAF_RS16320	WP_041272117.1	hydrogenase	PGAP_product_match	309	hydrogenase small subunit
+dsy	DHAF_RS01105	WP_172625442.1	cytochrome_b_quinone	PGAP_product_match	222	cytochrome b N-terminal domain-containing protein
+dsy	DHAF_RS10170	WP_242659966.1	multiheme_cxxch	6_motifs	207	cytochrome c3 family protein
+gme	GMET_RS19160	WP_004511668.1	pila_aromatic_candidate	11.59%_arom_annotated_pilin_aromatic	69	type IV pilin protein
+gme	GMET_RS09715	WP_004511920.1	cytochrome_b_quinone	PGAP_product_match	367	cytochrome b
+gme	GMET_RS09710	WP_004511921.1	cytochrome_b_quinone	PGAP_product_match	139	ubiquinol-cytochrome c reductase iron-sulfur subunit
+gme	GMET_RS18345	WP_004511978.1	multiheme_cxxch	4_motifs	254	hypothetical protein
+gme	GMET_RS18340	WP_004511979.1	multiheme_cxxch	7_motifs	367	cytochrome c3 family protein
+gme	GMET_RS18335	WP_004511980.1	multiheme_cxxch	3_motifs	142	hypothetical protein
+gme	GMET_RS09350	WP_004511989.1	pila_aromatic_candidate	9.70%_arom_annotated_pilin_aromatic	134	type IV pilin protein
+gme	GMET_RS09295	WP_004512000.1	multiheme_cxxch	3_motifs	90	cytochrome c7
+gme	GMET_RS09200	WP_004512018.1	iron_sulfur_oxidoreductase	PGAP_product_match	585	indolepyruvate ferredoxin oxidoreductase subunit alpha
+gme	GMET_RS09110	WP_004512037.1	multiheme_cxxch	5_motifs	171	cytochrome c3 family protein
+gme	GMET_RS09075	WP_004512044.1	iron_sulfur_oxidoreductase	PGAP_product_match	656	aldehyde ferredoxin oxidoreductase C-terminal domain-containing protein
+gme	GMET_RS06025	WP_004512173.1	multiheme_cxxch	7_motifs	392	hypothetical protein
+gme	GMET_RS02675	WP_004512232.1	multiheme_cxxch	12_motifs	631	selenite/tellurite reduction operon c-type cytochrome ExtM
+gme	GMET_RS02685	WP_004512234.1	cytochrome_b_quinone	PGAP_product_match	131	ubiquinol-cytochrome c reductase iron-sulfur subunit
+gme	GMET_RS02690	WP_004512235.1	cytochrome_b_quinone	PGAP_product_match	206	cytochrome b N-terminal domain-containing protein
+gme	GMET_RS02700	WP_004512237.1	multiheme_cxxch	4_motifs	263	selenite/tellurite reduction operon c-type cytochrome lipoprotein ExtS
+gme	GMET_RS02780	WP_004512254.1	multiheme_cxxch	4_motifs	280	cytochrome c3 family protein
+gme	GMET_RS02785	WP_004512255.1	multiheme_cxxch	23_motifs	1036	CxxxxCH/CxxCH domain c-type cytochrome
+gme	GMET_RS02850	WP_004512268.1	multiheme_cxxch	26_motifs	1848	CxxxxCH/CxxCH domain c-type cytochrome
+gme	GMET_RS02870	WP_004512272.1	multiheme_cxxch	18_motifs	1127	CxxxxCH/CxxCH domain c-type cytochrome
+gme	GMET_RS02895	WP_004512278.1	multiheme_cxxch	14_motifs	869	CxxxxCH/CxxCH domain c-type cytochrome
+gme	GMET_RS02900	WP_004512279.1	multiheme_cxxch	27_motifs	2883	CxxxxCH/CxxCH domain c-type cytochrome
+gme	GMET_RS01625	WP_004512297.1	multiheme_cxxch	4_motifs	181	cytochrome c3 family protein
+gme	GMET_RS01675	WP_004512307.1	multiheme_cxxch	3_motifs	92	cytochrome c7
+gme	GMET_RS16635	WP_004512543.1	hydrogenase	PGAP_product_match	316	methyl viologen-reducing hydrogenase
+gme	GMET_RS16640	WP_004512544.1	hydrogenase	PGAP_product_match	473	Ni/Fe hydrogenase subunit alpha
+gme	GMET_RS16655	WP_004512547.1	hydrogenase	PGAP_product_match	173	hydrogenase maturation protease
+gme	GMET_RS16685	WP_004512553.1	hydrogenase	PGAP_product_match	172	HyaD/HybD family hydrogenase maturation endopeptidase
+gme	GMET_RS16690	WP_004512554.1	hydrogenase	PGAP_product_match	222	Ni/Fe-hydrogenase, b-type cytochrome subunit
+gme	GMET_RS16695	WP_004512555.1	hydrogenase	PGAP_product_match	566	nickel-dependent hydrogenase large subunit
+gme	GMET_RS16700	WP_004512556.1	hydrogenase	PGAP_product_match	379	hydrogenase small subunit
+gme	GMET_RS00715	WP_004512727.1	multiheme_cxxch	8_motifs	413	multiheme c-type cytochrome
+gme	GMET_RS00715	WP_004512727.1	outer_surface_cytochrome	PGAP_product_match	413	multiheme c-type cytochrome
+gme	GMET_RS00855	WP_004512757.1	multiheme_cxxch	9_motifs	596	cytochrome c3 family protein
+gme	GMET_RS14535	WP_004512832.1	multiheme_cxxch	4_motifs	240	cytochrome c3 family protein
+gme	GMET_RS14545	WP_004512834.1	multiheme_cxxch	8_motifs	330	cytochrome c3 family protein
+gme	GMET_RS14550	WP_004512835.1	multiheme_cxxch	9_motifs	336	cytochrome c3 family protein
+gme	GMET_RS14565	WP_004512838.1	multiheme_cxxch	3_motifs	90	cytochrome c7
+gme	GMET_RS14700	WP_004512864.1	multiheme_cxxch	7_motifs	350	cytochrome c3 family protein
+gme	GMET_RS14705	WP_004512865.1	cytochrome_b_quinone	PGAP_product_match	224	cytochrome b/b6 domain-containing protein
+gme	GMET_RS14710	WP_004512866.1	multiheme_cxxch	12_motifs	329	cytochrome c3 family protein
+gme	GMET_RS10865	WP_004513049.1	multiheme_cxxch	9_motifs	543	multiheme c-type cytochrome
+gme	GMET_RS10865	WP_004513049.1	outer_surface_cytochrome	PGAP_product_match	543	multiheme c-type cytochrome
+gme	GMET_RS10690	WP_004513084.1	cytochrome_b_quinone	PGAP_product_match	172	ubiquinol-cytochrome c reductase iron-sulfur subunit
+gme	GMET_RS10680	WP_004513086.1	cytochrome_b_quinone	PGAP_product_match	247	cytochrome b N-terminal domain-containing protein
+gme	GMET_RS06865	WP_004513145.1	iron_sulfur_oxidoreductase	PGAP_product_match	272	2-oxoacid:ferredoxin oxidoreductase subunit beta
+gme	GMET_RS05020	WP_004513174.1	formate_dehydrogenase	PGAP_product_match	280	formate dehydrogenase accessory protein FdhE
+gme	GMET_RS05230	WP_004513218.1	iron_sulfur_oxidoreductase	PGAP_product_match	576	aldehyde ferredoxin oxidoreductase family protein
+gme	GMET_RS05330	WP_004513238.1	formate_dehydrogenase	PGAP_product_match	479	formate dehydrogenase accessory sulfurtransferase FdhD
+gme	GMET_RS08775	WP_004513360.1	multiheme_cxxch	9_motifs	335	DmsE family decaheme c-type cytochrome
+gme	GMET_RS08775	WP_004513360.1	outer_surface_cytochrome	PGAP_product_match	335	DmsE family decaheme c-type cytochrome
+gme	GMET_RS17635	WP_004513675.1	multiheme_cxxch	4_motifs	160	cytochrome c3 family protein
+gme	GMET_RS05565	WP_004513765.1	hydrogenase	PGAP_product_match	205	bidirectional hydrogenase complex protein HoxE
+gme	GMET_RS05575	WP_004513767.1	hydrogenase	PGAP_product_match	238	bidirectional hydrogenase complex protein HoxU
+gme	GMET_RS05585	WP_004513769.1	hydrogenase	PGAP_product_match	476	Ni/Fe hydrogenase subunit alpha
+gme	GMET_RS15815	WP_004513872.1	hydrogenase	PGAP_product_match	110	hydrogenase maturation nickel metallochaperone HypA
+gme	GMET_RS15860	WP_004513881.1	multiheme_cxxch	3_motifs	95	cytochrome c3 family protein
+gme	GMET_RS15865	WP_004513882.1	multiheme_cxxch	3_motifs	90	cytochrome c7
+gme	GMET_RS15905	WP_004513890.1	multiheme_cxxch	6_motifs	504	cytochrome c3 family protein
+gme	GMET_RS04555	WP_004513940.1	multiheme_cxxch	10_motifs	731	OmcA/MtrC family decaheme c-type cytochrome
+gme	GMET_RS04555	WP_004513940.1	outer_surface_cytochrome	PGAP_product_match	731	OmcA/MtrC family decaheme c-type cytochrome
+gme	GMET_RS04565	WP_004513942.1	multiheme_cxxch	8_motifs	228	hypothetical protein
+gme	GMET_RS04570	WP_004513943.1	multiheme_cxxch	9_motifs	490	hypothetical protein
+gme	GMET_RS04655	WP_004513960.1	multiheme_cxxch	6_motifs	489	hypothetical protein
+gme	GMET_RS14225	WP_004513964.1	multiheme_cxxch	12_motifs	289	cytochrome c3 family protein
+gme	GMET_RS01475	WP_004514005.1	multiheme_cxxch	4_motifs	488	ammonia-forming cytochrome c nitrite reductase subunit c552
+gme	GMET_RS01480	WP_004514006.1	multiheme_cxxch	4_motifs	153	cytochrome c nitrite reductase small subunit
+gme	GMET_RS01485	WP_004514007.1	multiheme_cxxch	4_motifs	485	ammonia-forming cytochrome c nitrite reductase subunit c552
+gme	GMET_RS10335	WP_004514056.1	multiheme_cxxch	12_motifs	340	cytochrome c3 family protein
+gme	GMET_RS03410	WP_004514070.1	multiheme_cxxch	5_motifs	490	cytochrome c family protein
+gme	GMET_RS00505	WP_004514105.1	multiheme_cxxch	9_motifs	618	cytochrome c3 family protein
+gme	GMET_RS00585	WP_004514121.1	hydrogenase	PGAP_product_match	336	hydrogenase expression/formation protein HypE
+gme	GMET_RS00590	WP_004514122.1	hydrogenase	PGAP_product_match	363	hydrogenase formation protein HypD
+gme	GMET_RS00595	WP_004514123.1	hydrogenase	PGAP_product_match	76	HypC/HybG/HupF family hydrogenase formation chaperone
+gme	GMET_RS00605	WP_004514125.1	hydrogenase	PGAP_product_match	244	hydrogenase nickel incorporation protein HypB
+gme	GMET_RS08570	WP_004514151.1	multiheme_cxxch	7_motifs	487	hypothetical protein
+gme	GMET_RS17185	WP_004514234.1	hydrogenase	PGAP_product_match	168	hydrogenase iron-sulfur subunit
+gme	GMET_RS04130	WP_004514412.1	multiheme_cxxch	11_motifs	305	cytochrome c3 family protein
+gme	GMET_RS04140	WP_004514414.1	multiheme_cxxch	5_motifs	156	hypothetical protein
+gme	GMET_RS03680	WP_004514451.1	pila_aromatic_candidate	11.36%_arom_annotated_pilin_aromatic	132	type IV pilus modification PilV family protein
+gme	GMET_RS11600	WP_004514497.1	multiheme_cxxch	27_motifs	709	cytochrome c3 family protein
+gme	GMET_RS11540	WP_004514509.1	iron_sulfur_oxidoreductase	PGAP_product_match	584	aldehyde ferredoxin oxidoreductase family protein
+gme	GMET_RS15475	WP_004514542.1	multiheme_cxxch	8_motifs	454	cytochrome c
+gme	GMET_RS10525	WP_004514579.1	iron_sulfur_oxidoreductase	PGAP_product_match	653	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+gme	GMET_RS10475	WP_004514589.1	formate_dehydrogenase	PGAP_product_match	263	formate dehydrogenase accessory sulfurtransferase FdhD
+gme	GMET_RS03005	WP_004514731.1	multiheme_cxxch	7_motifs	349	hypothetical protein
+gme	GMET_RS02990	WP_004514788.1	multiheme_cxxch	7_motifs	360	hypothetical protein
+gme	GMET_RS02680	WP_011365677.1	multiheme_cxxch	10_motifs	418	selenite/tellurite reduction operon b-type cytochrome iron-sulfur cluster-binding subunit ExtO
+gme	GMET_RS02875	WP_011365688.1	multiheme_cxxch	13_motifs	1284	cytochrome c
+gme	GMET_RS02985	WP_011365692.1	multiheme_cxxch	23_motifs	806	PKD domain-containing protein
+gme	GMET_RS03000	WP_011365693.1	multiheme_cxxch	19_motifs	712	PKD domain-containing protein
+gme	GMET_RS04550	WP_011365743.1	multiheme_cxxch	9_motifs	259	cytochrome c
+gme	GMET_RS05315	WP_011365770.1	formate_dehydrogenase	PGAP_product_match	1010	formate dehydrogenase-N subunit alpha
+gme	GMET_RS10505	WP_011365913.1	hydrogenase	PGAP_product_match	255	hydrogenase iron-sulfur subunit
+gme	GMET_RS10695	WP_011365920.1	multiheme_cxxch	4_motifs	307	c-type cytochrome
+gme	GMET_RS12070	WP_011366047.1	cytochrome_b_quinone	PGAP_product_match	220	succinate dehydrogenase cytochrome b subunit
+gme	GMET_RS14990	WP_011366132.1	multiheme_cxxch	3_motifs	133	cytochrome c
+gme	GMET_RS18125	WP_049756788.1	multiheme_cxxch	6_motifs	251	hypothetical protein
+gme	GMET_RS12435	WP_148206084.1	multiheme_cxxch	27_motifs	1507	CxxxxCH/CxxCH domain c-type cytochrome
+gme	GMET_RS02665	WP_261974591.1	multiheme_cxxch	5_motifs	450	multiheme c-type cytochrome (seleno)protein ExtKL
+gme	GMET_RS02665	WP_261974591.1	outer_surface_cytochrome	PGAP_product_match	450	multiheme c-type cytochrome (seleno)protein ExtKL
+gsu	GS_RS00365	WP_010940746.1	multiheme_cxxch	4_motifs	160	multiheme c-type cytochrome
+gsu	GS_RS00365	WP_010940746.1	outer_surface_cytochrome	PGAP_product_match	160	multiheme c-type cytochrome
+gsu	GS_RS00465	WP_010940766.1	hydrogenase	PGAP_product_match	166	hydrogenase iron-sulfur subunit
+gsu	GS_RS00550	WP_010940781.1	multiheme_cxxch	3_motifs	93	cytochrome c3 family protein
+gsu	GS_RS00620	WP_010940795.1	pila_aromatic_candidate	9.48%_arom_prepilin_motif_aromatic	116	VOC family protein
+gsu	GS_RS00625	WP_010940796.1	hydrogenase	PGAP_product_match	156	HyaD/HybD family hydrogenase maturation endopeptidase
+gsu	GS_RS00630	WP_010940797.1	hydrogenase	PGAP_product_match	222	Ni/Fe-hydrogenase, b-type cytochrome subunit
+gsu	GS_RS00635	WP_010940798.1	hydrogenase	PGAP_product_match	566	nickel-dependent hydrogenase large subunit
+gsu	GS_RS00640	WP_010940799.1	hydrogenase	PGAP_product_match	371	hydrogenase small subunit
+gsu	GS_RS01360	WP_010940947.1	multiheme_cxxch	9_motifs	619	cytochrome c3 family protein
+gsu	GS_RS01520	WP_010940974.1	hydrogenase	PGAP_product_match	254	hydrogenase nickel incorporation protein HypB
+gsu	GS_RS01530	WP_010940976.1	hydrogenase	PGAP_product_match	76	HypC/HybG/HupF family hydrogenase formation chaperone
+gsu	GS_RS01535	WP_010940977.1	hydrogenase	PGAP_product_match	363	hydrogenase formation protein HypD
+gsu	GS_RS01540	WP_010940978.1	hydrogenase	PGAP_product_match	337	hydrogenase expression/formation protein HypE
+gsu	GS_RS01775	WP_010941025.1	multiheme_cxxch	7_motifs	533	ammonia-forming cytochrome c nitrite reductase subunit c552
+gsu	GS_RS01810	WP_010941032.1	multiheme_cxxch	3_motifs	91	cytochrome c7
+gsu	GS_RS01815	WP_010941033.1	multiheme_cxxch	3_motifs	95	cytochrome c3 family protein
+gsu	GS_RS01860	WP_010941042.1	hydrogenase	PGAP_product_match	110	hydrogenase maturation nickel metallochaperone HypA
+gsu	GS_RS02660	WP_010941201.1	multiheme_cxxch	3_motifs	134	cytochrome c3 family protein
+gsu	GS_RS02945	WP_010941255.1	multiheme_cxxch	12_motifs	329	cytochrome c3 family protein
+gsu	GS_RS02950	WP_010941256.1	cytochrome_b_quinone	PGAP_product_match	218	cytochrome b/b6 domain-containing protein
+gsu	GS_RS02955	WP_010941257.1	multiheme_cxxch	7_motifs	349	cytochrome c3 family protein
+gsu	GS_RS03045	WP_010941274.1	multiheme_cxxch	3_motifs	91	cytochrome c7
+gsu	GS_RS03065	WP_010941278.1	multiheme_cxxch	8_motifs	330	cytochrome c3 family protein
+gsu	GS_RS03075	WP_010941282.1	multiheme_cxxch	4_motifs	232	cytochrome c3 family protein
+gsu	GS_RS03340	WP_010941330.1	multiheme_cxxch	12_motifs	284	cytochrome c
+gsu	GS_RS03500	WP_010941362.1	multiheme_cxxch	6_motifs	427	cytochrome c
+gsu	GS_RS03690	WP_010941401.1	hydrogenase	PGAP_product_match	213	hydrogenase
+gsu	GS_RS03705	WP_010941404.1	hydrogenase	PGAP_product_match	251	hydrogenase
+gsu	GS_RS03900	WP_010941441.1	formate_dehydrogenase	PGAP_product_match	1010	formate dehydrogenase-N subunit alpha
+gsu	GS_RS03915	WP_010941444.1	formate_dehydrogenase	PGAP_product_match	478	formate dehydrogenase accessory sulfurtransferase FdhD
+gsu	GS_RS03930	WP_010941447.1	hydrogenase	PGAP_product_match	367	hydrogenase small subunit
+gsu	GS_RS03935	WP_010941448.1	hydrogenase	PGAP_product_match	305	hydrogenase 2 operon protein HybA
+gsu	GS_RS03940	WP_010941449.1	hydrogenase	PGAP_product_match	442	Ni/Fe-hydrogenase cytochrome b subunit
+gsu	GS_RS03940	WP_010941449.1	cytochrome_b_quinone	PGAP_product_match	442	Ni/Fe-hydrogenase cytochrome b subunit
+gsu	GS_RS03945	WP_010941450.1	hydrogenase	PGAP_product_match	560	nickel-dependent hydrogenase large subunit
+gsu	GS_RS03950	WP_010941451.1	hydrogenase	PGAP_product_match	160	HyaD/HybD family hydrogenase maturation endopeptidase
+gsu	GS_RS04580	WP_010941578.1	iron_sulfur_oxidoreductase	PGAP_product_match	601	aldehyde ferredoxin oxidoreductase family protein
+gsu	GS_RS05125	WP_010941687.1	multiheme_cxxch	3_motifs	92	cytochrome c7
+gsu	GS_RS05885	WP_010941836.1	cytochrome_b_quinone	PGAP_product_match	220	succinate dehydrogenase cytochrome b subunit
+gsu	GS_RS05965	WP_010941853.1	pila_aromatic_candidate	14.17%_arom_prepilin_motif_aromatic	127	HsmA family protein
+gsu	GS_RS06115	WP_010941884.1	multiheme_cxxch	9_motifs	337	DmsE family decaheme c-type cytochrome
+gsu	GS_RS06115	WP_010941884.1	outer_surface_cytochrome	PGAP_product_match	337	DmsE family decaheme c-type cytochrome
+gsu	GS_RS06640	WP_010941988.1	multiheme_cxxch	7_motifs	479	IPT/TIG domain-containing protein
+gsu	GS_RS07310	WP_010942115.1	iron_sulfur_oxidoreductase	PGAP_product_match	273	2-oxoacid:ferredoxin oxidoreductase subunit beta
+gsu	GS_RS08230	WP_010942293.1	cytochrome_b_quinone	PGAP_product_match	367	cytochrome b
+gsu	GS_RS08235	WP_010942294.1	cytochrome_b_quinone	PGAP_product_match	139	ubiquinol-cytochrome c reductase iron-sulfur subunit
+gsu	GS_RS08690	WP_010942384.1	iron_sulfur_oxidoreductase	PGAP_product_match	585	indolepyruvate ferredoxin oxidoreductase subunit alpha
+gsu	GS_RS08790	WP_010942404.1	multiheme_cxxch	3_motifs	90	cytochrome c7
+gsu	GS_RS08795	WP_010942405.1	multiheme_cxxch	3_motifs	511	c-type cytochrome
+gsu	GS_RS08870	WP_010942420.1	pila_aromatic_candidate	9.49%_arom_annotated_pilin_aromatic	137	type IV pilin protein
+gsu	GS_RS08915	WP_010942429.1	multiheme_cxxch	3_motifs	147	cytochrome c3 family protein
+gsu	GS_RS08920	WP_010942430.1	multiheme_cxxch	7_motifs	363	multiheme c-type cytochrome
+gsu	GS_RS08920	WP_010942430.1	outer_surface_cytochrome	PGAP_product_match	363	multiheme c-type cytochrome
+gsu	GS_RS08925	WP_010942431.1	multiheme_cxxch	4_motifs	279	cytochrome c
+gsu	GS_RS10030	WP_010942639.1	multiheme_cxxch	12_motifs	343	cytochrome c3 family protein
+gsu	GS_RS10425	WP_010942718.1	multiheme_cxxch	7_motifs	473	IPT/TIG domain-containing protein
+gsu	GS_RS11005	WP_010942831.1	iron_sulfur_oxidoreductase	PGAP_product_match	579	aldehyde ferredoxin oxidoreductase family protein
+gsu	GS_RS11055	WP_010942841.1	multiheme_cxxch	8_motifs	456	cytochrome c
+gsu	GS_RS11065	WP_010942843.1	multiheme_cxxch	10_motifs	363	GSU2203 family decaheme c-type cytochrome
+gsu	GS_RS11065	WP_010942843.1	outer_surface_cytochrome	PGAP_product_match	363	GSU2203 family decaheme c-type cytochrome
+gsu	GS_RS11100	WP_010942850.1	multiheme_cxxch	27_motifs	711	cytochrome c3 family protein
+gsu	GS_RS11520	WP_010942931.1	multiheme_cxxch	6_motifs	179	cytochrome c3 family protein
+gsu	GS_RS11545	WP_010942936.1	multiheme_cxxch	8_motifs	482	tetrathionate reductase family octaheme c-type cytochrome
+gsu	GS_RS11545	WP_010942936.1	outer_surface_cytochrome	PGAP_product_match	482	tetrathionate reductase family octaheme c-type cytochrome
+gsu	GS_RS12155	WP_010943055.1	hydrogenase	PGAP_product_match	316	methyl viologen-reducing hydrogenase
+gsu	GS_RS12160	WP_010943056.1	hydrogenase	PGAP_product_match	473	Ni/Fe hydrogenase subunit alpha
+gsu	GS_RS12565	WP_010943138.1	multiheme_cxxch	6_motifs	437	cytochrome c
+gsu	GS_RS12575	WP_010943140.1	multiheme_cxxch	6_motifs	430	cytochrome c
+gsu	GS_RS12580	WP_010943141.1	multiheme_cxxch	6_motifs	432	c-type cytochrome OmcS
+gsu	GS_RS12580	WP_010943141.1	outer_surface_cytochrome	PGAP_product_match	432	c-type cytochrome OmcS
+gsu	GS_RS13295	WP_010943280.1	multiheme_cxxch	6_motifs	229	cytochrome c
+gsu	GS_RS13300	WP_010943281.1	multiheme_cxxch	5_motifs	155	cytochrome c
+gsu	GS_RS13385	WP_010943298.1	iron_sulfur_oxidoreductase	PGAP_product_match	151	iron-sulfur cluster-binding oxidoreductase
+gsu	GS_RS13615	WP_010943346.1	iron_sulfur_oxidoreductase	PGAP_product_match	56	indolepyruvate ferredoxin oxidoreductase subunit alpha
+gsu	GS_RS13650	WP_010943352.1	hydrogenase	PGAP_product_match	151	hydrogenase
+gsu	GS_RS13655	WP_010943353.1	hydrogenase	PGAP_product_match	478	Ni/Fe hydrogenase subunit alpha
+gsu	GS_RS13665	WP_010943355.1	hydrogenase	PGAP_product_match	238	bidirectional hydrogenase complex protein HoxU
+gsu	GS_RS13675	WP_010943357.1	hydrogenase	PGAP_product_match	191	bidirectional hydrogenase complex protein HoxE
+gsu	GS_RS13685	WP_010943359.1	multiheme_cxxch	13_motifs	691	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	GS_RS13690	WP_010943360.1	multiheme_cxxch	5_motifs	157	cytochrome c
+gsu	GS_RS13720	WP_010943365.1	multiheme_cxxch	12_motifs	768	C-type polyheme cytochrome OmcC
+gsu	GS_RS13720	WP_010943365.1	outer_surface_cytochrome	PGAP_product_match	768	C-type polyheme cytochrome OmcC
+gsu	GS_RS13745	WP_010943366.1	multiheme_cxxch	8_motifs	231	cytochrome c
+gsu	GS_RS13740	WP_010943369.1	multiheme_cxxch	12_motifs	744	C-type polyheme cytochrome OmcB
+gsu	GS_RS13740	WP_010943369.1	outer_surface_cytochrome	PGAP_product_match	744	C-type polyheme cytochrome OmcB
+gsu	GS_RS14055	WP_010943428.1	multiheme_cxxch	5_motifs	488	cytochrome c family protein
+gsu	GS_RS14090	WP_010943435.1	multiheme_cxxch	6_motifs	189	cytochrome c3 family protein
+gsu	GS_RS14500	WP_010943511.1	multiheme_cxxch	14_motifs	710	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	GS_RS14520	WP_010943515.1	multiheme_cxxch	7_motifs	353	cytochrome c
+gsu	GS_RS14525	WP_010943516.1	multiheme_cxxch	27_motifs	884	PKD domain-containing protein
+gsu	GS_RS17725	WP_010943528.1	multiheme_cxxch	27_motifs	2803	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	GS_RS14585	WP_010943529.1	multiheme_cxxch	16_motifs	979	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	GS_RS14650	WP_010943543.1	multiheme_cxxch	23_motifs	1046	multiheme c-type cytochrome
+gsu	GS_RS14650	WP_010943543.1	outer_surface_cytochrome	PGAP_product_match	1046	multiheme c-type cytochrome
+gsu	GS_RS14740	WP_010943561.1	multiheme_cxxch	4_motifs	266	selenite/tellurite reduction operon c-type cytochrome lipoprotein ExtS
+gsu	GS_RS14750	WP_010943563.1	cytochrome_b_quinone	PGAP_product_match	206	cytochrome b N-terminal domain-containing protein
+gsu	GS_RS14755	WP_010943564.1	cytochrome_b_quinone	PGAP_product_match	131	ubiquinol-cytochrome c reductase iron-sulfur subunit
+gsu	GS_RS14760	WP_010943565.1	multiheme_cxxch	10_motifs	421	selenite/tellurite reduction operon b-type cytochrome iron-sulfur cluster-binding subunit ExtO
+gsu	GS_RS14765	WP_010943566.1	multiheme_cxxch	12_motifs	623	selenite/tellurite reduction operon c-type cytochrome ExtM
+gsu	GS_RS15690	WP_010943744.1	iron_sulfur_oxidoreductase	PGAP_product_match	123	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+gsu	GS_RS15755	WP_010943759.1	multiheme_cxxch	9_motifs	591	cytochrome c3 family protein
+gsu	GS_RS15835	WP_010943775.1	multiheme_cxxch	4_motifs	490	ammonia-forming cytochrome c nitrite reductase subunit c552
+gsu	GS_RS15840	WP_010943776.1	multiheme_cxxch	4_motifs	154	cytochrome c nitrite reductase small subunit
+gsu	GS_RS16125	WP_010943832.1	multiheme_cxxch	3_motifs	212	cytochrome c
+gsu	GS_RS16140	WP_010943836.1	multiheme_cxxch	13_motifs	480	cytochrome c3 family protein
+gsu	GS_RS16160	WP_010943840.1	multiheme_cxxch	5_motifs	195	cytochrome c3 family protein
+gsu	GS_RS16175	WP_010943843.1	multiheme_cxxch	10_motifs	576	cytochrome c3 family protein
+gsu	GS_RS16185	WP_010943845.1	multiheme_cxxch	7_motifs	991	PKD domain-containing protein
+gsu	GS_RS16205	WP_010943849.1	multiheme_cxxch	7_motifs	1063	PKD domain-containing protein
+gsu	GS_RS16310	WP_010943871.1	multiheme_cxxch	6_motifs	507	cytochrome c3 family protein
+gsu	GS_RS16850	WP_010943975.1	hydrogenase	PGAP_product_match	62	hydrogenase expression protein HypE
+gsu	GS_RS12175	WP_193360257.1	hydrogenase	PGAP_product_match	173	hydrogenase maturation protease
+gsu	GS_RS16150	WP_232008929.1	multiheme_cxxch	4_motifs	261	cytochrome c3 family protein
+gsu	GS_RS12535	WP_235044893.1	multiheme_cxxch	26_motifs	660	cytochrome c3 family protein
+gsu	GS_RS13310	WP_235044898.1	multiheme_cxxch	11_motifs	258	cytochrome C
+gsu	GS_RS14505	WP_235044906.1	multiheme_cxxch	19_motifs	893	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	GS_RS14510	WP_235044907.1	multiheme_cxxch	24_motifs	1038	cytochrome c3 family protein
+gsu	GS_RS14655	WP_235044911.1	multiheme_cxxch	4_motifs	246	cytochrome c3 family protein
+gsu	GS_RS03060	WP_235044958.1	multiheme_cxxch	9_motifs	284	cytochrome c3 family protein
+gsu	GS_RS03505	WP_235044961.1	multiheme_cxxch	26_motifs	1893	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	GS_RS08225	WP_235045011.1	multiheme_cxxch	5_motifs	246	cytochrome C
+gsu	GS_RS14775	WP_262421250.1	multiheme_cxxch	5_motifs	450	multiheme c-type cytochrome (seleno)protein ExtKL
+gsu	GS_RS14775	WP_262421250.1	outer_surface_cytochrome	PGAP_product_match	450	multiheme c-type cytochrome (seleno)protein ExtKL
+gsu	GS_RS17600	WP_338029188.1	multiheme_cxxch	5_motifs	118	cytochrome c3 family protein
+mac	MA_RS00175	WP_011020093.1	iron_sulfur_oxidoreductase	PGAP_product_match	182	pyruvate ferredoxin oxidoreductase subunit gamma
+mac	MA_RS01185	WP_011020278.1	formate_dehydrogenase	PGAP_product_match	241	formate dehydrogenase accessory sulfurtransferase FdhD
+mac	MA_RS01455	WP_011020332.1	outer_surface_cytochrome	PGAP_product_match	267	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mac	MA_RS02260	WP_011020483.1	iron_sulfur_oxidoreductase	PGAP_product_match	60	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mac	MA_RS03470	WP_011020707.1	rnf_complex	PGAP_product_match	288	Rnf electron transport complex subunit RnfD
+mac	MA_RS03475	WP_011020708.1	rnf_complex	PGAP_product_match	188	Rnf electron transport complex subunit RnfG
+mac	MA_RS05085	WP_011021013.1	hydrogenase	PGAP_product_match	159	coenzyme F420-reducing hydrogenase, FrhD protein
+mac	MA_RS05095	WP_011021015.1	hydrogenase	PGAP_product_match	291	coenzyme F420 hydrogenase subunit beta
+mac	MA_RS05915	WP_011021160.1	hydrogenase	PGAP_product_match	348	hydrogenase expression/formation protein HypE
+mac	MA_RS05920	WP_011021161.1	hydrogenase	PGAP_product_match	223	hydrogenase nickel incorporation protein HypB
+mac	MA_RS05925	WP_011021162.1	hydrogenase	PGAP_product_match	133	hydrogenase maturation nickel metallochaperone HypA
+mac	MA_RS05935	WP_011021164.1	hydrogenase	PGAP_product_match	92	HypC/HybG/HupF family hydrogenase formation chaperone
+mac	MA_RS05945	WP_011021165.1	hydrogenase	PGAP_product_match	383	hydrogenase small subunit
+mac	MA_RS05950	WP_011021166.1	hydrogenase	PGAP_product_match	595	nickel-dependent hydrogenase large subunit
+mac	MA_RS05955	WP_011021167.1	formate_dehydrogenase	PGAP_product_match	270	formate dehydrogenase subunit gamma
+mac	MA_RS05960	WP_011021168.1	hydrogenase	PGAP_product_match	161	hydrogenase maturation protease
+mac	MA_RS05975	WP_011021171.1	hydrogenase	PGAP_product_match	596	nickel-dependent hydrogenase large subunit
+mac	MA_RS05980	WP_011021172.1	formate_dehydrogenase	PGAP_product_match	254	formate dehydrogenase subunit gamma
+mac	MA_RS07770	WP_011021511.1	pila_aromatic_candidate	11.39%_arom_prepilin_motif_aromatic	158	F420H2 dehydrogenase subunit FpoC
+mac	MA_RS08970	WP_011021731.1	iron_sulfur_oxidoreductase	PGAP_product_match	619	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mac	MA_RS10325	WP_011021977.1	iron_sulfur_oxidoreductase	PGAP_product_match	558	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mac	MA_RS15525	WP_011022903.1	iron_sulfur_oxidoreductase	PGAP_product_match	590	aldehyde ferredoxin oxidoreductase family protein
+mac	MA_RS16085	WP_011023015.1	iron_sulfur_oxidoreductase	PGAP_product_match	283	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mac	MA_RS16875	WP_011023167.1	pila_aromatic_candidate	15.08%_arom_prepilin_motif_aromatic	126	hypothetical protein
+mac	MA_RS28960	WP_011023481.1	pila_aromatic_candidate	10.10%_arom_annotated_pilin_aromatic	99	type IV pilin
+mac	MA_RS20810	WP_011023883.1	iron_sulfur_oxidoreductase	PGAP_product_match	574	aldehyde ferredoxin oxidoreductase family protein
+mac	MA_RS22040	WP_011024104.1	hydrogenase	PGAP_product_match	345	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mac	MA_RS22220	WP_011024138.1	pila_aromatic_candidate	11.27%_arom_prepilin_motif_aromatic	142	hypothetical protein
+mac	MA_RS23575	WP_011024396.1	hydrogenase	PGAP_product_match	387	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mac	MA_RS23835	WP_011024445.1	hydrogenase	PGAP_product_match	806	hydrogen gas-evolving membrane-bound hydrogenase subunit E
+mac	MA_RS03460	WP_048064939.1	multiheme_cxxch	5_motifs	497	methanogenesis multiheme c-type cytochrome
+mac	MA_RS03460	WP_048064939.1	outer_surface_cytochrome	PGAP_product_match	497	methanogenesis multiheme c-type cytochrome
+mac	MA_RS03480	WP_048064940.1	rnf_complex	PGAP_product_match	205	Rnf electron transport complex subunit RnfE
+mac	MA_RS03485	WP_048064941.1	rnf_complex	PGAP_product_match	196	Rnf electron transport complex subunit RnfA
+mac	MA_RS05090	WP_048065016.1	hydrogenase	PGAP_product_match	268	coenzyme F420 hydrogenase subunit gamma
+mac	MA_RS05345	WP_048065029.1	iron_sulfur_oxidoreductase	PGAP_product_match	600	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mac	MA_RS05970	WP_048065047.1	hydrogenase	PGAP_product_match	387	hydrogenase small subunit
+mac	MA_RS05930	WP_048066181.1	hydrogenase	PGAP_product_match	361	hydrogenase formation protein HypD
+mac	MA_RS08900	WP_048066253.1	iron_sulfur_oxidoreductase	PGAP_product_match	607	aldehyde ferredoxin oxidoreductase family protein
+mac	MA_RS19485	WP_052279209.1	multiheme_cxxch	5_motifs	460	multiheme c-type cytochrome
+mac	MA_RS19485	WP_052279209.1	outer_surface_cytochrome	PGAP_product_match	460	multiheme c-type cytochrome
+mac	MA_RS03465	WP_157860093.1	rnf_complex	PGAP_product_match	438	Rnf electron transport complex subunit RnfC
+mac	MA_RS05080	WP_226990767.1	hydrogenase	PGAP_product_match	458	coenzyme F420 hydrogenase subunit alpha
+mac	MA_RS29830	WP_394295991.1	hydrogenase	PGAP_product_match	70	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mba	MSBRM_RS02635	WP_048120051.1	formate_dehydrogenase	PGAP_product_match	257	formate dehydrogenase accessory sulfurtransferase FdhD
+mba	MSBRM_RS01880	WP_048120281.1	outer_surface_cytochrome	PGAP_product_match	267	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mba	MSBRM_RS13545	WP_048121118.1	hydrogenase	PGAP_product_match	347	hydrogenase expression/formation protein HypE
+mba	MSBRM_RS13550	WP_048121119.1	hydrogenase	PGAP_product_match	220	hydrogenase nickel incorporation protein HypB
+mba	MSBRM_RS13555	WP_048121121.1	hydrogenase	PGAP_product_match	133	hydrogenase maturation nickel metallochaperone HypA
+mba	MSBRM_RS13560	WP_048121127.1	hydrogenase	PGAP_product_match	372	hydrogenase formation protein HypD
+mba	MSBRM_RS13565	WP_048121129.1	hydrogenase	PGAP_product_match	86	HypC/HybG/HupF family hydrogenase formation chaperone
+mba	MSBRM_RS13575	WP_048121132.1	hydrogenase	PGAP_product_match	591	nickel-dependent hydrogenase large subunit
+mba	MSBRM_RS13580	WP_048121133.1	cytochrome_b_quinone	PGAP_product_match	257	cytochrome b
+mba	MSBRM_RS13605	WP_048121137.1	hydrogenase	PGAP_product_match	601	nickel-dependent hydrogenase large subunit
+mba	MSBRM_RS14870	WP_048121500.1	hydrogenase	PGAP_product_match	358	hydrogenase large subunit
+mba	MSBRM_RS18455	WP_048122592.1	iron_sulfur_oxidoreductase	PGAP_product_match	182	pyruvate ferredoxin oxidoreductase subunit gamma
+mba	MSBRM_RS04340	WP_048154749.1	iron_sulfur_oxidoreductase	PGAP_product_match	199	indolepyruvate ferredoxin oxidoreductase subunit beta
+mba	MSBRM_RS04345	WP_048154752.1	iron_sulfur_oxidoreductase	PGAP_product_match	600	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mba	MSBRM_RS07700	WP_048155258.1	iron_sulfur_oxidoreductase	PGAP_product_match	587	aldehyde ferredoxin oxidoreductase C-terminal domain-containing protein
+mba	MSBRM_RS07765	WP_048155280.1	hydrogenase	PGAP_product_match	456	coenzyme F420 hydrogenase subunit alpha
+mba	MSBRM_RS07775	WP_048155282.1	hydrogenase	PGAP_product_match	274	coenzyme F420 hydrogenase subunit gamma
+mba	MSBRM_RS07780	WP_048155284.1	hydrogenase	PGAP_product_match	291	coenzyme F420 hydrogenase subunit beta
+mba	MSBRM_RS11670	WP_048155805.1	iron_sulfur_oxidoreductase	PGAP_product_match	283	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mba	MSBRM_RS13610	WP_048156016.1	cytochrome_b_quinone	PGAP_product_match	264	cytochrome b
+mba	MSBRM_RS15960	WP_048156287.1	hydrogenase	PGAP_product_match	291	coenzyme F420 hydrogenase subunit beta
+mba	MSBRM_RS15975	WP_048156290.1	hydrogenase	PGAP_product_match	456	coenzyme F420 hydrogenase subunit alpha
+mba	MSBRM_RS17070	WP_048156408.1	hydrogenase	PGAP_product_match	344	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mba	MSBRM_RS17300	WP_048156495.1	iron_sulfur_oxidoreductase	PGAP_product_match	591	aldehyde ferredoxin oxidoreductase family protein
+mba	MSBRM_RS13585	WP_048157100.1	hydrogenase	PGAP_product_match	161	hydrogenase maturation protease
+mba	MSBRM_RS15325	WP_080941582.1	hydrogenase	PGAP_product_match	401	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mba	MSBRM_RS15965	WP_141706313.1	hydrogenase	PGAP_product_match	272	coenzyme F420 hydrogenase subunit gamma
+mba	MSBRM_RS15970	WP_176722069.1	hydrogenase	PGAP_product_match	159	coenzyme F420-reducing hydrogenase, FrhD protein
+mba	MSBRM_RS13570	WP_176722109.1	hydrogenase	PGAP_product_match	384	hydrogenase small subunit
+mba	MSBRM_RS10650	WP_230668846.1	iron_sulfur_oxidoreductase	PGAP_product_match	626	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mba	MSBRM_RS13600	WP_230668887.1	hydrogenase	PGAP_product_match	455	hydrogenase small subunit
+mba	MSBRM_RS15330	WP_230668919.1	formate_dehydrogenase	PGAP_product_match	703	formate dehydrogenase subunit alpha
+mbg	BN140_RS02155	WP_014866333.1	hydrogenase	PGAP_product_match	215	hydrogenase nickel incorporation protein HypB
+mbg	BN140_RS02360	WP_014866376.1	formate_dehydrogenase	PGAP_product_match	247	formate dehydrogenase accessory sulfurtransferase FdhD
+mbg	BN140_RS03480	WP_014866592.1	iron_sulfur_oxidoreductase	PGAP_product_match	384	2-ketoisovalerate ferredoxin oxidoreductase subunit alpha
+mbg	BN140_RS03490	WP_014866594.1	iron_sulfur_oxidoreductase	PGAP_product_match	181	pyruvate ferredoxin oxidoreductase subunit gamma
+mbg	BN140_RS04220	WP_014866740.1	hydrogenase	PGAP_product_match	422	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mbg	BN140_RS04225	WP_014866741.1	formate_dehydrogenase	PGAP_product_match	687	formate dehydrogenase subunit alpha
+mbg	BN140_RS04310	WP_014866758.1	iron_sulfur_oxidoreductase	PGAP_product_match	589	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mbg	BN140_RS04490	WP_014866792.1	iron_sulfur_oxidoreductase	PGAP_product_match	176	2-oxoacid:ferredoxin oxidoreductase subunit gamma
+mbg	BN140_RS05915	WP_014867088.1	hydrogenase	PGAP_product_match	343	hydrogenase formation protein HypD
+mbg	BN140_RS06180	WP_014867140.1	hydrogenase	PGAP_product_match	161	[NiFe]-hydrogenase-3-type subunit EhaB
+mbg	BN140_RS06240	WP_014867151.1	hydrogenase	PGAP_product_match	362	hydrogenase large subunit
+mbg	BN140_RS06620	WP_014867226.1	formate_dehydrogenase	PGAP_product_match	688	formate dehydrogenase subunit alpha
+mbg	BN140_RS06625	WP_014867227.1	hydrogenase	PGAP_product_match	383	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mbg	BN140_RS06630	WP_014867228.1	formate_dehydrogenase	PGAP_product_match	688	formate dehydrogenase subunit alpha
+mbg	BN140_RS06635	WP_014867229.1	hydrogenase	PGAP_product_match	412	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mbg	BN140_RS06860	WP_014867277.1	hydrogenase	PGAP_product_match	455	coenzyme F420 hydrogenase subunit alpha
+mbg	BN140_RS06865	WP_014867278.1	hydrogenase	PGAP_product_match	183	coenzyme F420-reducing hydrogenase, FrhD protein
+mbg	BN140_RS06875	WP_014867280.1	hydrogenase	PGAP_product_match	295	coenzyme F420 hydrogenase subunit beta
+mbg	BN140_RS07680	WP_014867437.1	hydrogenase	PGAP_product_match	359	hydrogenase large subunit
+mbg	BN140_RS07810	WP_014867464.1	hydrogenase	PGAP_product_match	339	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mbg	BN140_RS08640	WP_014867626.1	hydrogenase	PGAP_product_match	141	hydrogenase iron-sulfur subunit
+mbg	BN140_RS08700	WP_014867638.1	outer_surface_cytochrome	PGAP_product_match	283	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mbg	BN140_RS09165	WP_014867732.1	hydrogenase	PGAP_product_match	454	Ni/Fe hydrogenase subunit alpha
+mbg	BN140_RS10910	WP_014868093.1	hydrogenase	PGAP_product_match	412	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mbg	BN140_RS10915	WP_014868094.1	formate_dehydrogenase	PGAP_product_match	689	formate dehydrogenase subunit alpha
+mbg	BN140_RS11475	WP_014868206.1	hydrogenase	PGAP_product_match	331	hydrogenase expression/formation protein HypE
+mbg	BN140_RS11480	WP_014868207.1	hydrogenase	PGAP_product_match	113	hydrogenase maturation nickel metallochaperone HypA/HybF
+mbg	BN140_RS11485	WP_014868208.1	hydrogenase	PGAP_product_match	75	HypC/HybG/HupF family hydrogenase formation chaperone
+mbg	BN140_RS06870	WP_024265395.1	hydrogenase	PGAP_product_match	253	coenzyme F420 hydrogenase subunit gamma
+mbg	BN140_RS11585	WP_048104888.1	formate_dehydrogenase	PGAP_product_match	252	formate dehydrogenase accessory sulfurtransferase FdhD
+mbg	BN140_RS11710	WP_048104895.1	hydrogenase	PGAP_product_match	146	hydrogenase maturation protease
+mbg	BN140_RS11430	WP_242405147.1	hydrogenase	PGAP_product_match	156	hydrogenase maturation protease
+mcj	MCON_RS04645	WP_013718863.1	outer_surface_cytochrome	PGAP_product_match	275	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mcj	MCON_RS04785	WP_013718888.1	iron_sulfur_oxidoreductase	PGAP_product_match	583	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mcj	MCON_RS05755	WP_013719077.1	iron_sulfur_oxidoreductase	PGAP_product_match	594	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mcj	MCON_RS06265	WP_013719169.1	iron_sulfur_oxidoreductase	PGAP_product_match	178	pyruvate ferredoxin oxidoreductase subunit gamma
+mcj	MCON_RS09570	WP_013719779.1	formate_dehydrogenase	PGAP_product_match	681	formate dehydrogenase subunit alpha
+mcj	MCON_RS11295	WP_013720095.1	iron_sulfur_oxidoreductase	PGAP_product_match	283	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mcj	MCON_RS11725	WP_013720176.1	formate_dehydrogenase	PGAP_product_match	251	formate dehydrogenase accessory sulfurtransferase FdhD
+mcj	MCON_RS15365	WP_013720432.1	hydrogenase	PGAP_product_match	474	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mcj	MCON_RS13845	WP_013720562.1	formate_dehydrogenase	PGAP_product_match	917	formate dehydrogenase subunit alpha
+mcj	MCON_RS06820	WP_048132055.1	hydrogenase	PGAP_product_match	199	hydrogen gas-evolving membrane-bound hydrogenase subunit E
+mcj	MCON_RS09865	WP_052297611.1	hydrogenase	PGAP_product_match	363	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+metz	METMT2_0015	BAW30717.1	formate_dehydrogenase	PGAP_product_match	887	formate dehydrogenase alpha subunit
+metz	METMT2_0039	BAW30741.1	hydrogenase	PGAP_product_match	612	NADP-reducing hydrogenase, subunit C
+metz	METMT2_0040	BAW30742.1	hydrogenase	PGAP_product_match	148	NADP-reducing hydrogenase, subunit A
+metz	METMT2_0041	BAW30743.1	formate_dehydrogenase	PGAP_product_match	249	protein FdhD homolog
+metz	METMT2_0097	BAW30799.1	iron_sulfur_oxidoreductase	PGAP_product_match	469	Fe-S oxidoreductase
+metz	METMT2_0397	BAW31099.1	hydrogenase	PGAP_product_match	123	hydrogenase maturation factor HypA
+metz	METMT2_0398	BAW31100.1	hydrogenase	PGAP_product_match	215	hydrogenase maturation factor HypB
+metz	METMT2_0533	BAW31235.1	hydrogenase	PGAP_product_match	340	energy-converting hydrogenase A, subunit R
+metz	METMT2_0583	BAW31285.1	hydrogenase	PGAP_product_match	158	hydrogenase maturation protease
+metz	METMT2_0657	BAW31359.1	hydrogenase	PGAP_product_match	356	coenzyme F420 hydrogenase
+metz	METMT2_0746	BAW31448.1	hydrogenase	PGAP_product_match	91	cytochrome-c3 hydrogenase
+metz	METMT2_0895	BAW31597.1	hydrogenase	PGAP_product_match	336	hydrogenase maturation factor HypE
+metz	METMT2_0905	BAW31607.1	iron_sulfur_oxidoreductase	PGAP_product_match	494	Fe-S oxidoreductase
+metz	METMT2_1087	BAW31789.1	hydrogenase	PGAP_product_match	348	hydrogenase expression/formation protein HypD
+metz	METMT2_1094	BAW31796.1	iron_sulfur_oxidoreductase	PGAP_product_match	471	Fe-S oxidoreductase
+metz	METMT2_1145	BAW31847.1	hydrogenase	PGAP_product_match	413	F420-non-reducing hydrogenase, subunit B, polyferredoxin
+metz	METMT2_1146	BAW31848.1	hydrogenase	PGAP_product_match	472	F420-non-reducing hydrogenase, subunit A
+metz	METMT2_1147	BAW31849.1	hydrogenase	PGAP_product_match	309	F420-non-reducing hydrogenase, subunit G
+metz	METMT2_1148	BAW31850.1	hydrogenase	PGAP_product_match	141	F420-non-reducing hydrogenase, subunit D
+metz	METMT2_1177	BAW31879.1	iron_sulfur_oxidoreductase	PGAP_product_match	416	Fe-S oxidoreductase
+metz	METMT2_1238	BAW31940.1	hydrogenase	PGAP_product_match	218	energy-converting hydrogenase B, subunit Q
+metz	METMT2_1239	BAW31941.1	hydrogenase	PGAP_product_match	85	energy-converting hydrogenase B, subunit P
+metz	METMT2_1240	BAW31942.1	hydrogenase	PGAP_product_match	327	energy-converting hydrogenase B, subunit O
+metz	METMT2_1241	BAW31943.1	hydrogenase	PGAP_product_match	370	energy-converting hydrogenase B, subunit N
+metz	METMT2_1242	BAW31944.1	hydrogenase	PGAP_product_match	148	energy-converting hydrogenase B, subunit M
+metz	METMT2_1243	BAW31945.1	hydrogenase	PGAP_product_match	163	energy-converting hydrogenase B, subunit L
+metz	METMT2_1244	BAW31946.1	hydrogenase	PGAP_product_match	449	energy-converting hydrogenase B, subunit K
+metz	METMT2_1246	BAW31948.1	hydrogenase	PGAP_product_match	149	energy-converting hydrogenase B, subunit I
+metz	METMT2_1247	BAW31949.1	hydrogenase	PGAP_product_match	92	energy-converting hydrogenase B, subunit H
+metz	METMT2_1248	BAW31950.1	hydrogenase	PGAP_product_match	112	energy-converting hydrogenase B, subunit G
+metz	METMT2_1249	BAW31951.1	hydrogenase	PGAP_product_match	497	energy-converting hydrogenase B, subunit F
+metz	METMT2_1250	BAW31952.1	hydrogenase	PGAP_product_match	118	energy-converting hydrogenase B, subunit E
+metz	METMT2_1251	BAW31953.1	hydrogenase	PGAP_product_match	77	energy-converting hydrogenase B, subunit D
+metz	METMT2_1252	BAW31954.1	hydrogenase	PGAP_product_match	89	energy-converting hydrogenase B, subunit C
+metz	METMT2_1253	BAW31955.1	hydrogenase	PGAP_product_match	86	energy-converting hydrogenase B, subunit B
+metz	METMT2_1291	BAW31993.1	hydrogenase	PGAP_product_match	281	F420-reducing hydrogenase, subunit beta
+metz	METMT2_1292	BAW31994.1	hydrogenase	PGAP_product_match	270	F420-reducing hydrogenase, subunit gamma
+metz	METMT2_1293	BAW31995.1	hydrogenase	PGAP_product_match	158	F420-reducing hydrogenase, subunit delta
+metz	METMT2_1294	BAW31996.1	hydrogenase	PGAP_product_match	405	F420-reducing hydrogenase, subunit alpha
+metz	METMT2_1485	BAW32187.1	hydrogenase	PGAP_product_match	81	hydrogenase maturation factor HypC
+metz	METMT2_1549	BAW32251.1	formate_dehydrogenase	PGAP_product_match	160	formate hydrogenlyase iron-sulfur subunit
+metz	METMT2_1550	BAW32252.1	formate_dehydrogenase	PGAP_product_match	143	formate hydrogenlyase iron-sulfur subunit
+metz	METMT2_1563	BAW32265.1	hydrogenase	PGAP_product_match	166	energy-converting hydrogenase A subunit B
+metz	METMT2_1565	BAW32267.1	hydrogenase	PGAP_product_match	85	energy-converting hydrogenase A subunit D EhaD
+metz	METMT2_1567	BAW32269.1	hydrogenase	PGAP_product_match	166	(NiFe)-hydrogenase-3-type complex Eha, membrane protein EhaF
+metz	METMT2_1574	BAW32276.1	hydrogenase	PGAP_product_match	133	(NiFe)-hydrogenase-3-type complex Eha, EhaM
+mfi	MB9_RS00630	WP_023991259.1	hydrogenase	PGAP_product_match	399	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mfi	MB9_RS01620	WP_048071890.1	hydrogenase	PGAP_product_match	83	HypC/HybG/HupF family hydrogenase formation chaperone
+mfi	MB9_RS07830	WP_048072183.1	hydrogenase	PGAP_product_match	482	Ni/Fe hydrogenase subunit alpha
+mfi	MB9_RS09640	WP_048072474.1	hydrogenase	PGAP_product_match	148	hydrogenase iron-sulfur subunit
+mfi	MB9_RS09725	WP_048072489.1	outer_surface_cytochrome	PGAP_product_match	270	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mfi	MB9_RS10590	WP_048072622.1	hydrogenase	PGAP_product_match	91	energy-converting hydrogenase B subunit EhbP
+mfi	MB9_RS10630	WP_048072630.1	hydrogenase	PGAP_product_match	92	hydrogen gas-evolving membrane-bound hydrogenase subunit E
+mfi	MB9_RS11230	WP_048072725.1	hydrogenase	PGAP_product_match	405	coenzyme F420 hydrogenase subunit alpha
+mfi	MB9_RS00635	WP_048072979.1	formate_dehydrogenase	PGAP_product_match	684	formate dehydrogenase subunit alpha
+mfi	MB9_RS01200	WP_048073064.1	iron_sulfur_oxidoreductase	PGAP_product_match	185	2-oxoacid:ferredoxin oxidoreductase subunit gamma
+mfi	MB9_RS04840	WP_048073378.1	hydrogenase	PGAP_product_match	167	[NiFe]-hydrogenase-3-type subunit EhaB
+mfi	MB9_RS02555	WP_048073753.1	hydrogenase	PGAP_product_match	348	hydrogenase formation protein HypD
+mfi	MB9_RS04845	WP_048073960.1	hydrogenase	PGAP_product_match	97	energy-converting hydrogenase A subunit A EhaA
+mfi	MB9_RS07710	WP_048084705.1	iron_sulfur_oxidoreductase	PGAP_product_match	627	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mfi	MB9_RS09630	WP_048084993.1	hydrogenase	PGAP_product_match	472	F420-non-reducing hydrogenase subunit MvhA
+mfi	MB9_RS03285	WP_048085401.1	hydrogenase	PGAP_product_match	336	hydrogenase expression/formation protein HypE
+mfi	MB9_RS02900	WP_048085510.1	hydrogenase	PGAP_product_match	218	hydrogenase nickel incorporation protein HypB
+mfi	MB9_RS11215	WP_048085793.1	hydrogenase	PGAP_product_match	294	coenzyme F420 hydrogenase subunit beta
+mfi	MB9_RS11225	WP_048085794.1	hydrogenase	PGAP_product_match	156	coenzyme F420-reducing hydrogenase, FrhD protein
+mfi	MB9_RS00620	WP_060537249.1	formate_dehydrogenase	PGAP_product_match	246	formate dehydrogenase accessory sulfurtransferase FdhD
+mfi	MB9_RS04775	WP_060537570.1	hydrogenase	PGAP_product_match	378	hydrogenase large subunit
+mfi	MB9_RS06655	WP_060537777.1	hydrogenase	PGAP_product_match	460	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mfi	MB9_RS08400	WP_060537946.1	hydrogenase	PGAP_product_match	367	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mfi	MB9_RS10600	WP_060538044.1	hydrogenase	PGAP_product_match	375	hydrogenase large subunit
+mfi	MB9_RS10640	WP_060538050.1	hydrogenase	PGAP_product_match	501	energy conserving hydrogenase EhbF
+mfi	MB9_RS12255	WP_144405504.1	hydrogenase	PGAP_product_match	51	hydrogenase maturation nickel metallochaperone HypA
+mfi	MB9_RS02800	WP_145900001.1	hydrogenase	PGAP_product_match	153	hydrogenase maturation peptidase HycI
+mfi	MB9_RS02895	WP_145900004.1	hydrogenase	PGAP_product_match	122	hydrogenase maturation nickel metallochaperone HypA
+mfi	MB9_RS01195	WP_171824048.1	iron_sulfur_oxidoreductase	PGAP_product_match	293	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mfi	MB9_RS11220	WP_371855824.1	hydrogenase	PGAP_product_match	252	coenzyme F420 hydrogenase subunit gamma
+mhu	MHUN_RS00815	WP_011447229.1	pila_aromatic_candidate	15.83%_arom_prepilin_motif_aromatic	120	DUF3147 family protein
+mhu	MHUN_RS01195	WP_011447298.1	hydrogenase	PGAP_product_match	505	5,10-methenyltetrahydromethanopterin hydrogenase cofactor biosynthesis protein HmdC
+mhu	MHUN_RS02340	WP_011447500.1	iron_sulfur_oxidoreductase	PGAP_product_match	180	pyruvate ferredoxin oxidoreductase subunit gamma
+mhu	MHUN_RS02620	WP_011447551.1	hydrogenase	PGAP_product_match	342	hydrogenase formation protein HypD
+mhu	MHUN_RS04100	WP_011447814.1	hydrogenase	PGAP_product_match	337	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mhu	MHUN_RS04880	WP_011447963.1	hydrogenase	PGAP_product_match	111	hydrogenase maturation nickel metallochaperone HypA
+mhu	MHUN_RS04885	WP_011447964.1	hydrogenase	PGAP_product_match	331	hydrogenase expression/formation protein HypE
+mhu	MHUN_RS05260	WP_011448034.1	iron_sulfur_oxidoreductase	PGAP_product_match	589	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+mhu	MHUN_RS07805	WP_011448497.1	iron_sulfur_oxidoreductase	PGAP_product_match	57	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mhu	MHUN_RS07830	WP_011448502.1	hydrogenase	PGAP_product_match	75	HypC/HybG/HupF family hydrogenase formation chaperone
+mhu	MHUN_RS09110	WP_011448732.1	hydrogenase	PGAP_product_match	359	nickel-dependent hydrogenase large subunit
+mhu	MHUN_RS09460	WP_011448797.1	formate_dehydrogenase	PGAP_product_match	688	formate dehydrogenase subunit alpha
+mhu	MHUN_RS09465	WP_011448798.1	hydrogenase	PGAP_product_match	414	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mhu	MHUN_RS09555	WP_011448816.1	hydrogenase	PGAP_product_match	425	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mhu	MHUN_RS09560	WP_011448817.1	formate_dehydrogenase	PGAP_product_match	687	formate dehydrogenase subunit alpha
+mhu	MHUN_RS09595	WP_011448823.1	hydrogenase	PGAP_product_match	140	hydrogenase iron-sulfur subunit
+mhu	MHUN_RS09610	WP_011448824.1	hydrogenase	PGAP_product_match	140	hydrogenase iron-sulfur subunit
+mhu	MHUN_RS10480	WP_011448990.1	formate_dehydrogenase	PGAP_product_match	260	formate dehydrogenase accessory sulfurtransferase FdhD
+mhu	MHUN_RS10485	WP_011448991.1	hydrogenase	PGAP_product_match	414	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mhu	MHUN_RS10490	WP_011448992.1	formate_dehydrogenase	PGAP_product_match	686	formate dehydrogenase subunit alpha
+mhu	MHUN_RS10495	WP_011448993.1	hydrogenase	PGAP_product_match	383	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mhu	MHUN_RS10500	WP_011448994.1	formate_dehydrogenase	PGAP_product_match	685	formate dehydrogenase subunit alpha
+mhu	MHUN_RS10930	WP_011449071.1	hydrogenase	PGAP_product_match	361	nickel-dependent hydrogenase large subunit
+mhu	MHUN_RS11265	WP_011449133.1	outer_surface_cytochrome	PGAP_product_match	299	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mhu	MHUN_RS11460	WP_011449167.1	formate_dehydrogenase	PGAP_product_match	254	formate dehydrogenase accessory sulfurtransferase FdhD
+mhu	MHUN_RS11545	WP_011449183.1	formate_dehydrogenase	PGAP_product_match	246	formate dehydrogenase accessory sulfurtransferase FdhD
+mhu	MHUN_RS12110	WP_011449291.1	hydrogenase	PGAP_product_match	288	coenzyme F420 hydrogenase subunit beta
+mhu	MHUN_RS12120	WP_011449293.1	hydrogenase	PGAP_product_match	183	coenzyme F420-reducing hydrogenase, FrhD protein
+mhu	MHUN_RS12270	WP_011449320.1	iron_sulfur_oxidoreductase	PGAP_product_match	589	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mhu	MHUN_RS12470	WP_011449355.1	iron_sulfur_oxidoreductase	PGAP_product_match	368	2-ketoisovalerate ferredoxin oxidoreductase subunit alpha
+mhu	MHUN_RS12945	WP_011449442.1	hydrogenase	PGAP_product_match	215	hydrogenase nickel incorporation protein HypB
+mhu	MHUN_RS13510	WP_011449544.1	hydrogenase	PGAP_product_match	409	nickel-dependent hydrogenase large subunit
+mhu	MHUN_RS14115	WP_011449652.1	pila_aromatic_candidate	10.88%_arom_annotated_pilin_aromatic	147	type IV pilin
+mhu	MHUN_RS14245	WP_011449679.1	hydrogenase	PGAP_product_match	181	hydrogenase maturation peptidase HycI
+mhu	MHUN_RS16930	WP_011450164.1	hydrogenase	PGAP_product_match	392	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mhu	MHUN_RS16935	WP_011450165.1	formate_dehydrogenase	PGAP_product_match	687	formate dehydrogenase subunit alpha
+mhu	MHUN_RS09630	WP_048067423.1	pila_aromatic_candidate	16.67%_arom_prepilin_motif_aromatic	90	hypothetical protein
+mhu	MHUN_RS12125	WP_048068020.1	hydrogenase	PGAP_product_match	455	coenzyme F420 hydrogenase subunit alpha
+mhu	MHUN_RS12115	WP_083758462.1	hydrogenase	PGAP_product_match	304	coenzyme F420 hydrogenase subunit gamma
+mhu	MHUN_RS13475	WP_239441533.1	hydrogenase	PGAP_product_match	95	hydrogen gas-evolving membrane-bound hydrogenase subunit E
+mma	MSMAS_RS04665	WP_011032372.1	iron_sulfur_oxidoreductase	PGAP_product_match	283	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mma	MSMAS_RS01770	WP_011032919.1	hydrogenase	PGAP_product_match	344	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mma	MSMAS_RS01250	WP_011033010.1	hydrogenase	PGAP_product_match	228	hydrogenase-4 component E
+mma	MSMAS_RS00475	WP_011033174.1	hydrogenase	PGAP_product_match	387	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mma	MSMAS_RS17655	WP_011033288.1	iron_sulfur_oxidoreductase	PGAP_product_match	182	pyruvate ferredoxin oxidoreductase subunit gamma
+mma	MSMAS_RS16620	WP_011033491.1	outer_surface_cytochrome	PGAP_product_match	267	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mma	MSMAS_RS16060	WP_011033595.1	iron_sulfur_oxidoreductase	PGAP_product_match	59	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mma	MSMAS_RS13420	WP_011034095.1	hydrogenase	PGAP_product_match	86	HypC/HybG/HupF family hydrogenase formation chaperone
+mma	MSMAS_RS13410	WP_011034101.1	hydrogenase	PGAP_product_match	591	nickel-dependent hydrogenase large subunit
+mma	MSMAS_RS13405	WP_011034102.1	cytochrome_b_quinone	PGAP_product_match	270	cytochrome b
+mma	MSMAS_RS13400	WP_011034103.1	hydrogenase	PGAP_product_match	161	hydrogenase maturation protease
+mma	MSMAS_RS12750	WP_011034236.1	cytochrome_b_quinone	PGAP_product_match	271	cytochrome b
+mma	MSMAS_RS12735	WP_011034239.1	hydrogenase	PGAP_product_match	86	HypC/HybG/HupF family hydrogenase formation chaperone
+mma	MSMAS_RS12730	WP_011034240.1	hydrogenase	PGAP_product_match	378	hydrogenase formation protein HypD
+mma	MSMAS_RS12725	WP_011034241.1	hydrogenase	PGAP_product_match	137	hydrogenase maturation nickel metallochaperone HypA
+mma	MSMAS_RS12715	WP_011034243.1	hydrogenase	PGAP_product_match	348	hydrogenase expression/formation protein HypE
+mma	MSMAS_RS12690	WP_011034248.1	hydrogenase	PGAP_product_match	358	hydrogenase large subunit
+mma	MSMAS_RS11090	WP_011034546.1	iron_sulfur_oxidoreductase	PGAP_product_match	623	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mma	MSMAS_RS10575	WP_011034643.1	pila_aromatic_candidate	13.00%_arom_prepilin_motif_aromatic	100	hypothetical protein
+mma	MSMAS_RS16240	WP_015411957.1	iron_sulfur_oxidoreductase	PGAP_product_match	60	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mma	MSMAS_RS13385	WP_015412358.1	hydrogenase	PGAP_product_match	403	hydrogenase small subunit
+mma	MSMAS_RS13380	WP_015412359.1	hydrogenase	PGAP_product_match	596	nickel-dependent hydrogenase large subunit
+mma	MSMAS_RS13375	WP_015412360.1	hydrogenase	PGAP_product_match	270	methanophenazine hydrogenase cytochrome b subunit
+mma	MSMAS_RS13375	WP_015412360.1	cytochrome_b_quinone	PGAP_product_match	270	methanophenazine hydrogenase cytochrome b subunit
+mma	MSMAS_RS01240	WP_048036649.1	hydrogenase	PGAP_product_match	541	hydrogenase large subunit
+mma	MSMAS_RS13425	WP_048037164.1	hydrogenase	PGAP_product_match	223	hydrogenase nickel incorporation protein HypB
+mma	MSMAS_RS08745	WP_048037895.1	hydrogenase	PGAP_product_match	291	coenzyme F420 hydrogenase subunit beta
+mma	MSMAS_RS12720	WP_048038216.1	hydrogenase	PGAP_product_match	219	hydrogenase nickel incorporation protein HypB
+mma	MSMAS_RS07230	WP_048038397.1	iron_sulfur_oxidoreductase	PGAP_product_match	588	aldehyde ferredoxin oxidoreductase family protein
+mma	MSMAS_RS11030	WP_048040661.1	iron_sulfur_oxidoreductase	PGAP_product_match	608	aldehyde ferredoxin oxidoreductase family protein
+mma	MSMAS_RS13800	WP_048040974.1	iron_sulfur_oxidoreductase	PGAP_product_match	600	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mma	MSMAS_RS12745	WP_048041078.1	hydrogenase	PGAP_product_match	591	nickel-dependent hydrogenase large subunit
+mma	MSMAS_RS03590	WP_048041324.1	multiheme_cxxch	5_motifs	461	multiheme c-type cytochrome
+mma	MSMAS_RS03590	WP_048041324.1	outer_surface_cytochrome	PGAP_product_match	461	multiheme c-type cytochrome
+mma	MSMAS_RS01755	WP_048046295.1	pila_aromatic_candidate	11.88%_arom_prepilin_motif_aromatic	101	hypothetical protein
+mma	MSMAS_RS13740	WP_048046673.1	hydrogenase	PGAP_product_match	459	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mma	MSMAS_RS08735	WP_175413375.1	hydrogenase	PGAP_product_match	159	coenzyme F420-reducing hydrogenase, FrhD protein
+mma	MSMAS_RS13415	WP_226987584.1	hydrogenase	PGAP_product_match	383	hydrogenase small subunit
+mma	MSMAS_RS12740	WP_226987591.1	hydrogenase	PGAP_product_match	383	hydrogenase small subunit
+mma	MSMAS_RS02030	WP_226987691.1	iron_sulfur_oxidoreductase	PGAP_product_match	571	aldehyde ferredoxin oxidoreductase family protein
+mma	MSMAS_RS08740	WP_230625194.1	hydrogenase	PGAP_product_match	258	coenzyme F420 hydrogenase subunit gamma
+mma	MSMAS_RS16820	WP_230633310.1	formate_dehydrogenase	PGAP_product_match	262	formate dehydrogenase accessory sulfurtransferase FdhD
+mma	MSMAS_RS08730	WP_230633362.1	hydrogenase	PGAP_product_match	467	coenzyme F420 hydrogenase subunit alpha
+mmp	MMJJ_RS03760	WP_011170245.1	hydrogenase	PGAP_product_match	126	hydrogenase maturation nickel metallochaperone HypA
+mmp	MMJJ_RS00875	WP_011170765.1	hydrogenase	PGAP_product_match	140	hydrogenase iron-sulfur subunit
+mmp	MMJJ_RS07490	WP_011171274.1	hydrogenase	PGAP_product_match	88	HypC/HybG/HupF family hydrogenase formation chaperone
+mmp	MMJJ_RS09455	WP_011171637.1	hydrogenase	PGAP_product_match	44	F420-non-reducing hydrogenase selenoprotein subunit VhuU
+mmp	MMJJ_RS05630	WP_011171639.1	hydrogenase	PGAP_product_match	288	F420-non-reducing hydrogenase subunit VhuG
+mmp	MMJJ_RS05625	WP_011171640.1	hydrogenase	PGAP_product_match	134	F420-non-reducing hydrogenase iron-sulfur subunit VhuD
+mmp	MMJJ_RS04690	WP_013998601.1	hydrogenase	PGAP_product_match	375	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mmp	MMJJ_RS07230	WP_048055822.1	hydrogenase	PGAP_product_match	174	coenzyme F420-reducing hydrogenase, FrhD protein
+mmp	MMJJ_RS00235	WP_104837150.1	iron_sulfur_oxidoreductase	PGAP_product_match	613	aldehyde ferredoxin oxidoreductase C-terminal domain-containing protein
+mmp	MMJJ_RS00260	WP_104837155.1	hydrogenase	PGAP_product_match	95	energy-converting hydrogenase B subunit EhbP
+mmp	MMJJ_RS00865	WP_104837264.1	hydrogenase	PGAP_product_match	471	Ni/Fe hydrogenase subunit alpha
+mmp	MMJJ_RS00880	WP_104837266.1	hydrogenase	PGAP_product_match	410	coenzyme F420 hydrogenase subunit alpha
+mmp	MMJJ_RS00885	WP_104837267.1	hydrogenase	PGAP_product_match	166	coenzyme F420-reducing hydrogenase, FrhD protein
+mmp	MMJJ_RS00890	WP_104837268.1	hydrogenase	PGAP_product_match	242	coenzyme F420 hydrogenase subunit gamma
+mmp	MMJJ_RS00895	WP_104837269.1	hydrogenase	PGAP_product_match	282	coenzyme F420 hydrogenase subunit beta
+mmp	MMJJ_RS01320	WP_104837343.1	iron_sulfur_oxidoreductase	PGAP_product_match	578	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mmp	MMJJ_RS03685	WP_104837736.1	iron_sulfur_oxidoreductase	PGAP_product_match	612	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mmp	MMJJ_RS03820	WP_104837756.1	hydrogenase	PGAP_product_match	360	hydrogenase formation protein HypD
+mmp	MMJJ_RS03895	WP_104837769.1	hydrogenase	PGAP_product_match	334	hydrogenase expression/formation protein HypE
+mmp	MMJJ_RS04695	WP_104837894.1	formate_dehydrogenase	PGAP_product_match	676	formate dehydrogenase subunit alpha
+mmp	MMJJ_RS04750	WP_104837903.1	hydrogenase	PGAP_product_match	354	5,10-methenyltetrahydromethanopterin hydrogenase
+mmp	MMJJ_RS04755	WP_104837904.1	hydrogenase	PGAP_product_match	341	5,10-methenyltetrahydromethanopterin hydrogenase cofactor biosynthesis protein HmdB
+mmp	MMJJ_RS04760	WP_104837905.1	hydrogenase	PGAP_product_match	510	5,10-methenyltetrahydromethanopterin hydrogenase cofactor biosynthesis protein HmdC
+mmp	MMJJ_RS05010	WP_104837940.1	hydrogenase	PGAP_product_match	359	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mmp	MMJJ_RS05635	WP_104838022.1	hydrogenase	PGAP_product_match	418	F420-non-reducing hydrogenase Vhu subunit A
+mmp	MMJJ_RS05645	WP_104838023.1	hydrogenase	PGAP_product_match	395	F420-non-reducing hydrogenase associated-polyferredoxin VhuB
+mmp	MMJJ_RS06005	WP_104838076.1	hydrogenase	PGAP_product_match	482	energy conserving hydrogenase EhbF
+mmp	MMJJ_RS06325	WP_104838128.1	outer_surface_cytochrome	PGAP_product_match	262	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mmp	MMJJ_RS06545	WP_104838157.1	hydrogenase	PGAP_product_match	224	hydrogenase nickel incorporation protein HypB
+mmp	MMJJ_RS06610	WP_104838169.1	iron_sulfur_oxidoreductase	PGAP_product_match	176	pyruvate ferredoxin oxidoreductase subunit gamma
+mmp	MMJJ_RS06840	WP_104838209.1	hydrogenase	PGAP_product_match	375	hydrogenase large subunit
+mmp	MMJJ_RS06910	WP_104838216.1	hydrogenase	PGAP_product_match	88	energy-converting NiFe hydrogenase A subunit EhaA
+mmp	MMJJ_RS07220	WP_104838247.1	hydrogenase	PGAP_product_match	282	coenzyme F420 hydrogenase subunit beta
+mmp	MMJJ_RS07225	WP_104838248.1	hydrogenase	PGAP_product_match	228	coenzyme F420 hydrogenase subunit gamma
+mmp	MMJJ_RS07235	WP_104838249.1	hydrogenase	PGAP_product_match	414	coenzyme F420 hydrogenase subunit alpha
+mmp	MMJJ_RS07455	WP_104838281.1	hydrogenase	PGAP_product_match	160	coenzyme F420-reducing hydrogenase, FrhD protein
+mmp	MMJJ_RS07575	WP_104838292.1	iron_sulfur_oxidoreductase	PGAP_product_match	265	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mmp	MMJJ_RS07580	WP_104838293.1	iron_sulfur_oxidoreductase	PGAP_product_match	177	2-oxoacid:ferredoxin oxidoreductase subunit gamma
+mmp	MMJJ_RS07665	WP_104838308.1	formate_dehydrogenase	PGAP_product_match	674	formate dehydrogenase subunit alpha
+mmp	MMJJ_RS07670	WP_104838309.1	hydrogenase	PGAP_product_match	387	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mmp	MMJJ_RS08005	WP_104838363.1	formate_dehydrogenase	PGAP_product_match	233	formate dehydrogenase accessory sulfurtransferase FdhD
+mmp	MMJJ_RS08250	WP_104838406.1	hydrogenase	PGAP_product_match	179	hydrogenase maturation peptidase HycI
+mmp	MMJJ_RS08405	WP_104838429.1	hydrogenase	PGAP_product_match	375	hydrogenase large subunit
+mth	ISG35_RS00890	WP_010875832.1	hydrogenase	PGAP_product_match	352	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mth	ISG35_RS01590	WP_010875980.1	hydrogenase	PGAP_product_match	406	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mth	ISG35_RS01850	WP_010876034.1	hydrogenase	PGAP_product_match	108	energy-converting hydrogenase subunit EhaL family protein
+mth	ISG35_RS01865	WP_010876037.1	hydrogenase	PGAP_product_match	370	hydrogenase large subunit
+mth	ISG35_RS03720	WP_010876419.1	hydrogenase	PGAP_product_match	217	hydrogenase nickel incorporation protein HypB
+mth	ISG35_RS05150	WP_010876696.1	hydrogenase	PGAP_product_match	348	hydrogenase formation protein HypD
+mth	ISG35_RS05445	WP_010876757.1	hydrogenase	PGAP_product_match	412	polyferredoxin protein MvhB
+mth	ISG35_RS05450	WP_010876758.1	hydrogenase	PGAP_product_match	472	F420-non-reducing hydrogenase subunit MvhA
+mth	ISG35_RS05455	WP_010876759.1	hydrogenase	PGAP_product_match	308	F420-non-reducing hydrogenase subunit MvhG
+mth	ISG35_RS05460	WP_010876760.1	hydrogenase	PGAP_product_match	141	hydrogenase iron-sulfur subunit
+mth	ISG35_RS05465	WP_010876761.1	hydrogenase	PGAP_product_match	505	5,10-methenyltetrahydromethanopterin hydrogenase cofactor biosynthesis protein HmdC
+mth	ISG35_RS05470	WP_010876762.1	hydrogenase	PGAP_product_match	136	hydrogenase iron-sulfur subunit
+mth	ISG35_RS05495	WP_010876767.1	hydrogenase	PGAP_product_match	343	5,10-methenyltetrahydromethanopterin hydrogenase cofactor biosynthesis protein HmdB
+mth	ISG35_RS05585	WP_010876785.1	outer_surface_cytochrome	PGAP_product_match	267	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mth	ISG35_RS06250	WP_010876913.1	hydrogenase	PGAP_product_match	275	coenzyme F420 hydrogenase subunit gamma
+mth	ISG35_RS06255	WP_010876914.1	hydrogenase	PGAP_product_match	158	coenzyme F420-reducing hydrogenase, FrhD protein
+mth	ISG35_RS07470	WP_010877156.1	formate_dehydrogenase	PGAP_product_match	248	formate dehydrogenase accessory sulfurtransferase FdhD
+mth	ISG35_RS07975	WP_010877257.1	hydrogenase	PGAP_product_match	82	HypC/HybG/HupF family hydrogenase formation chaperone
+mth	ISG35_RS08955	WP_010877454.1	iron_sulfur_oxidoreductase	PGAP_product_match	618	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mth	ISG35_RS08960	WP_010877455.1	iron_sulfur_oxidoreductase	PGAP_product_match	196	indolepyruvate ferredoxin oxidoreductase subunit beta
+mth	ISG35_RS00945	WP_048060768.1	hydrogenase	PGAP_product_match	336	hydrogenase expression/formation protein HypE
+mth	ISG35_RS01795	WP_048060803.1	hydrogenase	PGAP_product_match	97	energy-converting NiFe hydrogenase A subunit EhaA
+mth	ISG35_RS03725	WP_048060898.1	hydrogenase	PGAP_product_match	122	hydrogenase maturation nickel metallochaperone HypA
+mth	ISG35_RS04965	WP_048060957.1	iron_sulfur_oxidoreductase	PGAP_product_match	186	2-oxoacid:ferredoxin oxidoreductase subunit gamma
+mth	ISG35_RS05490	WP_048060977.1	hydrogenase	PGAP_product_match	344	5,10-methenyltetrahydromethanopterin hydrogenase
+mth	ISG35_RS05955	WP_048061002.1	hydrogenase	PGAP_product_match	83	energy-converting hydrogenase B subunit P
+mth	ISG35_RS06260	WP_048061018.1	hydrogenase	PGAP_product_match	405	coenzyme F420 hydrogenase subunit alpha
+mth	ISG35_RS07495	WP_048061084.1	formate_dehydrogenase	PGAP_product_match	884	formate dehydrogenase subunit alpha
+mth	ISG35_RS09200	WP_048061337.1	pila_aromatic_candidate	9.84%_arom_annotated_pilin_aromatic	61	Flp family type IVb pilin
+mth	ISG35_RS06245	WP_048175828.1	hydrogenase	PGAP_product_match	281	coenzyme F420 hydrogenase subunit beta
+mth	ISG35_RS02620	WP_143485748.1	hydrogenase	PGAP_product_match	51	hydrogenase maturation nickel metallochaperone HypA
+mth	ISG35_RS05475	WP_202943325.1	hydrogenase	PGAP_product_match	382	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mth	ISG35_RS03500	WP_238374240.1	hydrogenase	PGAP_product_match	163	hydrogenase maturation peptidase HycI
+mth	ISG35_RS05965	WP_269889645.1	hydrogenase	PGAP_product_match	378	hydrogenase large subunit
+mth	ISG35_RS06005	WP_269889646.1	hydrogenase	PGAP_product_match	498	energy conserving hydrogenase EhbF
+mth	ISG35_RS01310	WP_269889732.1	hydrogenase	PGAP_product_match	689	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mth	ISG35_RS01880	WP_269889750.1	hydrogenase	PGAP_product_match	341	energy-converting hydrogenase A, subunit R
+mthr	MSTHT_RS01900	WP_048166330.1	iron_sulfur_oxidoreductase	PGAP_product_match	587	aldehyde ferredoxin oxidoreductase family protein
+mthr	MSTHT_RS03220	WP_048166536.1	iron_sulfur_oxidoreductase	PGAP_product_match	623	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mthr	MSTHT_RS04015	WP_048166664.1	formate_dehydrogenase	PGAP_product_match	258	formate dehydrogenase accessory sulfurtransferase FdhD
+mthr	MSTHT_RS05860	WP_048166975.1	cytochrome_b_quinone	PGAP_product_match	263	cytochrome b/b6 domain-containing protein
+mthr	MSTHT_RS05865	WP_048166976.1	hydrogenase	PGAP_product_match	596	nickel-dependent hydrogenase large subunit
+mthr	MSTHT_RS05870	WP_048166977.1	hydrogenase	PGAP_product_match	408	hydrogenase small subunit
+mthr	MSTHT_RS05880	WP_048166979.1	hydrogenase	PGAP_product_match	162	hydrogenase maturation protease
+mthr	MSTHT_RS05885	WP_048166980.1	cytochrome_b_quinone	PGAP_product_match	258	cytochrome b
+mthr	MSTHT_RS05890	WP_048166981.1	hydrogenase	PGAP_product_match	591	nickel-dependent hydrogenase large subunit
+mthr	MSTHT_RS05900	WP_048166983.1	hydrogenase	PGAP_product_match	86	HypC/HybG/HupF family hydrogenase formation chaperone
+mthr	MSTHT_RS05910	WP_048166984.1	hydrogenase	PGAP_product_match	136	hydrogenase maturation nickel metallochaperone HypA
+mthr	MSTHT_RS05915	WP_048166985.1	hydrogenase	PGAP_product_match	220	hydrogenase nickel incorporation protein HypB
+mthr	MSTHT_RS05920	WP_048166986.1	hydrogenase	PGAP_product_match	348	hydrogenase expression/formation protein HypE
+mthr	MSTHT_RS06335	WP_048167055.1	iron_sulfur_oxidoreductase	PGAP_product_match	600	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mthr	MSTHT_RS07480	WP_048167236.1	hydrogenase	PGAP_product_match	253	coenzyme F420 hydrogenase subunit gamma
+mthr	MSTHT_RS07490	WP_048167238.1	hydrogenase	PGAP_product_match	456	coenzyme F420 hydrogenase subunit alpha
+mthr	MSTHT_RS08060	WP_048167339.1	iron_sulfur_oxidoreductase	PGAP_product_match	572	aldehyde ferredoxin oxidoreductase family protein
+mthr	MSTHT_RS08230	WP_048167366.1	hydrogenase	PGAP_product_match	347	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mthr	MSTHT_RS09745	WP_048167607.1	iron_sulfur_oxidoreductase	PGAP_product_match	182	pyruvate ferredoxin oxidoreductase subunit gamma
+mthr	MSTHT_RS10680	WP_048167767.1	outer_surface_cytochrome	PGAP_product_match	267	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mthr	MSTHT_RS11555	WP_048167912.1	formate_dehydrogenase	PGAP_product_match	255	formate dehydrogenase accessory sulfurtransferase FdhD
+mthr	MSTHT_RS12225	WP_048168024.1	hydrogenase	PGAP_product_match	358	hydrogenase large subunit
+mthr	MSTHT_RS13395	WP_048168210.1	iron_sulfur_oxidoreductase	PGAP_product_match	283	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mthr	MSTHT_RS05905	WP_048168417.1	hydrogenase	PGAP_product_match	372	hydrogenase formation protein HypD
+mthr	MSTHT_RS01800	WP_052721796.1	formate_dehydrogenase	PGAP_product_match	98	formate dehydrogenase accessory sulfurtransferase FdhD
+mthr	MSTHT_RS07485	WP_181952176.1	hydrogenase	PGAP_product_match	156	coenzyme F420-reducing hydrogenase, FrhD protein
+mthr	MSTHT_RS07475	WP_231588033.1	hydrogenase	PGAP_product_match	294	coenzyme F420 hydrogenase subunit beta
+mthr	MSTHT_RS05895	WP_231588215.1	hydrogenase	PGAP_product_match	381	hydrogenase small subunit
+mvc	MSVAZ_RS00460	WP_048116675.1	iron_sulfur_oxidoreductase	PGAP_product_match	182	pyruvate ferredoxin oxidoreductase subunit gamma
+mvc	MSVAZ_RS01520	WP_048117173.1	outer_surface_cytochrome	PGAP_product_match	266	tetrahydromethanopterin S-methyltransferase subunit MtrC
+mvc	MSVAZ_RS02715	WP_048117746.1	formate_dehydrogenase	PGAP_product_match	254	formate dehydrogenase accessory sulfurtransferase FdhD
+mvc	MSVAZ_RS04260	WP_048118483.1	iron_sulfur_oxidoreductase	PGAP_product_match	600	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mvc	MSVAZ_RS04950	WP_048118783.1	hydrogenase	PGAP_product_match	358	hydrogenase large subunit
+mvc	MSVAZ_RS07415	WP_048119837.1	formate_dehydrogenase	PGAP_product_match	308	formate dehydrogenase accessory sulfurtransferase FdhD
+mvc	MSVAZ_RS08485	WP_048120182.1	iron_sulfur_oxidoreductase	PGAP_product_match	283	2-oxoacid:ferredoxin oxidoreductase subunit beta
+mvc	MSVAZ_RS09620	WP_048120547.1	hydrogenase	PGAP_product_match	291	coenzyme F420 hydrogenase subunit beta
+mvc	MSVAZ_RS09625	WP_048120548.1	hydrogenase	PGAP_product_match	274	coenzyme F420 hydrogenase subunit gamma
+mvc	MSVAZ_RS09630	WP_048120550.1	hydrogenase	PGAP_product_match	456	coenzyme F420 hydrogenase subunit alpha
+mvc	MSVAZ_RS11300	WP_048121039.1	iron_sulfur_oxidoreductase	PGAP_product_match	587	aldehyde ferredoxin oxidoreductase C-terminal domain-containing protein
+mvc	MSVAZ_RS13745	WP_048121869.1	hydrogenase	PGAP_product_match	347	hydrogenase expression/formation protein HypE
+mvc	MSVAZ_RS13760	WP_048121873.1	hydrogenase	PGAP_product_match	133	hydrogenase maturation nickel metallochaperone HypA
+mvc	MSVAZ_RS13765	WP_048121875.1	hydrogenase	PGAP_product_match	372	hydrogenase formation protein HypD
+mvc	MSVAZ_RS13770	WP_048121877.1	hydrogenase	PGAP_product_match	86	HypC/HybG/HupF family hydrogenase formation chaperone
+mvc	MSVAZ_RS13775	WP_048121878.1	hydrogenase	PGAP_product_match	386	hydrogenase small subunit
+mvc	MSVAZ_RS13780	WP_048121879.1	hydrogenase	PGAP_product_match	591	nickel-dependent hydrogenase large subunit
+mvc	MSVAZ_RS13785	WP_048121880.1	cytochrome_b_quinone	PGAP_product_match	254	cytochrome b
+mvc	MSVAZ_RS13805	WP_048121887.1	hydrogenase	PGAP_product_match	415	hydrogenase small subunit
+mvc	MSVAZ_RS13810	WP_048121888.1	hydrogenase	PGAP_product_match	596	nickel-dependent hydrogenase large subunit
+mvc	MSVAZ_RS13815	WP_048121890.1	cytochrome_b_quinone	PGAP_product_match	263	cytochrome b
+mvc	MSVAZ_RS16475	WP_048122737.1	hydrogenase	PGAP_product_match	291	coenzyme F420 hydrogenase subunit beta
+mvc	MSVAZ_RS16480	WP_048122739.1	hydrogenase	PGAP_product_match	293	coenzyme F420 hydrogenase subunit gamma
+mvc	MSVAZ_RS16485	WP_048122741.1	hydrogenase	PGAP_product_match	159	coenzyme F420-reducing hydrogenase, FrhD protein
+mvc	MSVAZ_RS16490	WP_048122743.1	hydrogenase	PGAP_product_match	456	coenzyme F420 hydrogenase subunit alpha
+mvc	MSVAZ_RS17090	WP_048122944.1	hydrogenase	PGAP_product_match	344	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mvc	MSVAZ_RS17995	WP_048123243.1	hydrogenase	PGAP_product_match	387	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+mvc	MSVAZ_RS13790	WP_048124075.1	hydrogenase	PGAP_product_match	161	hydrogenase maturation protease
+mvc	MSVAZ_RS17285	WP_048124290.1	iron_sulfur_oxidoreductase	PGAP_product_match	595	aldehyde ferredoxin oxidoreductase family protein
+mvc	MSVAZ_RS13755	WP_231592660.1	hydrogenase	PGAP_product_match	222	hydrogenase nickel incorporation protein HypB
+mvc	MSVAZ_RS10435	WP_232316057.1	iron_sulfur_oxidoreductase	PGAP_product_match	616	indolepyruvate ferredoxin oxidoreductase subunit alpha
+mvc	MSVAZ_RS01205	WP_232316171.1	hydrogenase	PGAP_product_match	563	hydrogenase large subunit
+mvc	MSVAZ_RS01215	WP_232316173.1	hydrogenase	PGAP_product_match	232	hydrogenase subunit
+pae	PA0914	NP_249605.1	pila_aromatic_candidate	10.00%_arom_prepilin_motif_aromatic	130	hypothetical protein
+pae	PA1172	NP_249863.1	multiheme_cxxch	4_motifs	198	cytochrome C protein NapC
+pae	PA1172	NP_249863.1	cytochrome_b_quinone	PGAP_product_match	198	cytochrome C protein NapC
+pae	PA1600	NP_250291.1	multiheme_cxxch	3_motifs	433	cytochrome C
+pae	PA2266	NP_250956.1	multiheme_cxxch	3_motifs	439	cytochrome C
+pae	PA4430	NP_253120.1	cytochrome_b_quinone	PGAP_product_match	403	cytochrome b
+pae	PA4571	NP_253261.1	multiheme_cxxch	5_motifs	675	cytochrome C
+pae	PA4619	NP_253309.1	multiheme_cxxch	3_motifs	415	cytochrome C
+pae	PA4809	NP_253497.1	formate_dehydrogenase	PGAP_product_match	309	formate dehydrogenase subunit epsilon
+pae	PA4810	NP_253498.1	formate_dehydrogenase	PGAP_product_match	208	nitrate-inducible formate dehydrogenase subunit gamma
+pae	PA4811	NP_253499.1	formate_dehydrogenase	PGAP_product_match	309	nitrate-inducible formate dehydrogenase subunit beta
+pae	PA4812	YP_003933614.1	formate_dehydrogenase	PGAP_product_match	1026	formate dehydrogenase-O major subunit
+ppu	ACE11L_RS11935	WP_003250230.1	pila_aromatic_candidate	12.22%_arom_prepilin_motif_aromatic	90	DUF2160 domain-containing protein
+ppu	ACE11L_RS06905	WP_003251823.1	cytochrome_b_quinone	PGAP_product_match	197	ubiquinol-cytochrome c reductase iron-sulfur subunit
+ppu	ACE11L_RS02620	WP_003255436.1	formate_dehydrogenase	PGAP_product_match	316	formate dehydrogenase subunit beta
+ppu	ACE11L_RS01360	WP_010951627.1	formate_dehydrogenase	PGAP_product_match	781	FdhF/YdeP family oxidoreductase
+ppu	ACE11L_RS01365	WP_010951628.1	formate_dehydrogenase	PGAP_product_match	276	formate dehydrogenase accessory sulfurtransferase FdhD
+ppu	ACE11L_RS02625	WP_010951783.1	formate_dehydrogenase	PGAP_product_match	218	formate dehydrogenase subunit gamma
+ppu	ACE11L_RS06910	WP_010952438.1	cytochrome_b_quinone	PGAP_product_match	403	cytochrome bc complex cytochrome b subunit
+ppu	ACE11L_RS10590	WP_010953021.1	cytochrome_b_quinone	PGAP_product_match	181	cytochrome b
+ppu	ACE11L_RS11495	WP_010953168.1	formate_dehydrogenase	PGAP_product_match	160	formate dehydrogenase subunit gamma
+ppu	ACE11L_RS11505	WP_010953170.1	formate_dehydrogenase	PGAP_product_match	960	formate dehydrogenase subunit alpha
+ppu	ACE11L_RS11510	WP_010953171.1	formate_dehydrogenase	PGAP_product_match	67	formate dehydrogenase subunit delta
+ppu	ACE11L_RS15170	WP_010953790.1	cytochrome_b_quinone	PGAP_product_match	177	cytochrome b
+ppu	ACE11L_RS19075	WP_010954465.1	multiheme_cxxch	3_motifs	447	cytochrome c
+ppu	ACE11L_RS20815	WP_010954765.1	multiheme_cxxch	3_motifs	1187	molybdopterin cofactor-binding domain-containing protein
+ppu	ACE11L_RS22275	WP_010954987.1	multiheme_cxxch	3_motifs	403	cytochrome c
+ppu	ACE11L_RS24265	WP_010955264.1	formate_dehydrogenase	PGAP_product_match	776	FdhF/YdeP family oxidoreductase
+ppu	ACE11L_RS26345	WP_010955552.1	cytochrome_b_quinone	PGAP_product_match	183	cytochrome b
+ppu	ACE11L_RS02630	WP_047605320.1	formate_dehydrogenase	PGAP_product_match	308	formate dehydrogenase accessory protein FdhE
+ppu	ACE11L_RS13125	WP_049587641.1	multiheme_cxxch	3_motifs	406	cytochrome c
+ppu	ACE11L_RS17860	WP_049587672.1	multiheme_cxxch	3_motifs	415	cytochrome c
+ppu	ACE11L_RS02615	WP_061405561.1	formate_dehydrogenase	PGAP_product_match	1022	formate dehydrogenase-N subunit alpha
+pth	WP_011928108.1	WP_011928108.1	hydrogenase	PGAP_product_match	578	hydrogenase
+pth	WP_011928136.1	WP_011928136.1	iron_sulfur_oxidoreductase	PGAP_product_match	364	2-oxoacid:ferredoxin oxidoreductase subunit alpha
+pth	WP_011928138.1	WP_011928138.1	iron_sulfur_oxidoreductase	PGAP_product_match	186	2-oxoacid:ferredoxin oxidoreductase subunit gamma
+pth	WP_011928329.1	WP_011928329.1	hydrogenase	PGAP_product_match	352	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+pth	WP_012031659.1	WP_012031659.1	iron_sulfur_oxidoreductase	PGAP_product_match	626	aldehyde ferredoxin oxidoreductase
+pth	WP_012031666.1	WP_012031666.1	iron_sulfur_oxidoreductase	PGAP_product_match	610	aldehyde ferredoxin oxidoreductase
+pth	WP_012031681.1	WP_012031681.1	iron_sulfur_oxidoreductase	PGAP_product_match	616	aldehyde ferredoxin oxidoreductase
+pth	WP_012031781.1	WP_012031781.1	iron_sulfur_oxidoreductase	PGAP_product_match	645	aldehyde ferredoxin oxidoreductase
+pth	WP_012031839.1	WP_012031839.1	hydrogenase	PGAP_product_match	530	hydrogenase
+pth	WP_012032017.1	WP_012032017.1	iron_sulfur_oxidoreductase	PGAP_product_match	275	2-oxoacid ferredoxin oxidoreductase subunit beta
+pth	WP_012032023.1	WP_012032023.1	iron_sulfur_oxidoreductase	PGAP_product_match	586	aldehyde ferredoxin oxidoreductase
+pth	WP_012032092.1	WP_012032092.1	iron_sulfur_oxidoreductase	PGAP_product_match	597	aldehyde ferredoxin oxidoreductase
+pth	WP_012032153.1	WP_012032153.1	hydrogenase	PGAP_product_match	411	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+pth	WP_012032154.1	WP_012032154.1	hydrogenase	PGAP_product_match	359	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+pth	WP_012032377.1	WP_012032377.1	iron_sulfur_oxidoreductase	PGAP_product_match	186	2-oxoglutarate ferredoxin oxidoreductase subunit gamma
+pth	WP_012032575.1	WP_012032575.1	hydrogenase	PGAP_product_match	280	hydrogenase
+pth	WP_012032658.1	WP_012032658.1	hydrogenase	PGAP_product_match	404	coenzyme F420 hydrogenase
+pth	WP_012032719.1	WP_012032719.1	iron_sulfur_oxidoreductase	PGAP_product_match	649	Fe-S oxidoreductase
+pth	WP_012032821.1	WP_012032821.1	iron_sulfur_oxidoreductase	PGAP_product_match	201	pyruvate ferredoxin oxidoreductase
+pth	WP_012032854.1	WP_012032854.1	hydrogenase	PGAP_product_match	137	hydrogenase nickel incorporation protein
+pth	WP_012032857.1	WP_012032857.1	hydrogenase	PGAP_product_match	78	hydrogenase assembly protein HypC
+pth	WP_012032860.1	WP_012032860.1	hydrogenase	PGAP_product_match	154	Ni,Fe-hydrogenase maturation factor
+pth	WP_012032861.1	WP_012032861.1	hydrogenase	PGAP_product_match	332	Ni/Fe hydrogenase small subunit
+pth	WP_012032862.1	WP_012032862.1	hydrogenase	PGAP_product_match	482	iron hydrogenase
+pth	WP_012032864.1	WP_012032864.1	hydrogenase	PGAP_product_match	389	hydrogenase
+pth	WP_012032871.1	WP_012032871.1	formate_dehydrogenase	PGAP_product_match	208	formate dehydrogenase
+pth	WP_012032872.1	WP_012032872.1	formate_dehydrogenase	PGAP_product_match	799	formate dehydrogenase-N subunit alpha
+pth	WP_012032874.1	WP_012032874.1	hydrogenase	PGAP_product_match	389	hydrogenase
+pth	WP_012033165.1	WP_012033165.1	hydrogenase	PGAP_product_match	225	hydrogenase accessory protein HypB
+pth	WP_012033554.1	WP_012033554.1	iron_sulfur_oxidoreductase	PGAP_product_match	620	aldehyde ferredoxin oxidoreductase
+pth	WP_012033744.1	WP_012033744.1	iron_sulfur_oxidoreductase	PGAP_product_match	574	aldehyde ferredoxin oxidoreductase
+pth	WP_012033750.1	WP_012033750.1	formate_dehydrogenase	PGAP_product_match	275	sufurtransferase FdhD
+pth	WP_012033784.1	WP_012033784.1	formate_dehydrogenase	PGAP_product_match	526	formate dehydrogenase subunit alpha
+pth	WP_012033840.1	WP_012033840.1	formate_dehydrogenase	PGAP_product_match	233	cytochrome b subunit of formate dehydrogenase
+pth	WP_012033840.1	WP_012033840.1	cytochrome_b_quinone	PGAP_product_match	233	cytochrome b subunit of formate dehydrogenase
+pth	WP_012033981.1	WP_012033981.1	iron_sulfur_oxidoreductase	PGAP_product_match	586	indolepyruvate ferredoxin oxidoreductase subunit alpha
+pth	WP_012034032.1	WP_012034032.1	iron_sulfur_oxidoreductase	PGAP_product_match	631	aldehyde ferredoxin oxidoreductase
+pth	WP_041533176.1	WP_041533176.1	iron_sulfur_oxidoreductase	PGAP_product_match	369	2-oxoglutarate ferredoxin oxidoreductase subunit alpha
+pth	WP_041533197.1	WP_041533197.1	hydrogenase	PGAP_product_match	471	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+pth	WP_041533606.1	WP_041533606.1	iron_sulfur_oxidoreductase	PGAP_product_match	181	2-oxoglutarate ferredoxin oxidoreductase subunit gamma
+pth	WP_041533610.1	WP_041533610.1	iron_sulfur_oxidoreductase	PGAP_product_match	586	aldehyde ferredoxin oxidoreductase
+pth	WP_041533746.1	WP_041533746.1	hydrogenase	PGAP_product_match	336	hydrogenase expression/formation protein HypE
+pth	WP_050748146.1	WP_050748146.1	iron_sulfur_oxidoreductase	PGAP_product_match	612	indolepyruvate ferredoxin oxidoreductase subunit alpha
+pth	WP_050748215.1	WP_050748215.1	hydrogenase	PGAP_product_match	357	hydrogenase formation protein HypD
+pth	WP_070321365.1	WP_070321365.1	iron_sulfur_oxidoreductase	PGAP_product_match	394	Fe-S oxidoreductase
+rfr	RFER_RS00300	WP_011462394.1	multiheme_cxxch	8_motifs	505	multiheme c-type cytochrome
+rfr	RFER_RS00300	WP_011462394.1	outer_surface_cytochrome	PGAP_product_match	505	multiheme c-type cytochrome
+rfr	RFER_RS01225	WP_011462574.1	multiheme_cxxch	4_motifs	261	cytochrome c3 family protein
+rfr	RFER_RS23255	WP_011462585.1	multiheme_cxxch	4_motifs	229	cytochrome c3 family protein
+rfr	RFER_RS23835	WP_011462590.1	multiheme_cxxch	7_motifs	212	cytochrome c3 family protein
+rfr	RFER_RS02480	WP_011462824.1	multiheme_cxxch	8_motifs	245	cytochrome c3 family protein
+rfr	RFER_RS02495	WP_011462827.1	cytochrome_b_quinone	PGAP_product_match	237	cytochrome b/b6 domain-containing protein
+rfr	RFER_RS02975	WP_011462923.1	cytochrome_b_quinone	PGAP_product_match	221	cytochrome b/b6 domain-containing protein
+rfr	RFER_RS22875	WP_011463067.1	cytochrome_b_quinone	PGAP_product_match	387	cytochrome b/b6 domain-containing protein
+rfr	RFER_RS08675	WP_011464010.1	multiheme_cxxch	10_motifs	945	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS08675	WP_011464010.1	outer_surface_cytochrome	PGAP_product_match	945	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS10225	WP_011464316.1	cytochrome_b_quinone	PGAP_product_match	186	cytochrome b
+rfr	RFER_RS13860	WP_011465019.1	cytochrome_b_quinone	PGAP_product_match	214	cytochrome b/b6 domain-containing protein
+rfr	RFER_RS14150	WP_011465076.1	iron_sulfur_oxidoreductase	PGAP_product_match	351	2-oxoacid:ferredoxin oxidoreductase subunit beta
+rfr	RFER_RS14420	WP_011465127.1	iron_sulfur_oxidoreductase	PGAP_product_match	617	aldehyde ferredoxin oxidoreductase family protein
+rfr	RFER_RS14575	WP_011465158.1	multiheme_cxxch	9_motifs	578	hypothetical protein
+rfr	RFER_RS14985	WP_011465241.1	cytochrome_b_quinone	PGAP_product_match	204	ubiquinol-cytochrome c reductase iron-sulfur subunit
+rfr	RFER_RS14990	WP_011465242.1	cytochrome_b_quinone	PGAP_product_match	466	cytochrome b
+rfr	RFER_RS15815	WP_011465395.1	cytochrome_b_quinone	PGAP_product_match	178	cytochrome b
+rfr	RFER_RS16485	WP_011465528.1	formate_dehydrogenase	PGAP_product_match	280	formate dehydrogenase accessory sulfurtransferase FdhD
+rfr	RFER_RS16495	WP_011465530.1	formate_dehydrogenase	PGAP_product_match	396	formate dehydrogenase subunit gamma
+rfr	RFER_RS16505	WP_011465532.1	formate_dehydrogenase	PGAP_product_match	210	formate dehydrogenase FDH3 subunit beta
+rfr	RFER_RS16510	WP_011465533.1	formate_dehydrogenase	PGAP_product_match	986	formate dehydrogenase subunit alpha
+rfr	RFER_RS16550	WP_011465541.1	formate_dehydrogenase	PGAP_product_match	942	formate dehydrogenase subunit alpha
+rfr	RFER_RS16650	WP_011465561.1	hydrogenase	PGAP_product_match	484	hydrogenase 4 subunit F
+rfr	RFER_RS16655	WP_011465562.1	formate_dehydrogenase	PGAP_product_match	219	formate hydrogenlyase
+rfr	RFER_RS16665	WP_011465564.1	hydrogenase	PGAP_product_match	674	hydrogenase 4 subunit B
+rfr	RFER_RS18420	WP_011465899.1	cytochrome_b_quinone	PGAP_product_match	208	cytochrome b/b6 domain-containing protein
+rfr	RFER_RS18425	WP_011465900.1	multiheme_cxxch	8_motifs	538	tetrathionate reductase family octaheme c-type cytochrome
+rfr	RFER_RS18425	WP_011465900.1	outer_surface_cytochrome	PGAP_product_match	538	tetrathionate reductase family octaheme c-type cytochrome
+rfr	RFER_RS19575	WP_011466116.1	hydrogenase	PGAP_product_match	156	hydrogenase maturation protease
+rfr	RFER_RS19580	WP_011466117.1	hydrogenase	PGAP_product_match	507	Ni/Fe hydrogenase subunit alpha
+rfr	RFER_RS19645	WP_011466130.1	iron_sulfur_oxidoreductase	PGAP_product_match	1218	indolepyruvate ferredoxin oxidoreductase family protein
+rfr	RFER_RS20640	WP_011466333.1	multiheme_cxxch	8_motifs	662	cytochrome c
+rfr	RFER_RS20645	WP_011466335.1	multiheme_cxxch	3_motifs	198	NapC/NirT family cytochrome c
+rfr	RFER_RS20645	WP_011466335.1	cytochrome_b_quinone	PGAP_product_match	198	NapC/NirT family cytochrome c
+rfr	RFER_RS20650	WP_011466336.1	multiheme_cxxch	3_motifs	206	NapC/NirT family cytochrome c
+rfr	RFER_RS20650	WP_011466336.1	cytochrome_b_quinone	PGAP_product_match	206	NapC/NirT family cytochrome c
+rfr	RFER_RS20665	WP_011466339.1	multiheme_cxxch	10_motifs	885	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS20665	WP_011466339.1	outer_surface_cytochrome	PGAP_product_match	885	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS20680	WP_011466342.1	multiheme_cxxch	10_motifs	307	DmsE family decaheme c-type cytochrome
+rfr	RFER_RS20680	WP_011466342.1	outer_surface_cytochrome	PGAP_product_match	307	DmsE family decaheme c-type cytochrome
+rfr	RFER_RS20685	WP_011466343.1	multiheme_cxxch	10_motifs	826	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS20685	WP_011466343.1	outer_surface_cytochrome	PGAP_product_match	826	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS20715	WP_011466348.1	hydrogenase	PGAP_product_match	393	hydrogenase small subunit
+rfr	RFER_RS20720	WP_011466349.1	hydrogenase	PGAP_product_match	331	hydrogenase 2 operon protein HybA
+rfr	RFER_RS20725	WP_011466350.1	hydrogenase	PGAP_product_match	388	Ni/Fe-hydrogenase cytochrome b subunit
+rfr	RFER_RS20725	WP_011466350.1	cytochrome_b_quinone	PGAP_product_match	388	Ni/Fe-hydrogenase cytochrome b subunit
+rfr	RFER_RS20730	WP_011466351.1	hydrogenase	PGAP_product_match	568	nickel-dependent hydrogenase large subunit
+rfr	RFER_RS20740	WP_011466353.1	hydrogenase	PGAP_product_match	84	HypC/HybG/HupF family hydrogenase formation chaperone
+rfr	RFER_RS20745	WP_011466354.1	hydrogenase	PGAP_product_match	165	[NiFe]-hydrogenase assembly chaperone HybE
+rfr	RFER_RS20750	WP_011466355.1	hydrogenase	PGAP_product_match	113	hydrogenase maturation nickel metallochaperone HypA
+rfr	RFER_RS20755	WP_011466356.1	hydrogenase	PGAP_product_match	312	hydrogenase nickel incorporation protein HypB
+rfr	RFER_RS20770	WP_011466359.1	hydrogenase	PGAP_product_match	376	hydrogenase formation protein HypD
+rfr	RFER_RS20775	WP_011466360.1	hydrogenase	PGAP_product_match	354	hydrogenase expression/formation protein HypE
+rfr	RFER_RS20780	WP_011466361.1	hydrogenase	PGAP_product_match	565	hydrogenase maturation protein
+rfr	RFER_RS23150	WP_011466378.1	hydrogenase	PGAP_product_match	391	nickel-dependent hydrogenase large subunit
+rfr	RFER_RS20880	WP_011466381.1	hydrogenase	PGAP_product_match	496	nickel-dependent hydrogenase large subunit
+rfr	RFER_RS03935	WP_041790133.1	pila_aromatic_candidate	10.00%_arom_annotated_pilin_aromatic	60	Flp family type IVb pilin
+rfr	RFER_RS12285	WP_041790659.1	cytochrome_b_quinone	PGAP_product_match	189	cytochrome b
+rfr	RFER_RS20735	WP_041791048.1	hydrogenase	PGAP_product_match	163	HyaD/HybD family hydrogenase maturation endopeptidase
+rfr	RFER_RS20765	WP_041791050.1	hydrogenase	PGAP_product_match	80	HypC/HybG/HupF family hydrogenase formation chaperone
+rfr	RFER_RS22865	WP_049765595.1	multiheme_cxxch	11_motifs	585	cytochrome c3 family protein
+rfr	RFER_RS23250	WP_084795413.1	multiheme_cxxch	7_motifs	263	cytochrome c3 family protein
+rfr	RFER_RS01270	WP_166485625.1	multiheme_cxxch	5_motifs	222	cytochrome c3 family protein
+rfr	RFER_RS01275	WP_166485626.1	multiheme_cxxch	9_motifs	333	cytochrome c3 family protein
+rfr	RFER_RS13855	WP_166485724.1	multiheme_cxxch	9_motifs	451	cytochrome c3 family protein
+rfr	RFER_RS20670	WP_166485769.1	multiheme_cxxch	10_motifs	880	OmcA/MtrC family decaheme c-type cytochrome
+rfr	RFER_RS20670	WP_166485769.1	outer_surface_cytochrome	PGAP_product_match	880	OmcA/MtrC family decaheme c-type cytochrome
+sat	SYN_RS00460	WP_011416007.1	multiheme_cxxch	10_motifs	351	cytochrome c3 family protein
+sat	SYN_RS00465	WP_011416008.1	multiheme_cxxch	7_motifs	548	hypothetical protein
+sat	SYN_RS00475	WP_011416010.1	multiheme_cxxch	9_motifs	617	cytochrome b/b6 domain-containing protein
+sat	SYN_RS00475	WP_011416010.1	cytochrome_b_quinone	PGAP_product_match	617	cytochrome b/b6 domain-containing protein
+sat	SYN_RS00490	WP_011416014.1	iron_sulfur_oxidoreductase	PGAP_product_match	587	aldehyde ferredoxin oxidoreductase family protein
+sat	SYN_RS00595	WP_011416039.1	cytochrome_b_quinone	PGAP_product_match	253	cytochrome b
+sat	SYN_RS00600	WP_011416040.1	hydrogenase	PGAP_product_match	441	Ni/Fe hydrogenase subunit alpha
+sat	SYN_RS16890	WP_011416051.1	hydrogenase	PGAP_product_match	280	hydrogenase iron-sulfur subunit
+sat	SYN_RS00685	WP_011416058.1	formate_dehydrogenase	PGAP_product_match	221	formate dehydrogenase subunit gamma
+sat	SYN_RS14895	WP_011416062.1	formate_dehydrogenase	PGAP_product_match	293	formate dehydrogenase accessory protein FdhE
+sat	SYN_RS02275	WP_011416390.1	iron_sulfur_oxidoreductase	PGAP_product_match	657	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+sat	SYN_RS05080	WP_011416985.1	hydrogenase	PGAP_product_match	464	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+sat	SYN_RS05085	WP_011416986.1	hydrogenase	PGAP_product_match	351	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+sat	SYN_RS06145	WP_011417205.1	pila_aromatic_candidate	12.96%_arom_annotated_pilin_aromatic	54	Flp family type IVb pilin
+sat	SYN_RS06605	WP_011417297.1	iron_sulfur_oxidoreductase	PGAP_product_match	662	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+sat	SYN_RS06725	WP_011417319.1	iron_sulfur_oxidoreductase	PGAP_product_match	657	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+sat	SYN_RS09525	WP_011417895.1	pila_aromatic_candidate	9.35%_arom_prepilin_motif_aromatic	139	pilus assembly FimT family protein
+sat	SYN_RS10215	WP_011418039.1	formate_dehydrogenase	PGAP_product_match	234	formate dehydrogenase subunit gamma
+sat	SYN_RS15370	WP_011418053.1	formate_dehydrogenase	PGAP_product_match	276	formate dehydrogenase accessory protein FdhE
+sat	SYN_RS16930	WP_011418175.1	pila_aromatic_candidate	10.24%_arom_prepilin_motif_aromatic	127	prepilin-type N-terminal cleavage/methylation domain-containing protein
+sat	SYN_RS11225	WP_011418257.1	hydrogenase	PGAP_product_match	114	hydrogenase maturation nickel metallochaperone HypA
+sat	SYN_RS11230	WP_011418258.1	hydrogenase	PGAP_product_match	76	HypC/HybG/HupF family hydrogenase formation chaperone
+sat	SYN_RS11235	WP_011418259.1	hydrogenase	PGAP_product_match	368	hydrogenase formation protein HypD
+sat	SYN_RS11240	WP_011418260.1	hydrogenase	PGAP_product_match	219	hydrogenase nickel incorporation protein HypB
+sat	SYN_RS11250	WP_011418262.1	hydrogenase	PGAP_product_match	336	hydrogenase expression/formation protein HypE
+sat	SYN_RS11270	WP_011418266.1	formate_dehydrogenase	PGAP_product_match	222	formate dehydrogenase subunit gamma
+sat	SYN_RS11455	WP_011418311.1	iron_sulfur_oxidoreductase	PGAP_product_match	309	2-oxoacid:ferredoxin oxidoreductase subunit beta
+sat	SYN_RS11750	WP_011418378.1	formate_dehydrogenase	PGAP_product_match	253	formate dehydrogenase accessory sulfurtransferase FdhD
+sat	SYN_RS11920	WP_011418417.1	iron_sulfur_oxidoreductase	PGAP_product_match	519	indolepyruvate ferredoxin oxidoreductase subunit alpha
+sat	SYN_RS15475	WP_011418619.1	formate_dehydrogenase	PGAP_product_match	276	formate dehydrogenase accessory protein FdhE
+sat	SYN_RS13310	WP_011418725.1	multiheme_cxxch	4_motifs	427	ammonia-forming cytochrome c nitrite reductase subunit c552
+sat	SYN_RS13315	WP_011418726.1	multiheme_cxxch	4_motifs	153	cytochrome c3 family protein
+sat	SYN_RS14130	WP_011418901.1	formate_dehydrogenase	PGAP_product_match	233	formate dehydrogenase accessory sulfurtransferase FdhD
+sat	SYN_RS14135	WP_011418902.1	formate_dehydrogenase	PGAP_product_match	273	formate dehydrogenase accessory sulfurtransferase FdhD
+sat	SYN_RS14280	WP_011418934.1	iron_sulfur_oxidoreductase	PGAP_product_match	686	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+sat	SYN_RS04490	WP_041584717.1	multiheme_cxxch	3_motifs	353	molecular chaperone DnaJ
+sat	SYN_RS05075	WP_041584750.1	hydrogenase	PGAP_product_match	83	TM1266 family iron-only hydrogenase system putative regulator
+sat	SYN_RS05175	WP_041584758.1	hydrogenase	PGAP_product_match	418	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+sat	SYN_RS05235	WP_041584762.1	pila_aromatic_candidate	10.60%_arom_prepilin_motif_aromatic	151	hypothetical protein
+sat	SYN_RS13465	WP_041585139.1	iron_sulfur_oxidoreductase	PGAP_product_match	675	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+sat	SYN_RS05180	WP_049749907.1	hydrogenase	PGAP_product_match	601	NADH-dependent [FeFe] hydrogenase, group A6
+sat	SYN_RS15605	WP_083756393.1	formate_dehydrogenase	PGAP_product_match	893	formate dehydrogenase subunit alpha
+sat	SYN_RS00695	WP_083756395.1	formate_dehydrogenase	PGAP_product_match	1023	formate dehydrogenase-N subunit alpha
+sat	SYN_RS15740	WP_083756444.1	formate_dehydrogenase	PGAP_product_match	899	formate dehydrogenase subunit alpha
+sat	SYN_RS13440	WP_083756506.1	hydrogenase	PGAP_product_match	256	hydrogenase iron-sulfur subunit
+sat	SYN_RS14255	WP_083756512.1	hydrogenase	PGAP_product_match	257	hydrogenase iron-sulfur subunit
+sat	SYN_RS06630	WP_148202458.1	hydrogenase	PGAP_product_match	279	hydrogenase iron-sulfur subunit
+sat	SYN_RS06120	WP_148202507.1	pila_aromatic_candidate	10.71%_arom_annotated_pilin_aromatic	140	TadE/TadG family type IV pilus assembly protein
+sat	SYN_RS15790	WP_148202519.1	pila_aromatic_candidate	9.38%_arom_annotated_pilin_aromatic	128	type IV pilin protein
+sat	SYN_RS15550	WP_148202596.1	rnf_complex	PGAP_product_match	319	electron transport complex protein RnfA
+sat	SYN_RS11260	WP_148202650.1	formate_dehydrogenase	PGAP_product_match	1032	formate dehydrogenase-N subunit alpha
+sat	SYN_RS00605	WP_237671323.1	hydrogenase	PGAP_product_match	141	hydrogenase 3 maturation endopeptidase HyCI
+sfu	SFUM_RS00080	WP_011696889.1	hydrogenase	PGAP_product_match	540	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS00095	WP_011696892.1	iron_sulfur_oxidoreductase	PGAP_product_match	280	2-oxoacid:ferredoxin oxidoreductase subunit beta
+sfu	SFUM_RS00190	WP_011696910.1	formate_dehydrogenase	PGAP_product_match	267	formate dehydrogenase accessory sulfurtransferase FdhD
+sfu	SFUM_RS00470	WP_011696966.1	multiheme_cxxch	8_motifs	550	tetrathionate reductase family octaheme c-type cytochrome
+sfu	SFUM_RS00470	WP_011696966.1	outer_surface_cytochrome	PGAP_product_match	550	tetrathionate reductase family octaheme c-type cytochrome
+sfu	SFUM_RS00475	WP_011696967.1	cytochrome_b_quinone	PGAP_product_match	222	cytochrome b/b6 domain-containing protein
+sfu	SFUM_RS01530	WP_011697173.1	iron_sulfur_oxidoreductase	PGAP_product_match	193	2-oxoacid:ferredoxin oxidoreductase subunit gamma family protein
+sfu	SFUM_RS02275	WP_011697318.1	cytochrome_b_quinone	PGAP_product_match	358	cytochrome b
+sfu	SFUM_RS03145	WP_011697483.1	multiheme_cxxch	5_motifs	184	menaquinone reductase multiheme cytochrome c subunit QrcA
+sfu	SFUM_RS03145	WP_011697483.1	outer_surface_cytochrome	PGAP_product_match	184	menaquinone reductase multiheme cytochrome c subunit QrcA
+sfu	SFUM_RS04265	WP_011697692.1	hydrogenase	PGAP_product_match	379	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain
+sfu	SFUM_RS04270	WP_011697693.1	hydrogenase	PGAP_product_match	140	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS04370	WP_011697711.1	hydrogenase	PGAP_product_match	344	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+sfu	SFUM_RS04375	WP_011697712.1	hydrogenase	PGAP_product_match	468	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+sfu	SFUM_RS04380	WP_011697713.1	hydrogenase	PGAP_product_match	82	TM1266 family iron-only hydrogenase system putative regulator
+sfu	SFUM_RS04385	WP_011697714.1	hydrogenase	PGAP_product_match	576	NADH-dependent [FeFe] hydrogenase, group A6
+sfu	SFUM_RS04400	WP_011697717.1	hydrogenase	PGAP_product_match	115	iron hydrogenase small subunit
+sfu	SFUM_RS04405	WP_011697718.1	hydrogenase	PGAP_product_match	417	[FeFe] hydrogenase, group A
+sfu	SFUM_RS04795	WP_011697791.1	pila_aromatic_candidate	12.50%_arom_prepilin_motif_aromatic	160	hypothetical protein
+sfu	SFUM_RS05470	WP_011697915.1	hydrogenase	PGAP_product_match	739	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS05615	WP_011697945.1	iron_sulfur_oxidoreductase	PGAP_product_match	703	aldehyde ferredoxin oxidoreductase
+sfu	SFUM_RS05975	WP_011698012.1	multiheme_cxxch	3_motifs	137	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ
+sfu	SFUM_RS06090	WP_011698031.1	iron_sulfur_oxidoreductase	PGAP_product_match	280	2-oxoacid:ferredoxin oxidoreductase subunit beta
+sfu	SFUM_RS06285	WP_011698069.1	formate_dehydrogenase	PGAP_product_match	303	formate dehydrogenase accessory sulfurtransferase FdhD
+sfu	SFUM_RS06655	WP_011698139.1	formate_dehydrogenase	PGAP_product_match	300	formate dehydrogenase accessory protein FdhE
+sfu	SFUM_RS22430	WP_011698306.1	multiheme_cxxch	4_motifs	114	cytochrome c3 family protein
+sfu	SFUM_RS07660	WP_011698339.1	iron_sulfur_oxidoreductase	PGAP_product_match	584	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein
+sfu	SFUM_RS07740	WP_011698355.1	pila_aromatic_candidate	11.88%_arom_annotated_pilin_aromatic	160	TadE/TadG family type IV pilus assembly protein
+sfu	SFUM_RS08395	WP_011698479.1	multiheme_cxxch	10_motifs	974	multiheme c-type cytochrome
+sfu	SFUM_RS08395	WP_011698479.1	outer_surface_cytochrome	PGAP_product_match	974	multiheme c-type cytochrome
+sfu	SFUM_RS09260	WP_011698648.1	hydrogenase	PGAP_product_match	449	Ni/Fe hydrogenase subunit alpha
+sfu	SFUM_RS09525	WP_011698698.1	hydrogenase	PGAP_product_match	422	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+sfu	SFUM_RS09530	WP_011698699.1	hydrogenase	PGAP_product_match	360	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+sfu	SFUM_RS09540	WP_011698701.1	hydrogenase	PGAP_product_match	572	[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein
+sfu	SFUM_RS10215	WP_011698827.1	hydrogenase	PGAP_product_match	143	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS11145	WP_011699005.1	hydrogenase	PGAP_product_match	153	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS11450	WP_011699064.1	hydrogenase	PGAP_product_match	222	hydrogenase nickel incorporation protein HypB
+sfu	SFUM_RS11495	WP_011699071.1	hydrogenase	PGAP_product_match	170	hydrogenase maturation protease
+sfu	SFUM_RS11500	WP_011699072.1	hydrogenase	PGAP_product_match	482	Ni/Fe hydrogenase subunit alpha
+sfu	SFUM_RS11820	WP_011699138.1	iron_sulfur_oxidoreductase	PGAP_product_match	609	aldehyde ferredoxin oxidoreductase family protein
+sfu	SFUM_RS12410	WP_011699248.1	multiheme_cxxch	4_motifs	153	cytochrome c nitrite reductase small subunit
+sfu	SFUM_RS13200	WP_011699396.1	multiheme_cxxch	8_motifs	511	multiheme c-type cytochrome
+sfu	SFUM_RS13200	WP_011699396.1	outer_surface_cytochrome	PGAP_product_match	511	multiheme c-type cytochrome
+sfu	SFUM_RS21895	WP_011699540.1	rnf_complex	PGAP_product_match	321	electron transport complex protein RnfA
+sfu	SFUM_RS14055	WP_011699557.1	hydrogenase	PGAP_product_match	190	bidirectional hydrogenase complex protein HoxE
+sfu	SFUM_RS14065	WP_011699559.1	hydrogenase	PGAP_product_match	239	bidirectional hydrogenase complex protein HoxU
+sfu	SFUM_RS14075	WP_011699561.1	hydrogenase	PGAP_product_match	479	Ni/Fe hydrogenase subunit alpha
+sfu	SFUM_RS14495	WP_011699639.1	iron_sulfur_oxidoreductase	PGAP_product_match	393	2-ketoisovalerate ferredoxin oxidoreductase subunit alpha
+sfu	SFUM_RS15300	WP_011699788.1	hydrogenase	PGAP_product_match	80	HypC/HybG/HupF family hydrogenase formation chaperone
+sfu	SFUM_RS15305	WP_011699789.1	hydrogenase	PGAP_product_match	170	HyaD/HybD family hydrogenase maturation endopeptidase
+sfu	SFUM_RS15310	WP_011699790.1	hydrogenase	PGAP_product_match	546	nickel-dependent hydrogenase large subunit
+sfu	SFUM_RS15315	WP_011699791.1	hydrogenase	PGAP_product_match	312	hydrogenase small subunit
+sfu	SFUM_RS18120	WP_011700305.1	formate_dehydrogenase	PGAP_product_match	905	formate dehydrogenase subunit alpha
+sfu	SFUM_RS18125	WP_011700306.1	formate_dehydrogenase	PGAP_product_match	1015	formate dehydrogenase-N subunit alpha
+sfu	SFUM_RS18225	WP_011700325.1	hydrogenase	PGAP_product_match	164	hydrogenase maturation protease
+sfu	SFUM_RS18250	WP_011700330.1	hydrogenase	PGAP_product_match	152	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS18260	WP_011700332.1	hydrogenase	PGAP_product_match	469	Ni/Fe hydrogenase subunit alpha
+sfu	SFUM_RS20670	WP_011700790.1	hydrogenase	PGAP_product_match	121	hydrogenase maturation nickel metallochaperone HypA
+sfu	SFUM_RS20675	WP_011700791.1	hydrogenase	PGAP_product_match	225	hydrogenase nickel incorporation protein HypB
+sfu	SFUM_RS20685	WP_011700793.1	hydrogenase	PGAP_product_match	360	hydrogenase formation protein HypD
+sfu	SFUM_RS20690	WP_011700794.1	hydrogenase	PGAP_product_match	336	hydrogenase expression/formation protein HypE
+sfu	SFUM_RS22230	WP_011700826.1	multiheme_cxxch	4_motifs	149	cytochrome c3 family protein
+sfu	SFUM_RS21000	WP_011700853.1	iron_sulfur_oxidoreductase	PGAP_product_match	626	indolepyruvate ferredoxin oxidoreductase subunit alpha
+sfu	SFUM_RS21020	WP_011700857.1	iron_sulfur_oxidoreductase	PGAP_product_match	578	aldehyde ferredoxin oxidoreductase family protein
+sfu	SFUM_RS18950	WP_041441010.1	pila_aromatic_candidate	11.11%_arom_prepilin_motif_aromatic	153	pilus assembly FimT family protein
+sfu	SFUM_RS09515	WP_041442232.1	hydrogenase	PGAP_product_match	468	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+sfu	SFUM_RS21180	WP_049766240.1	formate_dehydrogenase	PGAP_product_match	321	formate dehydrogenase accessory protein FdhE
+sfu	SFUM_RS22265	WP_083763874.1	formate_dehydrogenase	PGAP_product_match	904	formate dehydrogenase subunit alpha
+sfu	SFUM_RS09270	WP_083764007.1	hydrogenase	PGAP_product_match	143	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS09280	WP_083764008.1	formate_dehydrogenase	PGAP_product_match	678	formate dehydrogenase subunit alpha
+sfu	SFUM_RS09295	WP_083764009.1	hydrogenase	PGAP_product_match	139	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS22590	WP_083764070.1	formate_dehydrogenase	PGAP_product_match	901	formate dehydrogenase subunit alpha
+sfu	SFUM_RS15270	WP_083764086.1	formate_dehydrogenase	PGAP_product_match	682	formate dehydrogenase subunit alpha
+sfu	SFUM_RS20390	WP_083764161.1	hydrogenase	PGAP_product_match	482	Ni/Fe hydrogenase subunit alpha
+sfu	SFUM_RS23875	WP_086014334.1	pila_aromatic_candidate	9.52%_arom_annotated_pilin_aromatic	147	type IV pilin protein
+sfu	SFUM_RS00200	WP_150109390.1	formate_dehydrogenase	PGAP_product_match	1016	formate dehydrogenase-N subunit alpha
+sfu	SFUM_RS06645	WP_150109450.1	formate_dehydrogenase	PGAP_product_match	1023	formate dehydrogenase-N subunit alpha
+sfu	SFUM_RS24195	WP_150109477.1	hydrogenase	PGAP_product_match	252	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS16195	WP_150109538.1	hydrogenase	PGAP_product_match	144	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS23860	WP_150109586.1	hydrogenase	PGAP_product_match	143	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS22895	WP_150109620.1	hydrogenase	PGAP_product_match	139	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS12405	WP_150109651.1	multiheme_cxxch	4_motifs	468	ammonia-forming cytochrome c nitrite reductase subunit c552
+sfu	SFUM_RS23955	WP_153307217.1	pila_aromatic_candidate	10.42%_arom_annotated_pilin_aromatic	144	type IV pilin protein
+sfu	SFUM_RS23760	WP_167321331.1	hydrogenase	PGAP_product_match	156	hydrogenase iron-sulfur subunit
+sfu	SFUM_RS11115	WP_353743167.1	hydrogenase	PGAP_product_match	159	hydrogenase iron-sulfur subunit
+smar	SM39_RS06670	WP_004927830.1	cytochrome_b_quinone	PGAP_product_match	184	cytochrome b
+smar	SM39_RS21330	WP_004934014.1	formate_dehydrogenase	PGAP_product_match	300	formate dehydrogenase subunit beta
+smar	SM39_RS21325	WP_004934017.1	formate_dehydrogenase	PGAP_product_match	211	formate dehydrogenase cytochrome b556 subunit
+smar	SM39_RS23185	WP_016929320.1	formate_dehydrogenase	PGAP_product_match	404	selenium metabolism membrane protein YedE/FdhT
+smar	SM39_RS12180	WP_025303336.1	formate_dehydrogenase	PGAP_product_match	280	formate dehydrogenase accessory sulfurtransferase FdhD
+smar	SM39_RS00055	WP_033637051.1	multiheme_cxxch	4_motifs	374	molecular chaperone DnaJ
+smar	SM39_RS21320	WP_033649531.1	formate_dehydrogenase	PGAP_product_match	309	formate dehydrogenase accessory protein FdhE
+smar	SM39_RS02160	WP_041033667.1	pila_aromatic_candidate	10.26%_arom_prepilin_motif_aromatic	156	prepilin-type N-terminal cleavage/methylation domain-containing protein
+smar	SM39_RS02205	WP_041033677.1	cytochrome_b_quinone	PGAP_product_match	172	cytochrome b
+smar	SM39_RS04615	WP_041034126.1	cytochrome_b_quinone	PGAP_product_match	201	cytochrome b/b6 domain-containing protein
+smar	SM39_RS04680	WP_041034142.1	cytochrome_b_quinone	PGAP_product_match	203	cytochrome b/b6 domain-containing protein
+smar	SM39_RS07840	WP_041034847.1	multiheme_cxxch	3_motifs	445	c-type cytochrome
+smar	SM39_RS08690	WP_041035007.1	multiheme_cxxch	3_motifs	1190	molybdopterin cofactor-binding domain-containing protein
+smar	SM39_RS08755	WP_041035020.1	multiheme_cxxch	3_motifs	434	cytochrome c
+smar	SM39_RS09420	WP_041035177.1	multiheme_cxxch	3_motifs	432	c-type cytochrome
+smar	SM39_RS10085	WP_041035302.1	formate_dehydrogenase	PGAP_product_match	768	FdhF/YdeP family oxidoreductase
+smar	SM39_RS13440	WP_041035972.1	multiheme_cxxch	5_motifs	386	NapC/NirT family cytochrome c
+smar	SM39_RS13440	WP_041035972.1	cytochrome_b_quinone	PGAP_product_match	386	NapC/NirT family cytochrome c
+smar	SM39_RS14460	WP_041036134.1	cytochrome_b_quinone	PGAP_product_match	174	cytochrome b
+smar	SM39_RS15580	WP_041036352.1	multiheme_cxxch	3_motifs	394	c-type cytochrome
+smar	SM39_RS17405	WP_041036656.1	multiheme_cxxch	3_motifs	411	cytochrome c
+smar	SM39_RS03985	WP_080335408.1	multiheme_cxxch	3_motifs	443	c-type cytochrome
+smar	SM39_RS24690	WP_080335488.1	pila_aromatic_candidate	11.11%_arom_annotated_pilin_aromatic	117	type IV conjugative transfer system pilin TraA
+smar	SM39_RS21335	WP_154232826.1	formate_dehydrogenase	PGAP_product_match	1015	formate dehydrogenase-N subunit alpha
+smar	SM39_RS24745	WP_231898178.1	pila_aromatic_candidate	9.09%_arom_annotated_pilin_aromatic	143	type-F conjugative transfer system pilin assembly protein TrbC
+son	SO_RS00490	WP_011070509.1	formate_dehydrogenase	PGAP_product_match	1004	formate dehydrogenase-N subunit alpha
+son	SO_RS00495	WP_011070510.1	formate_dehydrogenase	PGAP_product_match	304	formate dehydrogenase subunit beta
+son	SO_RS00500	WP_011070511.1	formate_dehydrogenase	PGAP_product_match	213	formate dehydrogenase subunit gamma
+son	SO_RS00505	WP_011070512.1	formate_dehydrogenase	PGAP_product_match	302	formate dehydrogenase accessory protein FdhE
+son	SO_RS00525	WP_011070515.1	formate_dehydrogenase	PGAP_product_match	278	formate dehydrogenase accessory sulfurtransferase FdhD
+son	SO_RS00530	WP_011070516.1	formate_dehydrogenase	PGAP_product_match	404	selenium metabolism membrane protein YedE/FdhT
+son	SO_RS01905	WP_011070756.1	cytochrome_b_quinone	PGAP_product_match	241	fumarate reductase cytochrome b subunit
+son	SO_RS01910	WP_011070757.1	cytochrome_b_quinone	PGAP_product_match	223	fumarate reductase cytochrome b subunit
+son	SO_RS02290	WP_011070829.1	multiheme_cxxch	7_motifs	708	dissimilatory sulfite reductase SirA
+son	SO_RS02890	WP_011070938.1	cytochrome_b_quinone	PGAP_product_match	196	ubiquinol-cytochrome c reductase iron-sulfur subunit
+son	SO_RS02895	WP_011070939.1	cytochrome_b_quinone	PGAP_product_match	404	cytochrome b
+son	SO_RS04005	WP_011071144.1	pila_aromatic_candidate	11.38%_arom_annotated_pilin_aromatic	123	type IV pilin protein
+son	SO_RS04550	WP_011071245.1	multiheme_cxxch	4_motifs	596	fumarate reductase flavoprotein subunit FccA
+son	SO_RS04625	WP_011071257.1	formate_dehydrogenase	PGAP_product_match	1428	formate dehydrogenase subunit alpha
+son	SO_RS05210	WP_011071368.1	multiheme_cxxch	3_motifs	378	molecular chaperone DnaJ
+son	SO_RS05740	WP_011071461.1	multiheme_cxxch	5_motifs	392	pentaheme c-type cytochrome TorC
+son	SO_RS06565	WP_011071617.1	multiheme_cxxch	4_motifs	123	cytochrome c3 family protein
+son	SO_RS06630	WP_011071629.1	multiheme_cxxch	10_motifs	318	DmsE family decaheme c-type cytochrome
+son	SO_RS06630	WP_011071629.1	outer_surface_cytochrome	PGAP_product_match	318	DmsE family decaheme c-type cytochrome
+son	SO_RS07660	WP_011071811.1	multiheme_cxxch	10_motifs	759	OmcA/MtrC family decaheme c-type cytochrome
+son	SO_RS07660	WP_011071811.1	outer_surface_cytochrome	PGAP_product_match	759	OmcA/MtrC family decaheme c-type cytochrome
+son	SO_RS08145	WP_011071900.1	multiheme_cxxch	10_motifs	333	decaheme c-type cytochrome MtrA
+son	SO_RS08145	WP_011071900.1	outer_surface_cytochrome	PGAP_product_match	333	decaheme c-type cytochrome MtrA
+son	SO_RS08150	WP_011071901.1	multiheme_cxxch	10_motifs	671	decaheme c-type cytochrome MtrC
+son	SO_RS08150	WP_011071901.1	outer_surface_cytochrome	PGAP_product_match	671	decaheme c-type cytochrome MtrC
+son	SO_RS08155	WP_011071902.1	multiheme_cxxch	10_motifs	735	decaheme c-type cytochrome OmcA
+son	SO_RS08155	WP_011071902.1	outer_surface_cytochrome	PGAP_product_match	735	decaheme c-type cytochrome OmcA
+son	SO_RS08160	WP_011071903.1	multiheme_cxxch	10_motifs	639	decaheme c-type cytochrome MtrF
+son	SO_RS08160	WP_011071903.1	outer_surface_cytochrome	PGAP_product_match	639	decaheme c-type cytochrome MtrF
+son	SO_RS08170	WP_011071905.1	multiheme_cxxch	10_motifs	321	DmsE family decaheme c-type cytochrome
+son	SO_RS08170	WP_011071905.1	outer_surface_cytochrome	PGAP_product_match	321	DmsE family decaheme c-type cytochrome
+son	SO_RS09605	WP_011072153.1	hydrogenase	PGAP_product_match	118	hydrogenase maturation nickel metallochaperone HypA
+son	SO_RS09610	WP_011072154.1	hydrogenase	PGAP_product_match	339	hydrogenase expression/formation protein HypE
+son	SO_RS09615	WP_011072155.1	hydrogenase	PGAP_product_match	379	hydrogenase formation protein HypD
+son	SO_RS09620	WP_011072156.1	hydrogenase	PGAP_product_match	81	HypC/HybG/HupF family hydrogenase formation chaperone
+son	SO_RS09625	WP_011072157.1	hydrogenase	PGAP_product_match	264	hydrogenase nickel incorporation protein HypB
+son	SO_RS09640	WP_011072160.1	hydrogenase	PGAP_product_match	192	HyaD/HybD family hydrogenase maturation endopeptidase
+son	SO_RS09645	WP_011072161.1	hydrogenase	PGAP_product_match	224	Ni/Fe-hydrogenase, b-type cytochrome subunit
+son	SO_RS09650	WP_011072162.1	hydrogenase	PGAP_product_match	567	nickel-dependent hydrogenase large subunit
+son	SO_RS09655	WP_011072163.1	hydrogenase	PGAP_product_match	378	nickel-dependent hydrogenase small subunit
+son	SO_RS12585	WP_011072670.1	cytochrome_b_quinone	PGAP_product_match	248	cytochrome b/b6 domain-containing protein
+son	SO_RS12590	WP_011072671.1	multiheme_cxxch	4_motifs	116	tetraheme c-type cytochrome CctA
+son	SO_RS14175	WP_011072954.1	multiheme_cxxch	4_motifs	127	cytochrome c3 family protein
+son	SO_RS15395	WP_011073178.1	multiheme_cxxch	4_motifs	124	cytochrome c3 family protein
+son	SO_RS15715	WP_011073239.1	cytochrome_b_quinone	PGAP_product_match	183	cytochrome b
+son	SO_RS15950	WP_011073279.1	cytochrome_b_quinone	PGAP_product_match	230	cytochrome b/b6 domain-containing protein
+son	SO_RS16915	WP_011073430.1	multiheme_cxxch	4_motifs	116	cytochrome c3 family protein
+son	SO_RS17335	WP_011073508.1	cytochrome_b_quinone	PGAP_product_match	175	cytochrome b/b6 domain-containing protein
+son	SO_RS18245	WP_011073665.1	hydrogenase	PGAP_product_match	410	iron hydrogenase large subunit HydA
+son	SO_RS18250	WP_011073666.1	hydrogenase	PGAP_product_match	106	iron hydrogenase small subunit HydB
+son	SO_RS18260	WP_011073668.1	hydrogenase	PGAP_product_match	479	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+son	SO_RS18270	WP_011073670.1	hydrogenase	PGAP_product_match	359	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+son	SO_RS18515	WP_011073711.1	multiheme_cxxch	4_motifs	467	ammonia-forming nitrite reductase cytochrome c552 subunit
+son	SO_RS19200	WP_011073841.1	multiheme_cxxch	8_motifs	461	tetrathionate reductase family octaheme c-type cytochrome
+son	SO_RS19200	WP_011073841.1	outer_surface_cytochrome	PGAP_product_match	461	tetrathionate reductase family octaheme c-type cytochrome
+son	SO_RS20800	WP_011074111.1	cytochrome_b_quinone	PGAP_product_match	198	cytochrome b/b6 domain-containing protein
+son	SO_RS20925	WP_011074122.1	formate_dehydrogenase	PGAP_product_match	298	formate dehydrogenase accessory sulfurtransferase FdhD
+son	SO_RS20960	WP_011074129.1	formate_dehydrogenase	PGAP_product_match	198	formate dehydrogenase FDH3 subunit beta
+son	SO_RS20965	WP_011074130.1	formate_dehydrogenase	PGAP_product_match	342	formate dehydrogenase subunit gamma
+son	SO_RS20980	WP_011074133.1	formate_dehydrogenase	PGAP_product_match	189	formate dehydrogenase FDH3 subunit beta
+son	SO_RS20985	WP_011074134.1	formate_dehydrogenase	PGAP_product_match	327	formate dehydrogenase subunit gamma
+son	SO_RS21240	WP_011074175.1	multiheme_cxxch	3_motifs	100	cytochrome c3 family protein
+son	SO_RS21330	WP_011074189.1	multiheme_cxxch	4_motifs	187	NapC/NirT family cytochrome c CymA
+son	SO_RS21330	WP_011074189.1	cytochrome_b_quinone	PGAP_product_match	187	NapC/NirT family cytochrome c CymA
+son	SO_RS06605	WP_164925650.1	multiheme_cxxch	4_motifs	588	flavocytochrome c
+son	SO_RS18275	WP_164925770.1	hydrogenase	PGAP_product_match	413	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+son	SO_RS18255	WP_238560501.1	cytochrome_b_quinone	PGAP_product_match	221	cytochrome b/b6 domain-containing protein
+son	SO_RS20250	WP_238560522.1	multiheme_cxxch	10_motifs	316	DmsE family decaheme c-type cytochrome
+son	SO_RS20250	WP_238560522.1	outer_surface_cytochrome	PGAP_product_match	316	DmsE family decaheme c-type cytochrome
+swo	SWOL_RS00215	WP_011639506.1	iron_sulfur_oxidoreductase	PGAP_product_match	362	keto/oxoacid ferredoxin oxidoreductase subunit alpha
+swo	SWOL_RS01625	WP_011639769.1	hydrogenase	PGAP_product_match	402	[FeFe] hydrogenase H-cluster maturation GTPase HydF
+swo	SWOL_RS13485	WP_011640222.1	formate_dehydrogenase	PGAP_product_match	275	formate dehydrogenase accessory protein FdhE
+swo	SWOL_RS04025	WP_011640223.1	formate_dehydrogenase	PGAP_product_match	229	formate dehydrogenase subunit gamma
+swo	SWOL_RS05165	WP_011640436.1	hydrogenase	PGAP_product_match	574	NADH-dependent [FeFe] hydrogenase, group A6
+swo	SWOL_RS05190	WP_011640441.1	hydrogenase	PGAP_product_match	487	[FeFe] hydrogenase H-cluster radical SAM maturase HydG
+swo	SWOL_RS05195	WP_011640442.1	hydrogenase	PGAP_product_match	83	TM1266 family iron-only hydrogenase system putative regulator
+swo	SWOL_RS05230	WP_011640449.1	formate_dehydrogenase	PGAP_product_match	263	formate dehydrogenase accessory sulfurtransferase FdhD
+swo	SWOL_RS13515	WP_011640458.1	hydrogenase	PGAP_product_match	696	[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein
+swo	SWOL_RS06140	WP_011640608.1	iron_sulfur_oxidoreductase	PGAP_product_match	580	indolepyruvate ferredoxin oxidoreductase subunit alpha
+swo	SWOL_RS07115	WP_011640781.1	iron_sulfur_oxidoreductase	PGAP_product_match	397	2-ketoisovalerate ferredoxin oxidoreductase subunit alpha
+swo	SWOL_RS07880	WP_011640923.1	multiheme_cxxch	4_motifs	416	ammonia-forming cytochrome c nitrite reductase subunit c552
+swo	SWOL_RS08800	WP_011641099.1	iron_sulfur_oxidoreductase	PGAP_product_match	597	aldehyde ferredoxin oxidoreductase family protein
+swo	SWOL_RS09415	WP_011641215.1	formate_dehydrogenase	PGAP_product_match	256	formate dehydrogenase accessory protein FdhE domain-containing protein
+swo	SWOL_RS09420	WP_011641216.1	formate_dehydrogenase	PGAP_product_match	219	formate dehydrogenase subunit gamma
+swo	SWOL_RS09480	WP_011641228.1	iron_sulfur_oxidoreductase	PGAP_product_match	629	aldehyde ferredoxin oxidoreductase family protein
+swo	SWOL_RS09950	WP_011641315.1	hydrogenase	PGAP_product_match	387	[FeFe] hydrogenase, group A
+swo	SWOL_RS09955	WP_011641316.1	hydrogenase	PGAP_product_match	135	iron hydrogenase small subunit
+swo	SWOL_RS11560	WP_011641611.1	iron_sulfur_oxidoreductase	PGAP_product_match	376	2-oxoisovalerate:ferredoxin oxidoreductase subunit alpha
+swo	SWOL_RS12620	WP_011641809.1	hydrogenase	PGAP_product_match	563	NADH-dependent [FeFe] hydrogenase, group A6
+swo	SWOL_RS05180	WP_041427405.1	hydrogenase	PGAP_product_match	352	[FeFe] hydrogenase H-cluster radical SAM maturase HydE
+swo	SWOL_RS07885	WP_041427478.1	multiheme_cxxch	4_motifs	142	NapC/NirT family cytochrome c
+swo	SWOL_RS07885	WP_041427478.1	cytochrome_b_quinone	PGAP_product_match	142	NapC/NirT family cytochrome c
+swo	SWOL_RS13940	WP_081424777.1	formate_dehydrogenase	PGAP_product_match	899	formate dehydrogenase subunit alpha
+swo	SWOL_RS04035	WP_081424778.1	formate_dehydrogenase	PGAP_product_match	1068	formate dehydrogenase-N subunit alpha
+swo	SWOL_RS13955	WP_081424879.1	formate_dehydrogenase	PGAP_product_match	893	formate dehydrogenase subunit alpha
+swo	SWOL_RS09430	WP_081424892.1	formate_dehydrogenase	PGAP_product_match	1012	formate dehydrogenase-N subunit alpha
+swo	SWOL_RS14055	WP_081424893.1	formate_dehydrogenase	PGAP_product_match	893	formate dehydrogenase subunit alpha
+swo	SWOL_RS14175	WP_155814101.1	hydrogenase	PGAP_product_match	143	hydrogenase iron-sulfur subunit
+swo	SWOL_RS09960	WP_155814200.1	formate_dehydrogenase	PGAP_product_match	219	formate dehydrogenase subunit gamma

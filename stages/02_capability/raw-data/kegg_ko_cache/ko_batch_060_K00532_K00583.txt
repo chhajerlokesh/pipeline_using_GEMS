@@ -1,0 +1,1482 @@
+ENTRY       K00532                      KO
+SYMBOL      E1.12.7.2
+NAME        ferredoxin hydrogenase [EC:1.12.7.2]
+REACTION    R00019  hydrogen:ferredoxin oxidoreductase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09190 Not Included in Pathway or Brite
+              09191 Unclassified: metabolism
+               99980 Enzymes with EC numbers
+                K00532  E1.12.7.2; ferredoxin hydrogenase
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.12  Acting on hydrogen as donor
+               1.12.7  With an iron-sulfur protein as acceptor
+                1.12.7.2  ferredoxin hydrogenase
+                 K00532  E1.12.7.2; ferredoxin hydrogenase
+DBLINKS     GO: 0008901
+GENES       CAC: CA_C0028(hydA)
+            CAE: SMB_G0028(nuoG)
+            CAY: CEA_G0028(hydA)
+            CPE: CPE2346
+            CPF: CPF_2655(hydA)
+            CPR: CPR_2341(hydA)
+            CNO: NT01CX_2259
+            CBK: CLL_A0052
+            CBN: CbC4_1525
+            CBT: CLH_0034
+            CBEI: LF65_04503
+            CDY: F3K33_11495
+            CKL: CKL_2257
+            CKR: CKR_1986
+            CCB: Clocel_4097
+            CPAS: Clopa_0056
+            CPAT: CLPA_c00280
+            CPAE: CPAST_c00280
+            CSB: CLSA_c00340
+            CLT: CM240_0483
+            CBV: U729_1141
+            CBUT: ATN24_01590
+            CTYK: CTK_C05160(hydA)
+            CTAE: BGI42_00165
+            CCHV: BTM20_00205
+            CIA: BEN51_00210
+            CSEP: CP523_07965
+            CGAS: J1C67_05910
+            CCAA: KQH81_17245
+            CMAH: C1I91_09460
+            CRW: CROST_002350 CROST_028220(ndhI_1)
+            CFB: CLFE_000670 CLFE_026720(ndhI_2)
+            CAUN: CLAUR_002770(ndhI_1) CLAUR_027730
+            CNN: CNEO_0042
+            CINT: HZF06_17150
+            CLOL: ONV75_00160
+            CLOM: AXY43_08145
+            ASF: SFBM_0914
+            ASM: MOUSESFB_0852
+            ASO: SFBmNL_00989
+            ASB: RATSFB_0771
+            SARJ: HH195_03980 HH195_07660 HH195_10480
+            PBIF: KXZ80_05610
+            AG: AAA23248
+REFERENCE   PMID:9836629
+  AUTHORS   Peters JW, Lanzilotta WN, Lemon BJ, Seefeldt LC
+  TITLE     X-ray crystal structure of the Fe-only hydrogenase (CpI) from Clostridium pasteurianum to 1.8 angstrom resolution.
+  JOURNAL   Science 282:1853-8 (1998)
+            DOI:10.1126/science.282.5395.1853
+  SEQUENCE  [ag:AAA23248]
+///
+
+ENTRY       K00533                      KO
+SYMBOL      E1.12.7.2L
+NAME        ferredoxin hydrogenase large subunit [EC:1.12.7.2]
+REACTION    R00019  hydrogen:ferredoxin oxidoreductase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09190 Not Included in Pathway or Brite
+              09191 Unclassified: metabolism
+               99980 Enzymes with EC numbers
+                K00533  E1.12.7.2L; ferredoxin hydrogenase large subunit
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.12  Acting on hydrogen as donor
+               1.12.7  With an iron-sulfur protein as acceptor
+                1.12.7.2  ferredoxin hydrogenase
+                 K00533  E1.12.7.2L; ferredoxin hydrogenase large subunit
+DBLINKS     GO: 0008901
+GENES       SON: SO_3920(hydA)
+            SHE: Shewmr4_3250
+            SHN: Shewana3_0711
+            SHL: Shal_1408
+            SHF: CEQ32_19980
+            SBJ: CF168_17235
+            SCAA: TUM17387_33930(hydA)
+            SXM: MKD32_03740(hydA)
+            SCHK: GII14_19195
+            SDEO: D0436_04970(hydA)
+            SHEL: JM642_03845
+            SHEM: HWQ47_08335(hydA)
+            SHEN: FJD32_004045
+            FBL: Fbal_2055
+            SWS: I6J16_10815
+            RLAC: QMO75_14150
+            CRX: CRECT_1405
+            DDS: Ddes_1503
+            DFI: AXF13_01435
+            DPG: DESPIGER_1381
+            DEF: CNY67_09535
+            DFL: DFE_1213
+            PSYF: N1030_15415
+            DSB: LN040_08630
+            DAMI: ACEB74_09690
+            DMA: DMR_12960
+            DCB: C3Y92_14580
+            SOLI: ACP59X_07570 ACP59X_17655
+            DDE: Dde_0081 Dde_2281
+            DMS: E8L03_18925
+            DSA: Desal_1332
+            DHY: DESAM_22769(hydA)
+            DAS: Daes_0302 Daes_0599
+            PPRF: DPRO_0999(hydA)
+            PSEL: GM415_17540
+            PSEF: PSDVSF_31440(hydA_2)
+            PPOR: JCM14722_10470(hydA)
+            PNW: SYK_30870(hydA)
+            PMEN: V8V93_01520
+            DSX: GD604_04690
+            DSD: GD606_03050 GD606_05420
+            PBIZ: LWC08_11100
+            DVU: DVU_1769(hydA)
+            DVL: Dvul_1386
+            DVG: Deval_1529
+            BWS: WCP94_002709 WCP94_003872
+            DOA: AXF15_03285
+            THEW: TDMWS_19710(hydA)
+            DEK: DSLASN_44700(hydA_1) DSLASN_44720(hydA_2)
+            DTI: Desti_5161
+            TID: Thein_0498
+            TNR: Thena_1519
+            DTE: Dester_0139
+            TYE: THEYE_A1726
+            TOB: V4D31_06030
+            TAUT: V4D30_01360
+            SWO: Swol_1925
+            SLP: Slip_1534
+            SRI: SELR_07900(hydA)
+            MANA: MAMMFC1_02408(hydA)
+            STED: SPTER_33500(hydA_2)
+            SSPH: SPSPH_030840(hydA)
+            SOVA: SOV_39480(hydA_2)
+            SSID: SPSIL_042080(hydA_1) SPSIL_047360(hydA_2)
+            SACV: SPACI_012560(hydA_1) SPACI_041500(hydA_2)
+            SCAO: SCACP_31200(hydA)
+REFERENCE   PMID:12605255
+  AUTHORS   Pan G, Menon AL, Adams MW
+  TITLE     Characterization of a [2Fe-2S] protein encoded in the iron-hydrogenase operon of Thermotoga maritima.
+  JOURNAL   J Biol Inorg Chem 8:469-74 (2003)
+            DOI:10.1007/s00775-002-0439-y
+REFERENCE   PMID:3888621
+  AUTHORS   Voordouw G, Brenner S
+  TITLE     Nucleotide sequence of the gene encoding the hydrogenase from Desulfovibrio vulgaris (Hildenborough).
+  JOURNAL   Eur J Biochem 148:515-20 (1985)
+            DOI:10.1111/j.1432-1033.1985.tb08869.x
+  SEQUENCE  [dvu:DVU_1769]
+///
+
+ENTRY       K00534                      KO
+SYMBOL      E1.12.7.2S
+NAME        ferredoxin hydrogenase small subunit [EC:1.12.7.2]
+REACTION    R00019  hydrogen:ferredoxin oxidoreductase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09190 Not Included in Pathway or Brite
+              09191 Unclassified: metabolism
+               99980 Enzymes with EC numbers
+                K00534  E1.12.7.2S; ferredoxin hydrogenase small subunit
+            Enzymes [BR:ko01000]
+             1. Oxidoreductases
+              1.12  Acting on hydrogen as donor
+               1.12.7  With an iron-sulfur protein as acceptor
+                1.12.7.2  ferredoxin hydrogenase
+                 K00534  E1.12.7.2S; ferredoxin hydrogenase small subunit
+DBLINKS     GO: 0008901
+GENES       SON: SO_3921(hydB)
+            SHE: Shewmr4_3251
+            SHN: Shewana3_0710
+            SHL: Shal_1409
+            SHF: CEQ32_19975
+            SBJ: CF168_17240
+            SALG: BS332_04445
+            SCAA: TUM17387_33940(hydB)
+            SXM: MKD32_03735(hydB)
+            SSEH: N7V09_19890(hydB)
+            SCHK: GII14_19200
+            SDEO: D0436_04965(hydB)
+            SHEL: JM642_03840
+            SHEM: HWQ47_08340
+            SHEN: FJD32_004040
+            FBL: Fbal_2054
+            SWS: I6J16_10810
+            RLAC: QMO75_14155
+            CRX: CRECT_1406
+            PACO: AACT_1247
+            DDS: Ddes_1502
+            DFI: AXF13_01430
+            DPG: DESPIGER_1380
+            DEF: CNY67_09530
+            DFL: DFE_1214
+            PSYF: N1030_15410
+            DSB: LN040_08635
+            DAMI: ACEB74_09695
+            DMA: DMR_12950
+            DCB: C3Y92_14585
+            SOLI: ACP59X_07565 ACP59X_17660
+            DDE: Dde_0082 Dde_2280
+            DMS: E8L03_18930
+            DSA: Desal_1333
+            DHY: DESAM_22768(hydB)
+            DAS: Daes_0301 Daes_0598
+            PPRF: DPRO_1000(hydB)
+            PSEF: PSDVSF_31430
+            PNW: SYK_30860
+            PMEN: V8V93_01515
+            DSX: GD604_04685
+            DSD: GD606_03045 GD606_05425
+            PBIZ: LWC08_11105
+            DVU: DVU_1770(hydB)
+            DVL: Dvul_1385
+            DVG: Deval_1528
+            BWS: WCP94_002708 WCP94_003873
+            DOA: AXF15_03290
+            THEW: TDMWS_19700(hydB)
+            DEK: DSLASN_44710(hydB_1) DSLASN_44730(hydB_2)
+            DTI: Desti_5160
+            TID: Thein_0497
+            TNR: Thena_1518
+            DTE: Dester_0140
+            TYE: THEYE_A1725
+            TOB: V4D31_06025
+            TAUT: V4D30_01365
+            SRI: SELR_07910(hydB)
+            SSPH: SPSPH_030830(hydB)
+            SOVA: SOV_39470(hydB)
+            SSID: SPSIL_042070 SPSIL_047350
+            SACV: SPACI_012570 SPACI_041490
+            SCAO: SCACP_31190
+REFERENCE   PMID:12605255
+  AUTHORS   Pan G, Menon AL, Adams MW
+  TITLE     Characterization of a [2Fe-2S] protein encoded in the iron-hydrogenase operon of Thermotoga maritima.
+  JOURNAL   J Biol Inorg Chem 8:469-74 (2003)
+            DOI:10.1007/s00775-002-0439-y
+REFERENCE   PMID:14645270
+  AUTHORS   Elsen S, Duche O, Colbeau A
+  TITLE     Interaction between the H2 sensor HupUV and the histidine kinase HupT controls HupSL hydrogenase synthesis in Rhodobacter capsulatus.
+  JOURNAL   J Bacteriol 185:7111-9 (2003)
+            DOI:10.1128/JB.185.24.7111-7119.2003
+REFERENCE   PMID:3888621
+  AUTHORS   Voordouw G, Brenner S
+  TITLE     Nucleotide sequence of the gene encoding the hydrogenase from Desulfovibrio vulgaris (Hildenborough).
+  JOURNAL   Eur J Biochem 148:515-20 (1985)
+            DOI:10.1111/j.1432-1033.1985.tb08869.x
+  SEQUENCE  [dvu:DVU_1770]
+///
+
+ENTRY       K00577                      KO
+SYMBOL      mtrA
+NAME        tetrahydromethanopterin S-methyltransferase subunit A [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00577  mtrA; tetrahydromethanopterin S-methyltransferase subunit A
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00577  mtrA; tetrahydromethanopterin S-methyltransferase subunit A
+DBLINKS     COG: COG4063
+            GO: 0030269
+GENES       MEIN: methR_P3792
+            TEE: Tel_11320
+            SVA: SVA_2695
+            DAR: Daro_2280
+            MAG: amb1203
+            ACA: ACP_1207
+            LFC: LFE_1243
+            LFI: LFML04_0654
+            TEB: T8CH_1641
+            SVU: B1H20_29990
+            SCAL: I6J39_29795
+            CALL: OZ401_003859
+            MJA: MJ_0851
+            MFE: Mefer_0943 Mefer_0944
+            MVU: Metvu_0154
+            MFS: MFS40622_1310
+            MIF: Metin_0276
+            MJH: JH146_1049
+            MESG: MLAUSG7_0348(mtrA)
+            MESA: MLASG1_1527(mtrA)
+            MIG: Metig_1242 Metig_1243
+            MMP: MMP1564(mtrA) MMP1565(or900)
+            MMQ: MmarC5_0011 MmarC5_0012
+            MMX: MmarC6_1105 MmarC6_1106
+            MMZ: MmarC7_0811 MmarC7_0812
+            MMD: GYY_08670 GYY_08675 GYY_08680
+            MMAK: MMKA1_17940(mtrA) MMKA1_17950(mtrA)
+            MMAO: MMOS7_16760(mtrA) MMOS7_16770(mtrA)
+            MMAD: MMJJ_12710(mtrA1) MMJJ_12720(mtrA2)
+            MAE: Maeo_1273 Maeo_1274
+            MVN: Mevan_0877 Mevan_0878
+            MVO: Mvol_1133 Mvol_1134
+            MMVI: ACS5L2_07555(mtrA) ACS5L2_07560(mtrA)
+            MOK: Metok_0951
+            MEAX: Mjas_05105(mtrA) Mjas_05110(mtrA)
+            METF: CFE53_01160
+            MTH: MTH_1062 MTH_1159
+            MMG: MTBMA_c14500 MTBMA_c15430(mtrA)
+            MWO: MWSIV6_1448(mtrA2) MWSIV6_1551(mtrA1)
+            MTEE: MTTB_02630
+            METC: MTCT_0963 MTCT_1053
+            METE: tca_01026 tca_01116
+            METZ: METMT2_1167
+            METK: FVF72_05790(mtrA) FVF72_06280(mtrA)
+            MTHM: FZP57_06935(mtrA) FZP57_07430(mtrA)
+            METJ: FZP68_03245(mtrA) FZP68_03700(mtrA)
+            MST: Msp_0304(mtrA)
+            METB: AW729_05615
+            MEIS: PXD04_05320(mtrA)
+            MRU: mru_0441(mtrA2) mru_1919(mtrA1)
+            MSI: Msm_1010
+            MEB: Abm4_1521(mtrA)
+            MMIL: sm9_0659(mtrA2) sm9_2022(mtrA1)
+            MEYE: TL18_08555 TL18_09295
+            MOL: YLM1_0116 YLM1_0712 YLM1_1374
+            MARO: MarbSA_15470
+            METV: K4897_06415(mtrA)
+            MINE: ACMC9J_03370(mtrA)
+            MEL: Metbo_0358
+            MEW: MSWAN_2051
+            METH: MBMB1_0243(mtrA2) MBMB1_1677(mtrA1)
+            MFC: BRM9_0930(mtrA1) BRM9_1713(mtrA2) BRM9_2057(mtrA3)
+            MFI: DSM1535_0900(mtrA1) DSM1535_1631(mtrA2)
+            MCUB: MCBB_1144(mtrA2) MCBB_1980(mtrA1)
+            MSUB: BK009_07380
+            METN: BK008_00460 BK008_03035
+            METT: CIT01_00975(mtrA) CIT01_03605(mtrA)
+            METO: CIT02_05770(mtrA) CIT02_09505(mtrA)
+            MEME: HYG87_04960(mtrA)
+            MFEG: GCM10025860_02770 GCM10025860_15550
+            MRID: FGU46_03790(mtrA) FGU46_06505(mtrA)
+            MEAC: ACBM69_05165(mtrA)
+            MFV: Mfer_0072 Mfer_0779
+            MSOC: JCM10723_04820(mtrA)
+            MKA: MK0660(mtrA)
+            MBA: Mbar_A0410 Mbar_A1258 Mbar_A1713 Mbar_A2073
+            MBY: MSBRM_0356 MSBRM_0612 MSBRM_2435 MSBRM_2967
+            MBW: MSBRW_0590 MSBRW_2666 MSBRW_3022 MSBRW_3466
+            MBAR: MSBR2_1768 MSBR2_2026 MSBR2_2400 MSBR2_2928
+            MBAK: MSBR3_0127 MSBR3_2146 MSBR3_2456
+            MAC: MA_0272(mtrA) MA_1805(mtxA)
+            MMA: MM_0255 MM_1543 MM_2251
+            MMAZ: MmTuc01_0261 MmTuc01_1608 MmTuc01_2304
+            MMJ: MSMAS_1046 MSMAS_2444 MSMAS_3125
+            MMAC: MSMAC_2003 MSMAC_2402 MSMAC_3144
+            MVC: MSVAZ_0289 MSVAZ_0402 MSVAZ_0726 MSVAZ_3003
+            MEK: MSKOL_0272 MSKOL_0388 MSKOL_0709
+            MLS: MSLAZ_0075 MSLAZ_1028
+            METM: MSMTP_1079 MSMTP_2101 MSMTP_3021
+            MEF: MSWH1_0192
+            MEQ: MSWHS_0203
+            MSJ: MSSAC_0257 MSSAC_2650
+            MSZ: MSSIH_0220 MSSIH_2234
+            MSW: MSSIT_0224 MSSIT_2195
+            MTHR: MSTHT_0018 MSTHT_0918 MSTHT_2020
+            MTHE: MSTHC_0710 MSTHC_1265
+            MHOR: MSHOH_1015 MSHOH_1254 MSHOH_3855
+            MFZ: AOB57_002455 AOB57_009415(mtrA)
+            MHAB: RSJ42_02660 RSJ42_03100 RSJ42_17230(mtrA)
+            METW: AAY43_04150
+            MMAJ: ACSAZL_07710 ACSAZL_14035 ACSAZL_19195(mtrA)
+            MSDS: ACSAZK_04135 ACSAZK_11210(mtrA) ACSAZK_16005
+            MBU: Mbur_1521(mtrA)
+            MMET: MCMEM_0396 MCMEM_1986
+            MELO: J7W08_08820 J7W08_12175
+            MMAP: ACR3I3_00920 ACR3I3_04080(mtrA)
+            MMH: Mmah_0402 Mmah_1285 Mmah_1780
+            MHAZ: BHR79_01485 BHR79_04770
+            MPOT: BKM01_00895 BKM01_06960
+            MEV: Metev_1388 Metev_2020
+            MZH: Mzhil_0754 Mzhil_1721
+            MPY: Mpsy_0233 Mpsy_2185
+            MZI: HWN40_11280
+            MMAV: RE476_11940(mtrA)
+            MSEB: RE474_08840(mtrA)
+            MEZK: V7O59_03465(mtrA)
+            MHZ: Metho_0912 Metho_2092
+            MEHF: MmiHf6_12660
+            MEES: MmiEs2_15100
+            MTP: Mthe_1381
+            MCJ: MCON_1071(mtrA) MCON_2872
+            MHI: Mhar_1269 Mhar_2094
+            MHU: Mhun_2172 Mhun_2174
+            MRTJ: KHC33_15220(mtrA) KHC33_15230(mtrA)
+            MLAA: ACKUB0_01535(mtrA) ACKUB0_01545(mtrA)
+            MSTM: ACKUB1_04230(mtrA) ACKUB1_04240(mtrA)
+            MLA: Mlab_1554 Mlab_1556
+            MEM: Memar_0606 Memar_0608
+            MBG: BN140_1743(mtrA1) BN140_1745(mtrA2)
+            MEMA: MMAB1_2241 MMAB1_2243(mtrA)
+            MCHK: MchiMG62_07350(mtrA_1) MchiMG62_07370(mtrA_2)
+            MSUM: OH143_09750(mtrA) OH143_09760(mtrA)
+            MRC: R6Y96_02675(mtrA) R6Y96_02685(mtrA)
+            MPI: Mpet_2408 Mpet_2410
+            MEND: L6E24_09530(mtrA) L6E24_09540(mtrA)
+            MEFW: F1737_00925 F1737_00935(mtrA)
+            MAQE: RJ40_06120 RJ40_06130(mtrA)
+            MFK: E2N92_06250 E2N92_06260(mtrA)
+            MOU: OU421_03475(mtrA) OU421_03485(mtrA)
+            MESB: L1S32_07075(mtrA) L1S32_07085(mtrA)
+            MANQ: L1994_01345(mtrA) L1994_01355(mtrA)
+            MBN: Mboo_0567 Mboo_0569
+            MFO: Metfor_2618 Metfor_2620
+            MESK: METHP_00396 METHP_00398
+            MPL: Mpal_2314 Mpal_2316 Mpal_2572
+            MPUM: JCM10627_05120(mtrA_1) JCM10627_05140(mtrA_2)
+            MPD: MCP_0543(mtrA-1) MCP_0678(mtrA-2)
+            MEZ: Mtc_0940(mtrA-1) Mtc_0962(mtrA-2)
+            RCI: RCIX2068(mtrA-1) RCIX2069(mtrA-2)
+            MJK: N2V74_07250(mtrA)
+            MELU: MTLP_08750
+            NMR: Nmar_1747
+            NIR: NSED_09300
+            NKR: NKOR_09280
+            NID: NPIRD3C_0197
+            NIN: NADRNF5_0123
+            NIW: Nisw_05290
+            NCL: C5F47_09020
+            NOX: C5F49_08915
+            NUE: C5F50_12355
+            NIP: NsoK4_09640
+            NZT: NZOSNM25_000061
+            NCT: NMSP_1666(mtrA1)
+            NIC: DSQ20_09905
+            NGA: Ngar_c18160
+            NVN: NVIE_004250
+            NEV: NTE_01720
+            TAA: NMY3_01886
+            NFN: NFRAN_2697
+            NCV: NCAV_0248
+            NDV: NDEV_2077
+            CSY: CENSYa_1432
+            CCAI: NAS2_0151
+            TAH: SU86_006000
+            NIU: DSQ19_00180
+            NCK: QVH35_03540
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1258]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///
+
+ENTRY       K00578                      KO
+SYMBOL      mtrB
+NAME        tetrahydromethanopterin S-methyltransferase subunit B [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00578  mtrB; tetrahydromethanopterin S-methyltransferase subunit B
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00578  mtrB; tetrahydromethanopterin S-methyltransferase subunit B
+DBLINKS     COG: COG4062
+            GO: 0030269
+GENES       MJA: MJ_0850
+            MFE: Mefer_0942
+            MVU: Metvu_0153
+            MFS: MFS40622_1311
+            MIF: Metin_0277
+            MJH: JH146_1050 JH146_1052
+            MESG: MLAUSG7_0349(mtrB)
+            MESA: MLASG1_1528(mtrB)
+            MIG: Metig_1241
+            MMP: MMP1563(mtrB)
+            MMQ: MmarC5_0013
+            MMX: MmarC6_1107
+            MMZ: MmarC7_0810
+            MMD: GYY_08665
+            MMAK: MMKA1_17930(mtrB)
+            MMAO: MMOS7_16750(mtrB)
+            MMAD: MMJJ_12730(mtrB)
+            MAE: Maeo_1272
+            MVN: Mevan_0876
+            MVO: Mvol_1132
+            MMVI: ACS5L2_07550
+            MOK: Metok_0952
+            MEAX: Mjas_05100
+            METF: CFE53_01170
+            MTH: MTH_1160
+            MMG: MTBMA_c15440(mtrB)
+            MWO: MWSIV6_1552(mtrB)
+            MTEE: MTTB_02620
+            METC: MTCT_1054
+            METE: tca_01117
+            METZ: METMT2_1168
+            METK: FVF72_05785
+            MTHM: FZP57_07435(mtrB)
+            METJ: FZP68_03240
+            MST: Msp_0303(mtrB)
+            MEIS: PXD04_05315(mtrB)
+            MRU: mru_1920(mtrB)
+            MSI: Msm_1011
+            MEB: Abm4_1522(mtrB)
+            MMIL: sm9_2023(mtrB)
+            MEYE: TL18_09300
+            MOL: YLM1_1375
+            MARO: MarbSA_15460
+            METV: K4897_06410
+            MINE: ACMC9J_03375
+            MEL: Metbo_0357
+            MEW: MSWAN_2052
+            METH: MBMB1_1678
+            MFC: BRM9_0931(mtrB)
+            MFI: DSM1535_0901
+            MCUB: MCBB_1981(mtrB)
+            MSUB: BK009_07385
+            METN: BK008_03040
+            METT: CIT01_03610(mtrB)
+            METO: CIT02_09500
+            MEME: HYG87_04965(mtrB)
+            MFEG: GCM10025860_02780
+            MEER: NKF70_05210(mtrB)
+            MRID: FGU46_06500(mtrB)
+            MEAC: ACBM69_05160(mtrB)
+            MFV: Mfer_0780
+            MSOC: JCM10723_04830
+            MKA: MK0659(mtrB)
+            MBA: Mbar_A1259
+            MBY: MSBRM_0357
+            MBW: MSBRW_3465
+            MBAR: MSBR2_2025
+            MBAK: MSBR3_2147
+            MAC: MA_0273(mtrB)
+            MMA: MM_1544
+            MMAZ: MmTuc01_1609
+            MMJ: MSMAS_3124
+            MMAC: MSMAC_3143
+            MVC: MSVAZ_0288
+            MEK: MSKOL_0271
+            MLS: MSLAZ_0074
+            METM: MSMTP_3020
+            MEF: MSWH1_0193
+            MEQ: MSWHS_0204
+            MSJ: MSSAC_0258
+            MSZ: MSSIH_0221
+            MSW: MSSIT_0225
+            MTHR: MSTHT_2019
+            MTHE: MSTHC_1266
+            MHOR: MSHOH_3854
+            MFZ: AOB57_009410
+            MHAB: RSJ42_17235
+            METW: AAY43_04145
+            MMAJ: ACSAZL_19190
+            MSDS: ACSAZK_11215
+            MBU: Mbur_1522(mtrB)
+            MMET: MCMEM_1985
+            MELO: J7W08_08815
+            MMAP: ACR3I3_04085
+            MMH: Mmah_1779
+            MHAZ: BHR79_04775
+            MPOT: BKM01_00900
+            MEV: Metev_2019
+            MZH: Mzhil_1720
+            MPY: Mpsy_2186
+            MZI: HWN40_11275
+            MMAV: RE476_11945
+            MSEB: RE474_08845
+            MEZK: V7O59_03460
+            MHZ: Metho_2093
+            MEHF: MmiHf6_12670
+            MEES: MmiEs2_15110
+            MTP: Mthe_1382
+            MCJ: MCON_1072(mtrB)
+            MHI: Mhar_2093
+            MHU: Mhun_2171
+            MRTJ: KHC33_15215(mtrB)
+            MLAA: ACKUB0_01530(mtrB)
+            MSTM: ACKUB1_04225(mtrB)
+            MLA: Mlab_1557
+            MEM: Memar_0609
+            MBG: BN140_1742(mtrB)
+            MEMA: MMAB1_2239
+            MCHK: MchiMG62_07380
+            MSUM: OH143_09765(mtrB)
+            MRC: R6Y96_02670(mtrB)
+            MPI: Mpet_2411
+            MEND: L6E24_09525(mtrB)
+            MEFW: F1737_00920(mtrB)
+            MAQE: RJ40_06115(mtrB)
+            MFK: E2N92_06245(mtrB)
+            MOU: OU421_03490(mtrB)
+            MESB: L1S32_07090(mtrB)
+            MANQ: L1994_01340(mtrB)
+            MBN: Mboo_0570
+            MFO: Metfor_2617
+            MESK: METHP_00395
+            MPL: Mpal_2313
+            MPUM: JCM10627_05150
+            MPD: MCP_0542(mtrB)
+            MEZ: Mtc_0939(mtrB)
+            RCI: RCIX2067(mtrB)
+            MJK: N2V74_07255(mtrB)
+            MELU: MTLP_08740
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1259]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///
+
+ENTRY       K00579                      KO
+SYMBOL      mtrC
+NAME        tetrahydromethanopterin S-methyltransferase subunit C [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00579  mtrC; tetrahydromethanopterin S-methyltransferase subunit C
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00579  mtrC; tetrahydromethanopterin S-methyltransferase subunit C
+DBLINKS     COG: COG4061
+            GO: 0030269
+GENES       MJA: MJ_0849
+            MFE: Mefer_0941
+            MVU: Metvu_0152
+            MFS: MFS40622_1312
+            MIF: Metin_0278
+            MJH: JH146_1051 JH146_1053
+            MESG: MLAUSG7_0350(mtrC)
+            MESA: MLASG1_1529(mtrC)
+            MIG: Metig_1240
+            MMP: MMP1562(mtrC)
+            MMQ: MmarC5_0014
+            MMX: MmarC6_1108
+            MMZ: MmarC7_0809
+            MMD: GYY_08660
+            MMAK: MMKA1_17920(mtrC)
+            MMAO: MMOS7_16740(mtrC)
+            MMAD: MMJJ_12740(mtrC)
+            MAE: Maeo_1271
+            MVN: Mevan_0875
+            MVO: Mvol_1131
+            MMVI: ACS5L2_07545(mtrC)
+            MOK: Metok_0953
+            MEAX: Mjas_05095(mtrC)
+            METF: CFE53_01175
+            MTH: MTH_1161
+            MMG: MTBMA_c15450(mtrC1)
+            MWO: MWSIV6_1553(mtrC)
+            MTEE: MTTB_02610
+            METC: MTCT_1055
+            METE: tca_01118
+            METZ: METMT2_1169
+            METK: FVF72_05780(mtrC)
+            MTHM: FZP57_07440(mtrC)
+            METJ: FZP68_03235(mtrC)
+            MST: Msp_0302(mtrC)
+            METB: AW729_05625
+            MEIS: PXD04_05310(mtrC)
+            MRU: mru_1921(mtrC)
+            MSI: Msm_1012
+            MEB: Abm4_1523(mtrC)
+            MMIL: sm9_2024(mtrC)
+            MEYE: TL18_09305
+            MOL: YLM1_1376
+            MARO: MarbSA_15450
+            METV: K4897_06405(mtrC)
+            MINE: ACMC9J_03380(mtrC)
+            MEL: Metbo_0356
+            MEW: MSWAN_2053
+            METH: MBMB1_1679(mtrC)
+            MFC: BRM9_0932(mtrC)
+            MFI: DSM1535_0902(mtrC)
+            MCUB: MCBB_1982(mtrC)
+            MSUB: BK009_07390
+            METN: BK008_03045
+            METT: CIT01_03615(mtrC)
+            METO: CIT02_09495(mtrC)
+            MEME: HYG87_04970(mtrC)
+            MFEG: GCM10025860_02790
+            MEER: NKF70_05215(mtrC)
+            MRID: FGU46_06495(mtrC)
+            MEAC: ACBM69_05155(mtrC)
+            MFV: Mfer_0781
+            MSOC: JCM10723_04840(mtrC)
+            MKA: MK0658(mtrC)
+            MBA: Mbar_A1260
+            MBY: MSBRM_0358
+            MBW: MSBRW_3464
+            MBAR: MSBR2_2024
+            MBAK: MSBR3_2148
+            MAC: MA_0274(mtrC)
+            MMA: MM_1545
+            MMAZ: MmTuc01_1610
+            MMJ: MSMAS_3123
+            MMAC: MSMAC_3142
+            MVC: MSVAZ_0287
+            MEK: MSKOL_0270
+            MLS: MSLAZ_0073
+            METM: MSMTP_3019
+            MEF: MSWH1_0194
+            MEQ: MSWHS_0205
+            MSJ: MSSAC_0259
+            MSZ: MSSIH_0222
+            MSW: MSSIT_0226
+            MTHR: MSTHT_2018
+            MTHE: MSTHC_1267
+            MHOR: MSHOH_3853
+            MFZ: AOB57_009405(mtrC)
+            MHAB: RSJ42_17240(mtrC)
+            METW: AAY43_04140
+            MMAJ: ACSAZL_19185(mtrC)
+            MSDS: ACSAZK_11220(mtrC)
+            MBU: Mbur_1523(mtrC)
+            MMET: MCMEM_1984
+            MELO: J7W08_08810
+            MMAP: ACR3I3_04090(mtrC)
+            MMH: Mmah_1778
+            MHAZ: BHR79_04780
+            MPOT: BKM01_00905
+            MEV: Metev_2018
+            MZH: Mzhil_1719
+            MPY: Mpsy_2187
+            MZI: HWN40_11270
+            MMAV: RE476_11950(mtrC)
+            MSEB: RE474_08850(mtrC)
+            MEZK: V7O59_03455(mtrC)
+            MHZ: Metho_2094
+            MEHF: MmiHf6_12680
+            MEES: MmiEs2_15120
+            MTP: Mthe_1383
+            MCJ: MCON_1073(mtrC)
+            MHI: Mhar_2092
+            MHU: Mhun_2170
+            MRTJ: KHC33_15210(mtrC)
+            MLAA: ACKUB0_01525(mtrC)
+            MSTM: ACKUB1_04220(mtrC)
+            MLA: Mlab_1558
+            MEM: Memar_0610
+            MBG: BN140_1741(mtrC)
+            MEMA: MMAB1_2238(mtrC)
+            MCHK: MchiMG62_07390(mtrC)
+            MSUM: OH143_09770(mtrC)
+            MRC: R6Y96_02665(mtrC)
+            MPI: Mpet_2412
+            MEND: L6E24_09520(mtrC)
+            MEFW: F1737_00915
+            MAQE: RJ40_06110
+            MFK: E2N92_06240
+            MOU: OU421_03495(mtrC)
+            MESB: L1S32_07095(mtrC)
+            MANQ: L1994_01335(mtrC)
+            MBN: Mboo_0571
+            MFO: Metfor_2616
+            MESK: METHP_00394
+            MPL: Mpal_2312
+            MPUM: JCM10627_05160(mtrC)
+            MPD: MCP_0541(mtrC)
+            MEZ: Mtc_0938(mtrC)
+            RCI: RCIX2066(mtrC)
+            MJK: N2V74_07260(mtrC)
+            MELU: MTLP_08730(mtrC)
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1260]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///
+
+ENTRY       K00580                      KO
+SYMBOL      mtrD
+NAME        tetrahydromethanopterin S-methyltransferase subunit D [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00580  mtrD; tetrahydromethanopterin S-methyltransferase subunit D
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00580  mtrD; tetrahydromethanopterin S-methyltransferase subunit D
+DBLINKS     COG: COG4060
+            GO: 0030269
+GENES       MJA: MJ_0848
+            MFE: Mefer_0940
+            MVU: Metvu_0151
+            MFS: MFS40622_1313
+            MIF: Metin_0279
+            MJH: JH146_1054
+            MESG: MLAUSG7_0351(mtrD)
+            MESA: MLASG1_1530(mtrD)
+            MIG: Metig_1239
+            MMP: MMP1561(mtrD)
+            MMQ: MmarC5_0015
+            MMX: MmarC6_1109
+            MMZ: MmarC7_0808
+            MMD: GYY_08655
+            MMAK: MMKA1_17910(mtrD)
+            MMAO: MMOS7_16730(mtrD)
+            MMAD: MMJJ_12750(mtrD)
+            MAE: Maeo_1270
+            MVN: Mevan_0874
+            MVO: Mvol_1130
+            MMVI: ACS5L2_07540(mtrD)
+            MOK: Metok_0954
+            MEAX: Mjas_05090(mtrD)
+            METF: CFE53_01180
+            MTH: MTH_1162
+            MMG: MTBMA_c15460(mtrD)
+            MWO: MWSIV6_1554(mtrD)
+            MTEE: MTTB_02600
+            METC: MTCT_1056
+            METE: tca_01119
+            METZ: METMT2_1170
+            METK: FVF72_05775(mtrD)
+            MTHM: FZP57_07445(mtrD)
+            METJ: FZP68_03230(mtrD)
+            MST: Msp_0301(mtrD)
+            METB: AW729_05630
+            MEIS: PXD04_05305(mtrD)
+            MRU: mru_1922(mtrD)
+            MSI: Msm_1013
+            MEB: Abm4_1524(mtrD)
+            MMIL: sm9_2025(mtrD)
+            MEYE: TL18_09310
+            MOL: YLM1_1377
+            MARO: MarbSA_15440
+            METV: K4897_06400(mtrD)
+            MINE: ACMC9J_03385(mtrD)
+            MEL: Metbo_0355
+            MEW: MSWAN_2054
+            METH: MBMB1_1680(mtrD)
+            MFC: BRM9_0933(mtrD)
+            MFI: DSM1535_0903
+            MCUB: MCBB_1983(mtrD)
+            MSUB: BK009_07395
+            METN: BK008_03050
+            METT: CIT01_03620(mtrD)
+            METO: CIT02_09490(mtrD)
+            MEME: HYG87_04975(mtrD)
+            MFEG: GCM10025860_02800(mtrD)
+            MEER: NKF70_05220(mtrD)
+            MRID: FGU46_06490(mtrD)
+            MEAC: ACBM69_05150(mtrD)
+            MFV: Mfer_0782
+            MSOC: JCM10723_04850(mtrD)
+            MKA: MK0657(mtrD)
+            MBA: Mbar_A1261
+            MBY: MSBRM_0359
+            MBW: MSBRW_3463
+            MBAR: MSBR2_2023
+            MBAK: MSBR3_2149
+            MAC: MA_0275(mtrD)
+            MMA: MM_1546
+            MMAZ: MmTuc01_1611
+            MMJ: MSMAS_3122
+            MMAC: MSMAC_3141
+            MVC: MSVAZ_0286
+            MEK: MSKOL_0269
+            MLS: MSLAZ_0072
+            METM: MSMTP_3018
+            MEF: MSWH1_0195
+            MEQ: MSWHS_0206
+            MSJ: MSSAC_0260
+            MSZ: MSSIH_0223
+            MSW: MSSIT_0227
+            MTHR: MSTHT_2017
+            MTHE: MSTHC_1268
+            MHOR: MSHOH_3852
+            MFZ: AOB57_009400(mtrD)
+            MHAB: RSJ42_17245(mtrD)
+            METW: AAY43_04135
+            MMAJ: ACSAZL_19180(mtrD)
+            MSDS: ACSAZK_11225(mtrD)
+            MBU: Mbur_1524(mtrD)
+            MMET: MCMEM_1983
+            MELO: J7W08_08805(mtrD)
+            MMAP: ACR3I3_04095(mtrD)
+            MMH: Mmah_1777
+            MHAZ: BHR79_04785
+            MPOT: BKM01_00910
+            MEV: Metev_2017
+            MZH: Mzhil_1718
+            MPY: Mpsy_2188
+            MZI: HWN40_11265(mtrD)
+            MMAV: RE476_11955(mtrD)
+            MSEB: RE474_08855(mtrD)
+            MEZK: V7O59_03450(mtrD)
+            MHZ: Metho_2095
+            MEHF: MmiHf6_12690
+            MEES: MmiEs2_15130
+            MTP: Mthe_1384
+            MCJ: MCON_1074(mtrD)
+            MHI: Mhar_2091
+            MHU: Mhun_2169
+            MRTJ: KHC33_15205(mtrD)
+            MLAA: ACKUB0_01520(mtrD)
+            MSTM: ACKUB1_04215(mtrD)
+            MLA: Mlab_1559
+            MEM: Memar_0611
+            MBG: BN140_1740(mtrD)
+            MEMA: MMAB1_2237(mtrD)
+            MCHK: MchiMG62_07400(mtrD)
+            MSUM: OH143_09775(mtrD)
+            MRC: R6Y96_02660(mtrD)
+            MPI: Mpet_2413
+            MEND: L6E24_09515(mtrD)
+            MEFW: F1737_00910
+            MAQE: RJ40_06105
+            MFK: E2N92_06235
+            MOU: OU421_03500(mtrD)
+            MESB: L1S32_07100(mtrD)
+            MANQ: L1994_01330(mtrD)
+            MBN: Mboo_0572
+            MFO: Metfor_2615
+            MESK: METHP_00393
+            MPL: Mpal_2311
+            MPUM: JCM10627_05170(mtrD)
+            MPD: MCP_0540(mtrD)
+            MEZ: Mtc_0937(mtrD)
+            RCI: RCIX2065(mtrD)
+            MJK: N2V74_07265(mtrD)
+            MELU: MTLP_08720(mtrD)
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1261]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///
+
+ENTRY       K00581                      KO
+SYMBOL      mtrE
+NAME        tetrahydromethanopterin S-methyltransferase subunit E [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00581  mtrE; tetrahydromethanopterin S-methyltransferase subunit E
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00581  mtrE; tetrahydromethanopterin S-methyltransferase subunit E
+DBLINKS     COG: COG4059
+            GO: 0030269
+GENES       MJA: MJ_0847
+            MFE: Mefer_0939
+            MVU: Metvu_0150
+            MFS: MFS40622_1314
+            MIF: Metin_0280
+            MJH: JH146_1055
+            MESG: MLAUSG7_0352(mtrE)
+            MESA: MLASG1_1531(mtrE)
+            MIG: Metig_1238
+            MMP: MMP1560(mtrE)
+            MMQ: MmarC5_0016
+            MMX: MmarC6_1110
+            MMZ: MmarC7_0807
+            MMD: GYY_08650
+            MMAK: MMKA1_17900(mtrE)
+            MMAO: MMOS7_16720(mtrE)
+            MMAD: MMJJ_12760(mtrE)
+            MAE: Maeo_1269
+            MVN: Mevan_0873
+            MVO: Mvol_1129
+            MMVI: ACS5L2_07535(mtrE)
+            MOK: Metok_0955
+            MEAX: Mjas_05085(mtrE)
+            METF: CFE53_01185
+            MTH: MTH_1163
+            MMG: MTBMA_c15470(mtrE)
+            MWO: MWSIV6_1555(mtrE)
+            MTEE: MTTB_02590
+            METC: MTCT_1057
+            METE: tca_01120
+            METZ: METMT2_1171
+            METK: FVF72_05770(mtrE)
+            MTHM: FZP57_07450(mtrE)
+            METJ: FZP68_03225(mtrE)
+            MST: Msp_0300(mtrE)
+            METB: AW729_05635
+            MEIS: PXD04_05300(mtrE)
+            MRU: mru_1923(mtrE)
+            MSI: Msm_1014
+            MEB: Abm4_1525(mtrE)
+            MMIL: sm9_2026(mtrE)
+            MEYE: TL18_09315
+            MOL: YLM1_1378
+            MARO: MarbSA_15430
+            METV: K4897_06395(mtrE)
+            MINE: ACMC9J_03390(mtrE)
+            MEL: Metbo_0354
+            MEW: MSWAN_2055
+            METH: MBMB1_1681(mtrE)
+            MFC: BRM9_0934(mtrE)
+            MFI: DSM1535_0904(mtrE)
+            MCUB: MCBB_1984(mtrE)
+            MSUB: BK009_07400
+            METN: BK008_03055
+            METT: CIT01_03625
+            METO: CIT02_09485(mtrE)
+            MEME: HYG87_04980
+            MFEG: GCM10025860_02810
+            MEER: NKF70_05225(mtrE)
+            MRID: FGU46_06485(mtrE)
+            MEAC: ACBM69_05145(mtrE)
+            MFV: Mfer_0783
+            MSOC: JCM10723_04860(mtrE)
+            MKA: MK0656(mtrE)
+            MBA: Mbar_A1262
+            MBY: MSBRM_0360
+            MBW: MSBRW_3462
+            MBAR: MSBR2_2022
+            MBAK: MSBR3_2150
+            MAC: MA_0276(mtrE)
+            MMA: MM_1547
+            MMAZ: MmTuc01_1612
+            MMJ: MSMAS_3121
+            MMAC: MSMAC_3140
+            MVC: MSVAZ_0285
+            MEK: MSKOL_0268
+            MLS: MSLAZ_0071
+            METM: MSMTP_3017
+            MEF: MSWH1_0196
+            MEQ: MSWHS_0207
+            MSJ: MSSAC_0261
+            MSZ: MSSIH_0224
+            MSW: MSSIT_0228
+            MTHR: MSTHT_2016
+            MTHE: MSTHC_1269
+            MHOR: MSHOH_3851
+            MFZ: AOB57_009395
+            MHAB: RSJ42_17250(mtrE)
+            METW: AAY43_04130
+            MMAJ: ACSAZL_19175(mtrE)
+            MSDS: ACSAZK_11230(mtrE)
+            MBU: Mbur_1525(mtrE)
+            MMET: MCMEM_1982
+            MELO: J7W08_08800(mtrE)
+            MMAP: ACR3I3_04100(mtrE)
+            MMH: Mmah_1776
+            MHAZ: BHR79_04790
+            MPOT: BKM01_00915
+            MEV: Metev_2016
+            MZH: Mzhil_1717
+            MPY: Mpsy_2189
+            MZI: HWN40_11260
+            MMAV: RE476_11960(mtrE)
+            MSEB: RE474_08860(mtrE)
+            MEZK: V7O59_03445(mtrE)
+            MHZ: Metho_2096
+            MEHF: MmiHf6_12700
+            MEES: MmiEs2_15140
+            MTP: Mthe_1385
+            MCJ: MCON_1075(mtrE)
+            MHI: Mhar_2090
+            MHU: Mhun_2168
+            MRTJ: KHC33_15200(mtrE)
+            MLAA: ACKUB0_01515(mtrE)
+            MSTM: ACKUB1_04210(mtrE)
+            MLA: Mlab_1560
+            MEM: Memar_0612
+            MBG: BN140_1739(mtrE)
+            MEMA: MMAB1_2236(mtrE)
+            MCHK: MchiMG62_07410
+            MSUM: OH143_09780(mtrE)
+            MRC: R6Y96_02655(mtrE)
+            MPI: Mpet_2414
+            MEND: L6E24_09510(mtrE)
+            MEFW: F1737_00905
+            MAQE: RJ40_06100
+            MFK: E2N92_06230
+            MOU: OU421_03505(mtrE)
+            MESB: L1S32_07105(mtrE)
+            MANQ: L1994_01325(mtrE)
+            MBN: Mboo_0573
+            MFO: Metfor_2614
+            MESK: METHP_00392
+            MPL: Mpal_2310
+            MPUM: JCM10627_05180(mtrE)
+            MPD: MCP_0539(mtrE)
+            MEZ: Mtc_0936(mtrE)
+            RCI: RCIX2064(mtrE)
+            MJK: N2V74_07270(mtrE)
+            MELU: MTLP_08710
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1262]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///
+
+ENTRY       K00582                      KO
+SYMBOL      mtrF
+NAME        tetrahydromethanopterin S-methyltransferase subunit F [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00582  mtrF; tetrahydromethanopterin S-methyltransferase subunit F
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00582  mtrF; tetrahydromethanopterin S-methyltransferase subunit F
+DBLINKS     COG: COG4218
+            GO: 0030269
+GENES       MJA: MJ_0852
+            MVU: Metvu_0155
+            MFS: MFS40622_1309
+            MIF: Metin_0275
+            MOK: Metok_0950
+            MTH: MTH_1158
+            MMG: MTBMA_c15420(mtrF)
+            MWO: MWSIV6_1550(mtrF)
+            MTEE: MTTB_02640
+            METC: MTCT_1052
+            METE: tca_01115
+            METZ: METMT2_1166
+            METK: FVF72_05795(mtrF)
+            MTHM: FZP57_07425(mtrF)
+            METJ: FZP68_03250(mtrF)
+            MST: Msp_0305(mtrF)
+            METB: AW729_05610
+            MEIS: PXD04_05325
+            MRU: mru_1918(mtrF)
+            MSI: Msm_1009
+            MEB: Abm4_1520(mtrF)
+            MMIL: sm9_2021(mtrF)
+            MEYE: TL18_09290
+            MOL: YLM1_1373
+            MARO: MarbSA_15480
+            METV: K4897_06420
+            MINE: ACMC9J_03365
+            MEL: Metbo_0359
+            MEW: MSWAN_2050
+            METH: MBMB1_1676(mtrF)
+            MFC: BRM9_0929(mtrF)
+            MFI: DSM1535_0899
+            MCUB: MCBB_1979(mtrF)
+            MSUB: BK009_07375
+            METN: BK008_03030
+            METT: CIT01_03600(mtrF)
+            METO: CIT02_09510(mtrF)
+            MEME: HYG87_04955(mtrF)
+            MFEG: GCM10025860_02760
+            MEER: NKF70_05200(mtrF)
+            MRID: FGU46_06510(mtrF)
+            MEAC: ACBM69_05170(mtrF)
+            MFV: Mfer_0778
+            MSOC: JCM10723_04810(mtrF)
+            MKA: MK1485(mtrF)
+            MBA: Mbar_A1257
+            MBY: MSBRM_0355
+            MBW: MSBRW_3467
+            MBAR: MSBR2_2027
+            MBAK: MSBR3_2145
+            MAC: MA_0271(mtrF)
+            MMA: MM_1542
+            MMAZ: MmTuc01_1607
+            MMJ: MSMAS_3126
+            MMAC: MSMAC_3145
+            MVC: MSVAZ_0290
+            MEK: MSKOL_0273
+            MLS: MSLAZ_0076
+            METM: MSMTP_3022
+            MEF: MSWH1_0191
+            MEQ: MSWHS_0202
+            MSJ: MSSAC_0256
+            MSZ: MSSIH_0219
+            MSW: MSSIT_0223
+            MTHR: MSTHT_2021
+            MTHE: MSTHC_1264
+            MHOR: MSHOH_3856
+            MFZ: AOB57_009420
+            MHAB: RSJ42_17225
+            METW: AAY43_04155(mtrF)
+            MMAJ: ACSAZL_19200(mtrF)
+            MSDS: ACSAZK_11205
+            MBU: Mbur_1520(mtrF)
+            MMET: MCMEM_1987
+            MELO: J7W08_08825
+            MMAP: ACR3I3_04075
+            MMH: Mmah_1781
+            MHAZ: BHR79_04765
+            MPOT: BKM01_00890
+            MEV: Metev_2021
+            MZH: Mzhil_1722
+            MPY: Mpsy_2184
+            MZI: HWN40_11285
+            MMAV: RE476_11935
+            MSEB: RE474_08835
+            MEZK: V7O59_03470
+            MHZ: Metho_2091
+            MEHF: MmiHf6_12650
+            MEES: MmiEs2_15090
+            MTP: Mthe_1380
+            MCJ: MCON_1070(mtrF)
+            MHI: Mhar_2095
+            MHU: Mhun_2173
+            MRTJ: KHC33_15225
+            MLA: Mlab_1555
+            MEM: Memar_0607
+            MBG: BN140_1744(mtrF)
+            MEMA: MMAB1_2242(mtrF)
+            MCHK: MchiMG62_07360
+            MSUM: OH143_09755
+            MRC: R6Y96_02680
+            MPI: Mpet_2409
+            MEFW: F1737_00930
+            MAQE: RJ40_06125
+            MFK: E2N92_06255
+            MOU: OU421_03480
+            MESB: L1S32_07080
+            MANQ: L1994_01350
+            MBN: Mboo_0568
+            MFO: Metfor_2619
+            MPL: Mpal_2315
+            MPD: MCP_0544(mtrF)
+            MEZ: Mtc_0941(mtrF)
+            MJK: N2V74_07245(mtrF)
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1257]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///
+
+ENTRY       K00583                      KO
+SYMBOL      mtrG
+NAME        tetrahydromethanopterin S-methyltransferase subunit G [EC:7.2.1.4]
+PATHWAY     map00680  Methane metabolism
+            map01100  Metabolic pathways
+            map01120  Microbial metabolism in diverse environments
+            map01200  Carbon metabolism
+MODULE      M00357  Methanogenesis, acetate => methane
+            M00567  Methanogenesis, CO2 => methane
+REACTION    R04347  5-methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas
+            R12291  5-methyltetrahydrosarcinapterin:CoM 2-methyltransferase
+BRITE       KEGG Orthology (KO) [BR:ko00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00680 Methane metabolism
+                K00583  mtrG; tetrahydromethanopterin S-methyltransferase subunit G
+            Enzymes [BR:ko01000]
+             7. Translocases
+              7.2  Catalysing the translocation of inorganic cations
+               7.2.1  Linked to oxidoreductase reactions
+                7.2.1.4  tetrahydromethanopterin S-methyltransferase
+                 K00583  mtrG; tetrahydromethanopterin S-methyltransferase subunit G
+DBLINKS     COG: COG4064
+            GO: 0030269
+GENES       MJA: MJ_0853
+            MFE: Mefer_0945
+            MVU: Metvu_0156
+            MFS: MFS40622_1308
+            MIF: Metin_0274
+            MJH: JH146_1048
+            MESG: MLAUSG7_0346(mtrG)
+            MESA: MLASG1_1525(mtrG)
+            MIG: Metig_1244
+            MMP: MMP1566(mtrG)
+            MMQ: MmarC5_0010
+            MMX: MmarC6_1104
+            MMZ: MmarC7_0813
+            MMD: GYY_08685
+            MMAK: MMKA1_17960(mtrG)
+            MMAO: MMOS7_16780(mtrG)
+            MMAD: MMJJ_12700(mtrG)
+            MAE: Maeo_1275
+            MVN: Mevan_0879
+            MVO: Mvol_1135
+            MMVI: ACS5L2_07565(mtrG)
+            MOK: Metok_0949
+            METF: CFE53_01155
+            MTH: MTH_1157
+            MMG: MTBMA_c15410(mtrG)
+            MWO: MWSIV6_1549(mtrG)
+            MTEE: MTTB_02650
+            METC: MTCT_1051
+            METE: tca_01114
+            METZ: METMT2_1165
+            METK: FVF72_05800(mtrG)
+            MTHM: FZP57_07420(mtrG)
+            METJ: FZP68_03255(mtrG)
+            MST: Msp_0306(mtrG)
+            METB: AW729_05605
+            MEIS: PXD04_05330(mtrG)
+            MRU: mru_1917(mtrG)
+            MSI: Msm_1008
+            MEB: Abm4_1519(mtrG)
+            MMIL: sm9_2020(mtrG)
+            MEYE: TL18_09285
+            MOL: YLM1_1372
+            MARO: MarbSA_15490
+            METV: K4897_06425(mtrG)
+            MINE: ACMC9J_03360(mtrG)
+            MEL: Metbo_0360
+            MEW: MSWAN_2049
+            METH: MBMB1_1675
+            MFC: BRM9_0928(mtrG)
+            MFI: DSM1535_0898
+            MCUB: MCBB_1978(mtrG)
+            MSUB: BK009_07370
+            METN: BK008_03025
+            METT: CIT01_03595(mtrG)
+            METO: CIT02_09515(mtrG)
+            MEME: HYG87_04950(mtrG)
+            MFEG: GCM10025860_02750
+            MEER: NKF70_05195(mtrG)
+            MRID: FGU46_06515(mtrG)
+            MEAC: ACBM69_05175(mtrG)
+            MFV: Mfer_0777
+            MSOC: JCM10723_04800
+            MKA: MK0661(mtrG)
+            MBA: Mbar_A1256
+            MBY: MSBRM_0354
+            MBW: MSBRW_3468
+            MBAR: MSBR2_2028
+            MBAK: MSBR3_2144
+            MAC: MA_0270(mtrG)
+            MMA: MM_1541
+            MMAZ: MmTuc01_1606
+            MMJ: MSMAS_3127
+            MMAC: MSMAC_3146
+            MVC: MSVAZ_0291
+            MEK: MSKOL_0274
+            MLS: MSLAZ_0077
+            METM: MSMTP_3023
+            MEF: MSWH1_0190
+            MEQ: MSWHS_0201
+            MSJ: MSSAC_0255
+            MSZ: MSSIH_0218
+            MSW: MSSIT_0222
+            MTHR: MSTHT_2022
+            MTHE: MSTHC_1263
+            MHOR: MSHOH_3857
+            MFZ: AOB57_009425(mtrG)
+            MHAB: RSJ42_17220(mtrG)
+            METW: AAY43_04160
+            MMAJ: ACSAZL_19205(mtrG)
+            MSDS: ACSAZK_11200(mtrG)
+            MBU: Mbur_1519(mtrG)
+            MMET: MCMEM_1988
+            MELO: J7W08_08830(mtrG)
+            MMAP: ACR3I3_04070(mtrG)
+            MMH: Mmah_1782
+            MHAZ: BHR79_04760
+            MPOT: BKM01_00885
+            MEV: Metev_2022
+            MZH: Mzhil_1723
+            MPY: Mpsy_2183
+            MZI: HWN40_11290(mtrG)
+            MMAV: RE476_11930(mtrG)
+            MSEB: RE474_08830(mtrG)
+            MEZK: V7O59_03475(mtrG)
+            MHZ: Metho_2090
+            MEHF: MmiHf6_12640
+            MEES: MmiEs2_15080
+            MTP: Mthe_1379
+            MCJ: MCON_1069(mtrG)
+            MHI: Mhar_2096
+            MPD: MCP_0545(mtrG)
+            MEZ: Mtc_0942(mtrG)
+            RCI: RCIX2070(mtrG)
+            MJK: N2V74_07240(mtrG)
+            MELU: MTLP_08770
+REFERENCE   PMID:10338124
+  AUTHORS   Hippler B, Thauer RK
+  TITLE     The energy conserving methyltetrahydromethanopterin:coenzyme M methyltransferase complex from methanogenic archaea: function of the subunit MtrH.
+  JOURNAL   FEBS Lett 449:165-8 (1999)
+            DOI:10.1016/s0014-5793(99)00429-9
+  SEQUENCE  [mba:Mbar_A1256]
+REFERENCE   PMID:16024727
+  AUTHORS   Welander PV, Metcalf WW
+  TITLE     Loss of the mtr operon in Methanosarcina blocks growth on methanol, but not methanogenesis, and reveals an unknown methanogenic pathway.
+  JOURNAL   Proc Natl Acad Sci U S A 102:10664-9 (2005)
+            DOI:10.1073/pnas.0502623102
+///

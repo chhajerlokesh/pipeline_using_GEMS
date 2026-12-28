@@ -1,0 +1,13 @@
+mcj	Methanothrix soehngenii
+T01468	2850 proteins, 1325 proteins with KOs
+	990 RNAs, 50 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

@@ -1,0 +1,13 @@
+mba	Methanosarcina barkeri Fusaro
+T00271	3625 proteins, 1579 proteins with KOs
+	1138 RNAs, 74 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

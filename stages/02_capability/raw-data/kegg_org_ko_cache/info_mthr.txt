@@ -1,0 +1,13 @@
+mthr	Methanosarcina thermophila TM-1
+T03892	2560 proteins, 1304 proteins with KOs
+	1074 RNAs, 67 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

@@ -1,0 +1,12 @@
+smar	Serratia marcescens SM39
+T03592	4970 proteins, 3244 proteins with KOs
+	2717 RNAs, 109 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid

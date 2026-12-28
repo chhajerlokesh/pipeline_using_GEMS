@@ -1,0 +1,235 @@
+strain_code	domain	locus_tag	protein_id	length_aa	cxxch_count	tier	is_hypothetical	product
+dpr	d__Bacteria	DESPR_RS01135	WP_015722972.1	132	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+dpr	d__Bacteria	DESPR_RS01445	WP_015723029.1	123	3	low_multiheme_3_to_4	no	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ
+dpr	d__Bacteria	DESPR_RS03055	WP_015723346.1	176	5	multiheme_5_to_9	no	cytochrome c3 family protein
+dpr	d__Bacteria	DESPR_RS04265	WP_015723579.1	590	11	high_multiheme_ge10	yes	hypothetical protein
+dpr	d__Bacteria	DESPR_RS05780	WP_015723876.1	635	7	multiheme_5_to_9	no	cytochrome c3 family protein
+dpr	d__Bacteria	DESPR_RS06365	WP_015723987.1	100	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+dpr	d__Bacteria	DESPR_RS06860	WP_015724082.1	121	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+dpr	d__Bacteria	DESPR_RS06970	WP_015724105.1	491	9	multiheme_5_to_9	yes	hypothetical protein
+dpr	d__Bacteria	DESPR_RS09795	WP_015724655.1	130	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+dpr	d__Bacteria	DESPR_RS09845	WP_015724665.1	498	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase
+dpr	d__Bacteria	DESPR_RS09850	WP_015724666.1	170	4	low_multiheme_3_to_4	no	cytochrome c nitrite reductase small subunit
+dpr	d__Bacteria	DESPR_RS18785	WP_015724886.1	239	6	multiheme_5_to_9	no	c(7)-type cytochrome triheme domain-containing protein
+dpr	d__Bacteria	DESPR_RS12650	WP_015725188.1	408	5	multiheme_5_to_9	no	multiheme c-type cytochrome (seleno)protein ExtKL
+dpr	d__Bacteria	DESPR_RS13675	WP_015725385.1	851	8	multiheme_5_to_9	no	c-type cytochrome
+dsy	d__Bacteria	DHAF_RS01380	WP_005810493.1	147	3	low_multiheme_3_to_4	no	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ
+dsy	d__Bacteria	DHAF_RS18100	WP_005810724.1	480	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+dsy	d__Bacteria	DHAF_RS18095	WP_005810727.1	166	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+dsy	d__Bacteria	DHAF_RS21140	WP_005816361.1	161	4	low_multiheme_3_to_4	no	cytochrome c nitrite reductase small subunit
+dsy	d__Bacteria	DHAF_RS12590	WP_005816603.1	194	6	multiheme_5_to_9	no	cytochrome c3 family protein
+dsy	d__Bacteria	DHAF_RS18140	WP_011460365.1	353	6	multiheme_5_to_9	no	cytochrome c3 family protein
+dsy	d__Bacteria	DHAF_RS21135	WP_011460825.1	447	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+dsy	d__Bacteria	DHAF_RS18815	WP_015944772.1	155	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+dsy	d__Bacteria	DHAF_RS19600	WP_015944880.1	211	5	multiheme_5_to_9	no	cytochrome c3 family protein
+dsy	d__Bacteria	DHAF_RS10170	WP_242659966.1	207	6	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS18345	WP_004511978.1	254	4	low_multiheme_3_to_4	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS18340	WP_004511979.1	367	7	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS18335	WP_004511980.1	142	3	low_multiheme_3_to_4	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS09295	WP_004512000.1	90	3	low_multiheme_3_to_4	no	cytochrome c7
+gme	d__Bacteria	GMET_RS09110	WP_004512037.1	171	5	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS06025	WP_004512173.1	392	7	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS02675	WP_004512232.1	631	12	high_multiheme_ge10	no	selenite/tellurite reduction operon c-type cytochrome ExtM
+gme	d__Bacteria	GMET_RS02700	WP_004512237.1	263	4	low_multiheme_3_to_4	no	selenite/tellurite reduction operon c-type cytochrome lipoprotein ExtS
+gme	d__Bacteria	GMET_RS02780	WP_004512254.1	280	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS02785	WP_004512255.1	1036	23	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gme	d__Bacteria	GMET_RS02850	WP_004512268.1	1848	26	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gme	d__Bacteria	GMET_RS02870	WP_004512272.1	1127	18	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gme	d__Bacteria	GMET_RS02895	WP_004512278.1	869	14	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gme	d__Bacteria	GMET_RS02900	WP_004512279.1	2883	27	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gme	d__Bacteria	GMET_RS01625	WP_004512297.1	181	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS01675	WP_004512307.1	92	3	low_multiheme_3_to_4	no	cytochrome c7
+gme	d__Bacteria	GMET_RS00715	WP_004512727.1	413	8	multiheme_5_to_9	no	multiheme c-type cytochrome
+gme	d__Bacteria	GMET_RS00855	WP_004512757.1	596	9	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS14535	WP_004512832.1	240	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS14545	WP_004512834.1	330	8	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS14550	WP_004512835.1	336	9	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS14565	WP_004512838.1	90	3	low_multiheme_3_to_4	no	cytochrome c7
+gme	d__Bacteria	GMET_RS14700	WP_004512864.1	350	7	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS14710	WP_004512866.1	329	12	high_multiheme_ge10	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS10865	WP_004513049.1	543	9	multiheme_5_to_9	no	multiheme c-type cytochrome
+gme	d__Bacteria	GMET_RS08775	WP_004513360.1	335	9	multiheme_5_to_9	no	DmsE family decaheme c-type cytochrome
+gme	d__Bacteria	GMET_RS17635	WP_004513675.1	160	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS15860	WP_004513881.1	95	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS15865	WP_004513882.1	90	3	low_multiheme_3_to_4	no	cytochrome c7
+gme	d__Bacteria	GMET_RS15905	WP_004513890.1	504	6	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS04555	WP_004513940.1	731	10	high_multiheme_ge10	no	OmcA/MtrC family decaheme c-type cytochrome
+gme	d__Bacteria	GMET_RS04565	WP_004513942.1	228	8	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS04570	WP_004513943.1	490	9	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS04655	WP_004513960.1	489	6	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS14225	WP_004513964.1	289	12	high_multiheme_ge10	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS01475	WP_004514005.1	488	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+gme	d__Bacteria	GMET_RS01480	WP_004514006.1	153	4	low_multiheme_3_to_4	no	cytochrome c nitrite reductase small subunit
+gme	d__Bacteria	GMET_RS01485	WP_004514007.1	485	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+gme	d__Bacteria	GMET_RS10335	WP_004514056.1	340	12	high_multiheme_ge10	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS03410	WP_004514070.1	490	5	multiheme_5_to_9	no	cytochrome c family protein
+gme	d__Bacteria	GMET_RS00505	WP_004514105.1	618	9	multiheme_5_to_9	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS08570	WP_004514151.1	487	7	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS04130	WP_004514412.1	305	11	high_multiheme_ge10	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS04140	WP_004514414.1	156	5	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS11600	WP_004514497.1	709	27	high_multiheme_ge10	no	cytochrome c3 family protein
+gme	d__Bacteria	GMET_RS15475	WP_004514542.1	454	8	multiheme_5_to_9	no	cytochrome c
+gme	d__Bacteria	GMET_RS03005	WP_004514731.1	349	7	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS02990	WP_004514788.1	360	7	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS02680	WP_011365677.1	418	10	high_multiheme_ge10	no	selenite/tellurite reduction operon b-type cytochrome iron-sulfur cluster-binding subunit ExtO
+gme	d__Bacteria	GMET_RS02875	WP_011365688.1	1284	13	high_multiheme_ge10	no	cytochrome c
+gme	d__Bacteria	GMET_RS02985	WP_011365692.1	806	23	high_multiheme_ge10	no	PKD domain-containing protein
+gme	d__Bacteria	GMET_RS03000	WP_011365693.1	712	19	high_multiheme_ge10	no	PKD domain-containing protein
+gme	d__Bacteria	GMET_RS04550	WP_011365743.1	259	9	multiheme_5_to_9	no	cytochrome c
+gme	d__Bacteria	GMET_RS10695	WP_011365920.1	307	4	low_multiheme_3_to_4	no	c-type cytochrome
+gme	d__Bacteria	GMET_RS14990	WP_011366132.1	133	3	low_multiheme_3_to_4	no	cytochrome c
+gme	d__Bacteria	GMET_RS18125	WP_049756788.1	251	6	multiheme_5_to_9	yes	hypothetical protein
+gme	d__Bacteria	GMET_RS12435	WP_148206084.1	1507	27	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gme	d__Bacteria	GMET_RS02665	WP_261974591.1	450	5	multiheme_5_to_9	no	multiheme c-type cytochrome (seleno)protein ExtKL
+gsu	d__Bacteria	GS_RS00365	WP_010940746.1	160	4	low_multiheme_3_to_4	no	multiheme c-type cytochrome
+gsu	d__Bacteria	GS_RS00550	WP_010940781.1	93	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS01360	WP_010940947.1	619	9	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS01775	WP_010941025.1	533	7	multiheme_5_to_9	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+gsu	d__Bacteria	GS_RS01810	WP_010941032.1	91	3	low_multiheme_3_to_4	no	cytochrome c7
+gsu	d__Bacteria	GS_RS01815	WP_010941033.1	95	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS02660	WP_010941201.1	134	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS02945	WP_010941255.1	329	12	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS02955	WP_010941257.1	349	7	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS03045	WP_010941274.1	91	3	low_multiheme_3_to_4	no	cytochrome c7
+gsu	d__Bacteria	GS_RS03065	WP_010941278.1	330	8	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS03075	WP_010941282.1	232	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS03340	WP_010941330.1	284	12	high_multiheme_ge10	no	cytochrome c
+gsu	d__Bacteria	GS_RS03500	WP_010941362.1	427	6	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS05125	WP_010941687.1	92	3	low_multiheme_3_to_4	no	cytochrome c7
+gsu	d__Bacteria	GS_RS06115	WP_010941884.1	337	9	multiheme_5_to_9	no	DmsE family decaheme c-type cytochrome
+gsu	d__Bacteria	GS_RS06640	WP_010941988.1	479	7	multiheme_5_to_9	no	IPT/TIG domain-containing protein
+gsu	d__Bacteria	GS_RS08790	WP_010942404.1	90	3	low_multiheme_3_to_4	no	cytochrome c7
+gsu	d__Bacteria	GS_RS08795	WP_010942405.1	511	3	low_multiheme_3_to_4	no	c-type cytochrome
+gsu	d__Bacteria	GS_RS08915	WP_010942429.1	147	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS08920	WP_010942430.1	363	7	multiheme_5_to_9	no	multiheme c-type cytochrome
+gsu	d__Bacteria	GS_RS08925	WP_010942431.1	279	4	low_multiheme_3_to_4	no	cytochrome c
+gsu	d__Bacteria	GS_RS10030	WP_010942639.1	343	12	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS10425	WP_010942718.1	473	7	multiheme_5_to_9	no	IPT/TIG domain-containing protein
+gsu	d__Bacteria	GS_RS11055	WP_010942841.1	456	8	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS11065	WP_010942843.1	363	10	high_multiheme_ge10	no	GSU2203 family decaheme c-type cytochrome
+gsu	d__Bacteria	GS_RS11100	WP_010942850.1	711	27	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS11520	WP_010942931.1	179	6	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS11545	WP_010942936.1	482	8	multiheme_5_to_9	no	tetrathionate reductase family octaheme c-type cytochrome
+gsu	d__Bacteria	GS_RS12565	WP_010943138.1	437	6	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS12575	WP_010943140.1	430	6	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS12580	WP_010943141.1	432	6	multiheme_5_to_9	no	c-type cytochrome OmcS
+gsu	d__Bacteria	GS_RS13295	WP_010943280.1	229	6	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS13300	WP_010943281.1	155	5	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS13685	WP_010943359.1	691	13	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	d__Bacteria	GS_RS13690	WP_010943360.1	157	5	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS13720	WP_010943365.1	768	12	high_multiheme_ge10	no	C-type polyheme cytochrome OmcC
+gsu	d__Bacteria	GS_RS13745	WP_010943366.1	231	8	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS13740	WP_010943369.1	744	12	high_multiheme_ge10	no	C-type polyheme cytochrome OmcB
+gsu	d__Bacteria	GS_RS14055	WP_010943428.1	488	5	multiheme_5_to_9	no	cytochrome c family protein
+gsu	d__Bacteria	GS_RS14090	WP_010943435.1	189	6	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS14500	WP_010943511.1	710	14	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	d__Bacteria	GS_RS14520	WP_010943515.1	353	7	multiheme_5_to_9	no	cytochrome c
+gsu	d__Bacteria	GS_RS14525	WP_010943516.1	884	27	high_multiheme_ge10	no	PKD domain-containing protein
+gsu	d__Bacteria	GS_RS17725	WP_010943528.1	2803	27	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	d__Bacteria	GS_RS14585	WP_010943529.1	979	16	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	d__Bacteria	GS_RS14650	WP_010943543.1	1046	23	high_multiheme_ge10	no	multiheme c-type cytochrome
+gsu	d__Bacteria	GS_RS14740	WP_010943561.1	266	4	low_multiheme_3_to_4	no	selenite/tellurite reduction operon c-type cytochrome lipoprotein ExtS
+gsu	d__Bacteria	GS_RS14760	WP_010943565.1	421	10	high_multiheme_ge10	no	selenite/tellurite reduction operon b-type cytochrome iron-sulfur cluster-binding subunit ExtO
+gsu	d__Bacteria	GS_RS14765	WP_010943566.1	623	12	high_multiheme_ge10	no	selenite/tellurite reduction operon c-type cytochrome ExtM
+gsu	d__Bacteria	GS_RS15755	WP_010943759.1	591	9	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS15835	WP_010943775.1	490	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+gsu	d__Bacteria	GS_RS15840	WP_010943776.1	154	4	low_multiheme_3_to_4	no	cytochrome c nitrite reductase small subunit
+gsu	d__Bacteria	GS_RS16125	WP_010943832.1	212	3	low_multiheme_3_to_4	no	cytochrome c
+gsu	d__Bacteria	GS_RS16140	WP_010943836.1	480	13	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS16160	WP_010943840.1	195	5	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS16175	WP_010943843.1	576	10	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS16185	WP_010943845.1	991	7	multiheme_5_to_9	no	PKD domain-containing protein
+gsu	d__Bacteria	GS_RS16205	WP_010943849.1	1063	7	multiheme_5_to_9	no	PKD domain-containing protein
+gsu	d__Bacteria	GS_RS16310	WP_010943871.1	507	6	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS16150	WP_232008929.1	261	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS12535	WP_235044893.1	660	26	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS13310	WP_235044898.1	258	11	high_multiheme_ge10	no	cytochrome C
+gsu	d__Bacteria	GS_RS14505	WP_235044906.1	893	19	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	d__Bacteria	GS_RS14510	WP_235044907.1	1038	24	high_multiheme_ge10	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS14655	WP_235044911.1	246	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS03060	WP_235044958.1	284	9	multiheme_5_to_9	no	cytochrome c3 family protein
+gsu	d__Bacteria	GS_RS03505	WP_235044961.1	1893	26	high_multiheme_ge10	no	CxxxxCH/CxxCH domain c-type cytochrome
+gsu	d__Bacteria	GS_RS08225	WP_235045011.1	246	5	multiheme_5_to_9	no	cytochrome C
+gsu	d__Bacteria	GS_RS14775	WP_262421250.1	450	5	multiheme_5_to_9	no	multiheme c-type cytochrome (seleno)protein ExtKL
+gsu	d__Bacteria	GS_RS17600	WP_338029188.1	118	5	multiheme_5_to_9	no	cytochrome c3 family protein
+mac	d__Archaea	MA_RS03460	WP_048064939.1	497	5	multiheme_5_to_9	no	methanogenesis multiheme c-type cytochrome
+mac	d__Archaea	MA_RS19485	WP_052279209.1	460	5	multiheme_5_to_9	no	multiheme c-type cytochrome
+mma	d__Archaea	MSMAS_RS03590	WP_048041324.1	461	5	multiheme_5_to_9	no	multiheme c-type cytochrome
+pae	d__Bacteria	PA1172	NP_249863.1	198	4	low_multiheme_3_to_4	no	cytochrome C protein NapC
+pae	d__Bacteria	PA1600	NP_250291.1	433	3	low_multiheme_3_to_4	no	cytochrome C
+pae	d__Bacteria	PA2266	NP_250956.1	439	3	low_multiheme_3_to_4	no	cytochrome C
+pae	d__Bacteria	PA4571	NP_253261.1	675	5	multiheme_5_to_9	no	cytochrome C
+pae	d__Bacteria	PA4619	NP_253309.1	415	3	low_multiheme_3_to_4	no	cytochrome C
+ppu	d__Bacteria	ACE11L_RS19075	WP_010954465.1	447	3	low_multiheme_3_to_4	no	cytochrome c
+ppu	d__Bacteria	ACE11L_RS20815	WP_010954765.1	1187	3	low_multiheme_3_to_4	no	molybdopterin cofactor-binding domain-containing protein
+ppu	d__Bacteria	ACE11L_RS22275	WP_010954987.1	403	3	low_multiheme_3_to_4	no	cytochrome c
+ppu	d__Bacteria	ACE11L_RS13125	WP_049587641.1	406	3	low_multiheme_3_to_4	no	cytochrome c
+ppu	d__Bacteria	ACE11L_RS17860	WP_049587672.1	415	3	low_multiheme_3_to_4	no	cytochrome c
+rfr	d__Bacteria	RFER_RS00300	WP_011462394.1	505	8	multiheme_5_to_9	no	multiheme c-type cytochrome
+rfr	d__Bacteria	RFER_RS01225	WP_011462574.1	261	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS23255	WP_011462585.1	229	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS23835	WP_011462590.1	212	7	multiheme_5_to_9	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS02480	WP_011462824.1	245	8	multiheme_5_to_9	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS08675	WP_011464010.1	945	10	high_multiheme_ge10	no	OmcA/MtrC family decaheme c-type cytochrome
+rfr	d__Bacteria	RFER_RS14575	WP_011465158.1	578	9	multiheme_5_to_9	yes	hypothetical protein
+rfr	d__Bacteria	RFER_RS18425	WP_011465900.1	538	8	multiheme_5_to_9	no	tetrathionate reductase family octaheme c-type cytochrome
+rfr	d__Bacteria	RFER_RS20640	WP_011466333.1	662	8	multiheme_5_to_9	no	cytochrome c
+rfr	d__Bacteria	RFER_RS20645	WP_011466335.1	198	3	low_multiheme_3_to_4	no	NapC/NirT family cytochrome c
+rfr	d__Bacteria	RFER_RS20650	WP_011466336.1	206	3	low_multiheme_3_to_4	no	NapC/NirT family cytochrome c
+rfr	d__Bacteria	RFER_RS20665	WP_011466339.1	885	10	high_multiheme_ge10	no	OmcA/MtrC family decaheme c-type cytochrome
+rfr	d__Bacteria	RFER_RS20680	WP_011466342.1	307	10	high_multiheme_ge10	no	DmsE family decaheme c-type cytochrome
+rfr	d__Bacteria	RFER_RS20685	WP_011466343.1	826	10	high_multiheme_ge10	no	OmcA/MtrC family decaheme c-type cytochrome
+rfr	d__Bacteria	RFER_RS22865	WP_049765595.1	585	11	high_multiheme_ge10	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS23250	WP_084795413.1	263	7	multiheme_5_to_9	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS01270	WP_166485625.1	222	5	multiheme_5_to_9	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS01275	WP_166485626.1	333	9	multiheme_5_to_9	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS13855	WP_166485724.1	451	9	multiheme_5_to_9	no	cytochrome c3 family protein
+rfr	d__Bacteria	RFER_RS20670	WP_166485769.1	880	10	high_multiheme_ge10	no	OmcA/MtrC family decaheme c-type cytochrome
+sat	d__Bacteria	SYN_RS00460	WP_011416007.1	351	10	high_multiheme_ge10	no	cytochrome c3 family protein
+sat	d__Bacteria	SYN_RS00465	WP_011416008.1	548	7	multiheme_5_to_9	yes	hypothetical protein
+sat	d__Bacteria	SYN_RS00475	WP_011416010.1	617	9	multiheme_5_to_9	no	cytochrome b/b6 domain-containing protein
+sat	d__Bacteria	SYN_RS13310	WP_011418725.1	427	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+sat	d__Bacteria	SYN_RS13315	WP_011418726.1	153	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+sat	d__Bacteria	SYN_RS04490	WP_041584717.1	353	3	low_multiheme_3_to_4	no	molecular chaperone DnaJ
+sfu	d__Bacteria	SFUM_RS00470	WP_011696966.1	550	8	multiheme_5_to_9	no	tetrathionate reductase family octaheme c-type cytochrome
+sfu	d__Bacteria	SFUM_RS03145	WP_011697483.1	184	5	multiheme_5_to_9	no	menaquinone reductase multiheme cytochrome c subunit QrcA
+sfu	d__Bacteria	SFUM_RS05975	WP_011698012.1	137	3	low_multiheme_3_to_4	no	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ
+sfu	d__Bacteria	SFUM_RS22430	WP_011698306.1	114	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+sfu	d__Bacteria	SFUM_RS08395	WP_011698479.1	974	10	high_multiheme_ge10	no	multiheme c-type cytochrome
+sfu	d__Bacteria	SFUM_RS12410	WP_011699248.1	153	4	low_multiheme_3_to_4	no	cytochrome c nitrite reductase small subunit
+sfu	d__Bacteria	SFUM_RS13200	WP_011699396.1	511	8	multiheme_5_to_9	no	multiheme c-type cytochrome
+sfu	d__Bacteria	SFUM_RS22230	WP_011700826.1	149	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+sfu	d__Bacteria	SFUM_RS12405	WP_150109651.1	468	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+smar	d__Bacteria	SM39_RS00055	WP_033637051.1	374	4	low_multiheme_3_to_4	no	molecular chaperone DnaJ
+smar	d__Bacteria	SM39_RS07840	WP_041034847.1	445	3	low_multiheme_3_to_4	no	c-type cytochrome
+smar	d__Bacteria	SM39_RS08690	WP_041035007.1	1190	3	low_multiheme_3_to_4	no	molybdopterin cofactor-binding domain-containing protein
+smar	d__Bacteria	SM39_RS08755	WP_041035020.1	434	3	low_multiheme_3_to_4	no	cytochrome c
+smar	d__Bacteria	SM39_RS09420	WP_041035177.1	432	3	low_multiheme_3_to_4	no	c-type cytochrome
+smar	d__Bacteria	SM39_RS13440	WP_041035972.1	386	5	multiheme_5_to_9	no	NapC/NirT family cytochrome c
+smar	d__Bacteria	SM39_RS15580	WP_041036352.1	394	3	low_multiheme_3_to_4	no	c-type cytochrome
+smar	d__Bacteria	SM39_RS17405	WP_041036656.1	411	3	low_multiheme_3_to_4	no	cytochrome c
+smar	d__Bacteria	SM39_RS03985	WP_080335408.1	443	3	low_multiheme_3_to_4	no	c-type cytochrome
+son	d__Bacteria	SO_RS02290	WP_011070829.1	708	7	multiheme_5_to_9	no	dissimilatory sulfite reductase SirA
+son	d__Bacteria	SO_RS04550	WP_011071245.1	596	4	low_multiheme_3_to_4	no	fumarate reductase flavoprotein subunit FccA
+son	d__Bacteria	SO_RS05210	WP_011071368.1	378	3	low_multiheme_3_to_4	no	molecular chaperone DnaJ
+son	d__Bacteria	SO_RS05740	WP_011071461.1	392	5	multiheme_5_to_9	no	pentaheme c-type cytochrome TorC
+son	d__Bacteria	SO_RS06565	WP_011071617.1	123	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+son	d__Bacteria	SO_RS06630	WP_011071629.1	318	10	high_multiheme_ge10	no	DmsE family decaheme c-type cytochrome
+son	d__Bacteria	SO_RS07660	WP_011071811.1	759	10	high_multiheme_ge10	no	OmcA/MtrC family decaheme c-type cytochrome
+son	d__Bacteria	SO_RS08145	WP_011071900.1	333	10	high_multiheme_ge10	no	decaheme c-type cytochrome MtrA
+son	d__Bacteria	SO_RS08150	WP_011071901.1	671	10	high_multiheme_ge10	no	decaheme c-type cytochrome MtrC
+son	d__Bacteria	SO_RS08155	WP_011071902.1	735	10	high_multiheme_ge10	no	decaheme c-type cytochrome OmcA
+son	d__Bacteria	SO_RS08160	WP_011071903.1	639	10	high_multiheme_ge10	no	decaheme c-type cytochrome MtrF
+son	d__Bacteria	SO_RS08170	WP_011071905.1	321	10	high_multiheme_ge10	no	DmsE family decaheme c-type cytochrome
+son	d__Bacteria	SO_RS12590	WP_011072671.1	116	4	low_multiheme_3_to_4	no	tetraheme c-type cytochrome CctA
+son	d__Bacteria	SO_RS14175	WP_011072954.1	127	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+son	d__Bacteria	SO_RS15395	WP_011073178.1	124	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+son	d__Bacteria	SO_RS16915	WP_011073430.1	116	4	low_multiheme_3_to_4	no	cytochrome c3 family protein
+son	d__Bacteria	SO_RS18515	WP_011073711.1	467	4	low_multiheme_3_to_4	no	ammonia-forming nitrite reductase cytochrome c552 subunit
+son	d__Bacteria	SO_RS19200	WP_011073841.1	461	8	multiheme_5_to_9	no	tetrathionate reductase family octaheme c-type cytochrome
+son	d__Bacteria	SO_RS21240	WP_011074175.1	100	3	low_multiheme_3_to_4	no	cytochrome c3 family protein
+son	d__Bacteria	SO_RS21330	WP_011074189.1	187	4	low_multiheme_3_to_4	no	NapC/NirT family cytochrome c CymA
+son	d__Bacteria	SO_RS06605	WP_164925650.1	588	4	low_multiheme_3_to_4	no	flavocytochrome c
+son	d__Bacteria	SO_RS20250	WP_238560522.1	316	10	high_multiheme_ge10	no	DmsE family decaheme c-type cytochrome
+swo	d__Bacteria	SWOL_RS07880	WP_011640923.1	416	4	low_multiheme_3_to_4	no	ammonia-forming cytochrome c nitrite reductase subunit c552
+swo	d__Bacteria	SWOL_RS07885	WP_041427478.1	142	4	low_multiheme_3_to_4	no	NapC/NirT family cytochrome c

@@ -1,0 +1,14 @@
+Stage 2 — Step 2.1 Annotation Audit (NCBI PGAP + Prodigal)
+============================================================
+Total genomes processed:   27/27
+PGAP .faa downloaded:      27/27
+GFF3 downloaded:           27/27
+GBFF downloaded:           27/27
+Prodigal .faa linked:      27/27
+Missing PGAP .faa:         []
+Archaea paired (PGAP+Prodigal): 12/12
+
+Note: Used official NCBI PGAP (handles Bacteria + Archaea) instead of Bakta's ~30-40 GB local DB.
+  Bakta Web remains an optional spot-check for bacterial strains.
+
+OVERALL STATUS: PASS

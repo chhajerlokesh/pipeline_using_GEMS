@@ -1,0 +1,13 @@
+mth	Methanothermobacter thermautotrophicus
+T00009	1869 proteins, 1056 proteins with KOs
+	941 RNAs, 47 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

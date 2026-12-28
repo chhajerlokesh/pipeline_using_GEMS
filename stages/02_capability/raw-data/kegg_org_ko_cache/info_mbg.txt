@@ -1,0 +1,14 @@
+mbg	Methanoculleus bourgensis MS2
+T02189	2580 proteins, 1254 proteins with KOs
+	1001 RNAs, 48 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-geneid
+	ncbi-proteinid
+	uniprot

@@ -1,0 +1,13 @@
+mvc	Methanosarcina vacuolata
+T03815	3508 proteins, 1577 proteins with KOs
+	1154 RNAs, 68 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

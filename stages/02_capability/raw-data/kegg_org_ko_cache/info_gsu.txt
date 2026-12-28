@@ -1,0 +1,13 @@
+gsu	Geobacter sulfurreducens PCA
+T00155	3432 proteins, 1699 proteins with KOs
+	1394 RNAs, 240 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot

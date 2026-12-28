@@ -1,0 +1,31 @@
+Stage 2 — Step 2.3 Confirmed KEGG KO Dictionary Audit
+====================================================
+Total unique marker KOs checked:    220
+Confirmed in KEGG:                  220/220
+Missing / not found:                []
+From Stage 0 EC links:              201
+Added from PDF Stage 2 table:       19
+Supplementary find/ko hits saved:   0 (QS receptors/degraders + Ech/Ehb/Hox)
+
+Key PDF extra KO confirmations:
+  - K00194 (M3/M5 (cdhD)): sym='cdhD, acsD' | acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta [EC:2.1.1.245]
+  - K00195 (M3/M5 (cdhB)): sym='cdhB' | anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit epsilon
+  - K00196 (M3/M5 (cdhA)): sym='cooF' | anaerobic carbon-monoxide dehydrogenase iron sulfur subunit
+  - K00197 (M3/M5 (cdhC)): sym='cdhE, acsC' | acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit gamma [EC:2.1.1.245]
+  - K00241 (M1 (sdhC/frdC)): sym='sdhC, frdC' | succinate dehydrogenase cytochrome b subunit
+  - K00242 (M1 (sdhD/frdD)): sym='sdhD, frdD' | succinate dehydrogenase membrane anchor subunit
+  - K00436 (M6a (hoxH)): sym='hoxH' | NAD-reducing hydrogenase large subunit [EC:1.12.1.2]
+  - K00442 (M4 (frhB)): sym='frhD' | coenzyme F420 hydrogenase subunit delta
+  - K02650 (M6b (pilA)): sym='pilA' | type IV pilus assembly protein PilA
+  - K03388 (M4 (hdrA)): sym='hdrA2' | heterodisulfide reductase subunit A2 [EC:1.8.7.3 1.8.98.4 1.8.98.5 1.8.98.6]
+  - K03389 (M4 (hdrB)): sym='hdrB2' | heterodisulfide reductase subunit B2 [EC:1.8.7.3 1.8.98.4 1.8.98.5 1.8.98.6]
+  - K03390 (M4 (hdrC)): sym='hdrC2' | heterodisulfide reductase subunit C2 [EC:1.8.7.3 1.8.98.4 1.8.98.5 1.8.98.6]
+  - K03521 (M2 (etfB)): sym='fixA, etfB' | electron transfer flavoprotein beta subunit
+  - K03522 (M2 (etfA)): sym='fixB, etfA' | electron transfer flavoprotein alpha subunit
+  - K03612 (M6b (rnfG)): sym='rnfG' | H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit G
+  - K03613 (M6b (rnfE)): sym='rnfE' | H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit E
+  - K03617 (M6b (rnfA)): sym='rnfA' | H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit A
+  - K06281 (M6a (hyaB/hydB uptake hyd)): sym='hyaB, hybC' | hydrogenase large subunit [EC:1.12.99.6]
+  - K06282 (M6a (hyaA/hydA uptake hyd)): sym='hyaA, hybO' | hydrogenase small subunit [EC:1.12.99.6]
+
+OVERALL STATUS: PASS

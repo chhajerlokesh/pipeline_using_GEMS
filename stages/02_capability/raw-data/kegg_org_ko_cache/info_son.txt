@@ -1,0 +1,13 @@
+son	Shewanella oneidensis
+T00099	4196 proteins, 2441 proteins with KOs
+	1961 RNAs, 143 RNAs with KOs
+	Kanehisa Laboratories
+
+linked db	pathway
+	brite
+	module
+	ko
+	genome
+	enzyme
+	ncbi-proteinid
+	uniprot
