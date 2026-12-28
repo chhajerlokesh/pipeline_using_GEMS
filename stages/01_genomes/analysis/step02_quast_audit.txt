@@ -1,0 +1,15 @@
+Stage 1 — Step 1.2 QUAST 5.3.0 Verification Audit
+=================================================
+Container image: quay.io/biocontainers/quast:5.3.0--py313pl5321h5ca1c30_2
+Assemblies evaluated: 27/27
+Step 1.1 vs QUAST exact cross-check mismatches: 0
+
+Note on '# N's per 100 kbp': QUAST reports mthr=0.06 (2 ambiguous bases) and son=0.16 (8 ambiguous bases);
+  all other 25 genomes are 0.00. Matches Step 1.1 other_ambig_count exactly.
+Artifacts:
+  - output/step02_quast/transposed_report.tsv
+  - output/step02_quast/report.tsv
+  - output/step02_quast/report.html
+  - output/step02_quast/quast.log
+
+OVERALL STATUS: PASS

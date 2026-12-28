@@ -1,0 +1,2 @@
+strain_code	fasta_file	ncbi_assembly_acc	gtdb_species	fastani_vs_ref	fastani_ref	dddh_pct	reason	action
+metz	metz_genome.fna	GCA_003584625.1	s__Methanothermobacter_A sp003584625	<80.00	mth_ref_GCF_000008645.1.fna (0/0)	PENDING_TYGS_WEB	Failed >95% ANI to a named species representative (unnamed GTDB species cluster).	Upload FASTA to https://tygs.dsmz.de/ if named species boundary is needed (record dDDH %).

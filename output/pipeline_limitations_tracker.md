@@ -92,4 +92,78 @@ Tracks real data issues, methodological limitations, and open caveats for every 
 
 ## Stage 0 Status: **COMPLETE (7 / 7 steps PASS)**
 
-Next stage to append: **Stage 1 (`01_genomes` — resolve 27 genomes)** *(pending)*.
+---
+
+## Stage 1 — Step 1.1: Genome Inventory & Exact Assembly Statistics
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.1-1 | `mcj` name mismatch: KEGG list says `Methanothrix soehngenii` vs FASTA header `Methanosaeta concilii GP-6` | **RESOLVED** | Step 1.4 & 1.7 | Settled via NCBI+GTDB: `Methanosaeta concilii GP-6` is a heterotypic synonym of **`Methanothrix soehngenii`**. |
+| 1.1-2 | Typos in `Micro - organisms with KEGG Code.txt`: `Methanosarcina thermophile` (`mthr`), `Rhodoferax ferriducens` (`rfr`), `Clostridium Kluyveri` (`ckl`), plus file code `refr_genome.fna` vs `rfr` | **RESOLVED** | Step 1.7 | Reconciled in `step07_master_genome_inventory.tsv` (27 unique codes & names). |
+| 1.1-3 | Minor IUPAC ambiguous bases (non-ACGT, non-N): `son` (8 bases), `mthr` (2 bases) | **Minor** | Stage 2 | Normal in NCBI complete genomes; verify Bakta/Prodigal handle them cleanly. |
+| 1.1-4 | Used stdlib Python instead of `seqkit stats` (`seqkit` not installed locally) | **RESOLVED** | Step 1.2 | Cross-checked all 189 numeric metrics against official QUAST `5.3.0`: **0 mismatches**. |
+
+---
+
+## Stage 1 — Step 1.2: Assembly Quality (QUAST `5.3.0`)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.2-1 | Run reference-free (no `-r` reference genome), so misassembly/genome-fraction metrics are not computed | **No (by design)** | n/a | Standard QC for known complete genomes; completeness & contamination checked in Step 1.3 (CheckM2) and identity checked in Step 1.4–1.5. |
+| 1.2-2 | `--no-plots --no-icarus --no-krona` and default (no `--gene-finding`) skipped PNG plots and QUAST gene counts | **Minor** | Step 1.3 & Stage 2 | `report.html` + full TSV saved; coding sequences predicted in Step 1.3 (Prodigal) and Stage 2 (Bakta/Prodigal). |
+| 1.2-3 | QUAST `5.3.0` emitted harmless Python `3.13` regex `SyntaxWarning`s on stderr (`\w`, `\d`) | **Minor** | n/a | Cosmetic upstream warning; exit code `0`, `0` QUAST warnings/errors, exact match to Step 1.1. |
+| 1.2-4 | QUAST counts non-ACGT ambiguous bases in `# N's per 100 kbp` (`mthr = 0.06`, `son = 0.16`) | **No (by design)** | Documented | Matches Step 1.1 exact counts (`mthr = 2`, `son = 8`; `0` literal `N` bases across all 27 genomes). |
+
+---
+
+## Stage 1 — Step 1.3: Completeness & Contamination (CheckM2 `1.1.0`)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.3-1 | `sfu_genome` (*Syntrophobacter fumaroxidans*) scored **4.99%** contamination (0.01% under `<5.0%` bar) using `Gradient Boost (General Model)` | **RESOLVED (verified)** | Step 1.4 | GTDB's own published CheckM2 score for official type strain `GCF_000014965.1` is **`99.15% / 4.92%` (`General` model)** — confirms local run and rules out container error. |
+| 1.3-2 | Biocontainer `checkm2:1.1.0--pyhdfd78af_3` logged `sklearn 1.9.1 vs 1.6.1` `InconsistentVersionWarning` (`MinMaxScaler`) | **RESOLVED (verified)** | Step 1.4 | All 27 local CheckM2 scores match GTDB published CheckM2 scores closely (e.g., `mba` 99.88/0.94 vs 99.88/0.94; `sfu` 99.15/4.99 vs 99.15/4.92). |
+| 1.3-3 | Slow runtime (~30 min) under `amd64` Docker emulation with `--threads 2 --lowmem` | **Minor** | Future runs | CheckM2 DB (`databases/checkm2/`, MD5 verified) is cached locally; no re-download needed. Native `arm64` or Galaxy runs faster if ever re-run. |
+
+---
+
+## Stage 1 — Step 1.4: Taxonomy & Domain Placement (NCBI E-utilities + GTDB REST API)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.4-1 | Accession-based lookup via NCBI E-utilities + GTDB REST API (exact `0 bp` match on all 27/27 deposits) rather than sequence-based `gtdbtk classify_wf` (~100+ GB DB) | **Partially** | Optional Galaxy | Full sequence-based `gtdbtk classify_wf` on Galaxy/KBase can be run anytime and dropped into `stages/01_genomes/raw-data/` for secondary confirmation. |
+| 1.4-2 | GTDB `/metadata/version` returned empty/404, so exact GTDB release tag was logged as `unknown` in `step04_gtdb_api_audit.txt` | **Minor** | Optional | API query timestamp (`UTC`) and all raw JSON responses are cached in `raw-data/gtdb_ncbi_cache/` for exact replay. |
+| 1.4-3 | GTDB reclassifies **`ppu`** (KT2440) as `s__Aquipseudomonas alloputida`, **`smar`** (SM39) as `s__Serratia sarumanii`, and splits **`ckl`** into `s__Clostridium_B kluyveri` | **No (by design)** | Documented | Standard NCBI/literature names kept in `canonical_organism_name`; GTDB taxonomy preserved alongside in `gtdb_species` & `gtdb_taxonomy`. |
+
+---
+
+## Stage 1 — Step 1.5: Average Nucleotide Identity (FastANI `1.34`)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.5-1 | FastANI Docker alignment was run on the **5 non-representative** genomes (`mfi`, `mth`, `pae`, `ppu`, `smar`) plus **`metz` vs `mth`** (`6` pairs); the other **21** genomes are already the GTDB species representative itself (`100%` self-rep) | **No (by design)** | Documented | Comparing a type-strain representative against itself gives `100%`; `swo` is `is_rep=True` + NCBI type material. All 5 non-reps scored **`98.41%–99.96%`**. |
+| 1.5-2 | **`ppu`** (`99.70%`) and **`smar`** (`98.64%`) were compared against their **GTDB species representatives** (`s__Aquipseudomonas alloputida`, `s__Serratia sarumanii`), **not** legacy NCBI *P. putida* / *S. marcescens* type strains | **Yes (optional)** | Optional check | Reflects modern GTDB species clusters; if citing traditional names in Stage 12, mention GTDB reclassification explicitly. |
+| 1.5-3 | **`metz`** vs `mth` returned `NA_BELOW_80` (FastANI does not output numerical ANI below `~80%`) | **Yes (optional)** | Step 1.6 (TYGS) | Confirms `metz` is clearly distinct from *M. thermautotrophicus* (`<80%` ANI); flagged for TYGS dDDH. |
+
+---
+
+## Stage 1 — Step 1.6: Digital DNA–DNA Hybridisation (TYGS)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.6-1 | **TYGS web check not yet executed** for **`metz`** (*Methanothermobacter* sp. MT-2, unnamed GTDB cluster `s__Methanothermobacter_A sp003584625`) | **Yes (optional)** | Manual web (`tygs.dsmz.de`) | Listed honestly in `step06_tygs_candidates.tsv` (`PENDING_TYGS_WEB`); no dDDH value fabricated. Upload `metz_genome.fna` if a formal species boundary is needed. |
+
+---
+
+## Stage 1 — Step 1.7: Reconciled Master Genome Inventory
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 1.7-1 | Mixed nomenclature policy: `mcj` uses GTDB/NCBI *Methanothrix soehngenii*, whereas `ppu`/`smar`/`ckl` keep traditional NCBI/literature binomials with GTDB names in `gtdb_species` | **No (by design)** | Documented | Both names (`canonical_organism_name` and `gtdb_species`) sit side by side in `step07_master_genome_inventory.tsv` for transparency. |
+| 1.7-2 | Local `.fna` files remain gitignored (`raw-data/genome_data/` and `stages/01_genomes/raw-data/genome_data/`), so Git clones rely on `SHA256SUMS.txt` / NCBI accessions to re-fetch | **No (by design)** | Documented | All 27 exact NCBI assembly accessions (`GCF_`/`GCA_`) and SHA-256 checksums are tracked in Git. |
+| 1.7-3 | `sfu` (`4.99%` contam) and `metz` (unnamed species, `PENDING_TYGS_WEB`) are carried forward with flags rather than dropped | **Yes** | Stages 2, 4, 12 | Both are complete 1-contig assemblies (`sfu` is the official type strain, confirmed by GTDB CheckM2 `4.92%`); flags remain visible in downstream tables. |
+
+---
+
+## Stage 1 Status: **COMPLETE (7 / 7 steps logged; `metz` flagged for optional TYGS)**
+
+Next stage to append: **Stage 2 (`02_capability` — annotation, KofamScan, capability matrix, `C_m`, Stop-check A)** *(pending)*.

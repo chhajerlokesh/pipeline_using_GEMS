@@ -311,7 +311,7 @@ flowchart TD
         O07_3["analysis/step07_stage0_completion_audit.txt (STAGE 0: COMPLETE - PASS)"]
     end
 
-    NEXT07["NEXT STAGE: Stage 1 (Resolve 27 genomes: QC, completeness, GTDB-Tk, FastANI, TYGS, names)"]
+    NEXT07["Proceed to Stage 1 (Resolve 27 genomes)"]
 
     S07_TITLE --> I07_1
     S07_TITLE --> I07_2
@@ -324,6 +324,180 @@ flowchart TD
     P07_3 --> O07_3
     O07_1 --> NEXT07
     O07_3 --> NEXT07
+```
+
+---
+
+## Stage 1 — Step 1.1: Genome Inventory & Exact Assembly Statistics
+
+```mermaid
+flowchart TD
+    S11_TITLE["STAGE 1 - STEP 1.1: Genome Inventory and Assembly Stats (27 Genomes)"]
+
+    subgraph IN11 ["INPUTS (stages/01_genomes/raw-data/)"]
+        I11_1["genome_data/*.fna (27 complete/near-complete FASTA files, 36 contigs)"]
+        I11_2["Micro - organisms with KEGG Code.txt (27 code-to-name rows)"]
+    end
+
+    subgraph DO11 ["WHAT WAS DONE (code/stage01/stage01_step01_inventory.py)"]
+        P11_1["1. Parse all 27 FASTA files and 36 contigs (headers, accessions, lengths)"]
+        P11_2["2. Compute exact total bp/Mb, N50, L50, N90, GC%, N-count, and IUPAC ambiguous bases"]
+        P11_3["3. Cross-check codes and names against KEGG code list (map refr -> rfr)"]
+        P11_4["4. Flag name mismatches, typos, and ambiguous bases for Step 1.7"]
+    end
+
+    subgraph OUT11 ["OUTPUTS (stages/01_genomes/)"]
+        O11_1["output/step01_genome_inventory.tsv (27 rows, exact stats + flags)"]
+        O11_2["output/step01_contig_headers.tsv (36 per-contig rows)"]
+        O11_3["output/step01_genome_inventory.md (human-readable table)"]
+        O11_4["analysis/step01_inventory_audit.txt (COMPLETE - PASS)"]
+    end
+
+    NEXT11["Proceed to Step 1.2 (official QUAST 5.3.0)"]
+
+    S11_TITLE --> I11_1
+    S11_TITLE --> I11_2
+    I11_1 --> P11_1
+    I11_2 --> P11_3
+    P11_1 --> P11_2
+    P11_2 --> P11_3
+    P11_3 --> P11_4
+    P11_4 --> O11_1
+    P11_4 --> O11_2
+    P11_4 --> O11_3
+    P11_4 --> O11_4
+    O11_1 --> NEXT11
+    O11_4 --> NEXT11
+```
+
+---
+
+## Stage 1 — Step 1.2: Assembly Quality (Official QUAST 5.3.0)
+
+```mermaid
+flowchart TD
+    S12_TITLE["STAGE 1 - STEP 1.2: Assembly Quality (QUAST 5.3.0 via Docker)"]
+
+    subgraph IN12 ["INPUTS"]
+        I12_1["stages/01_genomes/raw-data/genome_data/*.fna (27 FASTAs)"]
+        I12_2["Container: quay.io/biocontainers/quast:5.3.0--py313pl5321h5ca1c30_2"]
+    end
+
+    subgraph DO12 ["WHAT WAS DONE (code/stage01/stage01_step02_quast.sh)"]
+        P12_1["1. Run quast.py --threads 4 across all 27 FASTA assemblies (5.5 s, 0 warnings, 0 errors)"]
+        P12_2["2. Cross-check 189 numeric metrics (27 x 7) against Step 1.1: 0 mismatches"]
+    end
+
+    subgraph OUT12 ["OUTPUTS (stages/01_genomes/)"]
+        O12_1["output/step02_quast/transposed_report.tsv and report.tsv"]
+        O12_2["output/step02_quast/report.html and quast.log"]
+        O12_3["analysis/step02_quast_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT12["Proceed to Step 1.3 (CheckM2 1.1.0)"]
+
+    S12_TITLE --> I12_1
+    S12_TITLE --> I12_2
+    I12_1 --> P12_1
+    I12_2 --> P12_1
+    P12_1 --> P12_2
+    P12_2 --> O12_1
+    P12_2 --> O12_2
+    P12_2 --> O12_3
+    O12_1 --> NEXT12
+    O12_3 --> NEXT12
+```
+
+---
+
+## Stage 1 — Step 1.3: Completeness & Contamination (CheckM2 1.1.0)
+
+```mermaid
+flowchart TD
+    S13_TITLE["STAGE 1 - STEP 1.3: CheckM2 1.1.0 Quality Check (27/27 PASS)"]
+
+    subgraph IN13 ["INPUTS"]
+        I13_1["stages/01_genomes/raw-data/genome_data/*.fna (27 FASTAs)"]
+        I13_2["CheckM2 UniRef100 KO DB (databases/checkm2/, MD5 verified)"]
+        I13_3["Container: quay.io/biocontainers/checkm2:1.1.0--pyhdfd78af_3"]
+    end
+
+    subgraph DO13 ["WHAT WAS DONE (code/stage01/stage01_step03_checkm2.sh)"]
+        P13_1["1. Download + MD5 verify CheckM2 DB (gitignored databases/checkm2/)"]
+        P13_2["2. Run checkm2 predict --threads 2 --lowmem (~30 min under amd64 emulation)"]
+        P13_3["3. Merge Steps 1.1, 1.2, and 1.3 into one 27-row QC table and audit flags"]
+    end
+
+    subgraph OUT13 ["OUTPUTS (stages/01_genomes/)"]
+        O13_1["output/step03_checkm2/quality_report.tsv (99.02-100.00% comp, 0.00-4.99% contam)"]
+        O13_2["output/step03_qc_merged.tsv and step03_qc_merged.md (27/27 PASS; 1 borderline sfu 4.99%)"]
+        O13_3["analysis/step03_checkm2_audit.txt (PASS with caveats logged)"]
+    end
+
+    NEXT13["Proceed to Steps 1.4-1.7 (Taxonomy, FastANI, TYGS, Reconciliation)"]
+
+    S13_TITLE --> I13_1
+    S13_TITLE --> I13_2
+    S13_TITLE --> I13_3
+    I13_1 --> P13_1
+    I13_2 --> P13_1
+    I13_3 --> P13_1
+    P13_1 --> P13_2
+    P13_2 --> P13_3
+    P13_3 --> O13_1
+    P13_3 --> O13_2
+    P13_3 --> O13_3
+    O13_2 --> NEXT13
+    O13_3 --> NEXT13
+```
+
+---
+
+## Stage 1 — Steps 1.4–1.7: Taxonomy, FastANI, TYGS & Reconciliation (STAGE 1 COMPLETE)
+
+```mermaid
+flowchart TD
+    S17_TITLE["STAGE 1 - STEPS 1.4-1.7: Resolve Species and Lock Master 27-Row Inventory"]
+
+    subgraph IN17 ["INPUTS"]
+        I17_1["step03_qc_merged.tsv (Steps 1.1-1.3 QC table)"]
+        I17_2["NCBI E-utilities + GTDB REST API (cached JSONs)"]
+        I17_3["5 GTDB representative FASTAs + FastANI 1.34 Docker"]
+    end
+
+    subgraph DO17 ["WHAT WAS DONE (code/stage01/)"]
+        P17_1["1.4: Map 27/27 nuccore -> NCBI Assembly + GTDB taxonomy (15 Bacteria, 12 Archaea; 0 bp diff)"]
+        P17_2["1.5: FastANI 1.34 on 5 non-rep genomes (98.41-99.96% PASS) + metz vs mth (<80%)"]
+        P17_3["1.6: Flag metz (unnamed species cluster) honestly for TYGS web dDDH"]
+        P17_4["1.7: Lock 27 unique codes and names (refr->rfr, mcj, mthr, ckl, ppu/smar GTDB notes)"]
+    end
+
+    subgraph OUT17 ["OUTPUTS (stages/01_genomes/)"]
+        O17_1["output/step04_taxonomy_gtdb_ncbi.tsv and .md (cached API metadata)"]
+        O17_2["output/step05_fastani/fastani_results.tsv (FastANI 1.34)"]
+        O17_3["output/step06_tygs_candidates.tsv (metz flagged, no fabricated dDDH)"]
+        O17_4["output/step07_master_genome_inventory.tsv and .md (27-row master table)"]
+        O17_5["analysis/step07_stage1_completion_audit.txt (STAGE 1 COMPLETE - PASS)"]
+    end
+
+    NEXT17["NEXT STAGE: Stage 2 (Annotate genomes, capability matrix, carrier sets C_m, Stop-check A)"]
+
+    S17_TITLE --> I17_1
+    S17_TITLE --> I17_2
+    S17_TITLE --> I17_3
+    I17_1 --> P17_1
+    I17_2 --> P17_1
+    I17_3 --> P17_2
+    P17_1 --> P17_2
+    P17_2 --> P17_3
+    P17_3 --> P17_4
+    P17_4 --> O17_1
+    P17_4 --> O17_2
+    P17_4 --> O17_3
+    P17_4 --> O17_4
+    P17_4 --> O17_5
+    O17_4 --> NEXT17
+    O17_5 --> NEXT17
 ```
 
 ---
@@ -353,4 +527,16 @@ flowchart TD
 | **0.7** | **Inputs** | `step02_balanced_reactions.tsv` (`R07`–`R10`); `step06_module_table_with_rule_header.csv` (`M6a`, `M6b`) |
 | **0.7** | **Script** | `code/stage00/stage00_step07_transfer_scenarios.py` (Python stdlib only; full Stage 0 audit) |
 | **0.7** | **Outputs** | `step07_transfer_scenarios.tsv` & `.md`; `analysis/step07_stage0_completion_audit.txt` (**STAGE 0 COMPLETE — PASS**) |
-| **Next** | **Stage 1** | Resolve 27 genomes (`01_genomes`) |
+| **1.1** | **Inputs** | `stages/01_genomes/raw-data/genome_data/*.fna` (27 FASTAs, 36 contigs); `Micro - organisms with KEGG Code.txt` |
+| **1.1** | **Script** | `code/stage01/stage01_step01_inventory.py` (Python stdlib only; exact FASTA stats) |
+| **1.1** | **Outputs** | `step01_genome_inventory.tsv` (27 rows); `step01_contig_headers.tsv` (36 rows); `step01_genome_inventory.md`; `analysis/step01_inventory_audit.txt` (**PASS**) |
+| **1.2** | **Inputs** | 27 `.fna` files; pinned container `quay.io/biocontainers/quast:5.3.0--py313pl5321h5ca1c30_2` |
+| **1.2** | **Script** | `code/stage01/stage01_step02_quast.sh` |
+| **1.2** | **Outputs** | `output/step02_quast/transposed_report.tsv`, `report.tsv`, `report.html`, `quast.log`; `analysis/step02_quast_audit.txt` (**0 mismatches, PASS**) |
+| **1.3** | **Inputs** | 27 `.fna` files; CheckM2 DB (`databases/checkm2/`, MD5 verified); `checkm2:1.1.0--pyhdfd78af_3` |
+| **1.3** | **Script** | `code/stage01/stage01_step03_checkm2.sh` (`--threads 2 --lowmem`) |
+| **1.3** | **Outputs** | `output/step03_checkm2/quality_report.tsv`; `step03_qc_merged.tsv` & `.md`; `analysis/step03_checkm2_audit.txt` (**27/27 PASS, 1 borderline `sfu` 4.99%**) |
+| **1.4–1.7** | **Inputs** | `step03_qc_merged.tsv`; NCBI E-utilities + GTDB REST API; 5 GTDB rep FASTAs + `fastani:1.34--hb66fcc3_7` |
+| **1.4–1.7** | **Scripts** | `stage01_step04_gtdb_api.py`, `stage01_step05_fastani.sh`, `stage01_step07_reconcile.py` |
+| **1.4–1.7** | **Outputs** | `step04_taxonomy_gtdb_ncbi.tsv`, `step05_fastani/fastani_results.tsv`, `step06_tygs_candidates.tsv`, `step07_master_genome_inventory.tsv` & `.md`; `step07_stage1_completion_audit.txt` (**STAGE 1 COMPLETE — PASS**) |
+| **Next** | **Stage 2** | Annotate genomes, build capability matrix & carrier sets `C_m` (**Stop-check A**) |

@@ -1,0 +1,28 @@
+strain_code	fasta_file	primary_accession	fasta_organism_strain	contigs_quast	total_bp_quast	n50_bp_quast	gc_pct_quast	ns_per_100kbp_quast	completeness_pct	contamination_pct	checkm2_model	coding_density	cds_count	qc_status	step01_flags
+cgt	cgt_genome.fna	BA000036.3	Corynebacterium glutamicum ATCC 13032 DNA	1	3309401	3309401	53.81	0.00	100.00	0.25	Neural Network (Specific Model)	0.872	3071	PASS	none
+ckl	ckl_genome.fna	CP000673.1	Clostridium kluyveri DSM 555	2	4023800	3964618	32.04	0.00	100.00	0.66	Neural Network (Specific Model)	0.844	3973	PASS	none
+dpr	dpr_genome.fna	CP002364.1	Desulfobulbus propionicus DSM 2032	1	3851869	3851869	58.93	0.00	99.94	0.43	Neural Network (Specific Model)	0.887	3332	PASS	none
+dsy	dsy_genome.fna	CP001336.1	Desulfitobacterium hafniense DCB-2	1	5279134	5279134	47.54	0.00	100.00	1.19	Neural Network (Specific Model)	0.866	4924	PASS	none
+gme	gme_genome.fna	CP000148.1	Geobacter metallireducens GS-15	2	4011182	3997420	59.49	0.00	100.00	0.56	Neural Network (Specific Model)	0.906	3595	PASS	none
+gsu	gsu_genome.fna	AE017180.2	Geobacter sulfurreducens PCA	1	3814128	3814128	60.94	0.00	99.91	0.32	Neural Network (Specific Model)	0.908	3417	PASS	none
+mac	mac_genome.fna	AE010299.1	Methanosarcina acetivorans str. C2A	1	5751492	5751492	42.68	0.00	99.96	1.44	Neural Network (Specific Model)	0.752	4884	PASS	none
+mba	mba_genome.fna	CP009528.1	Methanosarcina barkeri MS	2	4574907	4533209	39.19	0.00	99.88	0.94	Neural Network (Specific Model)	0.718	3834	PASS	none
+mbg	mbg_genome.fna	HE964772.2	Methanoculleus bourgensis MS2T	1	2789774	2789774	60.64	0.00	99.91	0.54	Neural Network (Specific Model)	0.832	2674	PASS	none
+mcj	mcj_genome.fna	CP002565.1	Methanosaeta concilii GP-6	2	3026645	3008626	50.99	0.00	99.97	1.21	Neural Network (Specific Model)	0.862	3049	PASS	name_mismatch:list='Methanothrix soehngenii' vs fasta='Methanosaeta concilii GP-6'
+metz	metz_genome.fna	AP017647.1	Methanothermobacter sp. MT-2 DNA	1	1522738	1522738	39.78	0.00	99.95	0.00	Neural Network (Specific Model)	0.893	1596	PASS	none
+mfi	mfi_genome.fna	LN734822.1	Methanobacterium formicicum genome assembly isolate Mb9	1	2494510	2494510	41.14	0.00	99.95	0.50	Neural Network (Specific Model)	0.835	2417	PASS	none
+mhu	mhu_genome.fna	CP000254.1	Methanospirillum hungatei JF-1	1	3544738	3544738	45.15	0.00	99.96	1.88	Neural Network (Specific Model)	0.884	3415	PASS	none
+mma	mma_genome.fna	CP009512.1	Methanosarcina mazei S-6	1	4142816	4142816	41.42	0.00	99.97	2.17	Neural Network (Specific Model)	0.762	3558	PASS	none
+mmp	mmp_genome.fna	CP026606.1	Methanococcus maripaludis strain DSM 2067	1	1714918	1714918	32.92	0.00	99.72	0.21	Neural Network (Specific Model)	0.888	1819	PASS	none
+mth	mth_genome.fna	CP064324.1	Methanothermobacter thermautotrophicus strain Delta H	1	1751429	1751429	49.56	0.00	99.99	0.04	Neural Network (Specific Model)	0.898	1819	PASS	none
+mthr	mthr_genome.fna	CP009501.1	Methanosarcina thermophila TM-1	1	3127379	3127379	41.15	0.06	99.95	0.81	Neural Network (Specific Model)	0.755	2712	PASS	name_mismatch:list='Methanosarcina thermophile' vs fasta='Methanosarcina thermophila TM-1'; contains_ambig:2
+mvc	mvc_genome.fna	CP009520.1	Methanosarcina vacuolata Z-761	2	4563885	4505752	39.71	0.00	99.98	0.79	Neural Network (Specific Model)	0.729	3737	PASS	none
+pae	pae_genome.fna	AE004091.2	Pseudomonas aeruginosa PAO1	1	6264404	6264404	66.56	0.00	100.00	0.12	Neural Network (Specific Model)	0.897	5681	PASS	none
+ppu	ppu_genome.fna	CP169744.1	Pseudomonas putida KT2440	1	6185132	6185132	61.52	0.00	100.00	0.12	Neural Network (Specific Model)	0.886	5589	PASS	none
+pth	pth_genome.fna	AP009389.1	Pelotomaculum thermopropionicum SI DNA	1	3025375	3025375	52.96	0.00	100.00	1.24	Neural Network (Specific Model)	0.862	3001	PASS	none
+rfr	refr_genome.fna	CP000267.1	Rhodoferax ferrireducens T118	2	4969784	4712337	59.60	0.00	100.00	0.16	Neural Network (Specific Model)	0.899	4580	PASS	file_code_mapped:refr->rfr; name_mismatch:list='Rhodoferax ferriducens' vs fasta='Rhodoferax ferrireducens T118'
+sat	sat_genome.fna	CP000252.1	Syntrophus aciditrophicus SB	1	3179300	3179300	51.46	0.00	100.00	2.62	Neural Network (Specific Model)	0.863	2931	PASS	none
+sfu	sfu_genome.fna	CP000478.1	Syntrophobacter fumaroxidans MPOB	1	4990251	4990251	59.95	0.00	99.15	4.99	Gradient Boost (General Model)	0.827	4154	PASS_BORDERLINE	none
+smar	smar_genome.fna	AP013063.1	Serratia marcescens SM39 DNA	3	5326023	5225577	59.74	0.00	100.00	0.91	Neural Network (Specific Model)	0.872	4889	PASS	none
+son	son_genome.fna	AE014299.2	Shewanella oneidensis MR-1	2	5131424	4969811	45.89	0.16	100.00	0.45	Neural Network (Specific Model)	0.85	4595	PASS	contains_ambig:8
+swo	swo_genome.fna	CP000448.1	Syntrophomonas wolfei subsp. wolfei str. Goettingen G311	1	2936195	2936195	44.87	0.00	99.02	0.29	Neural Network (Specific Model)	0.844	2657	PASS	none

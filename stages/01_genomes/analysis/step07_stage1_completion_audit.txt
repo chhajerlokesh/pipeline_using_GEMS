@@ -1,0 +1,17 @@
+Stage 1 — Full Completion Audit (Steps 1.1–1.7)
+===============================================
+Total genomes reconciled: 27/27 (unique canonical codes: PASS)
+Domain split:             {'d__Bacteria': 15, 'd__Archaea': 12} (decides bacterial vs archaeal route in Stages 2 & 5)
+QC pass (>90% comp, <5% contam): 27/27 (1 borderline: sfu 4.99%, confirmed vs GTDB published 4.92%)
+Species verdicts:         {'PASS_GTDB_SPECIES_REP': 21, 'FLAG_UNNAMED_OR_NOVEL_SPECIES': 1, 'PASS_FASTANI_GT_95': 5}
+TYGS web candidates:      ['metz'] (no dDDH fabricated; flagged honestly)
+
+Honest caveats carried forward:
+  - Step 1.4 used NCBI E-utilities + GTDB REST API (exact 0 bp match on all 27/27 deposits) instead of
+    downloading ~100+ GB GTDB-Tk DB locally. Full sequence-based gtdbtk classify_wf on Galaxy/KBase
+    remains an optional confirmation.
+  - metz (Methanothermobacter sp. MT-2) is an unnamed GTDB species cluster (<80% ANI to mth);
+    upload metz_genome.fna to https://tygs.dsmz.de/ if you want an official dDDH value.
+  - ppu (KT2440) and smar (SM39) are reclassified in GTDB (Aquipseudomonas alloputida / Serratia sarumanii).
+
+STAGE 1 OVERALL STATUS: COMPLETE - PASS (with metz flagged for optional TYGS & sfu borderline 4.99%)

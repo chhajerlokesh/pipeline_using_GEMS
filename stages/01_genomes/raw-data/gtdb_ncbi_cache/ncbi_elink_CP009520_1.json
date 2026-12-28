@@ -1,0 +1,1 @@
+{"header":{"type":"elink","version":"0.3"},"linksets":[{"dbfrom":"nuccore","ids":["805391208"],"linksetdbs":[{"dbto":"assembly","linkname":"nuccore_assembly","links":["321001"]}]}]}

@@ -1,0 +1,5 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=assembly&id=34028&retmode=json",
+  "status": 200,
+  "retrieved_utc": "2026-12-28T07:25:28.550386+00:00"
+}

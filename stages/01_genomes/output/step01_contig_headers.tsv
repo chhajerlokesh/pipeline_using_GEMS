@@ -1,0 +1,37 @@
+strain_code	fasta_file	contig_index	accession	length_bp	gc_pct	n_count	other_ambig_count	header_raw
+cgt	cgt_genome.fna	1	BA000036.3	3309401	53.81	0	0	BA000036.3 Corynebacterium glutamicum ATCC 13032 DNA, complete genome
+ckl	ckl_genome.fna	1	CP000673.1	3964618	32.02	0	0	CP000673.1 Clostridium kluyveri DSM 555, complete genome
+ckl	ckl_genome.fna	2	CP000674.1	59182	33.372	0	0	CP000674.1 Clostridium kluyveri DSM 555 plasmid pCKL555A, complete sequence
+dpr	dpr_genome.fna	1	CP002364.1	3851869	58.928	0	0	CP002364.1 Desulfobulbus propionicus DSM 2032, complete genome
+dsy	dsy_genome.fna	1	CP001336.1	5279134	47.537	0	0	CP001336.1 Desulfitobacterium hafniense DCB-2, complete genome
+gme	gme_genome.fna	1	CP000148.1	3997420	59.51	0	0	CP000148.1 Geobacter metallireducens GS-15, complete genome
+gme	gme_genome.fna	2	CP000149.1	13762	52.478	0	0	CP000149.1 Geobacter metallireducens GS-15 plasmid, complete genome
+gsu	gsu_genome.fna	1	AE017180.2	3814128	60.937	0	0	AE017180.2 Geobacter sulfurreducens PCA, complete genome
+mac	mac_genome.fna	1	AE010299.1	5751492	42.681	0	0	AE010299.1 Methanosarcina acetivorans str. C2A, complete genome
+mba	mba_genome.fna	1	CP009528.1	4533209	39.225	0	0	CP009528.1 Methanosarcina barkeri MS, complete genome
+mba	mba_genome.fna	2	CP009527.1	41698	35.846	0	0	CP009527.1 Methanosarcina barkeri MS plasmid, complete sequence
+mbg	mbg_genome.fna	1	HE964772.2	2789774	60.64	0	0	HE964772.2 Methanoculleus bourgensis MS2T complete genome
+mcj	mcj_genome.fna	1	CP002565.1	3008626	51.03	0	0	CP002565.1 Methanosaeta concilii GP-6, complete genome
+mcj	mcj_genome.fna	2	CP002566.1	18019	43.881	0	0	CP002566.1 Methanosaeta concilii GP6 plasmid pGP6, complete sequence
+metz	metz_genome.fna	1	AP017647.1	1522738	39.778	0	0	AP017647.1 Methanothermobacter sp. MT-2 DNA, complete genome
+mfi	mfi_genome.fna	1	LN734822.1	2494510	41.144	0	0	LN734822.1 Methanobacterium formicicum genome assembly isolate Mb9, chromosome : I
+mhu	mhu_genome.fna	1	CP000254.1	3544738	45.149	0	0	CP000254.1 Methanospirillum hungatei JF-1, complete genome
+mma	mma_genome.fna	1	CP009512.1	4142816	41.421	0	0	CP009512.1 Methanosarcina mazei S-6, complete genome
+mmp	mmp_genome.fna	1	CP026606.1	1714918	32.918	0	0	CP026606.1 Methanococcus maripaludis strain DSM 2067 chromosome, complete genome
+mth	mth_genome.fna	1	CP064324.1	1751429	49.558	0	0	CP064324.1 Methanothermobacter thermautotrophicus strain Delta H chromosome, complete genome
+mthr	mthr_genome.fna	1	CP009501.1	3127379	41.15	0	2	CP009501.1 Methanosarcina thermophila TM-1, complete genome
+mvc	mvc_genome.fna	1	CP009520.1	4505752	39.78	0	0	CP009520.1 Methanosarcina vacuolata Z-761, complete genome
+mvc	mvc_genome.fna	2	CP009519.1	58133	34.543	0	0	CP009519.1 Methanosarcina vacuolata Z-761 plasmid, complete sequence
+pae	pae_genome.fna	1	AE004091.2	6264404	66.556	0	0	AE004091.2 Pseudomonas aeruginosa PAO1, complete genome
+ppu	ppu_genome.fna	1	CP169744.1	6185132	61.522	0	0	CP169744.1 Pseudomonas putida KT2440 chromosome, complete genome
+pth	pth_genome.fna	1	AP009389.1	3025375	52.961	0	0	AP009389.1 Pelotomaculum thermopropionicum SI DNA, complete genome
+rfr	refr_genome.fna	1	CP000267.1	4712337	59.879	0	0	CP000267.1 Rhodoferax ferrireducens T118, complete genome
+rfr	refr_genome.fna	2	CP000268.1	257447	54.41	0	0	CP000268.1 Rhodoferax ferrireducens T118 strain DSM 15236 plasmid unnamed1, complete sequence
+sat	sat_genome.fna	1	CP000252.1	3179300	51.46	0	0	CP000252.1 Syntrophus aciditrophicus SB, complete genome
+sfu	sfu_genome.fna	1	CP000478.1	4990251	59.949	0	0	CP000478.1 Syntrophobacter fumaroxidans MPOB, complete genome
+smar	smar_genome.fna	1	AP013063.1	5225577	59.817	0	0	AP013063.1 Serratia marcescens SM39 DNA, complete genome
+smar	smar_genome.fna	2	AP013064.1	41517	61.464	0	0	AP013064.1 Serratia marcescens SM39 plasmid pSMC1 DNA, complete genome
+smar	smar_genome.fna	3	AP013065.1	58929	51.898	0	0	AP013065.1 Serratia marcescens SM39 plasmid pSMC2 DNA, complete genome
+son	son_genome.fna	1	AE014299.2	4969811	45.961	0	8	AE014299.2 Shewanella oneidensis MR-1, complete genome
+son	son_genome.fna	2	AE014300.1	161613	43.688	0	0	AE014300.1 Shewanella oneidensis MR-1 megaplasmid, complete sequence
+swo	swo_genome.fna	1	CP000448.1	2936195	44.866	0	0	CP000448.1 Syntrophomonas wolfei subsp. wolfei str. Goettingen G311, complete genome

@@ -1,0 +1,14 @@
+Stage 1 — Step 1.4 NCBI + GTDB REST API Audit
+=============================================
+GTDB API version:     unknown
+Genomes queried:      27/27
+Found in GTDB API:    27/27
+Missing in GTDB API:  []
+Domain counts:        {'d__Bacteria': 15, 'd__Archaea': 12}
+Size mismatches:      []
+sfu CheckM2 cross-check: sfu local CheckM2=99.15%/4.99% vs GTDB published CheckM2=99.15%/4.92% (model=General)
+
+Note: Full sequence-based GTDB-Tk classify_wf on Galaxy/KBase can be dropped into
+  stages/01_genomes/raw-data/ later to confirm without downloading ~100 GB locally.
+
+OVERALL STATUS: PASS

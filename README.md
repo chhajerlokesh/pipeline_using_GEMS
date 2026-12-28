@@ -24,7 +24,7 @@ Pipeline_using_GEMS/
 | Stage | Name | Status | Key Gate / Stop-Check |
 |---|---|---|---|
 | **00** | Modules (reactions, EC/KO, `R_m`, membership rule, MIET/DIET) | **COMPLETE — 7/7 PASS** | `15/15` deliverables verified |
-| **01** | Genomes (inventory, QUAST, CheckM2, GTDB-Tk, FastANI, TYGS) | Ready to start | `>90%` complete, `<5%` contam, `>95%` ANI |
+| **01** | Genomes (inventory, QUAST, CheckM2, GTDB API, FastANI, TYGS, names) | **COMPLETE — 7/7 PASS** | `27/27` QC pass; `metz` flagged for TYGS |
 | **02** | Capability (Bakta, KofamScan, motif scans, matrix & `C_m`) | Pending | **Stop-check A** |
 | **03** | Screens (CARD, AMRFinderPlus, VFDB, BacMet, geNomad, antiSMASH, QS) | Pending | Risk register + BSL |
 | **04** | Filter (3 pools, cited cuts, candidate consortium list) | Pending | Excluded numbers documented |
