@@ -1,0 +1,7 @@
+strain_code	locus_tag	uniprot_acc	hit_count	database	top_target	eval	prob
+dsy	DHAF_RS16700	B8G2L5	3	afdb50	AF-W0EDE8-F1-model_v6 Uncharacterized protein	3.985e-09	1
+gme	GMET_RS02990	J7M081	5	afdb50	AF-A0A0B5BBW0-F1-model_v6 Cytochrome C	1.788e-50	1
+gme	GMET_RS03005	Q39Y30	5	afdb50	AF-Q39Y30-F1-model_v6 Cytochrome c	4.416e-78	1
+gme	GMET_RS04140	Q39XF5	5	afdb50	AF-A0A0C1TQG3-F1-model_v6 Cytochrome C	2.584e-17	1
+gme	GMET_RS04565	Q39X70	5	afdb50	AF-A0A212PHI6-F1-model_v6 Uncharacterized protein	6.35e-23	1
+gme	GMET_RS18335	Q39UH9	5	afdb50	AF-A0A9W6G254-F1-model_v6 Cytochrome c	5.879e-19	1

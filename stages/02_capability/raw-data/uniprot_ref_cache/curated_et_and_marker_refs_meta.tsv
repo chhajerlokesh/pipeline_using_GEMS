@@ -1,0 +1,88 @@
+ref_id	panel_group	panel_label	uniprot_acc	gene_name	length_aa	organism	protein_name
+DIET_CYT|OmcS_gsu|Q74A86|omcS	DIET_CYT	OmcS_gsu	Q74A86	omcS	432	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	C-type cytochrome OmcS
+DIET_CYT|OmcZ_gsu|Q74BG5|omcZ	DIET_CYT	OmcZ_gsu	Q74BG5	omcZ	473	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	Cytochrome c
+DIET_CYT|OmcE_gsu|Q74FJ0|omcE	DIET_CYT	OmcE_gsu	Q74FJ0	omcE	232	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	Cytochrome c
+DIET_CYT|OmcB_gsu|Q749K5|omcB	DIET_CYT	OmcB_gsu	Q749K5	omcB	744	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	C-type polyheme cytochrome OmcB
+DIET_CYT|PpcA_gsu|G5EBD6|ppcA	DIET_CYT	PpcA_gsu	G5EBD6	ppcA	91	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	Cytochrome c
+DIET_CYT|MacA_gsu|Q74FY6|macA	DIET_CYT	MacA_gsu	Q74FY6	macA	346	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	Cytochrome c peroxidase
+DIET_PILA|PilA_gsu|Q74D23|pilA-N	DIET_PILA	PilA_gsu	Q74D23	pilA-N	90	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	Geopilin domain 1 protein
+DIET_PILA|PilA_gsu|Q74D22|pilA-C	DIET_PILA	PilA_gsu	Q74D22	pilA-C	124	Geobacter sulfurreducens (strain ATCC 51573 / DSM 12127 / PCA)	Geopilin domain 2 protein
+DIET_PILA|PilA_gme|Q39VU1|pilA-N	DIET_PILA	PilA_gme	Q39VU1	pilA-N	69	Geobacter metallireducens (strain ATCC 53774 / DSM 7210 / GS-15)	Geopilin domain 1 protein
+DIET_PILA|PilA_gme|Q39VU0|pilA-C	DIET_PILA	PilA_gme	Q39VU0	pilA-C	113	Geobacter metallireducens (strain ATCC 53774 / DSM 7210 / GS-15)	Geopilin domain 2 protein
+DIET_CYT|MtrC_son|Q8EG34|mtrC	DIET_CYT	MtrC_son	Q8EG34	mtrC	671	Shewanella oneidensis (strain ATCC 700550 / JCM 31522 / CIP 106686 / LMG 19005 / NCIMB 14063 / MR-1)	Extracellular iron oxide respiratory system surface decaheme cytochrome c component MtrC
+DIET_CYT|MtrA_son|Q8EG35|mtrA	DIET_CYT	MtrA_son	Q8EG35	mtrA	333	Shewanella oneidensis (strain ATCC 700550 / JCM 31522 / CIP 106686 / LMG 19005 / NCIMB 14063 / MR-1)	Extracelllular iron oxide respiratory system periplasmic decaheme cytochrome c component MtrA
+DIET_CYT|MtrB_son|Q8CVD4|mtrB	DIET_CYT	MtrB_son	Q8CVD4	mtrB	697	Shewanella oneidensis (strain ATCC 700550 / JCM 31522 / CIP 106686 / LMG 19005 / NCIMB 14063 / MR-1)	Extracellular iron oxide respiratory system outer membrane component MtrB
+DIET_CYT|OmcA_son|Q8EG33|omcA	DIET_CYT	OmcA_son	Q8EG33	omcA	735	Shewanella oneidensis (strain ATCC 700550 / JCM 31522 / CIP 106686 / LMG 19005 / NCIMB 14063 / MR-1)	Extracelllular iron oxide respiratory system surface decaheme cytochrome c component OmcA
+DIET_CYT|CymA_son|Q8E8S0|cymA	DIET_CYT	CymA_son	Q8E8S0	cymA	187	Shewanella oneidensis (strain ATCC 700550 / JCM 31522 / CIP 106686 / LMG 19005 / NCIMB 14063 / MR-1)	Tetraheme c-type cytochrome CymA
+DIET_CYT|MmcA_mac|Q8TSY5|MmcA_mac	DIET_CYT	MmcA_mac	Q8TSY5	MmcA_mac	500	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Methanogenesis multiheme c-type cytochrome
+DIET_RNF|Rnf_mac|Q8TSY2|rnfG	DIET_RNF	Rnf_mac	Q8TSY2	rnfG	188	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Ion-translocating oxidoreductase complex subunit G
+DIET_RNF|Rnf_mac|Q8TSX9|rnfB	DIET_RNF	Rnf_mac	Q8TSX9	rnfB	264	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Ion-translocating oxidoreductase complex subunit B
+DIET_RNF|Rnf_mac|Q8TSY0|rnfA	DIET_RNF	Rnf_mac	Q8TSY0	rnfA	199	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Ion-translocating oxidoreductase complex subunit A
+DIET_RNF|Rnf_mac|Q8TSY1|rnfE	DIET_RNF	Rnf_mac	Q8TSY1	rnfE	213	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Ion-translocating oxidoreductase complex subunit E
+DIET_RNF|Rnf_mac|Q8TSY4|rnfC	DIET_RNF	Rnf_mac	Q8TSY4	rnfC	447	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Ion-translocating oxidoreductase complex subunit C
+DIET_RNF|Rnf_mac|Q8TSY3|rnfD	DIET_RNF	Rnf_mac	Q8TSY3	rnfD	288	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Ion-translocating oxidoreductase complex subunit D
+DIET_RNF|Rnf_ckl|A5N7N0|rnfB	DIET_RNF	Rnf_ckl	A5N7N0	rnfB	285	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Ion-translocating oxidoreductase complex subunit B
+DIET_RNF|Rnf_ckl|A5N7M9|rnfA	DIET_RNF	Rnf_ckl	A5N7M9	rnfA	193	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Ion-translocating oxidoreductase complex subunit A
+DIET_RNF|Rnf_ckl|A5N7M8|rnfE	DIET_RNF	Rnf_ckl	A5N7M8	rnfE	213	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Ion-translocating oxidoreductase complex subunit E
+DIET_RNF|Rnf_ckl|A5N7M7|rnfG	DIET_RNF	Rnf_ckl	A5N7M7	rnfG	182	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Ion-translocating oxidoreductase complex subunit G
+DIET_RNF|Rnf_ckl|A5N7M6|rnfD	DIET_RNF	Rnf_ckl	A5N7M6	rnfD	330	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Ion-translocating oxidoreductase complex subunit D
+DIET_RNF|Rnf_ckl|A5N7M5|rnfC	DIET_RNF	Rnf_ckl	A5N7M5	rnfC	452	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Ion-translocating oxidoreductase complex subunit C
+DIET_CYT|MtrA_mba|Q8TU03|mtrA	DIET_CYT	MtrA_mba	Q8TU03	mtrA	240	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Tetrahydromethanopterin S-methyltransferase subunit A
+M1_PROP|MmcT_2.1.3.1_pfr|Q70AC7|MmcT_2.1.3.1_pfr	M1_PROP	MmcT_2.1.3.1_pfr	Q70AC7	MmcT_2.1.3.1_pfr	505	Propionibacterium freudenreichii subsp. shermanii	Methylmalonyl-CoA carboxyltransferase 5S subunit
+M1_PROP|MmcT_2.1.3.1_pfr|Q8GBW6|MmcT_2.1.3.1_pfr	M1_PROP	MmcT_2.1.3.1_pfr	Q8GBW6	MmcT_2.1.3.1_pfr	524	Propionibacterium freudenreichii subsp. shermanii	Methylmalonyl-CoA carboxyltransferase 12S subunit
+M1_PROP|MmcT_2.1.3.1_pfr|P02904|MmcT_2.1.3.1_pfr	M1_PROP	MmcT_2.1.3.1_pfr	P02904	MmcT_2.1.3.1_pfr	123	Propionibacterium freudenreichii subsp. shermanii	Methylmalonyl-CoA carboxyltransferase 1.3S subunit
+M1_PROP|PccAB_6.4.1.3|Q5LUF3|pccA	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	681	Ruegeria pomeroyi (strain ATCC 700808 / DSM 15171 / DSS-3)	Propionyl-CoA carboxylase alpha chain
+M1_PROP|PccAB_6.4.1.3|Q168G2|pccB	M1_PROP	PccAB_6.4.1.3	Q168G2	pccB	510	Roseobacter denitrificans (strain ATCC 33942 / OCh 114)	Propionyl-CoA carboxylase beta chain
+M1_PROP|PccAB_6.4.1.3|P54541|yqjD	M1_PROP	PccAB_6.4.1.3	P54541	yqjD	507	Bacillus subtilis (strain 168)	Putative propionyl-CoA carboxylase beta chain
+M1_PROP|PccAB_6.4.1.3|P81185|PccAB_6.4.1.3	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	30	Myxococcus xanthus	Propionyl-CoA carboxylase alpha chain
+M1_PROP|MutAB_5.4.99.2|O86028|bhbA	M1_PROP	MutAB_5.4.99.2	O86028	bhbA	712	Rhizobium meliloti (strain 1021)	Methylmalonyl-CoA mutase
+M1_PROP|MutAB_5.4.99.2|P11653|mutB	M1_PROP	MutAB_5.4.99.2	P11653	mutB	728	Propionibacterium freudenreichii subsp. shermanii	Methylmalonyl-CoA mutase large subunit
+M1_PROP|MutAB_5.4.99.2|P27253|scpA	M1_PROP	MutAB_5.4.99.2	P27253	scpA	714	Escherichia coli (strain K12)	Methylmalonyl-CoA mutase
+M1_PROP|OadA_7.2.4.2|Q8XGX8|oadA1	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	591	Salmonella typhi	Oxaloacetate decarboxylase alpha chain
+M1_PROP|OadA_7.2.4.2|P13187|oadA	M1_PROP	OadA_7.2.4.2	P13187	oadA	596	Klebsiella pneumoniae	Oxaloacetate decarboxylase alpha chain
+M1_PROP|OadA_7.2.4.2|P13156|oadB	M1_PROP	OadA_7.2.4.2	P13156	oadB	433	Klebsiella pneumoniae	Oxaloacetate decarboxylase beta chain
+M1_PROP|Mdh_1.1.1.37|P61889|mdh	M1_PROP	Mdh_1.1.1.37	P61889	mdh	312	Escherichia coli (strain K12)	Malate dehydrogenase
+M1_PROP|Mdh_1.1.1.37|Q8NN33|mdh	M1_PROP	Mdh_1.1.1.37	Q8NN33	mdh	328	Corynebacterium glutamicum (strain ATCC 13032 / DSM 20300 / JCM 1318 / BCRC 11384 / CCUG 27702 / LMG 3730 / NBRC 12168 / NCIMB 10025 / NRRL B-2784 / 534)	Malate dehydrogenase
+M1_PROP|MaeA_1.1.1.38|P26616|maeA	M1_PROP	MaeA_1.1.1.38	P26616	maeA	565	Escherichia coli (strain K12)	NAD-dependent malic enzyme
+M1_PROP|MaeA_1.1.1.38|P45868|maeA	M1_PROP	MaeA_1.1.1.38	P45868	maeA	582	Bacillus subtilis (strain 168)	NAD-dependent malic enzyme 2
+M1_PROP|MaeB_1.1.1.40|O34962|ytsJ	M1_PROP	MaeB_1.1.1.40	O34962	ytsJ	410	Bacillus subtilis (strain 168)	Bifunctional malic/malolactic enzyme
+M1_PROP|MaeB_1.1.1.40|P76558|maeB	M1_PROP	MaeB_1.1.1.40	P76558	maeB	759	Escherichia coli (strain K12)	NADP-dependent malic enzyme
+M1_PROP|SucCD_6.2.1.5|P0AGE9|sucD	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	289	Escherichia coli (strain K12)	Succinate--CoA ligase [ADP-forming] subunit alpha
+M1_PROP|SucCD_6.2.1.5|P0A836|sucC	M1_PROP	SucCD_6.2.1.5	P0A836	sucC	388	Escherichia coli (strain K12)	Succinate--CoA ligase [ADP-forming] subunit beta
+M1_PROP|SdhAB_1.3.5.1|P07014|sdhB	M1_PROP	SdhAB_1.3.5.1	P07014	sdhB	238	Escherichia coli (strain K12)	Succinate dehydrogenase iron-sulfur subunit
+M1_PROP|SdhAB_1.3.5.1|P0AC41|sdhA	M1_PROP	SdhAB_1.3.5.1	P0AC41	sdhA	588	Escherichia coli (strain K12)	Succinate dehydrogenase flavoprotein subunit
+M2_BUTY|Hbd_K00074_1.1.1.157|P81343|hbd	M2_BUTY	Hbd_K00074_1.1.1.157	P81343	hbd	16	Clostridium pasteurianum	3-hydroxybutyryl-CoA dehydrogenase
+M2_BUTY|Hbd_K00074_1.1.1.157|P45364|hbd	M2_BUTY	Hbd_K00074_1.1.1.157	P45364	hbd	281	Clostridioides difficile	3-hydroxybutyryl-CoA dehydrogenase
+M2_BUTY|Bcd_1.3.8.1|A5N5C8|bcd	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	379	Clostridium kluyveri (strain ATCC 8527 / DSM 555 / NBRC 12016 / NCIMB 10680 / K1)	Bcd
+M2_BUTY|Thl_2.3.1.9|P45359|thlA	M2_BUTY	Thl_2.3.1.9	P45359	thlA	392	Clostridium acetobutylicum (strain ATCC 824 / DSM 792 / JCM 1419 / IAM 19013 / LMG 5710 / NBRC 13948 / NRRL B-527 / VKM B-1787 / 2291 / W)	Acetyl-CoA acetyltransferase
+M2_BUTY|Thl_2.3.1.9|Q18AR0|thlA	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	391	Clostridioides difficile (strain 630)	Acetyl-CoA acetyltransferase
+M3_ETOH|Adh_1.1.1.1|P0A9Q7|adhE	M3_ETOH	Adh_1.1.1.1	P0A9Q7	adhE	891	Escherichia coli (strain K12)	Bifunctional aldehyde-alcohol dehydrogenase AdhE
+M3_ETOH|Adh_1.1.1.1|P25437|frmA	M3_ETOH	Adh_1.1.1.1	P25437	frmA	369	Escherichia coli (strain K12)	S-(hydroxymethyl)glutathione dehydrogenase
+M3_ETOH|Ald_1.2.1.10|P0A9Q8|adhE	M3_ETOH	Ald_1.2.1.10	P0A9Q8	adhE	891	Escherichia coli O157:H7	Bifunctional aldehyde-alcohol dehydrogenase AdhE
+M3_ETOH|AckA_2.7.2.1|Q8TK19|ackA	M3_ETOH	AckA_2.7.2.1	Q8TK19	ackA	408	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Acetate kinase
+M3_ETOH|Pta_2.3.1.8|Q8TK18|pta	M3_ETOH	Pta_2.3.1.8	Q8TK18	pta	333	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Phosphate acetyltransferase
+M4_METH|McrABG_mth|O27233|mcrG	M4_METH	McrABG_mth	O27233	mcrG	249	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Methyl-coenzyme M reductase I subunit gamma
+M4_METH|McrABG_mth|O27236|mcrB	M4_METH	McrABG_mth	O27236	mcrB	443	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Methyl-coenzyme M reductase I subunit beta
+M4_METH|McrABG_mth|O27232|mcrA	M4_METH	McrABG_mth	O27232	mcrA	550	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Methyl-coenzyme M reductase subunit alpha
+M4_METH|McrABG_mac|Q8THH1|mcrA	M4_METH	McrABG_mac	Q8THH1	mcrA	570	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Methyl-coenzyme M reductase subunit alpha
+M4_METH|Ftr_mth|P21348|ftr	M4_METH	Ftr_mth	P21348	ftr	297	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Formylmethanofuran--tetrahydromethanopterin formyltransferase
+M4_METH|Mch_mth|O26867|mch	M4_METH	Mch_mth	O26867	mch	320	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Methenyltetrahydromethanopterin cyclohydrolase
+M4_METH|Mtd_mth|Q50501|mtd	M4_METH	Mtd_mth	Q50501	mtd	276	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	F420-dependent methylenetetrahydromethanopterin dehydrogenase
+M4_METH|Mer_mth|O27784|mer	M4_METH	Mer_mth	O27784	mer	321	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	5,10-methylenetetrahydromethanopterin reductase
+M4_METH|MtrAEH_mth|O27231|mtrE	M4_METH	MtrAEH_mth	O27231	mtrE	295	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Tetrahydromethanopterin S-methyltransferase subunit E
+M4_METH|MtrAEH_mth|O27224|mtrH	M4_METH	MtrAEH_mth	O27224	mtrH	310	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Tetrahydromethanopterin S-methyltransferase subunit H
+M4_METH|HdrABC_mth|O27434|hdrA	M4_METH	HdrABC_mth	O27434	hdrA	659	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	H(2):CoB-CoM heterodisulfide,ferredoxin reductase subunit A
+M4_METH|HdrABC_mth|O27906|hdrC	M4_METH	HdrABC_mth	O27906	hdrC	185	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	H(2):CoB-CoM heterodisulfide,ferredoxin reductase subunit C
+M4_METH|HdrABC_mth|O27907|hdrB	M4_METH	HdrABC_mth	O27907	hdrB	302	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	H(2):CoB-CoM heterodisulfide,ferredoxin reductase subunit B
+M4_METH|HdrDE_mac|Q8TSV8|hdrE	M4_METH	HdrDE_mac	Q8TSV8	hdrE	264	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Dihydromethanophenazine:CoB--CoM heterodisulfide reductase subunit E
+M4_METH|HdrDE_mac|Q8TSV7|hdrD	M4_METH	HdrDE_mac	Q8TSV7	hdrD	409	Methanosarcina acetivorans (strain ATCC 35395 / DSM 2834 / JCM 12185 / C2A)	Dihydromethanophenazine:CoB--CoM heterodisulfide reductase subunit D
+M4_METH|FrhAGB_mth|P19496|frhA	M4_METH	FrhAGB_mth	P19496	frhA	405	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Coenzyme F420 hydrogenase subunit alpha
+M4_METH|FrhAGB_mth|P19498|frhG	M4_METH	FrhAGB_mth	P19498	frhG	236	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Coenzyme F420 hydrogenase subunit gamma
+M4_METH|FrhAGB_mth|P19499|frhB	M4_METH	FrhAGB_mth	P19499	frhB	281	Methanothermobacter thermautotrophicus (strain ATCC 29096 / DSM 1053 / JCM 10044 / NBRC 100330 / Delta H)	Coenzyme F420 hydrogenase subunit beta
+M6a_MIET|FdhA_sfu|A0LE86|FdhA_sfu	M6a_MIET	FdhA_sfu	A0LE86	FdhA_sfu	195	Syntrophobacter fumaroxidans (strain DSM 10017 / MPOB)	Formate dehydrogenase
+M6a_MIET|FdhA_sfu|A0LHR4|FdhA_sfu	M6a_MIET	FdhA_sfu	A0LHR4	FdhA_sfu	816	Syntrophobacter fumaroxidans (strain DSM 10017 / MPOB)	Formate dehydrogenase, alpha subunit
+M6a_MIET|HyaAB_ecoli|P69739|hyaA	M6a_MIET	HyaAB_ecoli	P69739	hyaA	372	Escherichia coli (strain K12)	Hydrogenase-1 small chain
+M6a_MIET|HyaAB_ecoli|P0ACD8|hyaB	M6a_MIET	HyaAB_ecoli	P0ACD8	hyaB	597	Escherichia coli (strain K12)	Hydrogenase-1 large chain
+M7_QS|LasI_pae|P33883|lasI	M7_QS	LasI_pae	P33883	lasI	201	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	Acyl-homoserine-lactone synthase
+M7_QS|LasR_pae|P25084|lasR	M7_QS	LasR_pae	P25084	lasR	239	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	Transcriptional activator protein LasR
+M7_QS|AiiA_lactonase|P0CJ63|aiiA	M7_QS	AiiA_lactonase	P0CJ63	aiiA	250	Bacillus thuringiensis subsp. kurstaki	N-acyl homoserine lactonase AiiA

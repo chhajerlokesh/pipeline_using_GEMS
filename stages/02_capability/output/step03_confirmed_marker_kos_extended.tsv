@@ -1,0 +1,228 @@
+ko_id	symbol	kegg_name	ecs_in_ko	modules	marker_ids	origin	status
+K00001	ADH	alcohol dehydrogenase [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K00024	mdh	malate dehydrogenase [EC:1.1.1.37]	1.1.1.37	M1	M1_04	stage0_ec_link	CONFIRMED
+K00025	MDH1	malate dehydrogenase [EC:1.1.1.37]	1.1.1.37	M1	M1_04	stage0_ec_link	CONFIRMED
+K00026	MDH2	malate dehydrogenase [EC:1.1.1.37]	1.1.1.37	M1	M1_04	stage0_ec_link	CONFIRMED
+K00027	ME2, sfcA, maeA	malate dehydrogenase (oxaloacetate-decarboxylating) [EC:1.1.1.38]	1.1.1.38	M1	M1_04	stage0_ec_link	CONFIRMED
+K00121	frmA, ADH5, adhC	S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase [EC:1.1.1.284 1.1.1.1]	1.1.1.1;1.1.1.284	M3	M3_01	stage0_ec_link	CONFIRMED
+K00122	FDH	formate dehydrogenase [EC:1.17.1.9]	1.17.1.9	M6a	M6a_02;M6a_03	stage0_ec_link	CONFIRMED
+K00123	fdoG, fdhF, fdwA	formate dehydrogenase major subunit [EC:1.17.1.9]	1.17.1.9	M6a	M6a_02;M6a_03	stage0_ec_link	CONFIRMED
+K00126	fdsD	formate dehydrogenase subunit delta [EC:1.17.1.9]	1.17.1.9	M6a	M6a_02;M6a_03	stage0_ec_link	CONFIRMED
+K00128	ALDH	aldehyde dehydrogenase (NAD+) [EC:1.2.1.3]	1.2.1.3	M3	M3_02	stage0_ec_link	CONFIRMED
+K00132	E1.2.1.10	acetaldehyde dehydrogenase (acetylating) [EC:1.2.1.10]	1.2.1.10	M3	M3_02	stage0_ec_link	CONFIRMED
+K00149	ALDH9A1	aldehyde dehydrogenase family 9 member A1 [EC:1.2.1.47 1.2.1.3]	1.2.1.3;1.2.1.47	M3	M3_02	stage0_ec_link	CONFIRMED
+K00192	cdhA	anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit alpha [EC:1.2.7.4]	1.2.7.4	M3;M5	M3_03;M5_02	stage0_ec_link	CONFIRMED
+K00193	cdhC	acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit beta [EC:2.3.1.169]	2.3.1.169	M3;M5	M3_03;M5_02	stage0_ec_link	CONFIRMED
+K00194	cdhD, acsD	acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit delta [EC:2.1.1.245]	2.1.1.245	M3;M5	PDF_EXTRA:M3/M5 (cdhD)	pdf_stage2_table	CONFIRMED
+K00195	cdhB	anaerobic carbon-monoxide dehydrogenase, CODH/ACS complex subunit epsilon	none	M3;M5	PDF_EXTRA:M3/M5 (cdhB)	pdf_stage2_table	CONFIRMED
+K00196	cooF	anaerobic carbon-monoxide dehydrogenase iron sulfur subunit	none	M3;M5	PDF_EXTRA:M3/M5 (cdhA)	pdf_stage2_table	CONFIRMED
+K00197	cdhE, acsC	acetyl-CoA decarbonylase/synthase, CODH/ACS complex subunit gamma [EC:2.1.1.245]	2.1.1.245	M3;M5	PDF_EXTRA:M3/M5 (cdhC)	pdf_stage2_table	CONFIRMED
+K00198	cooS, acsA	anaerobic carbon-monoxide dehydrogenase catalytic subunit [EC:1.2.7.4]	1.2.7.4	M3;M5	M3_03;M5_02	stage0_ec_link	CONFIRMED
+K00200	fwdA, fmdA	formylmethanofuran dehydrogenase subunit A [EC:1.2.7.12]	1.2.7.12	M4	M4_01	stage0_ec_link	CONFIRMED
+K00201	fwdB, fmdB	formylmethanofuran dehydrogenase subunit B [EC:1.2.7.12]	1.2.7.12	M4	M4_01	stage0_ec_link	CONFIRMED
+K00202	fwdC, fmdC	formylmethanofuran dehydrogenase subunit C [EC:1.2.7.12]	1.2.7.12	M4	M4_01	stage0_ec_link	CONFIRMED
+K00203	fwdD, fmdD	formylmethanofuran dehydrogenase subunit D [EC:1.2.7.12]	1.2.7.12	M4	M4_01	stage0_ec_link	CONFIRMED
+K00233	frdA, fdrA	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1 7.1.1.12]	1.3.5.1;7.1.1.12	M1	M1_05	stage0_ec_link	CONFIRMED
+K00234	SDHA, SDH1	succinate dehydrogenase (ubiquinone) flavoprotein subunit [EC:1.3.5.1]	1.3.5.1	M1	M1_05	stage0_ec_link	CONFIRMED
+K00235	SDHB, SDH2	succinate dehydrogenase (ubiquinone) iron-sulfur subunit [EC:1.3.5.1]	1.3.5.1	M1	M1_05	stage0_ec_link	CONFIRMED
+K00239	sdhA, frdA	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	1.3.5.1	M1	M1_05	stage0_ec_link	CONFIRMED
+K00240	sdhB, frdB	succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1]	1.3.5.1	M1	M1_05	stage0_ec_link	CONFIRMED
+K00241	sdhC, frdC	succinate dehydrogenase cytochrome b subunit	none	M1	PDF_EXTRA:M1 (sdhC/frdC)	pdf_stage2_table	CONFIRMED
+K00242	sdhD, frdD	succinate dehydrogenase membrane anchor subunit	none	M1	PDF_EXTRA:M1 (sdhD/frdD)	pdf_stage2_table	CONFIRMED
+K00244	frdA	succinate dehydrogenase flavoprotein subunit [EC:1.3.5.1]	1.3.5.1	M1	M1_05	stage0_ec_link	CONFIRMED
+K00245	frdB	succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1]	1.3.5.1	M1	M1_05	stage0_ec_link	CONFIRMED
+K00248	ACADS, bcd	butyryl-CoA dehydrogenase [EC:1.3.8.1]	1.3.8.1	M2	M2_03	stage0_ec_link	CONFIRMED
+K00311	ETFDH	electron-transferring-flavoprotein dehydrogenase [EC:1.5.5.1]	1.5.5.1	M2	M2_04	stage0_ec_link	CONFIRMED
+K00319	mtd	methylenetetrahydromethanopterin dehydrogenase [EC:1.5.98.1]	1.5.98.1	M4	M4_04	stage0_ec_link	CONFIRMED
+K00320	mer	5,10-methylenetetrahydromethanopterin reductase [EC:1.5.98.2]	1.5.98.2	M4	M4_05	stage0_ec_link	CONFIRMED
+K00330	nuoA	NADH-quinone oxidoreductase subunit A [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00331	nuoB	NADH-quinone oxidoreductase subunit B [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00332	nuoC	NADH-quinone oxidoreductase subunit C [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00333	nuoD	NADH-quinone oxidoreductase subunit D [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00334	nuoE	NADH-quinone oxidoreductase subunit E [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00335	nuoF	NADH-quinone oxidoreductase subunit F [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00336	nuoG	NADH-quinone oxidoreductase subunit G [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00337	nuoH	NADH-quinone oxidoreductase subunit H [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00338	nuoI	NADH-quinone oxidoreductase subunit I [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00339	nuoJ	NADH-quinone oxidoreductase subunit J [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00340	nuoK	NADH-quinone oxidoreductase subunit K [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00341	nuoL	NADH-quinone oxidoreductase subunit L [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00342	nuoM	NADH-quinone oxidoreductase subunit M [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00343	nuoN	NADH-quinone oxidoreductase subunit N [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00399	mcrA	methyl-coenzyme M reductase alpha subunit [EC:2.8.4.1]	2.8.4.1	M4;M5	M4_06;M5_03	stage0_ec_link	CONFIRMED
+K00401	mcrB	methyl-coenzyme M reductase beta subunit [EC:2.8.4.1]	2.8.4.1	M4;M5	M4_06;M5_03	stage0_ec_link	CONFIRMED
+K00402	mcrG	methyl-coenzyme M reductase gamma subunit [EC:2.8.4.1]	2.8.4.1	M4;M5	M4_06;M5_03	stage0_ec_link	CONFIRMED
+K00411	UQCRFS1, RIP1, petA	ubiquinol-cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K00436	hoxH	NAD-reducing hydrogenase large subunit [EC:1.12.1.2]	1.12.1.2	M6a	PDF_EXTRA:M6a (hoxH)	pdf_stage2_table	CONFIRMED
+K00440	frhA	coenzyme F420 hydrogenase subunit alpha [EC:1.12.98.1]	1.12.98.1	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K00441	frhB	coenzyme F420 hydrogenase subunit beta [EC:1.12.98.1]	1.12.98.1	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K00442	frhD	coenzyme F420 hydrogenase subunit delta	none	M4	PDF_EXTRA:M4 (frhB)	pdf_stage2_table	CONFIRMED
+K00443	frhG	coenzyme F420 hydrogenase subunit gamma [EC:1.12.98.1]	1.12.98.1	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K00529	hcaD	3-phenylpropionate/trans-cinnamate dioxygenase ferredoxin reductase component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K00532	E1.12.7.2	ferredoxin hydrogenase [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K00533	E1.12.7.2L	ferredoxin hydrogenase large subunit [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K00534	E1.12.7.2S	ferredoxin hydrogenase small subunit [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K00577	mtrA	tetrahydromethanopterin S-methyltransferase subunit A [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00578	mtrB	tetrahydromethanopterin S-methyltransferase subunit B [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00579	mtrC	tetrahydromethanopterin S-methyltransferase subunit C [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00580	mtrD	tetrahydromethanopterin S-methyltransferase subunit D [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00581	mtrE	tetrahydromethanopterin S-methyltransferase subunit E [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00582	mtrF	tetrahydromethanopterin S-methyltransferase subunit F [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00583	mtrG	tetrahydromethanopterin S-methyltransferase subunit G [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00584	mtrH	tetrahydromethanopterin S-methyltransferase subunit H [EC:7.2.1.4]	7.2.1.4	M4;M5	M4_07;M5_04	stage0_ec_link	CONFIRMED
+K00625	pta	phosphate acetyltransferase [EC:2.3.1.8]	2.3.1.8	M2;M3;M5	M2_01;M3_05;M5_01	stage0_ec_link	CONFIRMED
+K00626	ACAT, atoB	acetyl-CoA C-acetyltransferase [EC:2.3.1.9]	2.3.1.9	M2	M2_02	stage0_ec_link	CONFIRMED
+K00672	ftr	formylmethanofuran--tetrahydromethanopterin N-formyltransferase [EC:2.3.1.101]	2.3.1.101	M4	M4_02	stage0_ec_link	CONFIRMED
+K00925	ackA	acetate kinase [EC:2.7.2.1]	2.7.2.1	M2;M3;M5	M2_01;M3_05;M5_01	stage0_ec_link	CONFIRMED
+K01034	atoD	acetate CoA/acetoacetate CoA-transferase alpha subunit [EC:2.8.3.8 2.8.3.9]	2.8.3.8;2.8.3.9	M2	M2_01	stage0_ec_link	CONFIRMED
+K01035	atoA	acetate CoA/acetoacetate CoA-transferase beta subunit [EC:2.8.3.8 2.8.3.9]	2.8.3.8;2.8.3.9	M2	M2_01	stage0_ec_link	CONFIRMED
+K01499	mch	methenyltetrahydromethanopterin cyclohydrolase [EC:3.5.4.27]	3.5.4.27	M4	M4_03	stage0_ec_link	CONFIRMED
+K01571	oadA	oxaloacetate decarboxylase (Na+ extruding) subunit alpha [EC:7.2.4.2]	7.2.4.2	M1	M1_04	stage0_ec_link	CONFIRMED
+K01672	CA	carbonic anhydrase [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K01673	cynT, can	carbonic anhydrase [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K01674	cah	carbonic anhydrase [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K01743	cam	carbonic anhydrase [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K01847	MUT	methylmalonyl-CoA mutase [EC:5.4.99.2]	5.4.99.2	M1	M1_02	stage0_ec_link	CONFIRMED
+K01848	E5.4.99.2A, mcmA1	methylmalonyl-CoA mutase, N-terminal domain [EC:5.4.99.2]	5.4.99.2	M1	M1_02	stage0_ec_link	CONFIRMED
+K01849	E5.4.99.2B, mcmA2	methylmalonyl-CoA mutase, C-terminal domain [EC:5.4.99.2]	5.4.99.2	M1	M1_02	stage0_ec_link	CONFIRMED
+K01895	ACSS1_2, acs	acetyl-CoA synthetase [EC:6.2.1.1]	6.2.1.1	M5	M5_01	stage0_ec_link	CONFIRMED
+K01899	LSC1	succinyl-CoA synthetase alpha subunit [EC:6.2.1.4 6.2.1.5]	6.2.1.4;6.2.1.5	M1	M1_03	stage0_ec_link	CONFIRMED
+K01900	LSC2	succinyl-CoA synthetase beta subunit [EC:6.2.1.4 6.2.1.5]	6.2.1.4;6.2.1.5	M1	M1_03	stage0_ec_link	CONFIRMED
+K01902	sucD	succinyl-CoA synthetase alpha subunit [EC:6.2.1.5]	6.2.1.5	M1	M1_03	stage0_ec_link	CONFIRMED
+K01903	sucC	succinyl-CoA synthetase beta subunit [EC:6.2.1.5]	6.2.1.5	M1	M1_03	stage0_ec_link	CONFIRMED
+K01913	AAE7, ACN1	acetate/butyrate---CoA ligase [EC:6.2.1.1 6.2.1.2]	6.2.1.1;6.2.1.2	M5	M5_01	stage0_ec_link	CONFIRMED
+K01964	K01964	acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3]	6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K01965	PCCA, pccA	propionyl-CoA carboxylase alpha subunit [EC:6.4.1.3]	6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K01966	PCCB, pccB	propionyl-CoA carboxylase beta subunit [EC:6.4.1.3 2.1.3.15]	2.1.3.15;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K02650	pilA	type IV pilus assembly protein PilA	none	M6b	PDF_EXTRA:M6b (pilA)	pdf_stage2_table	CONFIRMED
+K03388	hdrA2	heterodisulfide reductase subunit A2 [EC:1.8.7.3 1.8.98.4 1.8.98.5 1.8.98.6]	1.8.7.3;1.8.98.4;1.8.98.5;1.8.98.6	M4	PDF_EXTRA:M4 (hdrA)	pdf_stage2_table	CONFIRMED
+K03389	hdrB2	heterodisulfide reductase subunit B2 [EC:1.8.7.3 1.8.98.4 1.8.98.5 1.8.98.6]	1.8.7.3;1.8.98.4;1.8.98.5;1.8.98.6	M4	PDF_EXTRA:M4 (hdrB)	pdf_stage2_table	CONFIRMED
+K03390	hdrC2	heterodisulfide reductase subunit C2 [EC:1.8.7.3 1.8.98.4 1.8.98.5 1.8.98.6]	1.8.7.3;1.8.98.4;1.8.98.5;1.8.98.6	M4	PDF_EXTRA:M4 (hdrC)	pdf_stage2_table	CONFIRMED
+K03416	E2.1.3.1-5S	methylmalonyl-CoA carboxyltransferase 5S subunit [EC:2.1.3.1]	2.1.3.1	M1	M1_01	stage0_ec_link	CONFIRMED
+K03521	fixA, etfB	electron transfer flavoprotein beta subunit	none	M2	PDF_EXTRA:M2 (etfB)	pdf_stage2_table	CONFIRMED
+K03522	fixB, etfA	electron transfer flavoprotein alpha subunit	none	M2	PDF_EXTRA:M2 (etfA)	pdf_stage2_table	CONFIRMED
+K03612	rnfG	H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit G	none	M6b	PDF_EXTRA:M6b (rnfG)	pdf_stage2_table	CONFIRMED
+K03613	rnfE	H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit E	none	M6b	PDF_EXTRA:M6b (rnfE)	pdf_stage2_table	CONFIRMED
+K03614	rnfD	H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit D [EC:7.1.1.11 7.2.1.2]	7.1.1.11;7.2.1.2	M6b	M6b_01	stage0_ec_link	CONFIRMED
+K03615	rnfC	H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit C [EC:7.1.1.11 7.2.1.2]	7.1.1.11;7.2.1.2	M6b	M6b_01	stage0_ec_link	CONFIRMED
+K03616	rnfB	H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit B [EC:7.1.1.11 7.2.1.2]	7.1.1.11;7.2.1.2	M6b	M6b_01	stage0_ec_link	CONFIRMED
+K03617	rnfA	H+/Na+-translocating ferredoxin:NAD+ oxidoreductase subunit A	none	M6b	PDF_EXTRA:M6b (rnfA)	pdf_stage2_table	CONFIRMED
+K03738	aor	aldehyde:ferredoxin oxidoreductase [EC:1.2.7.5]	1.2.7.5	M3	M3_02	stage0_ec_link	CONFIRMED
+K03878	ND1	NADH-ubiquinone oxidoreductase chain 1 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03879	ND2	NADH-ubiquinone oxidoreductase chain 2 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03880	ND3	NADH-ubiquinone oxidoreductase chain 3 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03881	ND4	NADH-ubiquinone oxidoreductase chain 4 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03882	ND4L	NADH-ubiquinone oxidoreductase chain 4L [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03883	ND5	NADH-ubiquinone oxidoreductase chain 5 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03884	ND6	NADH-ubiquinone oxidoreductase chain 6 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03886	qcrA	quinol---cytochrome c reductase iron-sulfur subunit, bacillus type [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03887	qcrB	quinol---cytochrome c reductase cytochrome b subunit, bacillus type [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03888	qcrC	quinol---cytochrome c reductase cytochrome c subunit, bacillus type [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03889	qcrC	quinol---cytochrome-c reductase cytochrome c subunit [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03890	qcrA	quinol---cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03891	qcrB	quinol---cytochrome-c reductase cytochrome b subunit [EC:7.1.1.8]	7.1.1.8	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03934	NDUFS1	NADH dehydrogenase (ubiquinone) Fe-S protein 1 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03935	NDUFS2	NADH dehydrogenase (ubiquinone) Fe-S protein 2 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03936	NDUFS3	NADH dehydrogenase (ubiquinone) Fe-S protein 3 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03940	NDUFS7	NADH dehydrogenase (ubiquinone) Fe-S protein 7 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03941	NDUFS8	NADH dehydrogenase (ubiquinone) Fe-S protein 8 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03942	NDUFV1	NADH dehydrogenase (ubiquinone) flavoprotein 1 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K03943	NDUFV2	NADH dehydrogenase (ubiquinone) flavoprotein 2 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K04072	adhE	acetaldehyde dehydrogenase / alcohol dehydrogenase [EC:1.2.1.10 1.1.1.1]	1.1.1.1;1.2.1.10	M3	M3_01;M3_02	stage0_ec_link	CONFIRMED
+K04073	mhpF	acetaldehyde dehydrogenase [EC:1.2.1.10]	1.2.1.10	M3	M3_02	stage0_ec_link	CONFIRMED
+K05299	fdhA	formate dehydrogenase (NADP+) alpha subunit [EC:1.17.1.10]	1.17.1.10	M6a	M6a_02;M6a_03	stage0_ec_link	CONFIRMED
+K05572	ndhA	NAD(P)H-quinone oxidoreductase subunit 1 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05573	ndhB	NAD(P)H-quinone oxidoreductase subunit 2 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05574	ndhC	NAD(P)H-quinone oxidoreductase subunit 3 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05575	ndhD	NAD(P)H-quinone oxidoreductase subunit 4 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05576	ndhE	NAD(P)H-quinone oxidoreductase subunit 4L [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05577	ndhF	NAD(P)H-quinone oxidoreductase subunit 5 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05578	ndhG	NAD(P)H-quinone oxidoreductase subunit 6 [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05579	ndhH	NAD(P)H-quinone oxidoreductase subunit H [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05580	ndhI	NAD(P)H-quinone oxidoreductase subunit I [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05581	ndhJ	NAD(P)H-quinone oxidoreductase subunit J [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05582	ndhK	NAD(P)H-quinone oxidoreductase subunit K [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05583	ndhL	NAD(P)H-quinone oxidoreductase subunit L [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05584	ndhM	NAD(P)H-quinone oxidoreductase subunit M [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05585	ndhN	NAD(P)H-quinone oxidoreductase subunit N [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05586	hoxE	bidirectional [NiFe] hydrogenase diaphorase subunit [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05587	hoxF	bidirectional [NiFe] hydrogenase diaphorase subunit [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K05588	hoxU	bidirectional [NiFe] hydrogenase diaphorase subunit [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K06281	hyaB, hybC	hydrogenase large subunit [EC:1.12.99.6]	1.12.99.6	M6a	PDF_EXTRA:M6a (hyaB/hydB uptake hyd)	pdf_stage2_table	CONFIRMED
+K06282	hyaA, hybO	hydrogenase small subunit [EC:1.12.99.6]	1.12.99.6	M6a	PDF_EXTRA:M6a (hyaA/hydA uptake hyd)	pdf_stage2_table	CONFIRMED
+K06441	E1.12.7.2G	ferredoxin hydrogenase gamma subunit [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K08264	hdrD	heterodisulfide reductase subunit D [EC:1.8.98.1]	1.8.98.1	M4	M4_08	stage0_ec_link	CONFIRMED
+K08265	hdrE	heterodisulfide reductase subunit E [EC:1.8.98.1]	1.8.98.1	M4	M4_08	stage0_ec_link	CONFIRMED
+K11261	fwdE, fmdE	formylmethanofuran dehydrogenase subunit E [EC:1.2.7.12]	1.2.7.12	M4	M4_01	stage0_ec_link	CONFIRMED
+K11263	bccA, pccA, accA3	acetyl-CoA/propionyl-CoA/long-chain acyl-CoA carboxylase, biotin carboxylase, biotin carboxyl carrier protein [EC:6.4.1.2 6.4.1.3 6.4.1.- 6.3.4.14]	6.3.4.14;6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K11440	gbsB	choline dehydrogenase [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K13060	lasI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K13061	rhlI, phzI, solI, cepI, tofI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K13062	ainS, luxM	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K13378	nuoCD	NADH-quinone oxidoreductase subunit C/D [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K13380	nuoBCD	NADH-quinone oxidoreductase subunit B/C/D [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K13788	pta	phosphate acetyltransferase [EC:2.3.1.8]	2.3.1.8	M2;M3;M5	M2_01;M3_05;M5_01	stage0_ec_link	CONFIRMED
+K13951	ADH1_7	alcohol dehydrogenase 1/7 [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K13952	ADH6	alcohol dehydrogenase 6 [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K13953	adhP	alcohol dehydrogenase, propanol-preferring [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K13954	yiaY	alcohol dehydrogenase [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K13980	ADH4	alcohol dehydrogenase 4 [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K14085	ALDH7A1	aldehyde dehydrogenase family 7 member A1 [EC:1.2.1.31 1.2.1.8 1.2.1.3]	1.2.1.3;1.2.1.31;1.2.1.8	M3	M3_02	stage0_ec_link	CONFIRMED
+K14138	acsB	acetyl-CoA synthase [EC:2.3.1.169]	2.3.1.169	M3;M5	M3_03;M5_02	stage0_ec_link	CONFIRMED
+K15022	fdhB	formate dehydrogenase (NADP+) beta subunit [EC:1.17.1.10]	1.17.1.10	M6a	M6a_02;M6a_03	stage0_ec_link	CONFIRMED
+K15024	K15024	putative phosphotransacetylase [EC:2.3.1.8]	2.3.1.8	M2;M3;M5	M2_01;M3_05;M5_01	stage0_ec_link	CONFIRMED
+K15036	K15036	acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3 2.1.3.15]	2.1.3.15;6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K15052	K15052	propionyl-CoA carboxylase [EC:6.4.1.3 2.1.3.15]	2.1.3.15;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K15758	xylA	toluene methyl-monooxygenase electron transfer component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K15765	tmoF, tbuC, touF	toluene monooxygenase electron transfer component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K15863	nuoLM	NADH-quinone oxidoreductase subunit L/M [EC:7.1.1.2]	7.1.1.2	M6b	M6b_02	stage0_ec_link	CONFIRMED
+K17489	E2.1.3.1-12S	methylmalonyl-CoA carboxyltransferase 12S subunit [EC:2.1.3.1]	2.1.3.1	M1	M1_01	stage0_ec_link	CONFIRMED
+K17490	E2.1.3.1-1.3S	methylmalonyl-CoA carboxyltransferase 1.3S subunit [EC:2.1.3.1]	2.1.3.1	M1	M1_01	stage0_ec_link	CONFIRMED
+K17992	hndB	NADP-reducing hydrogenase subunit HndB [EC:1.12.1.3]	1.12.1.3	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K17993	hydA	sulfhydrogenase subunit alpha [EC:1.12.1.3 1.12.1.5]	1.12.1.3;1.12.1.5	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K17994	hydD	sulfhydrogenase subunit delta [EC:1.12.1.3 1.12.1.5]	1.12.1.3;1.12.1.5	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18016	mbhL	membrane-bound hydrogenase subunit alpha [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18017	mbhK	membrane-bound hydrogenase subunit beta [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18023	mbhJ	membrane-bound hydrogenase subunit mbhJ [EC:1.12.7.2]	1.12.7.2	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18088	bphAd, bphA4, bphG	biphenyl 2,3-dioxygenase ferredoxin reductase component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K18090	todA, tcbAd	benzene/toluene/chlorobenzene dioxygenase ferredoxin reductase component [EC:1.18.1.3 1.18.1.-]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K18227	cmtAa	p-cumate 2,3-dioxygenase ferredoxin reductase component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K18245	CA2	carbonic anhydrase 2 [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K18246	CA4	carbonic anhydrase 4 [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K18254	phtAd	phthalate 3,4-dioxygenase ferredoxin reductase component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K18293	cymAb	p-cymene methyl-monooxygenase electron transfer component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K18330	hndA	NADP-reducing hydrogenase subunit HndA [EC:1.12.1.3]	1.12.1.3	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18331	hndC	NADP-reducing hydrogenase subunit HndC [EC:1.12.1.3]	1.12.1.3	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18332	hndD	NADP-reducing hydrogenase subunit HndD [EC:1.12.1.3]	1.12.1.3	M6a	M6a_01;M6a_03	stage0_ec_link	CONFIRMED
+K18366	bphJ, xylQ, nahO, tesF	acetaldehyde/propanal dehydrogenase [EC:1.2.1.10 1.2.1.87]	1.2.1.10;1.2.1.87	M3	M3_02	stage0_ec_link	CONFIRMED
+K18472	accD6	acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit [EC:6.4.1.2 6.4.1.3 2.1.3.15]	2.1.3.15;6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K18603	K18603	acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3]	6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K18604	K18604	acetyl-CoA/propionyl-CoA carboxylase [EC:6.4.1.2 6.4.1.3 2.1.3.15]	2.1.3.15;6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K18857	ADH1	alcohol dehydrogenase class-P [EC:1.1.1.1]	1.1.1.1	M3	M3_01	stage0_ec_link	CONFIRMED
+K19312	pccB	acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit [EC:6.4.1.2 6.4.1.3 2.1.3.15]	2.1.3.15;6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K19709	ydiF	acetate CoA-transferase [EC:2.8.3.8]	2.8.3.8	M2	M2_01	stage0_ec_link	CONFIRMED
+K20248	cinI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K20249	raiI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K20250	cciI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K20809	cbdC	2-halobenzoate 1,2-dioxygenase electron transfer component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K22362	amoF	alkene monooxygenase ferredoxin reductase component [EC:1.18.1.3]	1.18.1.3	M6b	M6b_03	stage0_ec_link	CONFIRMED
+K22515	fdwB	formate dehydrogenase beta subunit [EC:1.17.1.9]	1.17.1.9	M6a	M6a_02;M6a_03	stage0_ec_link	CONFIRMED
+K22568	pccX	acetyl-CoA/propionyl-CoA carboxylase, PccX subunit [EC:6.4.1.2 6.4.1.3]	6.4.1.2;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K22954	luxI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K22955	traI, avsI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K22956	expI, esaI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K22957	cviI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K22968	sinI, avsI	acyl homoserine lactone synthase [EC:2.3.1.184]	2.3.1.184	M7	M7_01	stage0_ec_link	CONFIRMED
+K24907	DIP2A	disco-interacting protein 2 homolog A [EC:6.2.1.1]	6.2.1.1	M5	M5_01	stage0_ec_link	CONFIRMED
+K25995	frdB, fdrB	succinate dehydrogenase iron-sulfur subunit [EC:1.3.5.1 7.1.1.12]	1.3.5.1;7.1.1.12	M1	M1_05	stage0_ec_link	CONFIRMED
+K27094	accD5	propionyl-CoA/long-chain acyl-CoA carboxylase carboxyl transferase subunit [EC:6.4.1.3 6.4.1.- 2.1.3.15]	2.1.3.15;6.4.1.3	M1	M1_01	stage0_ec_link	CONFIRMED
+K28615	adh	alcohol / (R,R)-butanediol / aldehyde dehydrogenase [EC:1.1.1.1 1.1.1.4 1.2.1.3]	1.1.1.1;1.1.1.4;1.2.1.3	M3	M3_01;M3_02	stage0_ec_link	CONFIRMED
+K28955	csoS3	carbonic anhydrase [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K28956	E4.2.1.1	carbonic anhydrase [EC:4.2.1.1]	4.2.1.1	M3	M3_04	stage0_ec_link	CONFIRMED
+K01715	crt	short-chain-enoyl-CoA hydratase [EC:4.2.1.150]	4.2.1.150	M2	PDF_EXTRA:M2 (crotonase/enoyl-CoA hydratase)	pdf_stage2_deep_audit	CONFIRMED
+K00074	hbd, fadB, mmgB	3-hydroxybutyryl-CoA dehydrogenase [EC:1.1.1.157]	1.1.1.157	M2	PDF_EXTRA:M2 (hbd/3-hydroxybutyryl-CoA dehydrogenase)	pdf_stage2_deep_audit	CONFIRMED
+K00029	maeB	malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+) [EC:1.1.1.40]	1.1.1.40	M1	EXTRA_CHECK:M1_04 (maeB NADP-malic enzyme EC 1.1.1.40)	pdf_stage2_deep_audit	CONFIRMED
+K14110	ehbA	energy-converting hydrogenase B subunit A	none	M6a	PDF_EXTRA:M6a (ehbA energy-converting hydrogenase B)	pdf_stage2_deep_audit	CONFIRMED
+K18005	hoxF	[NiFe] hydrogenase diaphorase moiety large subunit [EC:1.12.1.2]	1.12.1.2	M6a	PDF_EXTRA:M6a (hoxF NAD-reducing hydrogenase)	pdf_stage2_deep_audit	CONFIRMED
+K07782	sdiA	LuxR family transcriptional regulator, quorum-sensing system regulator SdiA	none	M7	PDF_EXTRA:M7 (sdiA LuxR-family QS receptor)	pdf_stage2_deep_audit	CONFIRMED
+K18096	bjaI, rpaI, braI, rhiI	acyl-homoserine lactone synthase [EC:2.3.1.228 2.3.1.229 2.3.1.-]	2.3.1.228;2.3.1.229	M7	EXTRA_CHECK:M7 (bjaI/rpaI AHL synthase; verified != rhlR)	pdf_stage2_deep_audit	CONFIRMED

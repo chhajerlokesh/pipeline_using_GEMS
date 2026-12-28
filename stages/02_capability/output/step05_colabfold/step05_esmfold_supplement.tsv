@@ -1,0 +1,3 @@
+strain_code	locus_tag	protein_id	len_aa	status	mean_plddt	pdb_file	foldseek_top_hit
+dpr	DESPR_RS09490	WP_245529418.1	107	ESMFOLD_UNAVAILABLE:HTTPError	NA	NONE	NONE
+gme	GMET_RS18125	WP_049756788.1	251	ESMFOLD_UNAVAILABLE:HTTPError	NA	NONE	NONE

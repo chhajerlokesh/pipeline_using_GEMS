@@ -55,7 +55,7 @@
     "stage1_fastani_species_pct": 95.0,
     "stage2_full_carrier_score": 1.0,
     "stage2_partial_carrier_threshold": 0.67,
-    "stage2_m6a_rounding_policy": "TBD_before_stage_2_8 (|R_M6a|=3: 2/3=0.6667 is 0.0003 below 0.67)",
+    "stage2_m6a_rounding_policy": "strict_0.67_never_round_up (|R_M6a|=3: 2/3=0.6667 is 0.0033 below 0.67; verified 0 strains hit 2/3 in Step 2.8)",
     "stage4_reactor_ph_target": 7.0,
     "stage4_pool_a_temp_C": 35.0,
     "stage4_pool_a_temp_K": 308,

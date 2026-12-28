@@ -1,0 +1,28 @@
+strain_code	M1_01_diamond_2_1_3_1_verified	M1_01_diamond_candidate_unverified	M1_04_K00029_1_1_1_40_maeB	M2_K01715_crt_crotonase	M2_K00074_hbd	M6a_K14110_ehbA	M6a_K18005_hoxF	M6b_K02650_pilA	M6b_DIAMOND_DIET_homologs
+cgt	none	CGL_RS03530(acyl-CoA carboxylase subunit,50.8%),CGL_RS03535(acyl-CoA carboxylase subunit,49.9%)	none	none	cgR_0655(K00074)	none	none	none	none
+ckl	none	none	none	CKL_0454(K01715),CKL_2527(K01715)	CKL_0458(K00074)	none	none	CKL_1112(K02650),CKL_1207(K02650)	none
+dpr	none	DESPR_RS11830(acyl-CoA carboxylase subunit,51.2%),DESPR_RS14455(acyl-CoA carboxylase subunit,49.8%)	Despr_1999(K00029)	Despr_0732(K01715)	Despr_0734(K00074)	none	none	none	DESPR_RS07070(macA,56%),DESPR_RS10315(pilA-N,39%)
+dsy	none	none	none	DSY1709(K01715)	DSY1566(K00074),DSY1717(K00074),DSY2491(K00074)(+1more)	none	none	DSY2413(K02650)	none
+gme	none	none	Gmet_1637(K00029)	Gmet_1572(K01715),Gmet_1575(K01715),Gmet_1716(K01715)(+2more)	Gmet_1717(K00074),Gmet_2072(K00074),Gmet_2203(K00074)(+1more)	none	none	Gmet_1399(K02650)	GMET_RS18295(pilA-C,100%),GMET_RS19160(pilA-N,100%),GMET_RS19160(pilA-N,79%),GMET_RS09295(ppcA,54%),GMET_RS01675(ppcA,58%),GMET_RS14535(omcE,44%)(+6more)
+gsu	none	none	GSU1700(K00029)	GSU1377(K01715)	none	none	none	GSU1496(K02650)	GS_RS01810(ppcA,76%),GS_RS01815(ppcA,59%),GS_RS02330(macA,100%),GS_RS03045(ppcA,100%),GS_RS03075(omcE,100%),GS_RS03500(omcS,55%)(+15more)
+mac	none	none	none	none	none	none	none	none	MA_RS03460(MmcA_mac,100%)
+mba	none	none	none	none	none	none	none	none	none
+mbg	none	none	none	none	none	none	none	none	none
+mcj	none	none	none	none	none	none	none	none	none
+metz	none	none	none	none	none	METMT2_1254(K14110)	none	none	none
+mfi	none	none	none	none	none	DSM1535_1083(K14110)	none	none	none
+mhu	none	none	none	none	none	none	none	none	none
+mma	none	none	none	none	none	none	none	none	none
+mmp	none	none	none	none	none	MMP1469(K14110)	none	none	none
+mth	none	none	none	none	none	MTH_1251(K14110)	none	none	none
+mthr	none	none	none	none	none	none	none	none	none
+mvc	none	none	none	none	none	none	none	none	none
+pae	none	none	PA5046(K00029)	none	none	none	none	PA4525(K02650)	PA4587(macA,60%)
+ppu	none	ACE11L_RS21405(pcc_cand,35.8%)	PP_5085(K00029)	none	PP_3755(K00074)	none	none	PP_0634(K02650)	ACE11L_RS03420(pilA-N,42%),ACE11L_RS03420(pilA-N,41%),ACE11L_RS15455(macA,41%)
+pth	WP_012032534.1(DMND:2.1.3.1,56.3%)	none	none	PTH_0515(K01715)	PTH_0272(K00074)	none	none	none	none
+rfr	none	RFER_RS14175(acyl-CoA carboxylase subunit,51.8%)	Rfer_0093(K00029),Rfer_1424(K00029)	none	Rfer_2272(K00074)	none	Rfer_3858(K18005)	Rfer_1265(K02650)	RFER_RS01225(omcE,39%),RFER_RS23255(omcE,39%),RFER_RS13455(pilA-N,44%),RFER_RS13455(pilA-N,45%),RFER_RS15820(macA,49%),RFER_RS20680(mtrA,44%)(+2more)
+sat	none	SYN_RS09355(acyl-CoA carboxylase subunit,52.5%)	none	SYN_01309(K01715)	SYN_01310(K00074)	none	none	SYN_00814(K02650),SYN_03061(K02650),SYN_03714(K02650)	SYN_RS16930(pilA-N,66%),SYN_RS16935(pilA-N,62%),SYN_RS16935(pilA-N,63%)
+sfu	none	SFUM_RS06375(acyl-CoA carboxylase subunit,55.4%)	Sfum_2777(K00029)	Sfum_3584(K01715)	Sfum_3583(K00074)	none	none	Sfum_0126(K02650)	SFUM_RS00550(pilA-N,40%)
+smar	none	none	SM39_3084(K00029)	none	SM39_1299(K00074),SM39_4921(K00074)	none	none	none	SM39_RS13440(cymA,35%)
+son	none	none	SO_4118(K00029)	none	none	none	none	SO_0417(K02650)	SO_RS04005(pilA-N,52%),SO_RS04005(pilA-N,51%),SO_RS06630(mtrA,64%),SO_RS08140(mtrB,100%),SO_RS08145(mtrA,100%),SO_RS08150(mtrC,100%)(+6more)
+swo	none	none	none	Swol_0650(K01715),Swol_0790(K01715),Swol_1484(K01715)(+3more)	Swol_0307(K00074),Swol_0435(K00074),Swol_0791(K00074)(+4more)	none	none	Swol_0534(K02650)	SWOL_RS02715(pilA-N,39%)

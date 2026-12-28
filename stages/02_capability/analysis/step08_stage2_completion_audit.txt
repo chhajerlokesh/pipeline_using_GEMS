@@ -1,0 +1,14 @@
+Stage 2 — Completion Audit (Steps 2.1 through 2.8)
+==================================================
+Timestamp (UTC):           2026-12-28T12:03:55Z
+Deliverables verified:     22/22 present
+Step 2.1 (PGAP/Prodigal):  PASS (27/27; 12/12 Archaea tied on DIAMOND M4/M5 recovery)
+Step 2.2 (KEGG link/ko):   PASS_WITH_CAVEATS (27/27; 6 diff-strain verified by DIAMOND)
+Step 2.3 (KO dict):        PASS (220 core + 7 extended PDF KOs = 227; K19816 removed)
+Step 2.4 (ET + DIAMOND):   PASS (1,171 motif/kw + 2,693 DIAMOND hits; 237 clean DIET)
+Step 2.5 (Structures):     28/30 AFDB PDBs (26 pLDDT>=70, 2 <70 skipped, 2 PENDING_GPU_COLABFOLD)
+Step 2.6 (Foldseek API):   20/26 COMPLETE (89 real hit rows in step06_foldseek_hits.m8)
+Step 2.7 (Cap. matrix):    PASS (27x8=216 cells; 530 hit / 415 absent; pth M1_01 rescued)
+Step 2.8 (C_m & Check A):  PASS_RAW_WITH_BIOLOGICAL_CAVEATS (0 rounded up; M1 Pool B pth rescued)
+
+STAGE 2 OVERALL STATUS: COMPLETE (deep PDF verification done; 2/30 lacking AFDB pending GPU)

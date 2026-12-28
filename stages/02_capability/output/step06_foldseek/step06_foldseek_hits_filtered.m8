@@ -1,0 +1,73 @@
+query	database	target	seqId	alnLength	eval	score	prob	qStartPos	qEndPos	tStartPos	tEndPos
+gme|GMET_RS01465|Q39YY7	pdb100	4yfg-assembly1.cif.gz_A Crystal structure of PTP delta meA3/meB minus variant Ig1-Fn1	12.7	511	9.693e-12	273	1	458	906		
+gme|GMET_RS01465|Q39YY7	pdb100	2yn5-assembly1.cif.gz_B Structural insight into the giant calcium-binding adhesin SiiE: implications for the adhesion of Salmonella enterica to polarized epithelial cells	20.1	298	1.909e-11	288	1	644	908		
+gme|GMET_RS01465|Q39YY7	pdb100	2yn3-assembly1.cif.gz_C Structural insight into the giant calcium-binding adhesin SiiE: implications for the adhesion of Salmonella enterica to polarized epithelial cells	20.4	299	1.063e-10	259	1	644	913		
+gme|GMET_RS01465|Q39YY7	afdb_swissprot	AF-Q92626-2-F1-model_v6 Peroxidasin homolog	14	399	1.134e-10	244	1	555	916		
+gme|GMET_RS01465|Q39YY7	pdb100	2yn3-assembly1.cif.gz_A Structural insight into the giant calcium-binding adhesin SiiE: implications for the adhesion of Salmonella enterica to polarized epithelial cells	20.5	287	1.217e-10	255	1	645	908		
+gme|GMET_RS02710|Q39Y88	pdb100	2czs-assembly1.cif.gz_A Crystal Structure Analysis of the Diheme c-type Cytochrome DHC2	76.8	69	3.105e-09	350	1	28	96		
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-D7ALQ0-F1-model_v6 C-type polyheme cytochrome OmcB	23.2	701	3.097e-21	625	1	41	485		
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-Q749K5-F1-model_v6 C-type polyheme cytochrome OmcB	22.7	703	3.797e-21	603	1	41	485		
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-D7ALP6-F1-model_v6 C-type polyheme cytochrome OmcC	21.7	777	1.343e-19	503	1	3	485		
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-Q749L1-F1-model_v6 C-type polyheme cytochrome OmcC	21.4	765	2.019e-19	534	1	19	490		
+gme|GMET_RS04655|Q39X52	pdb100	8d9m-assembly1.cif.gz_A-1 Cryo-EM of the OmcZ nanowires from Geobacter sulfurreducens	49.4	277	1.888e-17	467	1	28	292		
+gme|GMET_RS04655|Q39X52	pdb100	7lq5-assembly1.cif.gz_A Cryo-EM structure of OmcZ nanowire from Geobacter sulfurreducens	48.9	276	2.343e-15	426	1	26	292		
+gme|GMET_RS04655|Q39X52	afdb_swissprot	AF-Q80ZA4-2-F1-model_v6 Fibrocystin-L	18	188	2.915e-08	200	1	309	480		
+gme|GMET_RS04655|Q39X52	afdb_swissprot	AF-Q2QLH6-F1-model_v6 Hepatocyte growth factor receptor	13.4	193	3.857e-07	196	1	303	479		
+gme|GMET_RS04655|Q39X52	afdb_swissprot	AF-Q108U6-F1-model_v6 Hepatocyte growth factor receptor	14.4	187	4.853e-07	198	1	308	479		
+gme|GMET_RS08275|Q39V46	afdb_swissprot	AF-P55493-F1-model_v6 Uncharacterized protein y4iJ	13.5	644	2.641e-08	160	1	33	522		
+gme|GMET_RS08275|Q39V46	pdb100	4b2n-assembly1.cif.gz_A Latex Oxygenase RoxA	13.3	674	8.379e-06	129	1	29	522		
+gme|GMET_RS08275|Q39V46	pdb100	3sle-assembly1.cif.gz_A Crystal Structure of the P107C-MauG/pre-Methylamine Dehydrogenase Complex	17.3	368	7.249e-05	108	1	200	521		
+gme|GMET_RS08275|Q39V46	afdb_swissprot	AF-Q51658-F1-model_v6 Methylamine utilization protein MauG	14.7	542	0.0001253	90	0.996	5	521		
+gme|GMET_RS08275|Q39V46	pdb100	3rn1-assembly1.cif.gz_A Crystal Structure of the W199E-MauG/pre-Methylamine Dehydrogenase Complex	17.5	358	0.0001573	110	1	200	521		
+gme|GMET_RS18345|Q39UH7	pdb100	7tfs-assembly1.cif.gz_A-1 Cryo-EM of the OmcE nanowires from Geobacter sulfurreducens	29.1	230	1.081e-11	253	1	39	249		
+mhu|MHUN_RS07295|Q2FKV0	afdb_swissprot	AF-P14932-F1-model_v6 Uncharacterized protein MTBMA_p00010	15.6	632	4.035e-21	610	1	252	821		
+mhu|MHUN_RS07295|Q2FKV0	afdb_swissprot	AF-Q57809-F1-model_v6 Uncharacterized MCM-type protein MJ0363	13.3	486	2.078e-09	229	1	409	789		
+mhu|MHUN_RS07295|Q2FKV0	pdb100	7pt7-assembly1.cif.gz_5 Structure of MCM2-7 DH complexed with Cdc7-Dbf4 in the presence of ADP:BeF3, state I	13.4	364	1.764e-08	240	1	402	693		
+mhu|MHUN_RS07295|Q2FKV0	pdb100	7pt7-assembly1.cif.gz_F Structure of MCM2-7 DH complexed with Cdc7-Dbf4 in the presence of ADP:BeF3, state I	13.5	348	1.861e-08	250	1	411	693		
+mhu|MHUN_RS07295|Q2FKV0	pdb100	4r7y-assembly1.cif.gz_A Crystal structure of an active MCM hexamer	15.4	357	1.964e-08	248	1	395	692		
+pae|PA0007|Q9I7B9	afdb_swissprot	AF-P55493-F1-model_v6 Uncharacterized protein y4iJ	26.9	619	2.897e-35	1116	1	26	568		
+pae|PA0007|Q9I7B9	pdb100	4b2n-assembly1.cif.gz_A Latex Oxygenase RoxA	17.3	674	6.462e-14	299	1	42	568		
+pae|PA0007|Q9I7B9	afdb_swissprot	AF-P55496-F1-model_v6 Uncharacterized protein y4iM	18.7	523	1.403e-12	288	1	139	568		
+pae|PA1941|Q9I2G3	afdb_swissprot	AF-P55493-F1-model_v6 Uncharacterized protein y4iJ	35.4	637	1e-49	1760	1	9	598		
+pae|PA1941|Q9I2G3	afdb_swissprot	AF-P55496-F1-model_v6 Uncharacterized protein y4iM	20.2	503	6.636e-14	350	1	170	597		
+pae|PA1941|Q9I2G3	pdb100	4b2n-assembly1.cif.gz_A Latex Oxygenase RoxA	18.3	693	7.188e-13	276	1	48	598		
+pae|PA2077|Q9I238	afdb_swissprot	AF-P55493-F1-model_v6 Uncharacterized protein y4iJ	27.5	664	1.094e-32	1107	1	23	634		
+pae|PA2077|Q9I238	afdb_swissprot	AF-P55496-F1-model_v6 Uncharacterized protein y4iM	18	561	9.021e-10	259	1	160	634		
+pae|PA2077|Q9I238	pdb100	4b2n-assembly1.cif.gz_A Latex Oxygenase RoxA	14.9	742	5.648e-09	229	1	36	634		
+pae|PA2078|Q9I237	afdb_swissprot	AF-P55493-F1-model_v6 Uncharacterized protein y4iJ	24.4	666	7.868e-34	1118	1	19	624		
+pae|PA2078|Q9I237	afdb_swissprot	AF-P55496-F1-model_v6 Uncharacterized protein y4iM	18.5	554	8.276e-12	281	1	152	624		
+pae|PA2078|Q9I237	pdb100	4b2n-assembly1.cif.gz_A Latex Oxygenase RoxA	14.6	743	2.028e-10	229	1	35	624		
+pae|PA2481|Q9I101	afdb_swissprot	AF-A4VND8-F1-model_v6 Thiosulfate dehydrogenase	62.7	303	4.815e-46	1735	1	1	291		
+pae|PA2481|Q9I101	afdb_swissprot	AF-D5WYQ5-F1-model_v6 Thiosulfate dehydrogenase	50.9	306	1.445e-36	1325	1	1	288		
+pae|PA2481|Q9I101	pdb100	"5lo9-assembly1.cif.gz_B Thiosulfate dehydrogenase (TsdBA) from Marichromatium purpuratum - ""as isolated"" form"	51.4	280	4.63e-34	1275	1	26	291		
+pae|PA2481|Q9I101	pdb100	"5lo9-assembly1.cif.gz_A Thiosulfate dehydrogenase (TsdBA) from Marichromatium purpuratum - ""as isolated"" form"	52.1	276	9.415e-34	1275	1	28	291		
+pae|PA2481|Q9I101	afdb_swissprot	AF-D3RVD4-F1-model_v6 Thiosulfate dehydrogenase	38	268	4.903e-26	915	1	1	258		
+sat|SYN_RS00465|Q2LQK3	pdb100	1sp3-assembly1.cif.gz_A Crystal structure of octaheme cytochrome c from Shewanella oneidensis	14.5	530	6.49e-06	121	1	63	502		
+dsy|DHAF_RS16700|B8G2L5	afdb50	AF-W0EDE8-F1-model_v6 Uncharacterized protein	58.5	94	3.985e-09	396	1	1	94		
+dsy|DHAF_RS16700|B8G2L5	afdb50	AF-A0A358TWP4-F1-model_v6 Uncharacterized protein	56.8	95	1.411e-07	263	1	1	94		
+dsy|DHAF_RS16700|B8G2L5	afdb50	AF-A0A1C3F977-F1-model_v6 Cytochrome c family protein	57.8	57	0.0001664	190	1	38	94		
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A0B5BBW0-F1-model_v6 Cytochrome C	69.5	364	1.788e-50	1560	1	1	360		
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A964HJB5-F1-model_v6 Cytochrome C (Fragment)	89.5	288	5.023e-44	1240	1	1	288		
+gme|GMET_RS02990|J7M081	afdb50	AF-Q39Y30-F1-model_v6 Cytochrome c	53.5	368	4.897e-39	1173	1	1	360		
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A9W6FXT6-F1-model_v6 Cytochrome c	32.4	394	4.823e-24	672	1	19	353		
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A923CIF4-F1-model_v6 Doubled CXXCH motif domain-containing protein	40.7	277	5.014e-22	697	1	106	360		
+gme|GMET_RS03005|Q39Y30	afdb50	AF-Q39Y30-F1-model_v6 Cytochrome c	100	349	4.416e-78	3026	1	1	349		
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A0B5BBW0-F1-model_v6 Cytochrome C	46.7	368	4.231e-41	1368	1	1	349		
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A964HJB5-F1-model_v6 Cytochrome C (Fragment)	54.5	286	1.485e-31	1052	1	1	272		
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A522UWI4-F1-model_v6 Cytochrome C	37	278	7.539e-24	778	1	99	345		
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A923CIF4-F1-model_v6 Doubled CXXCH motif domain-containing protein	40.2	281	5.376e-23	751	1	99	348		
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A0C1TQG3-F1-model_v6 Cytochrome C	70.3	155	2.584e-17	404	1	2	156		
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A1G0M990-F1-model_v6 Cytochrome C (Fragment)	75.6	111	7.727e-14	422	1	46	156		
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A2N6BRR8-F1-model_v6 Cytochrome C	46.4	157	4.431e-11	281	1	1	156		
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A948FIL0-F1-model_v6 Cytochrome C	47.4	156	5.361e-11	256	1	1	156		
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A0S8CFV6-F1-model_v6 Cytochrome C	49.6	143	1.224e-10	239	1	14	156		
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A212PHI6-F1-model_v6 Uncharacterized protein	70.7	195	6.35e-23	567	1	34	228		
+gme|GMET_RS04565|Q39X70	afdb50	AF-A5GB57-F1-model_v6 Uncharacterized protein	60.9	233	4.284e-21	529	1	1	228		
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A5C1MHZ0-F1-model_v6 Cytochrome C	53.7	229	2.4e-19	418	1	1	226		
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A2M8B340-F1-model_v6 Cytochrome C	47.7	226	3.939e-19	523	1	6	228		
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A3N9URB3-F1-model_v6 Cytochrome C (Fragment)	59.8	157	7.532e-16	428	1	1	157		
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A9W6G254-F1-model_v6 Cytochrome c	87.3	142	5.879e-19	392	1	1	142		
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A6I2SSS0-F1-model_v6 Cytochrome C	42.9	142	1.828e-12	408	1	1	142		
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A7K0J151-F1-model_v6 Cytochrome C	37.5	144	2.821e-11	379	1	3	142		
+gme|GMET_RS18335|Q39UH9	afdb50	AF-Q74C89-F1-model_v6 Cytochrome c	40.6	150	1.003e-10	314	1	1	142		
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A0A8WX94-F1-model_v6 Doubled CXXCH motif protein	37.1	159	3.016e-09	281	1	3	142		

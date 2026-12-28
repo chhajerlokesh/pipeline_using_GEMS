@@ -25,8 +25,8 @@ Pipeline_using_GEMS/
 |---|---|---|---|
 | **00** | Modules (reactions, EC/KO, `R_m`, membership rule, MIET/DIET) | **COMPLETE — 7/7 PASS** | `15/15` deliverables verified |
 | **01** | Genomes (inventory, QUAST, CheckM2, GTDB API, FastANI, TYGS, names) | **COMPLETE — 7/7 PASS** | `27/27` QC pass; `metz` flagged for TYGS |
-| **02** | Capability (PGAP/Prodigal, KEGG KO, KO dict, ET motif screens) | **Steps 2.1–2.4 DONE** (2.5–2.8 pending) | **Stop-check A** (after 2.8) |
-| **03** | Screens (CARD, AMRFinderPlus, VFDB, BacMet, geNomad, antiSMASH, QS) | Pending | Risk register + BSL |
+| **02** | Capability (PGAP/Prodigal 12/12, KEGG+DIAMOND scores, 227 KOs, AFDB 28/30, Foldseek **26/26** + 72 filtered + 9 GFF3/FAA patched, Addendum `v1.1`, `M5`/`M6b`, `C_m`) | **COMPLETE — 8/8 steps** (all high & medium issues resolved) | **Stop-check A:** `PASS` (`M1=5` incl. `sfu`/`dpr`/`pth`) ([stop_check_A.txt](analysis/stop_check_A.txt)) |
+| **03** | Screens (CARD, AMRFinderPlus, VFDB, BacMet, geNomad, antiSMASH, QS) | **SKIPPED** (user decision) | No formal antagonism veto / BSL table recorded |
 | **04** | Filter (3 pools, cited cuts, candidate consortium list) | Pending | Excluded numbers documented |
 | **05** | GEMs (published, CarveMe, archaeal route, gapseq shortlist, `e-` exchange) | Pending | Non-zero biomass |
 | **06** | **GATE 1** (MEMOTE, mass/charge balance, no ATP cycles, CH₄ test) | Pending | **Gate 1 + Stop-check B** |

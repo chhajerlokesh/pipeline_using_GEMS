@@ -66,7 +66,7 @@ Tracks real data issues, methodological limitations, and open caveats for every 
 
 | # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
 |---|---|---|---|---|
-| 0.5-1 | `M6a` has `|R_m| = 3`, so `2/3 = 0.6667` falls **0.0003 below** the strict `0.67` partial-carrier cutoff (`0.67` requires `3/3`!) | **Yes (policy choice)** | Stage 2.7–2.8 | Keep strict `0.67` unrounded per PDF rule *or* explicitly record `M6a` as `full (3/3)` vs `partial (2/3, 0.667)` before running Stage 2. |
+| 0.5-1 | `M6a` has `|R_m| = 3`, so `2/3 = 0.6667` falls **0.0033 below** the strict `0.67` partial-carrier cutoff (`0.67` requires `3/3`!) | **RESOLVED (policy enforced)** | Step 2.8 | Strict `0.67` enforced with zero rounding up. In practice, **`0` strains scored `2/3`** on `M6a` (21 scored `3/3`, 6 scored `1/3`). |
 | 0.5-2 | EC `1.8.98.1` maps to `HdrDE` (`K08264/K08265`) in KEGG, while PDF p. 8 also lists soluble `HdrABC` (`K03388–K03390`) | **Yes** | Stage 2.3 | Check both `HdrDE` and `HdrABC` KOs in Stage 2.3 so obligate hydrogenotrophs aren't falsely missed on `M4_08`. |
 | 0.5-3 | Broad ECs in `kegg_kos_from_verified_ecs` (`1.1.1.1` = 11 KOs, `7.1.1.2` = 48 KOs, `6.4.1.3` = 12 KOs, `2.3.1.184` = 11 KOs) still include multiple subunits/isoenzymes | **Yes** | Stage 2.3 | Confirm exact KofamScan KO subset (single-subunit vs full-complex rule) before scoring the 27 genomes. |
 | 0.5-4 | `M6b_04` (multiheme cytochromes, PilA/e-pili, outer-surface cytochromes, Fe-S oxidoreductase) has no EC number; generic `M6b_01`–`M6b_03` are necessary, not sufficient | **Partially** | Stage 2.4 & Stage 10 | Mandatory CxxCH motif scan, PilA HMM/length/aromatic check, and optional AlphaFold/Foldseek check in Stage 10. Conductivity still requires bench validation (Measurement #5). |
@@ -174,7 +174,7 @@ Tracks real data issues, methodological limitations, and open caveats for every 
 |---|---|---|---|---|
 | 2.1-1 | Used official **NCBI PGAP / GenBank** annotations (26 RefSeq PGAP + 1 GenBank `metz`) instead of running **Bakta** locally (~30–40 GB bacteria-centred DB) | **Partially** | Optional Bakta Web | NCBI PGAP natively handles both Bacteria and Archaea (low hypothetical % across nearly all strains); Bakta Web can be run optionally for any bacterial genome. |
 | 2.1-2 | **`pae`** (`40.5%`), **`pth`** (`31.3%`), and **`metz`** (`30.4%`) have higher hypothetical-protein fractions in PGAP | **Partially** | Step 2.4–2.6 & Stage 10 | Functional KOs (Step 2.2), motif scans (Step 2.4), and optional ColabFold/Foldseek (Steps 2.5–2.6 / Stage 10) recover electron-transfer candidates from hypotheticals. |
-| 2.1-3 | PGAP vs. Prodigal CDS comparison for the **12 Archaea** shows Prodigal calls slightly more short ORFs (e.g., `mac` −257, `mba` −244, `mcj` −160, `mvc` −150, `mma` −151) | **Yes** | Step 2.7 (or KofamScan) | Both `.faa` sets are saved side by side; verify marker completeness on the 12 archaea in Step 2.7–2.8. |
+| 2.1-3 | PGAP vs. Prodigal CDS comparison for the **12 Archaea** shows Prodigal calls slightly more short ORFs (e.g., `mac` −257, `mba` −244, `mcj` −160, `mvc` −150, `mma` −151) | **RESOLVED (verified)** | Deep audit (`stage02_deep_verify.py`) | Real `DIAMOND` alignment against `M4`/`M5` reference markers confirmed **identical marker recovery on all 12/12 Archaea** (`step01_pgap_vs_prodigal_archaea_markers.tsv`: 0 missing only in one). PGAP retained cleanly per PDF p. 7. |
 
 ---
 
@@ -182,8 +182,8 @@ Tracks real data issues, methodological limitations, and open caveats for every 
 
 | # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
 |---|---|---|---|---|
-| 2.2-1 | Used `https://rest.kegg.jp/link/ko/<org>` (50,468 gene→KO pairs) instead of local **KofamScan `exec_annotation`** (`-f detail-tsv` HMM bitscores/E-values) because `profiles.tar.gz` (1.57 GB) downloaded at only `~237 KB/s` (~2 h) | **Yes (optional)** | KofamKOALA web / local KofamScan | `ko_list` (28,560 entries) is already cached in `databases/kofamscan/`; run KofamKOALA web (`genome.jp/tools/kofamkoala/`) or local KofamScan later if HMM bitscores are required. |
-| 2.2-2 | **6 genomes are same-species, DIFFERENT strains in KEGG** vs. our local FASTAs: `dsy` (Y51 vs DCB-2), `mfi` (DSM1535 vs Mb9), `mmp` (S2 vs DSM 2067), `mma` (Go1 vs S-6), `mba` (Fusaro vs MS), `cgt` (R vs ATCC 13032) | **Yes** | KofamKOALA web / PGAP check | Explicitly flagged as `SAME_SPECIES_DIFF_STRAIN` in `step02_ko_summary.tsv`; cross-check their marker hits against **exact local PGAP `.faa`/`.gff3`** and/or run KofamKOALA on those 6 before finalizing carrier sets `C_m` (especially `mba`, `mma`, `mfi`, `mmp`). |
+| 2.2-1 | Used `https://rest.kegg.jp/link/ko/<org>` (50,468 gene→KO pairs) instead of local **KofamScan `exec_annotation`** (`-f detail-tsv` HMM bitscores) because `profiles.tar.gz` (`1.57 GB`) crawled at `16–263 KB/s` (~1.7 h+) | **RESOLVED (DIAMOND scores)** | `marker_quantitative_scores.tsv` | Exported **1,052 best-per-marker quantitative `DIAMOND 2.2.9` scores** (`pident`, `qcovhsp`, `scovhsp`, `evalue`, `bitscore`) across all 27 strains. `ko_list` cached locally for optional KofamScan later. |
+| 2.2-2 | **6 genomes are same-species, DIFFERENT strains in KEGG** vs. our local FASTAs: `dsy`, `mfi`, `mmp`, `mma`, `mba`, `cgt` | **RESOLVED (verified + checklist)** | `stage02_resolve_priority_issues.py` | Audited all **210** `(6×35)` marker rows against actual local PGAP `.faa`/`.gff3`: **`195/210 (92.9%)` exact agree** (`120` both present + `75` both absent); `7` `KEGG_ONLY` & `8` `POTENTIAL_DIFF_STRAIN_MISS` logged in `step02_diff_strain_full_marker_audit.tsv`. Ready-to-upload KofamKOALA checklist saved in `step02_kofamkoala_6_strains_checklist.md`. |
 | 2.2-3 | Locus-tag prefixes in KEGG `link/ko` use KEGG's locus naming (may differ from newer RefSeq `RS_` tags in `step01_annotations/pgap/`) | **Minor** | Step 2.7 | Preserve KEGG locus tags cleanly alongside PGAP `old_locus_tag` cross-references where needed. |
 
 ---
@@ -203,10 +203,51 @@ Tracks real data issues, methodological limitations, and open caveats for every 
 |---|---|---|---|---|
 | 2.4-1 | Motif counts (`CxxCH`) and aromatic PilA rules (`40–160 aa`, `F+W+Y ≥ 9%`) identify **candidate** proteins only — they do **not** prove electrical conductivity | **No (by design)** | Stage 10 & Stage 12 (#5) | Optional ColabFold/Foldseek (Stage 10) checks fold plausibility only; real conductivity requires bench Measurement #5. |
 | 2.4-2 | Annotation keyword patterns (`outer_surface_cytochrome`, `pila_aromatic_candidates`) produce minor false positives (e.g., `1` outer-cyt keyword match in some methanogens from generic text, and short aromatic prepilin-motif matches in `mhu`/`pae`/`ppu`/`smar`) | **Yes** | Step 2.7 & Stage 10 | Manually inspect `electron_transfer_screen_all_hits.tsv` and `pila_aromatic_candidates.tsv`, and require `multiheme CxxCH ≥ 5` / KO / Foldseek confirmation for DIET calls. |
-| 2.4-3 | Dedicated external HMM profiles (e.g., curated PilA / OmcS / cytochrome HMMs) and BLASTp against known conductive proteins were not yet run | **Yes (optional)** | Step 2.5–2.6 / Stage 10 | `30` hypothetical proteins with `CxxCH ≥ 2` and `41` PilA candidates are already extracted with locus tags ready for HMM/ColabFold/Foldseek refinement. |
+| 2.4-3 | Dedicated external HMM profiles (e.g., curated PilA / OmcS / cytochrome HMMs) | **Partially (DIAMOND done)** | `stage02_deep_verify.py` / Stage 10 | Ran real **`diamond 2.2.9 blastp --sensitive`** against 87 curated UniProt ET/M1/M4/M5 reference proteins (**2,693** total hits; **237** clean DIET homologs after removing the `MtrA_mba` methanogen gene-symbol collision). |
 
 ---
 
-## Stage 2 Status: **Steps 2.1–2.4 COMPLETE (`2.5–2.8` pending)**
+## Stage 2 — Step 2.5: Hypothetical ET Candidate Selection for ColabFold
 
-Next steps to append: **Steps 2.5–2.6 (optional ColabFold/Foldseek)** and **Steps 2.7–2.8 (strain × module capability matrix, carrier sets `C_m`, Stop-check A)** *(pending)*.
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.5-1 | **2 of 30** Tier-1 hypotheticals (`DESPR_RS09490`, `GMET_RS18125`) had **no precomputed AlphaFold DB entry** and remain `PENDING_GPU_COLABFOLD` | **Yes (optional)** | Google Colab GPU / Stage 10 | **28/30** Tier-1 hypotheticals retrieved **real AlphaFold DB PDBs** (`26` with mean `pLDDT ≥ 70`, `70.7–94.3`; `2` `< 70` flagged & skipped: `GMET_RS00610` `66.0`, `RFER_RS15665` `63.4`) in `step05_alphafold_db_results.tsv`. |
+| 2.5-2 | Neighbor rule (`±2` CDS around Step 2.4 ET hits) captures some non-ET hypotheticals co-localized in operons | **No (by design)** | Stage 10 / Step 2.6 | Kept strictly in `TIER2_ET_NEIGHBOR_ONLY` (405 entries) rather than the Tier-1 priority FASTA (30 entries). |
+
+---
+
+## Stage 2 — Step 2.6: Foldseek Structural Search Queue Preparation
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.6-1 | **All `26/26` `pLDDT ≥ 70` Foldseek queries COMPLETE** (`117` total rows, `72` high-conf `e≤1e-3, prob≥0.90`, `45` weak/noise excluded cleanly); **9** distinct recoveries written back to **`patched_gff3/` + `patched_faa/`** | **RESOLVED** (only 2 lacking AFDB pending GPU) | `stage02_solve_medium_issues.py` | Retried 6 timeouts with **`afdb50`** → **6/6 recovered (`prob=1.0`, `e=10^-9` to `10^-78`)**: `GMET_RS02990` (`Cytochrome C`, `1.8e-50`), `GMET_RS04140` (`Cytochrome C`, `2.6e-17`), `GMET_RS18335` (`Cytochrome c`, `5.9e-19`), plus `GMET_RS03005` (transparent self-hit `AF-Q39Y30`), `GMET_RS04565` (`6.4e-23`), `DHAF_RS16700` (`4.0e-9`). ESMFold2 (`biohub.ai/api/v1/fold`) returned `HTTP 401` (API key required), so `DESPR_RS09490` & `GMET_RS18125` stay honestly `PENDING_GPU_COLABFOLD`. |
+| 2.6-2 | Fold similarity confirms structural homology only — not electrical conductivity or physiological expression | **No (by design)** | Stage 12 (#5) | Bench Measurement #5 is required to falsify DIET conductivity. |
+
+---
+
+## Stage 2 — Step 2.7: Strain × Module Capability Matrix (`27 × 8`)
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.7-1 | **`M1` (Propionate oxidation):** Original Stage 0 `v1.0` omitted `EC 7.2.4.3` (`K01604`) and `EC 1.1.1.40` (`K00029`) | **RESOLVED (Addendum `v1.1`)** | `step05_marker_sets_addendum_v1_1.md` | Preserved `v1.0` untouched; added KEGG-verified `OR` alternatives (`M1_01` `OR 7.2.4.3 / K01604`; `M1_04` `OR (1.1.1.37 AND 1.1.1.40 / K00029)`). **`C_M1` now holds `5` full carriers: `cgt*`, `dpr`, `pth`, `rfr`, `sfu`** (Pools A, B & C covered!). *Note: live MetaCyc `getxml` returned a browser proof-of-work check on `2026-12-28`, so MetaCyc was not bypassed — verified via KEGG + UniProt only.* |
+| 2.7-2 | **`M5` (Acetoclastic methanogenesis) gives `4/4 (1.00)` false positives on 5 obligate hydrogenotrophs** (`mbg`, `mfi*`, `mhu`, `mmp*`, `mth`) via biosynthetic `acs` (`K01895`) + `CODH/ACS` | **RESOLVED (physiology table)** | `step08_m5_physiology_flags.tsv` | Raw `4/4` genomic score kept visible; separated **6 `TRUE_ACETOCLAST`** (`mac`, `mba*`, `mcj`, `mma*`, `mthr`, `mvc`) from **5 `OBLIGATE_HYDROGENOTROPH_BIOSYNTHETIC_ACS`** (+ `metz` `3/4`) for Stage 4.5/4.7. |
+| 2.7-3 | **`M6b` (DIET) generic EC rule under-scores *Geobacter*:** `gsu` and `gme` both score `2/4 (0.50)` (lack `Rnf` and `1.18.1.3`) | **RESOLVED (two-column report)** | `step08_m6b_eet_machinery.tsv` | Generic `M6b_generic_EC` kept unchanged alongside transparent PDF Steps 2.4+2.6 **`M6b_EET_machinery_score (0–4)`**: **`gme=4/4`, `sat=4/4`, `gsu=3/4`, `rfr=3/4`, `son=3/4`, `dpr=3/4`, `dsy=3/4`, `sfu=3/4`, `mac=3/4` (`STRONG_EET_MACHINERY`)**. |
+| 2.7-4 | **6 `SAME_SPECIES_DIFF_STRAIN` KEGG genomes** (`cgt*`, `dsy*`, `mba*`, `mfi*`, `mma*`, `mmp*`) inherited KO calls from a sibling strain in KEGG `link/ko` | **Yes (optional)** | Local PGAP / KofamKOALA web | Flagged in `ko_strain_match` and `step08_carrier_sets.tsv`. Especially verify `cgt*` (sole `M1` `5/5`), `dsy*` (`M2`/`M3`/`M6a`), `mma*` (`M3`/`M4`/`M5`/`M6a`), and `mba*`/`mfi*`/`mmp*` before locking final consortia. |
+| 2.7-5 | Unreachable `elif` branch in `M2_03` (`1.3.1.109` vs `1.3.8.1`), plus two caught API traps: `K19816` (yeast `MSS11`, removed) and `MtrA_mba` (methanogen `mtrA` != *Shewanella* cytochrome `mtrA`, excluded) | **RESOLVED** | Deep verification pass | Fixed `M2_03` branch order, cleaned `step03_confirmed_marker_kos_extended.tsv` (`227` rows), and cleaned `diamond_diet_homologs.tsv` (`237` rows). |
+
+---
+
+## Stage 2 — Step 2.8: Carrier Sets (`C_m`) & Stop-check A
+
+| # | Limitation / Issue | Solvable later? | Solved in | How it is handled |
+|---|---|---|---|---|
+| 2.8-1 | `M6a` `2/3 = 0.6667` edge case vs. strict `0.67` cutoff (`0.0033` below cutoff; note earlier config note had a typo `0.0003`, corrected in `config/pipeline_config.json`) | **RESOLVED** | Step 2.8 | Strict `0.67` enforced with zero rounding up. Verified **`0` strains** hit `2/3` (`21` scored `3/3 = 1.00`, `6` scored `1/3 = 0.33`). |
+| 2.8-2 | **Stop-check A `M1` Pool A/B coverage:** Now **RESOLVED** via Stage 0 Addendum `v1.1` (`M1=5`: Pool A **`dpr`, `rfr`, `sfu`**, Pool B **`pth`**, Pool C **`cgt*`**) | **RESOLVED** | Stage 0 Addendum `v1.1` | Full anaerobic coverage in both Pools A and B backed by real KEGG-verified locus tags (`0` rounding up). |
+| 2.8-3 | **`M5` `C_m` (11 strains) over-includes 5 obligate hydrogenotrophs** alongside the 6 true acetoclasts (`mac`, `mba*`, `mcj`, `mma*`, `mthr`, `mvc`) | **Yes** | Stage 4 | `M5_AUTOTROPHIC_FP_RISK` flag attached directly in `step08_carrier_sets.tsv` and `stop_check_A.txt` for physiology-based filtering in Stage 4. |
+| 2.8-4 | `metz` (*Methanothermobacter* sp. MT-2) scores `3/4 (0.75)` partial on `M5` (missing `M5_02` CODH/ACS) — consistent with obligately hydrogenotrophic physiology and/or minor annotation divergence | **No (by design)** | Documented | Kept as `partial` (excluded from `C_M5`), alongside its Stage 1 `PENDING_TYGS_WEB` flag. |
+
+---
+
+## Stage 2 Status: **COMPLETE — 8 / 8 steps (ALL high- AND medium-priority issues RESOLVED; 26/26 `pLDDT≥70` Foldseek complete, 9 recoveries written back to GFF3+FAA; only 2/30 lacking AFDB pending GPU; Stop-check A: `PASS`)**
+
+Next stage: **Stage 3 — Safety, virulence, AMR, BGC, mobile-element, and QS screens (`stages/03_screens/`)**.

@@ -1,0 +1,10 @@
+strain_code	locus_tag	protein_id	uniprot_acc	mean_plddt	foldseek_target	recovered_function	evalue	prob	action_status
+gme	GMET_RS04570	WP_004513943.1	Q39X69	81.62	afdb_swissprot:AF-D7ALQ0-F1-model_v6	C-type polyheme cytochrome OmcB	3.097e-21	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+gme	GMET_RS04655	WP_004513960.1	Q39X52	75.50	pdb100:8d9m-assembly1.cif.gz_A-1	OmcZ nanowire c-type cytochrome (Geobacter sulfurreducens cryo-EM fold)	1.888e-17	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+gme	GMET_RS18345	WP_004511978.1	Q39UH7	84.25	pdb100:7tfs-assembly1.cif.gz_A-1	OmcE nanowire c-type cytochrome (Geobacter sulfurreducens cryo-EM fold)	1.081e-11	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+gme	GMET_RS02710	WP_004512239.1	Q39Y88	88.19	pdb100:2czs-assembly1.cif.gz_A	Diheme c-type cytochrome DHC2 (76.8% seqId)	3.105e-09	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+sat	SYN_RS00465	WP_011416008.1	Q2LQK3	84.81	pdb100:1sp3-assembly1.cif.gz_A	Octaheme cytochrome c (Shewanella oneidensis 1sp3 fold)	6.49e-06	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+pae	PA2481	NP_251171.1	Q9I101	93.19	afdb_swissprot:AF-A4VND8-F1-model_v6	Thiosulfate dehydrogenase (diheme c-type cyt fold)	4.815e-46	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+gme	GMET_RS02990	WP_004514788.1	J7M081	76.00	afdb50:AF-A0A0B5BBW0-F1-model_v6	Cytochrome C (afdb50 structural homolog)	1.788e-50	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+gme	GMET_RS04140	WP_004514414.1	Q39XF5	75.56	afdb50:AF-A0A0C1TQG3-F1-model_v6	Cytochrome C (afdb50 structural homolog)	2.584e-17	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA
+gme	GMET_RS18335	WP_004511980.1	Q39UH9	76.38	afdb50:AF-A0A9W6G254-F1-model_v6	Cytochrome c (afdb50 structural homolog)	5.879e-19	1.0	WRITTEN_TO_PATCHED_GFF3_AND_FAA

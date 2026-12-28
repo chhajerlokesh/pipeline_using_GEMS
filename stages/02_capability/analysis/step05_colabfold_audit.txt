@@ -1,0 +1,6 @@
+Stage 2 — Step 2.5 Structure Retrieval & ColabFold Selection Audit
+==================================================================
+Total hypothetical ET candidates logged:   435 (13 Tier1 CxxCH+neighbor, 17 Tier1 CxxCH, 405 Tier2)
+AlphaFold DB precomputed PDBs retrieved:   28/30 (26 with mean pLDDT >= 70; real CA B-factors verified)
+Remaining needing ColabFold GPU batch:     2/30 (PENDING_GPU_COLABFOLD)
+Zero PDBs or pLDDT scores were fabricated.

@@ -1,0 +1,46 @@
+query	database	target	seqId	alnLength	eval	score	prob	qStartPos	qEndPos	tStartPos	tEndPos
+dpr|DESPR_RS04265|A0A7U3YKK1	pdb100	7c1y-assembly1.cif.gz_B Pseudouridine and ADP bound structure of Pseudouridine kinase (PUKI) from Arabidopsis thaliana	11.1	108	2.451	34	0.126	393	465		
+dpr|DESPR_RS04265|A0A7U3YKK1	pdb100	4q8n-assembly1.cif.gz_A-2 tRNA-Guanine Transglycosylase (TGT) Mutant V262C Apo Structure	16	25	4.818	32	0.106	342	366		
+dpr|DESPR_RS04265|A0A7U3YKK1	afdb_swissprot	AF-P0A9I8-F1-model_v6 Nitrite reductase (NADH) small subunit	13.6	22	5.323	48	0.411	344	365		
+dpr|DESPR_RS04265|A0A7U3YKK1	pdb100	2f6e-assembly1.cif.gz_A Clostridium difficile Toxin A C-terminal fragment 1 (TcdA-f1)	10.3	29	5.393	31	0.098	334	362		
+dpr|DESPR_RS04265|A0A7U3YKK1	afdb_swissprot	AF-P0A9I9-F1-model_v6 Nitrite reductase (NADH) small subunit	13.6	22	6.667	46	0.353	344	365		
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-Q6KZ41-F1-model_v6 Ribonuclease P protein component 4	14.8	27	2.029	44	0.301	303	329		
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-O27958-F1-model_v6 Translation initiation factor 2 subunit beta	33.3	24	3.467	40	0.214	303	326		
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-A5UKI8-F1-model_v6 Translation initiation factor 2 subunit beta	25	24	4.669	38	0.179	303	326		
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-A4WI40-F1-model_v6 Translation initiation factor 2 subunit beta	25	24	4.955	39	0.196	303	326		
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-A3MUE4-F1-model_v6 Translation initiation factor 2 subunit beta	25	24	4.955	38	0.179	303	326		
+dsy|DHAF_RS06455|B8G226	afdb_swissprot	AF-Q9FLQ0-F1-model_v6 Stigma-specific STIG1-like protein 2	18.9	95	4.406	28	0.076	1	85		
+dsy|DHAF_RS06455|B8G226	pdb100	8hn3-assembly1.cif.gz_A Soluble domain of cytochrome c-556 from Chlorobaculum tepidum	50	20	4.823	28	0.076	68	87		
+gme|GMET_RS02710|Q39Y88	afdb_swissprot	AF-Q9XFX4-F1-model_v6 Procardosin-B	13.5	74	5.946	23	0.045	28	90		
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-P27046-F1-model_v6 Alpha-mannosidase 2	12	108	5.386	25	0.057	379	466		
+gme|GMET_RS06025|Q39WE0	afdb_swissprot	AF-A8YW74-F1-model_v6 Adenosylcobalamin-dependent ribonucleoside-triphosphate reductase	21.5	51	5.559	26	0.063	62	112		
+gme|GMET_RS06025|Q39WE0	afdb_swissprot	AF-Q035U1-F1-model_v6 Adenosylcobalamin-dependent ribonucleoside-triphosphate reductase	23.5	51	5.91	29	0.082	61	111		
+gme|GMET_RS06025|Q39WE0	afdb_swissprot	AF-Q5FMX8-F1-model_v6 Adenosylcobalamin-dependent ribonucleoside-triphosphate reductase	17.6	51	6.283	26	0.063	62	112		
+gme|GMET_RS06025|Q39WE0	pdb100	1f9t-assembly1.cif.gz_A CRYSTAL STRUCTURES OF KINESIN MUTANTS REVEAL A SIGNALLING PATHWAY FOR ACTIVATION OF THE MOTOR ATPASE	19.2	57	8.95	21	0.034	55	94		
+gme|GMET_RS08570|Q39UZ0	pdb100	4hs6-assembly2.cif.gz_H Hepatitus C envelope glycoprotein E2 fragment 412-423 with humanized and affinity-matured antibody MRCT10.v362	10.3	184	0.08319	57	0.692	37	205		
+gme|GMET_RS08570|Q39UZ0	pdb100	5vnw-assembly1.cif.gz_D Crystal structure of Nb.b201 bound to human serum albumin	6.6	181	0.09948	55	0.632	37	206		
+gme|GMET_RS08570|Q39UZ0	pdb100	3qpx-assembly1.cif.gz_H Crystal structure of Fab C2507	8	187	0.1056	56	0.663	36	205		
+gme|GMET_RS08570|Q39UZ0	afdb_swissprot	AF-P01822-F1-model_v6 Ig heavy chain V region MOPC 315	10.6	207	0.1081	64	0.855	14	205		
+gme|GMET_RS08570|Q39UZ0	pdb100	7up9-assembly1.cif.gz_H Prefusion-stabilized Nipah virus fusion protein complexed with Fab 2D3	6.8	189	0.1603	54	0.601	36	206		
+gme|GMET_RS18345|Q39UH7	pdb100	8i02-assembly1.cif.gz_A Cryo-EM structure of the SIN3S complex from S. pombe	9	55	7.488	13	0.009	177	227		
+pae|PA0007|Q9I7B9	afdb_swissprot	AF-Q06529-F1-model_v6 Cytochrome subunit of sulfide dehydrogenase	25.4	59	4.22	27	0.069	306	362		
+pae|PA1941|Q9I2G3	afdb_swissprot	AF-Q06995-F1-model_v6 Lipopolysaccharide core heptose(I) kinase WaaP	16.6	108	3.993	29	0.082	131	229		
+pae|PA1941|Q9I2G3	pdb100	7e34-assembly1.cif.gz_B-2 Crystal structure of SUN1-Speedy A-CDK2	12.3	81	4.173	26	0.063	162	228		
+pae|PA2077|Q9I238	pdb100	7z74-assembly1.cif.gz_A PI3KC2a core in complex with PITCOIN2	20.8	72	5.214	32	0.106	154	216		
+pae|PA2077|Q9I238	pdb100	7bi4-assembly1.cif.gz_A PI3KC2a core apo	20.8	72	8.202	28	0.076	154	216		
+pae|PA2078|Q9I237	pdb100	1fn3-assembly1.cif.gz_A CRYSTAL STRUCTURE OF NICKEL RECONSTITUTED HEMOGLOBIN-A CASE FOR PERMANENT, T-STATE HEMOGLOBIN	22.2	72	3.292	28	0.076	149	205		
+pae|PA2078|Q9I237	pdb100	1r1x-assembly1.cif.gz_A-2 Crystal structure of oxy-human hemoglobin Bassett at 2.15 angstrom	20.2	69	5.617	25	0.057	151	204		
+pae|PA4371|Q9HW31	pdb100	7cs1-assembly1.cif.gz_B Aminoglycoside 2'-N-acetyltransferase from Mycolicibacterium smegmatis-Complex with Coenzyme A and Neomycin	21.5	51	0.5078	38	0.179	149	198		
+pae|PA4371|Q9HW31	afdb_swissprot	AF-Q9QXT5-F1-model_v6 Epidermal growth factor-like protein 7	16	50	0.9952	36	0.15	161	209		
+pae|PA4371|Q9HW31	pdb100	4hkf-assembly1.cif.gz_A Crystal structure of Danio rerio MEC-17 catalytic domain in complex with acetyl-CoA	17.1	35	1.218	32	0.106	163	197		
+pae|PA4371|Q9HW31	pdb100	7cs0-assembly1.cif.gz_B Aminoglycoside 2'-N-acetyltransferase from Mycolicibacterium smegmatis-Complex with Coenzyme A and Paromomycin	22.9	48	1.292	33	0.116	149	195		
+pae|PA4371|Q9HW31	pdb100	7crm-assembly2.cif.gz_D Aminoglycoside 2'-N-acetyltransferase from Mycolicibacterium smegmatis-APO Structure	21.6	37	2.06	33	0.116	163	198		
+rfr|RFER_RS14575|Q21UG1	afdb_swissprot	AF-P10361-F1-model_v6 Cellular tumor antigen p53	14.1	262	0.001521	72	0.949	1	218		
+rfr|RFER_RS14575|Q21UG1	pdb100	8dc4-assembly2.cif.gz_A Crystal structure of p53 Y220C covalently bound to carbazole KG3	11.5	207	0.002843	67	0.9	51	220		
+rfr|RFER_RS14575|Q21UG1	afdb_swissprot	AF-P02340-F1-model_v6 Cellular tumor antigen p53	13.2	257	0.003284	69	0.923	1	218		
+rfr|RFER_RS14575|Q21UG1	afdb_swissprot	AF-P39653-F1-model_v6 Dextranase	8.6	244	0.004685	71	0.941	1	223		
+rfr|RFER_RS14575|Q21UG1	afdb_swissprot	AF-Q95KI3-F1-model_v6 Endothelial cell-selective adhesion molecule	10.5	190	0.004971	72	0.949	35	218		
+sat|SYN_RS00465|Q2LQK3	pdb100	3nc1-assembly1.cif.gz_A Crystal structure of the CRM1-RanGTP complex	18.8	53	3.737	25	0.057	399	446		
+sat|SYN_RS00465|Q2LQK3	pdb100	3nc0-assembly2.cif.gz_A Crystal structure of the HIV-1 Rev NES-CRM1-RanGTP nuclear export complex (crystal II)	20	60	4.185	22	0.04	397	448		
+sat|SYN_RS00465|Q2LQK3	pdb100	5dkt-assembly1.cif.gz_A N-terminal His tagged apPOL exonuclease mutant	12.7	86	5.556	22	0.04	397	481		
+sat|SYN_RS00465|Q2LQK3	afdb_swissprot	AF-Q53956-F1-model_v6 Protein translocase subunit SecF	10.2	78	7.262	29	0.082	381	452		

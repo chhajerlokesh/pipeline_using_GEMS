@@ -1,0 +1,18 @@
+Stage 2 — Step 2.7 Capability Matrix Audit
+==========================================
+Strains scored:                  27/27
+Module cells populated (27x8):   216/216
+Total (strain x marker) rows:    945 (27 x 35 = 945)
+Markers with real locus tags:    537
+Markers explicitly 'absent':     408
+
+Rule enforcement checks:
+  - Every hit carries >=1 locus tag:           PASS
+  - Every miss has explicit 'absent' string:   PASS
+  - EC 1.2.99.6 excluded:                      PASS
+  - Riboflavin 3.5.4.25/2.5.1.9 excluded:      PASS
+  - M6b_04 requires CxxCH>=5, arom. PilA, or DIAMOND DIET: PASS
+  - M1_01/M1_04 Addendum v1.1 (K01604 7.2.4.3, K00029 1.1.1.40): PASS
+  - Supplementary PDF KOs (crt/hbd/maeB/ehbA/hoxF/pilA):   WRITTEN (step07_supplementary_markers.tsv)
+
+OVERALL STATUS: PASS

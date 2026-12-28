@@ -1,0 +1,12 @@
+Stage 2 — Step 2.6 Foldseek Structural Search Audit
+===================================================
+Tier-1 candidates in queue:                30
+Queried via Foldseek API (pLDDT >= 70):    26 (pdb100 + afdb_swissprot; 6 retried with afdb50)
+Queries with real Foldseek hits:           26/26 (117 total hit rows in step06_foldseek_hits.m8)
+Confidence-filtered hits (e<=1e-3, p>=.9): 72 rows (step06_foldseek_hits_filtered.m8)
+Weak/noise hits excluded cleanly:          45 rows (step06_foldseek_noise_excluded.tsv)
+Distinct structural recoveries written:    9 (gme: 7, sat: 1, pae: 1 -> patched_gff3/ + patched_faa/)
+  (Note: GMET_RS03005 afdb50 self-hit AF-Q39Y30 excluded from new annotation claims.)
+Skipped (pLDDT < 70 per PDF p. 19):        2 (GMET_RS00610 66.0, RFER_RS15665 63.4)
+Remaining pending Step 2.5 GPU PDBs:       2 (DESPR_RS09490, GMET_RS18125; ESMFold2 requires API key)
+Zero .m8 hits were fabricated.

@@ -1,0 +1,13 @@
+strain_code	canonical_organism_name	pgap_m4m5_markers	prodigal_m4m5_markers	only_in_pgap	only_in_prodigal	fewer_missing_winner
+mac	Methanosarcina acetivorans	18	18	none	none	PGAP
+mba	Methanosarcina barkeri	18	18	none	none	PGAP
+mbg	Methanoculleus bourgensis	17	17	none	none	PGAP
+mcj	Methanothrix soehngenii	16	16	none	none	PGAP
+metz	Methanothermobacter sp. MT-2	17	17	none	none	PGAP
+mfi	Methanobacterium formicicum	17	17	none	none	PGAP
+mhu	Methanospirillum hungatei	17	17	none	none	PGAP
+mma	Methanosarcina mazei	18	18	none	none	PGAP
+mmp	Methanococcus maripaludis	17	17	none	none	PGAP
+mth	Methanothermobacter thermautotrophicus	17	17	none	none	PGAP
+mthr	Methanosarcina thermophila	18	18	none	none	PGAP
+mvc	Methanosarcina vacuolata	18	18	none	none	PGAP

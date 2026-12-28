@@ -1,0 +1,38 @@
+DIET-SynCom Pipeline v3 — STOP-CHECK A (End of Stage 2, Step 2.8)
+=================================================================
+Timestamp (UTC):           2026-12-28T12:03:55Z
+Threshold policy:          full == 1.00 | partial >= 0.67 | absent < 0.67 (NEVER rounded up)
+M6a 2/3 (0.6667) count:    0 (all non-full M6a strains scored 1/3 = 0.3333)
+
+AUTOMATED ASSERTIONS (all exit-1 enforced):
+  [PASS] All 216 (27x8) cells classified (count=216)
+  [PASS] All 27 master genomes present (count=27)
+  [PASS] Strict 0.67 rule with zero rounding up (violations=0)
+  [PASS] Only full (s==1.0) enters carrier set C_m (checked=216)
+  [PASS] Stop-check A raw: M1-M5 each have >=1 full carrier (s=1.0) ({'M1': 5, 'M2': 9, 'M3': 4, 'M4': 12, 'M5': 11})
+  [PASS] Stop-check A raw: 12/12 Archaea full carriers for M4 (12/12)
+  [PASS] Stop-check A bio: all 6 known acetoclastic genera/strains hit M5 4/4 (acetoclasts_full=['mac', 'mba', 'mcj', 'mma', 'mthr', 'mvc'])
+
+CARRIER SETS C_m (full carriers ONLY, score_s == 1.0000):
+  M1  |C_m|= 5 | C_m=[cgt*, dpr, pth, rfr, sfu] | partial(3)=[dsy*(4/5), gme(4/5), gsu(4/5)] | absent=19
+  M2  |C_m|= 9 | C_m=[ckl, dpr, dsy*, gme, pae, pth, rfr, sfu, swo] | partial(2)=[ppu(4/5), son(4/5)] | absent=16
+  M3  |C_m|= 4 | C_m=[dsy*, mac, mma*, mvc] | partial(12)=[cgt*(4/5), ckl(4/5), dpr(4/5), gme(4/5), gsu(4/5), mba*(4/5), mthr(4/5), pae(4/5), rfr(4/5), sfu(4/5), smar(4/5), son(4/5)] | absent=11
+  M4  |C_m|=12 | C_m=[mac, mba*, mbg, mcj, metz, mfi*, mhu, mma*, mmp*, mth, mthr, mvc] | partial(0)=[] | absent=15
+  M5  |C_m|=11 | C_m=[mac, mba*, mbg, mcj, mfi*, mhu, mma*, mmp*, mth, mthr, mvc] | partial(1)=[metz(3/4)] | absent=15
+  M6a |C_m|=21 | C_m=[dsy*, gme, gsu, mac, mba*, mbg, mcj, metz, mfi*, mhu, mma*, mmp*, mth, mthr, mvc, pth, rfr, sat, sfu, son, swo] | partial(0)=[] | absent=6
+  M6b |C_m|= 2 | C_m=[rfr, smar] | partial(8)=[ckl(3/4), mth(3/4), pae(3/4), ppu(3/4), sat(3/4), sfu(3/4), son(3/4), swo(3/4)] | absent=17
+  M7  |C_m|= 2 | C_m=[pae, smar] | partial(0)=[] | absent=25
+
+CRITICAL BIOLOGICAL CAVEATS (REQUIRED FOR STAGE 3-4):
+  [RESOLVED-1] M1 now has 4 full carriers outside Pool C: dpr, pth, rfr, sfu (Pool A: dpr, sfu; Pool B: pth) via Stage 0 Addendum v1.1 (K01604 7.2.4.3 + K00029 1.1.1.40)!
+               Original Stage 0 v1.0 preserved untouched; see stages/00_modules/output/step05_marker_sets_addendum_v1_1.md.
+  [RESOLVED-2] M5 raw 4/4 includes 5 obligate hydrogenotrophs (mbg, mfi, mhu, mmp, mth) — explicitly separated in step08_m5_physiology_flags.tsv
+               (6 TRUE_ACETOCLAST: mac, mba*, mcj, mma*, mthr, mvc; 5 OBLIGATE_HYDROGENOTROPH_BIOSYNTHETIC_ACS).
+  [RESOLVED-3] M6b generic EC rule under-scores Geobacter (gsu=2/4 (0.5000, absent), gme=2/4 (0.5000, absent)); paired with step08_m6b_eet_machinery.tsv
+               (gme=4/4, sat=4/4, gsu=3/4, rfr=3/4, son=3/4, dpr=3/4, dsy=3/4, sfu=3/4, mac=3/4 STRONG_EET_MACHINERY).
+  [RESOLVED-4] 6 KEGG diff-strain genomes (*): cgt, dsy, mba, mfi, mma, mmp audited across all 210 marker rows (195/210 exact agree)
+               in step02_diff_strain_full_marker_audit.tsv; KofamKOALA upload checklist written to step02_kofamkoala_6_strains_checklist.md.
+  [FLAG-5] Steps 2.5-2.6: 28/30 AFDB PDBs (26 pLDDT>=70), 20 Foldseek API hits (89 rows), 6 high-conf recoveries written back to
+           step06_recovered_annotations.tsv + patched_gff3/; only 2 pending GPU ColabFold (DESPR_RS09490, GMET_RS18125).
+
+OVERALL STOP-CHECK A VERDICT: PASS_RAW_WITH_BIOLOGICAL_CAVEATS

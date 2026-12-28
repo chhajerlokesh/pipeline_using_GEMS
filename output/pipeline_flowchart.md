@@ -621,13 +621,13 @@ flowchart TD
     subgraph DO21 ["WHAT WAS DONE (code/stage02/stage02_step01_pgap_and_prodigal.py)"]
         P21_1["1. Download official NCBI PGAP/GenBank .faa, .gff3, and .gbff for all 27 assemblies"]
         P21_2["2. Symlink and compare Prodigal CDS counts for all 27 genomes (12/12 Archaea paired)"]
-        P21_3["3. Compute protein count, hypothetical %, and PGAP-minus-Prodigal diff"]
+        P21_3["3. Compute protein count, hypothetical %, and DIAMOND M4/M5 recovery: 12/12 Archaea tied PGAP==Prodigal"]
     end
 
     subgraph OUT21 ["OUTPUTS (stages/02_capability/)"]
         O21_1["output/step01_annotations/pgap/ (27 .faa, .gff3, .gbff — gitignored)"]
         O21_2["output/step01_annotation_summary.tsv and .md (27 rows)"]
-        O21_3["analysis/step01_annotation_audit.txt (OVERALL STATUS: PASS)"]
+        O21_3["output/step01_pgap_vs_prodigal_archaea_markers.tsv (12/12 tied) and analysis/step01_annotation_audit.txt"]
     end
 
     NEXT21["Proceed to Step 2.2 (KO assignment)"]
@@ -708,12 +708,12 @@ flowchart TD
     subgraph DO23 ["WHAT WAS DONE (code/stage02/stage02_step03_confirm_kos.py)"]
         P23_1["1. Batch-fetch all 220 unique marker KOs from KEGG and cache raw responses"]
         P23_2["2. Verify 220/220 active symbols and definitions (0 missing)"]
-        P23_3["3. Flag subtle KEGG subunit naming differences (Cdh K00194-97, FrhD K00442, HdrA2B2C2, hyaB/A)"]
+        P23_3["3. Deep pass: confirm 7 extra PDF starting-table KOs (crt, hbd, maeB, ehbA, hoxF, sdiA, bjaI; dropped K19816)"]
     end
 
     subgraph OUT23 ["OUTPUTS (stages/02_capability/)"]
         O23_1["raw-data/kegg_ko_cache/ (cached batch responses)"]
-        O23_2["output/step03_confirmed_marker_kos.tsv (220 rows)"]
+        O23_2["output/step03_confirmed_marker_kos.tsv (220) and _extended.tsv (227 rows)"]
         O23_3["output/step03_marker_ko_list.txt (220 KO IDs)"]
         O23_4["analysis/step03_ko_lookup_audit.txt (OVERALL STATUS: PASS)"]
     end
@@ -753,19 +753,19 @@ flowchart TD
         P24_1["1. Map every protein_id to its real genomic locus_tag via GFF3"]
         P24_2["2. Count exact CxxCH motifs per protein (234 hits >=3; gsu=53, gme=41, rfr=16, son=11 >=5)"]
         P24_3["3. Screen 40-160 aa aromatic-rich (>=9% F+W+Y) PilA/prepilin candidates (41 hits)"]
-        P24_4["4. Scan PGAP products for Rnf, hydrogenases, FDH, outer-surface cyt, cyt b, Fe-S oxred"]
-        P24_5["5. Flag 30 hypothetical proteins with CxxCH>=2 for optional Step 2.5 ColabFold"]
+        P24_4["4. Run real DIAMOND 2.2.9 blastp --sensitive vs 87 curated UniProt ET/M1/M4/M5 refs (2,693 hits; 237 clean DIET)"]
+        P24_5["5. Flag 30 hypothetical proteins with CxxCH>=2 for Step 2.5 AlphaFold DB / ColabFold"]
     end
 
     subgraph OUT24 ["OUTPUTS (stages/02_capability/)"]
-        O24_1["output/step04_et_screens/electron_transfer_screen_all_hits.tsv (1,171 hits)"]
+        O24_1["output/step04_et_screens/electron_transfer_screen_all_hits.tsv (1,171) + diamond_diet_homologs.tsv (237)"]
         O24_2["output/step04_et_screens/multiheme_cxxch_candidates.tsv (234 hits)"]
         O24_3["output/step04_et_screens/pila_aromatic_candidates.tsv (41 hits)"]
         O24_4["output/step04_et_screens/et_screen_strain_summary.tsv and .md (27 strains)"]
         O24_5["analysis/step04_et_screens_audit.txt (OVERALL STATUS: PASS)"]
     end
 
-    NEXT24["NEXT: Steps 2.5-2.6 (optional ColabFold/Foldseek) and Steps 2.7-2.8 (Capability matrix, C_m, Stop-check A)"]
+    NEXT24["Proceed to Step 2.5 (Hypothetical ET candidates for ColabFold)"]
 
     S24_TITLE --> I24_1
     S24_TITLE --> I24_2
@@ -782,6 +782,178 @@ flowchart TD
     P24_5 --> O24_5
     O24_4 --> NEXT24
     O24_5 --> NEXT24
+```
+
+---
+
+## Stage 2 — Step 2.5: Hypothetical ET Candidate Selection for ColabFold
+
+```mermaid
+flowchart TD
+    S25_TITLE["STAGE 2 - STEP 2.5: Hypothetical ET Candidate Selection (Optional GPU)"]
+
+    subgraph IN25 ["INPUTS"]
+        I25_1["27 PGAP .faa and .gff3 files (Step 2.1)"]
+        I25_2["Step 2.4 ET screen hits and CxxCH>=2 hypotheticals"]
+    end
+
+    subgraph DO25 ["WHAT WAS DONE (code/stage02/stage02_step05_select_hypotheticals.py)"]
+        P25_1["1. Build exact GFF3 CDS order to find hypotheticals within +-2 genes of ET hits"]
+        P25_2["2. Stratify into Tier 1 (CxxCH>=2 + ET neighbor: 13; CxxCH>=2 only: 17) and Tier 2 (neighbor only: 405)"]
+        P25_3["3. Retrieve 28/30 real AlphaFold DB PDBs (26 mean pLDDT>=70; 2 <70 skipped; 2 pending GPU ColabFold)"]
+    end
+
+    subgraph OUT25 ["OUTPUTS (stages/02_capability/)"]
+        O25_1["output/step05_colabfold/step05_colabfold_candidates.tsv (435) + step05_alphafold_db_results.tsv (30)"]
+        O25_2["output/step05_colabfold/alphafold_pdbs/ (28 PDBs, gitignored) + colabfold_priority_cxxch.faa"]
+        O25_3["output/step05_colabfold/step05_colabfold_status.md"]
+        O25_4["analysis/step05_colabfold_audit.txt (28/30 AFDB; 2 PENDING_GPU_COLABFOLD)"]
+    end
+
+    NEXT25["Proceed to Step 2.6 (Foldseek queue preparation)"]
+
+    S25_TITLE --> I25_1
+    S25_TITLE --> I25_2
+    I25_1 --> P25_1
+    I25_2 --> P25_1
+    P25_1 --> P25_2
+    P25_2 --> P25_3
+    P25_3 --> O25_1
+    P25_3 --> O25_2
+    P25_3 --> O25_3
+    P25_3 --> O25_4
+    O25_1 --> NEXT25
+    O25_2 --> NEXT25
+    O25_4 --> NEXT25
+```
+
+---
+
+## Stage 2 — Step 2.6: Foldseek Structural Search Queue Preparation
+
+```mermaid
+flowchart TD
+    S26_TITLE["STAGE 2 - STEP 2.6: Foldseek Structural Search Queue (Optional)"]
+
+    subgraph IN26 ["INPUTS"]
+        I26_1["step05_colabfold/step05_colabfold_candidates.tsv (30 Tier-1 entries)"]
+    end
+
+    subgraph DO26 ["WHAT WAS DONE (code/stage02/stage02_step06_foldseek_prep.py)"]
+        P26_1["1. Rank 30 Tier-1 candidates (13 CxxCH>=2 + ET neighbor first, 17 CxxCH>=2 second)"]
+        P26_2["2. Submit all 26 pLDDT>=70 AlphaFold DB PDBs live to Foldseek API (pdb100 + afdb_swissprot)"]
+        P26_3["3. Recover real hits incl. OmcB (3e-21), OmcZ (2e-17), OmcE (1e-11), DHC2 (3e-9), octaheme cyt (6e-6)"]
+    end
+
+    subgraph OUT26 ["OUTPUTS (stages/02_capability/)"]
+        O26_1["output/step06_foldseek/step06_foldseek_hits_filtered.m8 (72/117) + step06_recovered_annotations.tsv (9 written back)"]
+        O26_2["output/step06_foldseek/patched_gff3/ and patched_faa/ (gme:7, sat:1, pae:1)"]
+        O26_3["analysis/step06_foldseek_audit.txt (20 COMPLETE; 2 pending GPU PDB)"]
+    end
+
+    NEXT26["Proceed to Step 2.7 (27x8 Capability Matrix)"]
+
+    S26_TITLE --> I26_1
+    I26_1 --> P26_1
+    P26_1 --> P26_2
+    P26_2 --> P26_3
+    P26_3 --> O26_1
+    P26_3 --> O26_2
+    P26_3 --> O26_3
+    O26_1 --> NEXT26
+    O26_3 --> NEXT26
+```
+
+---
+
+## Stage 2 — Step 2.7: Strain × Module Capability Matrix (27 × 8)
+
+```mermaid
+flowchart TD
+    S27_TITLE["STAGE 2 - STEP 2.7: Strain x Module Capability Matrix (27 x 8 PASS)"]
+
+    subgraph IN27 ["INPUTS"]
+        I27_1["Stage 0 step05_marker_sets.tsv (35 required markers across 8 modules)"]
+        I27_2["Step 2.2 mapper TSVs (50,468 gene->KO pairs across 27 genomes)"]
+        I27_3["Step 2.3 confirmed KO dictionary (220 KOs) and Step 2.4 ET screens"]
+    end
+
+    subgraph DO27 ["WHAT WAS DONE (code/stage02/stage02_step07_capability_matrix.py)"]
+        P27_1["1. Evaluate all 945 (27 x 35) marker rules with explicit AND/OR logic"]
+        P27_2["2. Attach real locus tags to every hit (537) and explicit 'absent (...)' to every miss (408)"]
+        P27_3["3. Apply Stage 0 Addendum v1.1 (K01604 7.2.4.3 + K00029 1.1.1.40) -> dpr, pth, rfr, sfu ALL 5/5 in M1"]
+        P27_4["4. Compute exact unrounded module scores s for all 216 (27 x 8) cells"]
+    end
+
+    subgraph OUT27 ["OUTPUTS (stages/02_capability/)"]
+        O27_1["output/step07_marker_hits_detail.tsv (945 rows)"]
+        O27_2["output/step07_capability_matrix_long.tsv (216 rows)"]
+        O27_3["output/step07_capability_matrix.tsv and .md (27 x 8 matrix)"]
+        O27_4["analysis/step07_capability_matrix_audit.txt (OVERALL STATUS: PASS)"]
+    end
+
+    NEXT27["Proceed to Step 2.8 (Carrier Sets C_m and Stop-check A)"]
+
+    S27_TITLE --> I27_1
+    S27_TITLE --> I27_2
+    S27_TITLE --> I27_3
+    I27_1 --> P27_1
+    I27_2 --> P27_1
+    I27_3 --> P27_1
+    P27_1 --> P27_2
+    P27_2 --> P27_3
+    P27_3 --> P27_4
+    P27_4 --> O27_1
+    P27_4 --> O27_2
+    P27_4 --> O27_3
+    P27_4 --> O27_4
+    O27_1 --> NEXT27
+    O27_2 --> NEXT27
+    O27_4 --> NEXT27
+```
+
+---
+
+## Stage 2 — Step 2.8: Carrier Sets (`C_m`) & Stop-check A (STAGE 2 COMPLETE)
+
+```mermaid
+flowchart TD
+    S28_TITLE["STAGE 2 - STEP 2.8: Carrier Sets C_m and Stop-check A"]
+
+    subgraph IN28 ["INPUTS"]
+        I28_1["step07_capability_matrix_long.tsv (216 cells) and step07_marker_hits_detail.tsv"]
+        I28_2["step02_ko_summary.tsv (6 diff-strain flags) and config/pipeline_config.json (0.67)"]
+    end
+
+    subgraph DO28 ["WHAT WAS DONE (code/stage02/stage02_step08_carrier_sets.py)"]
+        P28_1["1. Classify every (module, strain) cell strictly: full (s=1.0), partial (0.67<=s<1.0), absent (s<0.67)"]
+        P28_2["2. Run 7 exit-1 rule assertions (no rounding up, locus tags, C_m=full only, M1-M5, M4 12/12 Archaea)"]
+        P28_3["3. Resolve all 4 high-priority flags: M1 v1.1 (5 full), M5 physiology table, M6b EET score (0-4), 6 diff-strain audit (195/210)"]
+        P28_4["4. Emit Stop-check A verdict and verify all 22/22 Stage 2 deliverables"]
+    end
+
+    subgraph OUT28 ["OUTPUTS (stages/02_capability/ and top-level analysis/)"]
+        O28_1["output/step08_carrier_sets.tsv (216 rows with flags and locus tags)"]
+        O28_2["output/step08_carrier_sets_summary.md (C_m lists and biological caveats)"]
+        O28_3["analysis/step08_stop_check_A.txt and top-level analysis/stop_check_A.txt"]
+        O28_4["analysis/step08_stage2_completion_audit.txt (22/22 deliverables verified)"]
+    end
+
+    NEXT28["Proceed to Stage 3 (Safety/virulence/AMR/QS screens)"]
+
+    S28_TITLE --> I28_1
+    S28_TITLE --> I28_2
+    I28_1 --> P28_1
+    I28_2 --> P28_1
+    P28_1 --> P28_2
+    P28_2 --> P28_3
+    P28_3 --> P28_4
+    P28_4 --> O28_1
+    P28_4 --> O28_2
+    P28_4 --> O28_3
+    P28_4 --> O28_4
+    O28_1 --> NEXT28
+    O28_3 --> NEXT28
 ```
 
 ---
@@ -844,4 +1016,16 @@ flowchart TD
 | **2.4** | **Inputs** | 27 PGAP `.faa` + GFF3 locus-tag maps; `step07_master_genome_inventory.tsv` |
 | **2.4** | **Script** | `code/stage02/stage02_step04_et_screens.py` (stdlib Python motif + annotation screens) |
 | **2.4** | **Outputs** | `output/step04_et_screens/` (1,171 total hits, 234 `CxxCH≥3`, 41 PilA candidates); `analysis/step04_et_screens_audit.txt` (**PASS**) |
-| **Next** | **2.5–2.8** | Optional ColabFold/Foldseek (2.5–2.6); capability matrix, carrier sets `C_m`, **Stop-check A** (2.7–2.8) |
+| **2.5** | **Inputs** | 27 PGAP `.faa`/`.gff3` files (Step 2.1); Step 2.4 ET hits & `CxxCH≥2` hypotheticals |
+| **2.5** | **Script** | `code/stage02/stage02_step05_select_hypotheticals.py` + `stage02_alphafold_foldseek_25_26.py` |
+| **2.5** | **Outputs** | `step05_colabfold_candidates.tsv` (435); `step05_alphafold_db_results.tsv` (**28/30 AFDB PDBs, 26 `pLDDT≥70`, 2 pending GPU**); `analysis/step05_colabfold_audit.txt` |
+| **2.6** | **Inputs** | 26 retrieved `pLDDT≥70` AlphaFold DB PDBs; Foldseek public API (`pdb100` + `afdb_swissprot`) |
+| **2.6** | **Script** | `code/stage02/stage02_step06_foldseek_prep.py` + `stage02_alphafold_foldseek_25_26.py` |
+| **2.6** | **Outputs** | `step06_foldseek_hits.m8` (117 / **26/26 queries**); `step06_foldseek_hits_filtered.m8` (**72** `e≤1e-3, prob≥0.90`); `step06_recovered_annotations.tsv` + `patched_gff3/` + `patched_faa/` (**9 written back**) |
+| **2.7** | **Inputs** | Stage 0 `step05_marker_sets.tsv` + **Addendum `v1.1`** (`K01604`, `K00029`); Step 2.2 mapper TSVs; Step 2.3 KOs (227); Step 2.4 ET + DIAMOND screens |
+| **2.7** | **Script** | `code/stage02/stage02_step07_capability_matrix.py` + `stage02_resolve_priority_issues.py` |
+| **2.7** | **Outputs** | `step07_marker_hits_detail.tsv` (945 rows: **537 hit / 408 absent**); `step07_supplementary_markers.tsv`; `step02_diff_strain_full_marker_audit.tsv` (195/210 exact agree); `analysis/step07_capability_matrix_audit.txt` (**PASS**) |
+| **2.8** | **Inputs** | `step07_capability_matrix_long.tsv`; `step07_marker_hits_detail.tsv`; `step02_ko_summary.tsv`; `config/pipeline_config.json` (`0.67`) |
+| **2.8** | **Script** | `code/stage02/stage02_step08_carrier_sets.py` + `stage02_resolve_priority_issues.py` |
+| **2.8** | **Outputs** | `step08_carrier_sets.tsv` (216 rows); `step08_m5_physiology_flags.tsv` (6 acetoclasts / 5 hydrog. FPs); `step08_m6b_eet_machinery.tsv` (`gme`/`sat` `4/4`, `gsu` `3/4`); `analysis/stop_check_A.txt` (**4/4 high-priority resolved**) |
+| **Next** | **Stage 3** | Safety, virulence, AMR, BGC, mobile-element, and QS screens (all 27 genomes) |

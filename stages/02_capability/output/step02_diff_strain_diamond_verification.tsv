@@ -1,0 +1,254 @@
+strain_code	domain	ko_strain_match	locus_tag	protein_id	pgap_product	panel_group	panel_label	ref_uniprot	ref_gene	pident	aln_len	qlen	slen	qcovhsp	scovhsp	evalue	bitscore
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS14300	WP_003857874.1	acyl-CoA carboxylase subunit beta	M1_PROP	PccAB_6.4.1.3	Q168G2	pccB	46.2	487	516	510	93.2	94.1	2.85e-140	407
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS14300	WP_003857874.1	acyl-CoA carboxylase subunit beta	M1_PROP	PccAB_6.4.1.3	P54541	yqjD	44.1	488	516	507	93.6	94.5	2.24e-127	374
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS14300	WP_003857874.1	acyl-CoA carboxylase subunit beta	M1_PROP	MmcT_2.1.3.1_pfr	Q8GBW6	MmcT_2.1.3.1_pfr	42.9	515	516	524	98.4	96.6	2.68e-127	374
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS11860	WP_003859251.1	acetyl-CoA C-acetyltransferase	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	40.9	403	408	391	98.8	99.7	5.78e-97	288
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS11860	WP_003859251.1	acetyl-CoA C-acetyltransferase	M2_BUTY	Thl_2.3.1.9	P45359	thlA	41.3	404	408	392	98.8	99.5	1.34e-95	285
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS13720	WP_003862874.1	acetate kinase	M3_ETOH	AckA_2.7.2.1	Q8TK19	ackA	43.6	392	397	408	97.5	94.9	2.62e-102	302
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS12790	WP_003863158.1	succinate--CoA ligase subunit alpha	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	52.4	292	294	289	98.6	99.3	8.22e-98	282
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS01665	WP_003863269.1	S-(hydroxymethyl)mycothiol dehydrogenase	M3_ETOH	Adh_1.1.1.1	P25437	frmA	34.2	368	368	369	97.3	97.8	5.31e-64	201
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03530	WP_003863615.1	acyl-CoA carboxylase subunit beta	M1_PROP	PccAB_6.4.1.3	Q168G2	pccB	53.0	521	537	510	97.0	99.2	3.30e-189	533
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03530	WP_003863615.1	acyl-CoA carboxylase subunit beta	M1_PROP	PccAB_6.4.1.3	P54541	yqjD	53.1	495	537	507	92.2	94.1	3.98e-169	481
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03530	WP_003863615.1	acyl-CoA carboxylase subunit beta	M1_PROP	MmcT_2.1.3.1_pfr	Q8GBW6	MmcT_2.1.3.1_pfr	50.8	524	537	524	97.2	97.1	4.00e-168	479
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS01170	WP_011013485.1	alcohol dehydrogenase	M3_ETOH	Adh_1.1.1.1	P25437	frmA	30.3	353	339	369	93.2	94.9	1.39e-26	100
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS01725	WP_011013571.1	furfural detoxificationalcohol dehydrogenase FudC	M3_ETOH	Adh_1.1.1.1	P25437	frmA	32.6	233	353	369	61.8	62.9	5.54e-25	96.7
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03440	WP_011013816.1	pyruvate carboxylase	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	39.8	467	1140	681	39.0	67.8	1.04e-96	315
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03440	WP_011013816.1	pyruvate carboxylase	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	34.1	631	1140	591	52.9	99.0	2.52e-83	276
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03440	WP_011013816.1	pyruvate carboxylase	M1_PROP	OadA_7.2.4.2	P13187	oadA	33.0	610	1140	596	51.0	95.3	2.75e-79	265
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03495	WP_011013826.1	acetyl/propionyl/methylcrotonyl-CoA carboxylase subunit alpha	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	36.7	679	591	681	98.5	99.6	5.57e-131	392
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03495	WP_011013826.1	acetyl/propionyl/methylcrotonyl-CoA carboxylase subunit alpha	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	69.0	29	591	30	4.9	96.7	1.83e-07	40.0
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03535	WP_011013833.1	acyl-CoA carboxylase subunit beta	M1_PROP	PccAB_6.4.1.3	Q168G2	pccB	51.4	521	543	510	95.9	99.2	8.15e-184	519
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03535	WP_011013833.1	acyl-CoA carboxylase subunit beta	M1_PROP	MmcT_2.1.3.1_pfr	Q8GBW6	MmcT_2.1.3.1_pfr	49.9	531	543	524	97.8	98.9	9.41e-171	486
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS03535	WP_011013833.1	acyl-CoA carboxylase subunit beta	M1_PROP	PccAB_6.4.1.3	P54541	yqjD	46.8	515	543	507	94.8	98.0	4.02e-160	459
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS07665	WP_011014427.1	methylmalonyl-CoA mutase	M1_PROP	MutAB_5.4.99.2	P11653	mutB	68.9	736	737	728	98.6	99.7	0.0	946
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS07665	WP_011014427.1	methylmalonyl-CoA mutase	M1_PROP	MutAB_5.4.99.2	P27253	scpA	60.9	699	737	714	94.7	96.2	7.52e-291	807
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS07665	WP_011014427.1	methylmalonyl-CoA mutase	M1_PROP	MutAB_5.4.99.2	O86028	bhbA	58.2	699	737	712	94.2	95.9	5.36e-268	749
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS11800	WP_011015079.1	malate dehydrogenase	M1_PROP	Mdh_1.1.1.37	Q8NN33	mdh	100	328	328	328	100	100	1.13e-235	634
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS12795	WP_011015216.1	ADP-forming succinate--CoA ligase subunit beta	M1_PROP	SucCD_6.2.1.5	P0A836	sucC	41.7	386	398	388	95.0	97.4	2.42e-86	260
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS13725	WP_011015350.1	phosphate acetyltransferase	M3_ETOH	Pta_2.3.1.8	Q8TK18	pta	43.9	330	461	333	70.1	98.5	3.43e-82	250
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS14980	WP_011015562.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	O34962	ytsJ	51.2	375	392	410	94.1	91.5	2.48e-118	343
+cgt	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	CGL_RS14980	WP_011015562.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	P76558	maeB	47.3	387	392	759	92.1	50.6	7.79e-99	303
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS01035	WP_005808161.1	succinate--CoA ligase subunit alpha	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	46.6	292	292	289	100	99.7	3.71e-88	258
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13500	WP_005811544.1	methylmalonyl-CoA mutase family protein	M1_PROP	MutAB_5.4.99.2	O86028	bhbA	48.8	518	545	712	94.7	72.3	1.21e-161	470
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13500	WP_005811544.1	methylmalonyl-CoA mutase family protein	M1_PROP	MutAB_5.4.99.2	P27253	scpA	47.2	517	545	714	94.7	72.0	7.31e-155	452
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13500	WP_005811544.1	methylmalonyl-CoA mutase family protein	M1_PROP	MutAB_5.4.99.2	P11653	mutB	46.0	526	545	728	95.2	71.8	7.70e-149	437
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13515	WP_005811549.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	P45359	thlA	44.6	404	453	392	88.7	99.0	8.86e-103	305
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13515	WP_005811549.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	43.2	405	453	391	88.7	99.2	3.44e-99	295
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS14530	WP_005812204.1	(Fe-S)-binding protein	M4_METH	HdrDE_mac	Q8TSV7	hdrD	30.4	207	339	409	57.2	50.4	1.15e-17	75.5
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS15400	WP_005812967.1	ATP-grasp domain-containing protein	M1_PROP	SucCD_6.2.1.5	P0A836	sucC	33.8	334	425	388	75.8	81.2	2.41e-48	162
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS15390	WP_005812971.1	succinate--CoA ligase subunit alpha	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	39.9	296	298	289	99.3	99.7	7.34e-65	198
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS10275	WP_005814068.1	succinate--CoA ligase subunit alpha	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	49.3	286	293	289	97.6	98.3	1.92e-88	258
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS14315	WP_005816049.1	acyl-CoA dehydrogenase	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	54.1	377	389	379	96.9	99.5	1.60e-146	413
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS14310	WP_005816050.1	3-hydroxybutyryl-CoA dehydrogenase	M2_BUTY	Hbd_K00074_1.1.1.157	P45364	hbd	54.2	277	279	281	98.9	98.6	4.21e-97	280
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS14305	WP_005816051.1	acyl-CoA dehydrogenase	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	57.0	379	380	379	99.7	100	1.87e-145	410
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS21610	WP_005816523.1	[methyl-Co(III) glycine betaine-specific corrinoid protein]--tetrahydrofolate methyltransferase MtgA	M4_METH	MtrAEH_mth	O27224	mtrH	36.5	315	306	310	99.7	99.7	6.08e-62	192
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS14275	WP_011459846.1	acetyl-CoA C-acetyltransferase	M2_BUTY	Thl_2.3.1.9	P45359	thlA	62.0	392	392	392	100	99.7	7.45e-166	463
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS14275	WP_011459846.1	acetyl-CoA C-acetyltransferase	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	63.0	392	392	391	100	100	9.61e-164	457
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS15380	WP_011459944.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	O34962	ytsJ	61.3	406	418	410	97.1	98.3	2.88e-174	486
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS15380	WP_011459944.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	P76558	maeB	47.2	411	418	759	94.3	53.5	1.55e-117	353
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS16315	WP_011460064.1	nickel-dependent hydrogenase large subunit	M6a_MIET	HyaAB_ecoli	P0ACD8	hyaB	34.9	584	517	597	99.6	96.8	3.25e-99	304
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS16800	WP_011460190.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	50.0	344	359	372	95.8	92.2	4.91e-131	372
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS18220	WP_011460375.1	3-hydroxyacyl-CoA dehydrogenase family protein	M2_BUTY	Hbd_K00074_1.1.1.157	P45364	hbd	46.3	285	285	281	98.6	99.6	3.54e-82	242
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS22625	WP_011461057.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	45.9	388	384	391	97.9	98.2	1.21e-106	312
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS22625	WP_011461057.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	P45359	thlA	44.8	395	384	392	99.5	99.5	1.17e-101	299
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS00805	WP_015942602.1	L-aspartate oxidase	M1_PROP	SdhAB_1.3.5.1	P0AC41	sdhA	34.0	556	541	588	93.2	93.2	6.83e-72	233
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS01030	WP_015942621.1	succinate--CoA ligase subunit beta	M1_PROP	SucCD_6.2.1.5	P0A836	sucC	38.1	386	372	388	98.1	99.5	4.06e-70	218
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS01855	WP_015942717.1	aldehyde dehydrogenase family protein	M3_ETOH	Adh_1.1.1.1	P0A9Q7	adhE	43.2	456	495	891	90.9	51.1	7.34e-117	357
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS01855	WP_015942717.1	aldehyde dehydrogenase family protein	M3_ETOH	Ald_1.2.1.10	P0A9Q8	adhE	43.2	456	495	891	90.9	51.1	7.34e-117	357
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS01880	WP_015942720.1	4Fe-4S dicluster domain-containing protein	DIET_RNF	Rnf_ckl	A5N7M5	rnfC	32.2	270	451	452	58.5	57.1	7.09e-42	147
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS03060	WP_015942873.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	34.7	406	435	391	92.4	93.4	9.58e-66	208
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS03060	WP_015942873.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	P45359	thlA	34.1	425	435	392	96.6	97.7	1.94e-65	207
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS03095	WP_015942878.1	acetyl-CoA C-acetyltransferase	M2_BUTY	Thl_2.3.1.9	P45359	thlA	67.8	391	392	392	99.7	99.5	1.00e-175	488
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS03095	WP_015942878.1	acetyl-CoA C-acetyltransferase	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	60.9	391	392	391	99.7	99.7	3.03e-155	436
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS03750	WP_015943001.1	succinate dehydrogenase flavoprotein subunit	M1_PROP	SdhAB_1.3.5.1	P0AC41	sdhA	32.7	581	578	588	96.9	95.7	5.28e-77	248
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS04535	WP_015943084.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	O34962	ytsJ	63.7	399	411	410	97.1	97.3	1.40e-182	507
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS04535	WP_015943084.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	P76558	maeB	52.3	409	411	759	95.1	53.5	1.20e-131	389
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS05115	WP_015943152.1	acyl-CoA dehydrogenase	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	30.9	379	383	379	96.3	97.1	7.03e-50	165
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13510	WP_015944165.1	3-hydroxybutyryl-CoA dehydrogenase	M2_BUTY	Hbd_K00074_1.1.1.157	P45364	hbd	53.6	278	279	281	99.3	98.9	1.20e-96	278
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13520	WP_015944166.1	acyl-CoA dehydrogenase family protein	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	51.5	375	382	379	97.9	98.4	6.21e-132	376
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13720	WP_015944204.1	nickel-dependent hydrogenase large subunit	M6a_MIET	HyaAB_ecoli	P0ACD8	hyaB	34.1	580	518	597	99.4	97.0	3.23e-107	325
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS13725	WP_015944205.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	37.4	358	362	372	96.1	92.7	1.33e-80	244
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS16805	WP_015944569.1	nickel-dependent hydrogenase large subunit	M6a_MIET	HyaAB_ecoli	P0ACD8	hyaB	54.6	582	570	597	99.3	97.0	1.09e-232	648
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17255	WP_015944609.1	acyl-CoA dehydrogenase family protein	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	32.6	384	412	379	92.7	99.7	4.19e-60	192
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17500	WP_015944627.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	51.2	461	448	681	98.4	67.7	1.09e-160	462
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17500	WP_015944627.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	59.3	27	448	30	6.0	90.0	4.90e-07	38.5
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17505	WP_015944628.1	acetyl-CoA carboxylase biotin carboxyl carrier protein	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	41.8	629	621	591	99.4	99.5	1.97e-150	440
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17505	WP_015944628.1	acetyl-CoA carboxylase biotin carboxyl carrier protein	M1_PROP	OadA_7.2.4.2	P13187	oadA	49.4	447	621	596	70.5	75.0	4.60e-144	424
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17505	WP_015944628.1	acetyl-CoA carboxylase biotin carboxyl carrier protein	M1_PROP	MmcT_2.1.3.1_pfr	Q70AC7	MmcT_2.1.3.1_pfr	47.7	451	621	505	71.3	88.7	5.90e-132	389
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17685	WP_015944652.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	Q18AR0	thlA	52.1	390	393	391	99.2	99.7	2.41e-132	378
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS17685	WP_015944652.1	thiolase family protein	M2_BUTY	Thl_2.3.1.9	P45359	thlA	51.3	390	393	392	99.2	99.5	1.42e-131	376
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS18225	WP_015944702.1	acyl-CoA dehydrogenase family protein	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	35.0	400	584	379	67.3	99.7	1.06e-67	217
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS19110	WP_015944823.1	acetate kinase	M3_ETOH	AckA_2.7.2.1	Q8TK19	ackA	62.0	395	399	408	99.0	96.8	2.64e-186	516
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS19965	WP_015944942.1	3-hydroxyacyl-CoA dehydrogenase family protein	M2_BUTY	Hbd_K00074_1.1.1.157	P45364	hbd	32.9	283	318	281	88.7	98.9	1.40e-48	157
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS21060	WP_015945114.1	4Fe-4S binding protein	DIET_RNF	Rnf_ckl	A5N7M7	rnfG	30.1	103	480	182	19.6	56.6	1.23e-08	47.0
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS21325	WP_015945141.1	formate dehydrogenase-N subunit alpha	M6a_MIET	FdhA_sfu	A0LHR4	FdhA_sfu	39.2	851	1016	816	79.5	99.8	2.36e-194	574
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS21325	WP_015945141.1	formate dehydrogenase-N subunit alpha	M6a_MIET	FdhA_sfu	A0LE86	FdhA_sfu	39.4	198	1016	195	18.7	100	2.36e-36	128
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS21520	WP_015945160.1	flavocytochrome c	M1_PROP	SdhAB_1.3.5.1	P0AC41	sdhA	30.1	475	598	588	74.4	71.3	1.19e-33	127
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS22610	WP_015945286.1	heterodisulfide reductase-related iron-sulfur binding cluster	M4_METH	HdrDE_mac	Q8TSV7	hdrD	30.2	311	694	409	43.7	73.3	1.02e-41	149
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS22620	WP_015945287.1	acyl-CoA dehydrogenase family protein	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	37.0	389	591	379	64.8	97.1	5.64e-76	239
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS22965	WP_015945336.1	acyl-CoA dehydrogenase	M2_BUTY	Bcd_1.3.8.1	A5N5C8	bcd	30.9	382	380	379	99.2	100	3.97e-53	173
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS24390	WP_015945525.1	4Fe-4S dicluster domain-containing protein	DIET_RNF	Rnf_ckl	A5N7M5	rnfC	30.2	275	442	452	60.4	56.9	7.90e-36	130
+dsy	d__Bacteria	SAME_SPECIES_DIFF_STRAIN	DHAF_RS16320	WP_041272117.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	39.2	301	309	372	95.5	80.6	1.02e-73	224
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS00235	WP_048116329.1	(Fe-S)-binding protein	M4_METH	HdrDE_mac	Q8TSV7	hdrD	36.3	383	388	409	88.4	93.2	1.36e-67	212
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS00235	WP_048116329.1	(Fe-S)-binding protein	M4_METH	HdrABC_mth	O27906	hdrC	32.7	104	388	185	26.8	53.0	7.14e-09	47.4
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS08955	WP_048117683.1	methenyltetrahydromethanopterin cyclohydrolase	M4_METH	Mch_mth	O26867	mch	45.8	321	321	320	99.1	100	6.92e-101	292
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS07970	WP_048118056.1	CoB-CoM heterodisulfide reductase HdrA2	M4_METH	HdrABC_mth	O27434	hdrA	51.0	641	792	659	80.8	97.1	6.46e-226	642
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS03835	WP_048119712.1	ferredoxin:CoB-CoM heterodisulfide reductase subunit HdrB	M4_METH	HdrABC_mth	O27907	hdrB	31.8	302	314	302	95.5	95.7	9.79e-46	150
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS02455	WP_048120093.1	(Fe-S)-binding protein	M4_METH	HdrDE_mac	Q8TSV7	hdrD	30.7	397	382	409	90.3	94.4	4.46e-58	187
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS01870	WP_048120285.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	84.6	240	240	240	100	100	9.61e-152	415
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS01855	WP_048120288.1	tetrahydromethanopterin S-methyltransferase subunit H	M4_METH	MtrAEH_mth	O27224	mtrH	49.2	315	316	310	99.7	99.7	7.37e-112	320
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS00545	WP_048120720.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mac	Q8THH1	mcrA	93.9	570	570	570	100	100	0.0	1083
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS00545	WP_048120720.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mth	O27232	mcrA	65.1	538	570	550	94.2	96.2	8.89e-252	694
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS00540	WP_048120721.1	coenzyme-B sulfoethylthiotransferase subunit gamma	M4_METH	McrABG_mth	O27233	mcrG	56.5	248	248	249	98.0	99.2	1.09e-91	263
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS00525	WP_048120725.1	coenzyme-B sulfoethylthiotransferase subunit beta	M4_METH	McrABG_mth	O27236	mcrB	58.9	428	434	443	98.6	96.4	4.09e-174	488
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS12895	WP_048120927.1	tetrahydromethanopterin S-methyltransferase subunit H	M4_METH	MtrAEH_mth	O27224	mtrH	52.9	310	310	310	100	100	2.64e-125	353
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS13395	WP_048121078.1	acetate kinase	M3_ETOH	AckA_2.7.2.1	Q8TK19	ackA	85.3	408	408	408	100	100	5.63e-258	697
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS13400	WP_048121082.1	phosphate acetyltransferase	M3_ETOH	Pta_2.3.1.8	Q8TK18	pta	92.5	333	333	333	100	100	1.59e-217	589
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS14265	WP_048121309.1	F420H2 dehydrogenase subunit FpoF	M4_METH	FrhAGB_mth	P19499	frhB	34.0	262	346	281	71.1	92.5	2.81e-44	146
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15135	WP_048121581.1	dihydromethanophenazine:CoB--CoM heterodisulfide reductase subunit HdrD	M4_METH	HdrDE_mac	Q8TSV7	hdrD	85.3	407	409	409	99.5	99.5	1.16e-278	750
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15140	WP_048121583.1	dihydromethanophenazine:CoB--CoM heterodisulfide reductase subunit HdrE	M4_METH	HdrDE_mac	Q8TSV8	hdrE	80.8	260	259	264	100	98.5	8.39e-152	417
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15200	WP_048121604.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	47.2	561	573	591	94.4	94.6	6.90e-169	485
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15200	WP_048121604.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	P13187	oadA	46.5	566	573	596	94.4	94.6	1.30e-167	482
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15200	WP_048121604.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	MmcT_2.1.3.1_pfr	Q70AC7	MmcT_2.1.3.1_pfr	51.3	458	573	505	79.1	90.1	1.99e-154	445
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15600	WP_048121717.1	malate dehydrogenase	M1_PROP	Mdh_1.1.1.37	P61889	mdh	33.0	294	307	312	89.6	88.5	1.36e-30	110
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS16910	WP_048122137.1	CoB--CoM heterodisulfide reductase subunit B	M4_METH	HdrABC_mth	O27907	hdrB	54.9	293	300	302	97.7	97.0	4.95e-121	342
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS16915	WP_048122139.1	CoB--CoM heterodisulfide reductase subunit C	M4_METH	HdrABC_mth	O27906	hdrC	46.5	159	161	185	97.5	85.9	2.62e-50	152
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS17655	WP_048122337.1	FAD-binding and (Fe-S)-binding domain-containing protein	M4_METH	HdrDE_mac	Q8TSV7	hdrD	33.2	410	1015	409	38.2	97.8	1.66e-63	213
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS17715	WP_048122364.1	F420-dependent methylenetetrahydromethanopterin dehydrogenase	M4_METH	Mtd_mth	Q50501	mtd	48.2	278	276	276	99.6	99.3	2.72e-83	244
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS01890	WP_048154306.1	tetrahydromethanopterin S-methyltransferase subunit E	M4_METH	MtrAEH_mth	O27231	mtrE	55.2	299	302	295	97.7	99.7	1.01e-109	313
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS07765	WP_048155280.1	coenzyme F420 hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	39.4	454	456	405	99.6	99.3	4.56e-107	316
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS07775	WP_048155282.1	coenzyme F420 hydrogenase subunit gamma	M4_METH	FrhAGB_mth	P19498	frhG	49.8	209	274	236	76.3	83.9	6.22e-72	214
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS07780	WP_048155284.1	coenzyme F420 hydrogenase subunit beta	M4_METH	FrhAGB_mth	P19499	frhB	53.3	276	291	281	94.8	97.9	2.12e-105	301
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS14270	WP_048156121.1	5,10-methylenetetrahydromethanopterin reductase	M4_METH	Mer_mth	O27784	mer	54.6	326	328	321	99.4	99.4	6.17e-119	338
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15195	WP_048156204.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	51.8	461	493	681	89.2	67.7	8.77e-159	459
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15195	WP_048156204.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	77.8	27	493	30	5.5	90.0	1.90e-09	45.4
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15960	WP_048156287.1	coenzyme F420 hydrogenase subunit beta	M4_METH	FrhAGB_mth	P19499	frhB	54.0	276	291	281	94.8	97.9	9.73e-109	310
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15975	WP_048156290.1	coenzyme F420 hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	39.6	454	456	405	99.6	99.3	1.98e-111	327
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS17070	WP_048156408.1	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain	M4_METH	FrhAGB_mth	P19499	frhB	36.3	240	344	281	68.0	82.9	5.68e-35	122
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS18555	WP_048156626.1	formylmethanofuran--tetrahydromethanopterin N-formyltransferase	M4_METH	Ftr_mth	P21348	ftr	65.3	297	297	297	100	100	7.21e-138	384
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS03845	WP_052712681.1	ferredoxin:CoB-CoM heterodisulfide reductase subunit HdrA	M4_METH	HdrABC_mth	O27434	hdrA	40.7	681	802	659	84.0	97.6	2.29e-172	505
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS12890	WP_080941563.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	42.2	187	197	240	89.8	77.1	2.97e-44	140
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS10700	WP_080943702.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	O34962	ytsJ	58.3	391	445	410	87.9	94.9	7.55e-162	456
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS10700	WP_080943702.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	P76558	maeB	44.0	411	445	759	88.8	53.8	2.00e-113	343
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS15965	WP_141706313.1	coenzyme F420 hydrogenase subunit gamma	M4_METH	FrhAGB_mth	P19498	frhG	51.6	213	272	236	78.3	85.6	1.79e-73	218
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS13570	WP_176722109.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	33.9	366	384	372	92.7	87.9	7.75e-52	170
+mba	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSBRM_RS13600	WP_230668887.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	31.2	385	455	372	80.9	92.7	1.58e-38	136
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07075	WP_048072009.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	46.0	463	496	681	89.1	68.0	1.45e-143	421
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07075	WP_048072009.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	73.1	26	496	30	5.2	86.7	1.54e-07	40.0
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07470	WP_048072119.1	CoB--CoM heterodisulfide reductase subunit B	M4_METH	HdrABC_mth	O27907	hdrB	79.0	295	299	302	98.7	97.4	2.17e-178	487
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07825	WP_048072182.1	NADH-quinone oxidoreductase subunit B family protein	M4_METH	FrhAGB_mth	P19498	frhG	30.7	166	303	236	53.8	60.2	9.47e-17	70.5
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07830	WP_048072183.1	Ni/Fe hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	30.1	465	482	405	95.0	95.3	2.59e-40	142
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS08740	WP_048072322.1	5,10-methylenetetrahydromethanopterin reductase	M4_METH	Mer_mth	O27784	mer	86.0	321	321	321	100	100	1.09e-202	550
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09700	WP_048072484.1	tetrahydromethanopterin S-methyltransferase subunit H	M4_METH	MtrAEH_mth	O27224	mtrH	75.7	317	317	310	100	100	4.16e-178	488
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09715	WP_048072487.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	47.9	240	239	240	99.6	99.2	1.95e-75	221
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09735	WP_048072490.1	tetrahydromethanopterin S-methyltransferase subunit E	M4_METH	MtrAEH_mth	O27231	mtrE	84.4	295	295	295	100	99.3	3.70e-181	494
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09740	WP_048072491.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mth	O27232	mcrA	89.1	550	550	550	100	100	0.0	994
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09740	WP_048072491.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mac	Q8THH1	mcrA	63.0	543	550	570	97.1	94.9	9.35e-249	687
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09745	WP_048072492.1	coenzyme-B sulfoethylthiotransferase subunit gamma	M4_METH	McrABG_mth	O27233	mcrG	86.7	249	249	249	100	100	3.52e-163	444
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09760	WP_048072495.1	coenzyme-B sulfoethylthiotransferase subunit beta	M4_METH	McrABG_mth	O27236	mcrB	85.1	443	443	443	100	100	2.08e-273	739
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS10710	WP_048072646.1	coenzyme-B sulfoethylthiotransferase subunit beta	M4_METH	McrABG_mth	O27236	mcrB	62.6	444	443	443	100	100	3.12e-200	554
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS10720	WP_048072648.1	coenzyme-B sulfoethylthiotransferase subunit gamma	M4_METH	McrABG_mth	O27233	mcrG	63.1	244	266	249	91.7	98.0	3.76e-116	326
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS11230	WP_048072725.1	coenzyme F420 hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	84.4	405	405	405	100	100	9.43e-260	702
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS11460	WP_048072766.1	CoB--CoM heterodisulfide reductase iron-sulfur subunit A family protein	M4_METH	HdrABC_mth	O27434	hdrA	82.9	655	658	659	99.5	99.4	0.0	1070
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS01205	WP_048073065.1	ADP-forming succinate--CoA ligase subunit beta	M1_PROP	SucCD_6.2.1.5	P0A836	sucC	42.8	367	368	388	94.6	94.6	5.68e-94	279
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS02950	WP_048073694.1	methenyltetrahydromethanopterin cyclohydrolase	M4_METH	Mch_mth	O26867	mch	82.5	320	320	320	100	100	2.30e-192	524
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS00020	WP_048084347.1	F420-dependent methylenetetrahydromethanopterin dehydrogenase	M4_METH	Mtd_mth	Q50501	mtd	74.6	276	276	276	100	100	5.36e-146	403
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS00260	WP_048084389.1	fumarate reductase (CoM/CoB) subunit TfrA	M1_PROP	SdhAB_1.3.5.1	P0AC41	sdhA	36.8	557	547	588	96.7	93.7	6.76e-98	301
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS12185	WP_048084665.1	CoB--CoM heterodisulfide reductase subunit C	M4_METH	HdrABC_mth	O27906	hdrC	71.4	185	304	185	60.9	100	1.40e-103	293
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07725	WP_048084709.1	fumarate reductase (CoM/CoB) subunit TfrB	M4_METH	HdrDE_mac	Q8TSV7	hdrD	31.1	395	501	409	73.1	93.9	2.42e-53	178
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07725	WP_048084709.1	fumarate reductase (CoM/CoB) subunit TfrB	M1_PROP	SdhAB_1.3.5.1	P07014	sdhB	31.9	229	501	238	42.3	94.1	3.54e-22	87.8
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS07925	WP_048084730.1	succinate--CoA ligase subunit alpha	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	51.7	286	286	289	99.7	99.0	9.93e-107	305
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09490	WP_048084962.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	48.1	568	572	591	95.1	95.4	9.51e-177	505
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09490	WP_048084962.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	P13187	oadA	46.9	573	572	596	95.1	95.5	1.28e-175	503
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09490	WP_048084962.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	MmcT_2.1.3.1_pfr	Q70AC7	MmcT_2.1.3.1_pfr	50.6	451	572	505	77.6	88.3	7.25e-149	431
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS09630	WP_048084993.1	F420-non-reducing hydrogenase subunit MvhA	M4_METH	FrhAGB_mth	P19496	frhA	30.0	446	472	405	93.9	93.8	1.36e-37	134
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS06085	WP_048085086.1	(Fe-S)-binding protein	M4_METH	HdrDE_mac	Q8TSV7	hdrD	41.2	216	238	409	85.7	52.8	1.32e-52	168
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS04625	WP_048085233.1	ferredoxin:CoB-CoM heterodisulfide reductase subunit HdrB	M4_METH	HdrABC_mth	O27907	hdrB	36.4	302	326	302	92.3	96.0	9.96e-54	171
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS04620	WP_048085234.1	ferredoxin:CoB-CoM heterodisulfide reductase subunit HdrA	M4_METH	HdrABC_mth	O27434	hdrA	39.9	612	794	659	75.7	92.1	4.89e-153	455
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS01355	WP_048085687.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	51.7	172	181	240	93.9	70.8	4.15e-59	177
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS10725	WP_048085732.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mth	O27232	mcrA	70.1	546	550	550	98.9	99.3	9.69e-289	787
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS10725	WP_048085732.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mac	Q8THH1	mcrA	61.7	561	550	570	98.5	98.4	3.47e-251	693
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS11215	WP_048085793.1	coenzyme F420 hydrogenase subunit beta	M4_METH	FrhAGB_mth	P19499	frhB	74.7	281	294	281	95.6	100	3.85e-161	442
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS04755	WP_060537565.1	formylmethanofuran--tetrahydromethanopterin N-formyltransferase	M4_METH	Ftr_mth	P21348	ftr	37.1	294	305	297	95.1	98.0	1.68e-54	172
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS08400	WP_060537946.1	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain	M4_METH	FrhAGB_mth	P19499	frhB	37.9	190	367	281	49.6	67.3	9.05e-35	122
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS10755	WP_060538064.1	formylmethanofuran--tetrahydromethanopterin N-formyltransferase	M4_METH	Ftr_mth	P21348	ftr	79.5	297	297	297	100	100	2.52e-173	474
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS03140	WP_081944584.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	53.7	188	204	240	91.7	73.8	8.15e-68	201
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS11750	WP_231863051.1	NAD-dependent malic enzyme	M1_PROP	MaeA_1.1.1.38	P45868	maeA	48.5	550	555	582	98.2	94.3	1.00e-182	520
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS11750	WP_231863051.1	NAD-dependent malic enzyme	M1_PROP	MaeA_1.1.1.38	P26616	maeA	45.5	545	555	565	97.7	96.5	2.04e-175	500
+mfi	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MB9_RS11220	WP_371855824.1	coenzyme F420 hydrogenase subunit gamma	M4_METH	FrhAGB_mth	P19498	frhG	83.9	236	252	236	93.7	100	1.10e-150	412
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS06760	WP_011032010.1	CoB-CoM heterodisulfide reductase HdrA2	M4_METH	HdrABC_mth	O27434	hdrA	49.9	641	793	659	80.7	97.1	2.25e-221	630
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS05515	WP_011032210.1	tetrahydromethanopterin S-methyltransferase subunit H	M4_METH	MtrAEH_mth	O27224	mtrH	52.8	305	310	310	98.4	98.4	1.86e-125	354
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS04815	WP_011032343.1	ferredoxin:CoB-CoM heterodisulfide reductase subunit HdrB	M4_METH	HdrABC_mth	O27907	hdrB	32.6	301	314	302	95.5	95.7	1.53e-48	157
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS04280	WP_011032449.1	phosphate acetyltransferase	M3_ETOH	Pta_2.3.1.8	Q8TK18	pta	97.0	333	333	333	100	100	7.73e-225	607
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS03625	WP_011032578.1	F420H2 dehydrogenase subunit FpoF	M4_METH	FrhAGB_mth	P19499	frhB	35.4	243	346	281	66.5	85.8	4.84e-46	151
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS03620	WP_011032579.1	5,10-methylenetetrahydromethanopterin reductase	M4_METH	Mer_mth	O27784	mer	53.4	326	328	321	99.4	99.4	5.39e-115	328
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS01770	WP_011032919.1	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain	M4_METH	FrhAGB_mth	P19499	frhB	33.2	271	344	281	74.7	92.5	1.08e-35	124
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS01690	WP_011032929.1	CoB--CoM heterodisulfide reductase subunit C	M4_METH	HdrABC_mth	O27906	hdrC	47.1	157	161	185	96.3	84.9	6.03e-49	149
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS00475	WP_011033174.1	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain	M4_METH	FrhAGB_mth	P19499	frhB	35.1	248	387	281	63.0	87.2	1.04e-43	146
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS00400	WP_011033189.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mac	Q8THH1	mcrA	97.0	570	570	570	100	100	0.0	1112
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS00400	WP_011033189.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mth	O27232	mcrA	65.8	538	570	550	94.2	96.2	6.26e-252	695
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS00380	WP_011033193.1	coenzyme-B sulfoethylthiotransferase subunit beta	M4_METH	McrABG_mth	O27236	mcrB	60.1	431	434	443	99.3	97.1	1.22e-180	504
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS00125	WP_011033237.1	(Fe-S)-binding protein	M4_METH	HdrDE_mac	Q8TSV7	hdrD	34.7	383	387	409	88.6	93.2	3.34e-64	203
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS17760	WP_011033267.1	formylmethanofuran--tetrahydromethanopterin N-formyltransferase	M4_METH	Ftr_mth	P21348	ftr	66.3	297	297	297	100	100	2.29e-141	393
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS16645	WP_011033486.1	tetrahydromethanopterin S-methyltransferase subunit H	M4_METH	MtrAEH_mth	O27224	mtrH	49.8	315	316	310	99.7	99.7	2.42e-110	316
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS16630	WP_011033489.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	85.8	240	240	240	100	100	4.09e-153	418
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS16610	WP_011033493.1	tetrahydromethanopterin S-methyltransferase subunit E	M4_METH	MtrAEH_mth	O27231	mtrE	56.5	301	304	295	97.7	99.7	3.30e-111	317
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15180	WP_011033764.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	45.9	592	573	591	99.8	99.8	5.60e-176	503
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15180	WP_011033764.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	P13187	oadA	45.8	570	573	596	95.3	95.5	1.15e-168	485
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15180	WP_011033764.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	MmcT_2.1.3.1_pfr	Q70AC7	MmcT_2.1.3.1_pfr	52.1	459	573	505	79.1	90.1	1.99e-154	445
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15175	WP_011033765.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	51.5	464	493	681	89.9	68.1	1.52e-162	469
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15175	WP_011033765.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	81.5	27	493	30	5.5	90.0	1.01e-09	46.2
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15100	WP_011033778.1	dihydromethanophenazine:CoB--CoM heterodisulfide reductase subunit HdrE	M4_METH	HdrDE_mac	Q8TSV8	hdrE	88.8	260	259	264	100	98.5	6.23e-170	462
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS14450	WP_011033898.1	malate dehydrogenase	M1_PROP	Mdh_1.1.1.37	P61889	mdh	32.6	288	307	312	89.6	88.5	1.89e-31	112
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS11105	WP_011034544.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	O34962	ytsJ	58.3	391	439	410	89.1	94.9	3.48e-161	454
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS11105	WP_011034544.1	NAD(P)-dependent malic enzyme	M1_PROP	MaeB_1.1.1.40	P76558	maeB	44.0	411	439	759	90.0	53.8	1.76e-108	330
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS10995	WP_011034564.1	methenyltetrahydromethanopterin cyclohydrolase	M4_METH	Mch_mth	O26867	mch	45.8	321	321	320	99.1	100	6.04e-102	295
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS04285	WP_015411143.1	acetate kinase	M3_ETOH	AckA_2.7.2.1	Q8TK19	ackA	92.6	408	408	408	100	100	1.98e-274	739
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS01020	WP_015411578.1	F420-dependent methylenetetrahydromethanopterin dehydrogenase	M4_METH	Mtd_mth	Q50501	mtd	46.0	278	276	276	99.6	99.3	8.16e-80	235
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS13385	WP_015412358.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	30.1	375	403	372	90.3	89.8	6.21e-41	141
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS08745	WP_048037895.1	coenzyme F420 hydrogenase subunit beta	M4_METH	FrhAGB_mth	P19499	frhB	52.2	276	291	281	94.8	97.9	6.44e-107	305
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS01685	WP_048041296.1	CoB--CoM heterodisulfide reductase subunit B	M4_METH	HdrABC_mth	O27907	hdrB	54.9	293	300	302	97.7	97.0	1.63e-119	338
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS00395	WP_048045871.1	coenzyme-B sulfoethylthiotransferase subunit gamma	M4_METH	McrABG_mth	O27233	mcrG	55.6	248	248	249	98.4	99.6	6.68e-93	266
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS15095	WP_048045886.1	dihydromethanophenazine:CoB--CoM heterodisulfide reductase subunit HdrD	M4_METH	HdrDE_mac	Q8TSV7	hdrD	89.0	409	409	409	100	100	7.15e-289	776
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS04825	WP_048046348.1	ferredoxin:CoB-CoM heterodisulfide reductase subunit HdrA	M4_METH	HdrABC_mth	O27434	hdrA	42.4	634	805	659	77.9	90.7	3.91e-168	494
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS05520	WP_080503015.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	42.8	187	197	240	89.8	77.1	5.92e-44	139
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS13415	WP_226987584.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	32.6	383	383	372	97.1	92.5	2.19e-50	166
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS12740	WP_226987591.1	hydrogenase small subunit	M6a_MIET	HyaAB_ecoli	P69739	hyaA	33.3	366	383	372	92.7	87.9	8.78e-49	162
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS08740	WP_230625194.1	coenzyme F420 hydrogenase subunit gamma	M4_METH	FrhAGB_mth	P19498	frhG	53.5	213	258	236	82.6	85.6	5.16e-77	226
+mma	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MSMAS_RS08730	WP_230633362.1	coenzyme F420 hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	39.0	449	467	405	96.1	98.0	2.01e-111	328
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS00855	WP_011170769.1	CoB--CoM heterodisulfide reductase iron-sulfur subunit A family protein	M4_METH	HdrABC_mth	O27434	hdrA	67.2	652	654	659	99.7	98.2	7.87e-316	865
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08400	WP_011171098.1	CoB--CoM heterodisulfide reductase subunit C	M4_METH	HdrABC_mth	O27906	hdrC	47.0	183	192	185	94.8	95.1	3.30e-59	176
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06335	WP_011171504.1	tetrahydromethanopterin S-methyltransferase subunit E	M4_METH	MtrAEH_mth	O27231	mtrE	56.0	302	299	295	99.7	99.0	9.48e-117	331
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS05630	WP_011171639.1	F420-non-reducing hydrogenase subunit VhuG	M4_METH	FrhAGB_mth	P19498	frhG	35.4	164	288	236	55.9	59.7	8.01e-23	87.0
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS05620	WP_011171641.1	CoB--CoM heterodisulfide reductase iron-sulfur subunit A family protein	M4_METH	HdrABC_mth	O27434	hdrA	56.5	651	658	659	98.9	98.0	2.33e-265	737
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS03555	WP_013998766.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	Q5LUF3	pccA	47.9	463	501	681	88.2	68.0	6.78e-152	442
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS03555	WP_013998766.1	acetyl-CoA carboxylase biotin carboxylase subunit	M1_PROP	PccAB_6.4.1.3	P81185	PccAB_6.4.1.3	74.1	27	501	30	5.4	90.0	9.24e-09	43.5
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08915	WP_013999495.1	CoB--CoM heterodisulfide reductase subunit C	M4_METH	HdrABC_mth	O27906	hdrC	46.6	174	184	185	94.0	89.7	6.55e-57	170
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06315	WP_013999872.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	47.5	240	239	240	100	98.3	4.49e-74	218
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS00185	WP_104837143.1	succinate--CoA ligase subunit alpha	M1_PROP	SucCD_6.2.1.5	P0AGE9	sucD	52.8	286	287	289	99.7	99.0	2.75e-104	298
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS00870	WP_104837265.1	NADH-quinone oxidoreductase subunit B family protein	M4_METH	FrhAGB_mth	P19498	frhG	33.0	185	300	236	59.3	67.4	1.25e-20	81.3
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS00880	WP_104837266.1	coenzyme F420 hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	45.9	405	410	405	98.5	98.0	8.07e-131	375
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS00890	WP_104837268.1	coenzyme F420 hydrogenase subunit gamma	M4_METH	FrhAGB_mth	P19498	frhG	48.1	235	242	236	96.7	92.8	3.11e-74	218
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS00895	WP_104837269.1	coenzyme F420 hydrogenase subunit beta	M4_METH	FrhAGB_mth	P19499	frhB	54.8	279	282	281	98.6	98.9	1.49e-110	314
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS03500	WP_104837709.1	F420-dependent methylenetetrahydromethanopterin dehydrogenase	M4_METH	Mtd_mth	Q50501	mtd	63.2	277	277	276	100	100	1.71e-121	341
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS03560	WP_104837717.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	Q8XGX8	oadA1	48.1	559	569	591	94.2	94.2	1.38e-175	502
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS03560	WP_104837717.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	OadA_7.2.4.2	P13187	oadA	47.7	572	569	596	94.2	94.3	1.70e-172	494
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS03560	WP_104837717.1	sodium-extruding oxaloacetate decarboxylase subunit alpha	M1_PROP	MmcT_2.1.3.1_pfr	Q70AC7	MmcT_2.1.3.1_pfr	50.6	472	569	505	80.0	92.9	6.14e-155	446
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS05010	WP_104837940.1	Coenzyme F420 hydrogenase/dehydrogenase, beta subunit C-terminal domain	M4_METH	FrhAGB_mth	P19499	frhB	30.7	244	359	281	66.3	84.0	1.10e-32	116
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS05145	WP_104837958.1	5,10-methylenetetrahydromethanopterin reductase	M4_METH	Mer_mth	O27784	mer	64.6	322	320	321	99.7	100	4.48e-141	394
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06095	WP_104838089.1	formylmethanofuran--tetrahydromethanopterin N-formyltransferase	M4_METH	Ftr_mth	P21348	ftr	67.5	302	302	297	100	100	4.58e-140	390
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06300	WP_104838126.1	tetrahydromethanopterin S-methyltransferase subunit H	M4_METH	MtrAEH_mth	O27224	mtrH	57.4	319	319	310	100	100	8.18e-134	375
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06310	WP_104838127.1	tetrahydromethanopterin S-methyltransferase subunit A	DIET_CYT	MtrA_mba	Q8TU03	mtrA	43.5	248	253	240	96.4	97.9	7.83e-63	190
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06340	WP_104838129.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mth	O27232	mcrA	69.2	549	553	550	99.1	99.5	8.00e-284	775
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06340	WP_104838129.1	coenzyme-B sulfoethylthiotransferase subunit alpha	M4_METH	McrABG_mac	Q8THH1	mcrA	63.8	531	553	570	94.4	92.8	7.83e-251	692
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06345	WP_104838130.1	coenzyme-B sulfoethylthiotransferase subunit gamma	M4_METH	McrABG_mth	O27233	mcrG	65.6	247	260	249	95.0	98.8	6.70e-120	335
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS06360	WP_104838132.1	coenzyme-B sulfoethylthiotransferase subunit beta	M4_METH	McrABG_mth	O27236	mcrB	61.9	443	443	443	99.8	99.8	9.73e-197	545
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS07220	WP_104838247.1	coenzyme F420 hydrogenase subunit beta	M4_METH	FrhAGB_mth	P19499	frhB	55.4	280	282	281	98.9	99.3	8.56e-110	312
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS07225	WP_104838248.1	coenzyme F420 hydrogenase subunit gamma	M4_METH	FrhAGB_mth	P19498	frhG	50.8	197	228	236	86.0	82.6	5.69e-71	209
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS07235	WP_104838249.1	coenzyme F420 hydrogenase subunit alpha	M4_METH	FrhAGB_mth	P19496	frhA	41.4	411	414	405	98.8	98.3	3.23e-107	315
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS07785	WP_104838324.1	fumarate reductase (CoM/CoB) subunit TfrA	M1_PROP	SdhAB_1.3.5.1	P0AC41	sdhA	36.6	555	539	588	96.1	92.3	4.09e-88	276
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08220	WP_104838402.1	methenyltetrahydromethanopterin cyclohydrolase	M4_METH	Mch_mth	O26867	mch	66.9	317	323	320	98.1	99.1	2.89e-154	428
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08395	WP_104838428.1	CoB--CoM heterodisulfide reductase subunit B	M4_METH	HdrABC_mth	O27907	hdrB	56.9	290	301	302	96.3	96.0	5.80e-125	352
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08640	WP_104838468.1	ADP-forming succinate--CoA ligase subunit beta	M1_PROP	SucCD_6.2.1.5	P0A836	sucC	37.1	380	362	388	98.6	96.6	9.20e-69	214
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08850	WP_104838505.1	fumarate reductase (CoM/CoB) subunit TfrB	M4_METH	HdrDE_mac	Q8TSV7	hdrD	32.0	415	494	409	77.5	97.3	4.06e-53	177
+mmp	d__Archaea	SAME_SPECIES_DIFF_STRAIN	MMJJ_RS08920	WP_104838517.1	CoB--CoM heterodisulfide reductase subunit B	M4_METH	HdrABC_mth	O27907	hdrB	61.9	291	293	302	99.3	96.4	2.47e-143	398

@@ -33,6 +33,7 @@ databases/
 *.gbk
 *.gff3
 *.gff
+*.pdb
 *.gz
 *.bz2
 *.zip

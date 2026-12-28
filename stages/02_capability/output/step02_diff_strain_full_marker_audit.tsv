@@ -1,0 +1,211 @@
+strain_code	module_id	marker_id	kegg_sibling_present	local_pgap_match_count	local_pgap_sample	verification_verdict
+cgt	M1	M1_01	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+cgt	M1	M1_02	YES	2	WP_011014427.1 methylmalonyl-CoA mutase [Corynebacterium glutamicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M1	M1_03	YES	2	WP_003863158.1 MULTISPECIES: succinate--CoA ligase subunit alpha [Corynebacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M1	M1_04	YES	4	WP_011014258.1 3-isopropylmalate dehydrogenase [Corynebacterium glutamicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M1	M1_05	YES	3	WP_003855465.1 succinate dehydrogenase cytochrome b subunit [Corynebacterium glutamicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M2	M2_01	YES	3	WP_003859254.1 MULTISPECIES: CoA transferase subunit A [Corynebacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M2	M2_02	YES	1	WP_003859251.1 MULTISPECIES: acetyl-CoA C-acetyltransferase [Corynebacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M2	M2_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M2	M2_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M2	M2_05	YES	2	WP_011014218.1 electron transfer flavoprotein subunit beta/FixA family protein [Corynebact	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M3	M3_01	YES	4	WP_011013485.1 alcohol dehydrogenase [Corynebacterium glutamicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M3	M3_02	YES	1	WP_011015386.1 acetaldehyde dehydrogenase ExaC [Corynebacterium glutamicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M3	M3_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M3	M3_04	YES	2	WP_003853851.1 carbonic anhydrase [Corynebacterium glutamicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M3	M3_05	YES	2	WP_003862874.1 MULTISPECIES: acetate kinase [Corynebacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_06	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_07	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M4	M4_08	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M5	M5_01	YES	1	WP_003862874.1 MULTISPECIES: acetate kinase [Corynebacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M5	M5_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M5	M5_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M5	M5_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6a	M6a_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6a	M6a_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6a	M6a_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6b	M6b_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6b	M6b_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6b	M6b_03	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M6b	M6b_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+cgt	M7	M7_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M1	M1_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M1	M1_02	YES	1	WP_005811544.1 methylmalonyl-CoA mutase family protein [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M1	M1_03	YES	4	WP_005808161.1 MULTISPECIES: succinate--CoA ligase subunit alpha [Desulfitobacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M1	M1_04	YES	4	WP_005816724.1 3-isopropylmalate dehydrogenase [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M1	M1_05	YES	3	WP_005808702.1 succinate dehydrogenase iron-sulfur subunit [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M2	M2_01	YES	8	WP_005808812.1 MULTISPECIES: CaiB/BaiF CoA transferase family protein [Desulfitobacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M2	M2_02	YES	7	WP_005811549.1 thiolase family protein [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M2	M2_03	YES	2	WP_005816050.1 3-hydroxybutyryl-CoA dehydrogenase [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M2	M2_04	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+dsy	M2	M2_05	YES	9	WP_005811679.1 electron transfer flavoprotein subunit alpha [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M3	M3_01	YES	5	WP_011459150.1 iron-containing alcohol dehydrogenase [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M3	M3_02	YES	5	WP_011462303.1 acetaldehyde dehydrogenase (acetylating) [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M3	M3_03	YES	7	WP_005811725.1 MULTISPECIES: acetyl-CoA decarbonylase/synthase complex subunit gamma [Desu	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M3	M3_04	YES	2	WP_005811480.1 MULTISPECIES: carbonic anhydrase [Desulfitobacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M3	M3_05	YES	1	WP_015944823.1 acetate kinase [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_01	YES	1	WP_015944322.1 MULTISPECIES: formylmethanofuran dehydrogenase subunit E family protein [De	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_06	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_07	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M4	M4_08	NO	5	WP_011459849.1 heterodisulfide reductase-related iron-sulfur binding cluster [Desulfitobac	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+dsy	M5	M5_01	YES	1	WP_015944823.1 acetate kinase [Desulfitobacterium hafniense]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M5	M5_02	YES	7	WP_005811725.1 MULTISPECIES: acetyl-CoA decarbonylase/synthase complex subunit gamma [Desu	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M5	M5_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M5	M5_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6a	M6a_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6a	M6a_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6a	M6a_03	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6b	M6b_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6b	M6b_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6b	M6b_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M6b	M6b_04	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+dsy	M7	M7_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M1	M1_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M1	M1_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M1	M1_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M1	M1_04	YES	6	WP_048120494.1 MULTISPECIES: isocitrate/isopropylmalate dehydrogenase family protein [Meth	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M1	M1_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M2	M2_01	YES	1	WP_048121078.1 MULTISPECIES: acetate kinase [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M2	M2_02	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+mba	M2	M2_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M2	M2_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M2	M2_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M3	M3_01	NO	3	WP_048117709.1 MULTISPECIES: iron-containing alcohol dehydrogenase [Methanosarcina]	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mba	M3	M3_02	YES	2	WP_048155258.1 MULTISPECIES: aldehyde ferredoxin oxidoreductase C-terminal domain-containi	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M3	M3_03	YES	4	WP_048119848.1 MULTISPECIES: acetyl-CoA decarbonylase/synthase complex subunit gamma [Meth	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M3	M3_04	YES	2	WP_048155070.1 MULTISPECIES: carbonic anhydrase [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M3	M3_05	YES	2	WP_048121078.1 MULTISPECIES: acetate kinase [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_01	YES	10	WP_048119810.1 MULTISPECIES: formylmethanofuran dehydrogenase subunit C [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_02	YES	1	WP_048156626.1 MULTISPECIES: formylmethanofuran--tetrahydromethanopterin N-formyltransfera	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_03	YES	1	WP_048117683.1 MULTISPECIES: methenyltetrahydromethanopterin cyclohydrolase [Methanosarcin	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_04	YES	1	WP_048122364.1 MULTISPECIES: F420-dependent methylenetetrahydromethanopterin dehydrogenase	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_05	YES	1	WP_048156121.1 MULTISPECIES: 5,10-methylenetetrahydromethanopterin reductase [Methanosarci	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_06	YES	3	WP_048120722.1 MULTISPECIES: methyl-coenzyme M reductase I operon protein C [Methanosarcin	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_07	YES	11	WP_011306266.1 MULTISPECIES: tetrahydromethanopterin S-methyltransferase subunit MtrG [Met	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M4	M4_08	YES	8	WP_048118056.1 MULTISPECIES: CoB-CoM heterodisulfide reductase HdrA2 [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M5	M5_01	YES	1	WP_048121078.1 MULTISPECIES: acetate kinase [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M5	M5_02	YES	4	WP_048119848.1 MULTISPECIES: acetyl-CoA decarbonylase/synthase complex subunit gamma [Meth	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M5	M5_03	YES	3	WP_048120722.1 MULTISPECIES: methyl-coenzyme M reductase I operon protein C [Methanosarcin	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M5	M5_04	YES	11	WP_011306266.1 MULTISPECIES: tetrahydromethanopterin S-methyltransferase subunit MtrG [Met	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6a	M6a_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6a	M6a_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6a	M6a_03	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6b	M6b_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6b	M6b_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6b	M6b_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M6b	M6b_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mba	M7	M7_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M1	M1_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M1	M1_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M1	M1_03	YES	2	WP_048073065.1 MULTISPECIES: ADP-forming succinate--CoA ligase subunit beta [Methanobacter	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M1	M1_04	YES	4	WP_048084772.1 MULTISPECIES: malate dehydrogenase [Methanobacterium]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M1	M1_05	NO	2	WP_048084389.1 fumarate reductase (CoM/CoB) subunit TfrA [Methanobacterium formicicum]	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mfi	M2	M2_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M2	M2_02	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+mfi	M2	M2_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M2	M2_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M2	M2_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M3	M3_01	NO	1	WP_048073652.1 MULTISPECIES: alcohol dehydrogenase-like regulatory protein ErcA [Methanoba	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mfi	M3	M3_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M3	M3_03	YES	1	WP_048084894.1 acetyl-CoA decarbonylase/synthase complex subunit gamma [Methanobacterium f	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M3	M3_04	YES	2	WP_023991240.1 beta-class carbonic anhydrase [Methanobacterium formicicum]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M3	M3_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_01	YES	5	WP_048072983.1 MULTISPECIES: tungsten-dependent formylmethanofuran dehydrogenase subunit F	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_02	YES	2	WP_060537565.1 formylmethanofuran--tetrahydromethanopterin N-formyltransferase [Methanobac	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_03	YES	1	WP_048073694.1 MULTISPECIES: methenyltetrahydromethanopterin cyclohydrolase [Methanobacter	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_04	YES	1	WP_048084347.1 MULTISPECIES: F420-dependent methylenetetrahydromethanopterin dehydrogenase	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_05	YES	1	WP_048072322.1 MULTISPECIES: 5,10-methylenetetrahydromethanopterin reductase [Methanobacte	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_06	YES	6	WP_039376874.1 MULTISPECIES: methyl-coenzyme M reductase glutamine C-methyltransferase [Me	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_07	YES	10	WP_048072484.1 MULTISPECIES: tetrahydromethanopterin S-methyltransferase subunit H [Methan	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M4	M4_08	YES	6	WP_048072119.1 MULTISPECIES: CoB--CoM heterodisulfide reductase subunit B [Methanobacteriu	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M5	M5_01	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+mfi	M5	M5_02	YES	1	WP_048084894.1 acetyl-CoA decarbonylase/synthase complex subunit gamma [Methanobacterium f	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M5	M5_03	YES	6	WP_039376874.1 MULTISPECIES: methyl-coenzyme M reductase glutamine C-methyltransferase [Me	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M5	M5_04	YES	10	WP_048072484.1 MULTISPECIES: tetrahydromethanopterin S-methyltransferase subunit H [Methan	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6a	M6a_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6a	M6a_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6a	M6a_03	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6b	M6b_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6b	M6b_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6b	M6b_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M6b	M6b_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mfi	M7	M7_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M1	M1_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M1	M1_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M1	M1_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M1	M1_04	YES	5	WP_011032952.1 isocitrate/isopropylmalate dehydrogenase family protein [Methanosarcina maz	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M1	M1_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M2	M2_01	YES	1	WP_015411143.1 acetate kinase [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M2	M2_02	YES	1	WP_048038448.1 MULTISPECIES: thiolase domain-containing protein [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M2	M2_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M2	M2_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M2	M2_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M3	M3_01	YES	1	WP_048036660.1 iron-containing alcohol dehydrogenase [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M3	M3_02	YES	3	WP_048038397.1 aldehyde ferredoxin oxidoreductase family protein [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M3	M3_03	YES	4	WP_011034016.1 acetyl-CoA decarbonylase/synthase complex subunit gamma [Methanosarcina maz	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M3	M3_04	YES	2	WP_015412345.1 MULTISPECIES: gamma carbonic anhydrase family protein [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M3	M3_05	YES	2	WP_011032449.1 MULTISPECIES: phosphate acetyltransferase [Methanosarcina]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_01	YES	7	WP_011032013.1 formylmethanofuran dehydrogenase subunit B [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_02	YES	1	WP_011033267.1 MULTISPECIES: formylmethanofuran--tetrahydromethanopterin N-formyltransfera	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_03	YES	1	WP_011034564.1 methenyltetrahydromethanopterin cyclohydrolase [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_04	YES	1	WP_015411578.1 MULTISPECIES: F420-dependent methylenetetrahydromethanopterin dehydrogenase	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_05	YES	1	WP_011032579.1 5,10-methylenetetrahydromethanopterin reductase [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_06	YES	3	WP_011032862.1 methyl-coenzyme M reductase-associated protein Mmp3 [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_07	YES	10	WP_011032210.1 tetrahydromethanopterin S-methyltransferase subunit H [Methanosarcina mazei	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M4	M4_08	YES	12	WP_011032010.1 CoB-CoM heterodisulfide reductase HdrA2 [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M5	M5_01	YES	1	WP_015411143.1 acetate kinase [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M5	M5_02	YES	4	WP_011034016.1 acetyl-CoA decarbonylase/synthase complex subunit gamma [Methanosarcina maz	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M5	M5_03	YES	3	WP_011032862.1 methyl-coenzyme M reductase-associated protein Mmp3 [Methanosarcina mazei]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M5	M5_04	YES	10	WP_011032210.1 tetrahydromethanopterin S-methyltransferase subunit H [Methanosarcina mazei	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6a	M6a_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6a	M6a_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6a	M6a_03	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6b	M6b_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6b	M6b_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6b	M6b_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M6b	M6b_04	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mma	M7	M7_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M1	M1_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M1	M1_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M1	M1_03	YES	2	WP_104837143.1 succinate--CoA ligase subunit alpha [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M1	M1_04	NO	3	WP_104837401.1 malate dehydrogenase [Methanococcus maripaludis]	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mmp	M1	M1_05	NO	2	WP_104838324.1 fumarate reductase (CoM/CoB) subunit TfrA [Methanococcus maripaludis]	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mmp	M2	M2_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M2	M2_02	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+mmp	M2	M2_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M2	M2_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M2	M2_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M3	M3_01	NO	1	WP_104837806.1 iron-containing alcohol dehydrogenase [Methanococcus maripaludis]	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mmp	M3	M3_02	NO	1	WP_104837150.1 aldehyde ferredoxin oxidoreductase C-terminal domain-containing protein [Me	POTENTIAL_DIFF_STRAIN_MISS_IN_KEGG
+mmp	M3	M3_03	YES	1	WP_104837121.1 acetyl-CoA decarbonylase/synthase complex subunit gamma [Methanococcus mari	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M3	M3_04	YES	2	WP_011171243.1 beta-class carbonic anhydrase [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M3	M3_05	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_01	YES	6	WP_104838024.1 formylmethanofuran dehydrogenase subunit B [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_02	YES	1	WP_104838089.1 formylmethanofuran--tetrahydromethanopterin N-formyltransferase [Methanococ	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_03	YES	1	WP_104838402.1 methenyltetrahydromethanopterin cyclohydrolase [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_04	YES	2	WP_104837709.1 F420-dependent methylenetetrahydromethanopterin dehydrogenase [Methanococcu	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_05	YES	1	WP_104837958.1 5,10-methylenetetrahydromethanopterin reductase [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_06	YES	4	WP_011171501.1 methyl-coenzyme M reductase I operon protein C [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_07	YES	8	WP_011171504.1 tetrahydromethanopterin S-methyltransferase subunit E [Methanococcus maripa	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M4	M4_08	YES	6	WP_011170769.1 CoB--CoM heterodisulfide reductase iron-sulfur subunit A family protein [Me	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M5	M5_01	YES	0	none	KEGG_ONLY_CHECK_KO_KOALA
+mmp	M5	M5_02	YES	1	WP_104837121.1 acetyl-CoA decarbonylase/synthase complex subunit gamma [Methanococcus mari	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M5	M5_03	YES	4	WP_011171501.1 methyl-coenzyme M reductase I operon protein C [Methanococcus maripaludis]	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M5	M5_04	YES	8	WP_011171504.1 tetrahydromethanopterin S-methyltransferase subunit E [Methanococcus maripa	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6a	M6a_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6a	M6a_02	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6a	M6a_03	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6b	M6b_01	YES	0	none	CONFIRMED_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6b	M6b_02	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6b	M6b_03	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M6b	M6b_04	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
+mmp	M7	M7_01	NO	0	none	ABSENT_BOTH_KEGG_AND_LOCAL_PGAP
