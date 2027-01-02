@@ -1,0 +1,9 @@
+Stage 11 — Step 11.4 Stiff Radau Integration Audit
+==================================================
+Timestamp (UTC): 2027-01-01T10:30:07Z
+Integrator: scipy.integrate.solve_ivp(method='Radau', rtol=1e-7, atol=1e-9)
+Batch: 0-120 h (dt=1 h) | CSTR: 0-240 h (D=0.02 h-1, dt=2 h)
+Max exact COD balance err: 0.0004%
+Max exact C balance err:   0.0003%
+Elapsed: 140.1 s
+OVERALL STATUS: PASS

@@ -1,0 +1,31 @@
+# Stage 12 — Step 12.3: Identified Risks & Complete Risk Register (v2 Remediated)
+
+> **Designation:** Preliminary in-silico consortium design, pending experimental calibration.
+> **Generated (UTC):** `2027-01-01T11:39:24Z` | **Total risks:** **`19`** (`HIGH=5`, `MEDIUM=7`, `LOW=7`)
+
+| ID | Category | Affected | Sev | Lik | Evidence Class | Residual | Mitigation / Gate |
+|---|---|---|---|---|---|---|---|
+| `R-01` | H2 Competition | Pool_B_K4_00007 (metz+mth); pairwise mbg/mfi/mhu | **MEDIUM** | HIGH | `Model-predicted` | `OPEN_MONITOR` | Monitor mcrA/16S ratios (Bench Meas. #3); consider Pool_B_K3_00005 runner-up (no mth/metz competition). |
+| `R-02` | Acetate Accumulation | Classic K=2 pairs (sfu+mhu, swo+mhu, pth+mth); all DIET/MIET under VFA shock | **HIGH** | HIGH | `Model-predicted` | `OPEN_DESIGN_REQUIRED` | Include an M5 acetoclast (mcj preferred for low effluent Ac; threshold 0.007-0.070 mM). Verify Ac peak-and-drop in Bench Meas. #1. |
+| `R-03` | Signal Interference / Unscreened Antagonism | All 18 active Pool A/B strains (M7 QS, bacteriocins, prophages, AMR, metals) | **HIGH** | UNKNOWN | `To be computed` | `OPEN_GATE2_HOLD` | Run optional full Stage 3 screens (AMR, MGE, BGCs, QS) prior to environmental release or scale-up. Do NOT cite Stage 3 as PASS. |
+| `R-04` | Biosafety & Pathogenicity | 18 active Pool A/B vs Pool C (pae, smar, ppu, cgt, son) | **HIGH** | LOW | `Literature-informed hypothesis` | `OPEN_EXTERNAL_CERT` | Obtain ATCC/DSMZ material-transfer & BSL-1 certificates before culturing any strain; keep pae/smar/ppu strictly excluded. |
+| `R-05` | Single Points of Failure (SPOF) | 01536 (gme), 00615 (mma), 00007 (mthr,pth), 00005 (mthr,pth) | **HIGH** | MEDIUM | `Model-predicted` | `MITIGATED_BY_PORTFOLIO` | Prefer 0-SPOF consortia (02154 for DIET, 01532 for MIET) when washout resilience matters; verify per-member dropout retention in Bench Meas. #6. |
+| `R-06` | SRB / H2S Competition | dpr in Pool_A_K5_02154, Pool_A_K5_01147, Pool_A_K4_01955 | **MEDIUM** | MEDIUM | `Literature-informed hypothesis` | `OPEN_OPERATIONAL` | Use strictly sulfate-free medium for Bench Meas. #1-7; fallback to 0-flag 01532 (MIET) or 00615 (DIET) if feedstock contains SO4^2-. |
+| `R-07` | Missing Kinetics & Unnamed Species | mvc (Pool A) & metz (Pool B) | **MEDIUM** | HIGH | `To be computed` | `OPEN_PENDING_CALIBRATION` | Upload metz_genome.fna to TYGS web; measure Ks/mu_max during calibration or prioritize 0-flag 01532/00615. |
+| `R-08` | Salinity Compatibility (Portfolio Clarified) | mac (2-4 g/L NaCl opt) vs mcj (freshwater salt-sensitive); 0/11 specified consortia pair BOTH | **LOW** | LOW | `Literature-informed hypothesis` | `MITIGATED_BY_SELECTION` | Keep freshwater low-salt medium (~0.5-1.0 g/L NaCl) for mcj-containing consortia (01536/01532); avoid adding >2 g/L NaCl if mcj is present. |
+| `R-09` | Suboptimal Temperature Distance | gme, mbg (|dT|>=5 C in 35 C), gsu (Tmax=35 C), metz/mth (|dT|=5-10 C in 55 C) | **LOW** | MEDIUM | `Literature-informed hypothesis` | `DOCUMENTED` | Log actual vessel temperature tightly; consider 30-33 C or 58-60 C sensitivity check if growth lags during Bench Meas. #1. |
+| `R-10` | 55 C Thermodynamic dH0 Uncertainty | All Pool B (55 C) reactions, especially M4f & M5 | **MEDIUM** | MEDIUM | `Model-predicted` | `DOCUMENTED` | Use van 't Hoff corrected bounds for Pool B planning (pH2 1.90-26.82 Pa); confirm dissolved H2/formate experimentally (Bench Meas. #4). |
+| `R-11` | Non-Atomic DIET Proxy & Unproven Conductivity | All DIET-wired consortia (02154, 01536, 00615, 00010) | **HIGH** | HIGH | `Design constraint` | `OPEN_BENCH_REQUIRED` | Prove DIET vs MIET directly in Bench Meas. #4 (dissolved H2/For) and #5 (conductive amendment + H2-incompetent acceptor + PilA/cyt mutant). |
+| `R-12` | Pure DIET Acetate Dominance & CSTR Washout | R01/R02/R03/R07 pure DIET consortia at D=0.02 h-1 | **MEDIUM** | HIGH | `Model-predicted` | `MITIGATED_BY_HRT` | Operate CSTR at HRT 10-20 d (D=0.0021-0.0042 h-1: restores 5/5 persistence in 02154!) or co-run MIET+DIET/granule retention. |
+| `R-13` | MIET dFBA Time-Step Chatter & H2-Pulse Sensitivity | R05_MIET_01532 (and sharp-cutoff MIET runs) | **MEDIUM** | HIGH | `Model-predicted` | `DOCUMENTED` | Use dt<=0.25 h or smooth thermodynamic sigmoid when calibrating MIET dynamics to bench time series. |
+| `R-14` | Model & Solver Artifacts | Stage 6b gsu; Stage 9.11 Tier A; Stage 11b R13a | **LOW** | MEDIUM | `Model-predicted` | `DOCUMENTED` | Keep fumarate closed for gsu AD runs; rerun TIME_LIMIT rows only if expanding beyond top-20. |
+| `R-15` | Statistical Power of Validity Tests | Stage 9 T3 (DIET K=2) & Bench Meas. #7 (n=4 consortia) | **LOW** | HIGH | `Design constraint` | `DOCUMENTED` | Label DIET K=2 honestly as TIE_FINITE_SAMPLE (not PASS). Do NOT quote a p-value in Bench Meas. #7 (PDF p. 22). |
+| `R-16` | Pending PyCoMo XML / Stage 9 FVA Exports | Pool_A_K5_02154, Pool_A_K3_00615, Pool_A_K5_01532 (PyCoMo), Pool_A_K4_01955 | **LOW** | HIGH | `To be computed` | `OPEN_OPTIONAL` | Run stage09_step02_pycomo_build.py --max-export and extend step07 FVA on demand before wet-lab hand-over. |
+| `R-17` | sfu Borderline CheckM2 Contamination | sfu (GCF_000014965.1) in 02154, 01536, 00615, 01532, 01955, 00038 | **LOW** | LOW | `Model-predicted` | `DOCUMENTED` | Retain sfu with explicit CheckM2 flag; confirm culture purity (16S/shotgun) upon ATCC/DSMZ receipt. |
+| `R-18` | KEGG Same-Species Different-Strain KO Mappings | 6 strains total (mba, mfi, mma active in Stage 12 portfolio; ckl, dsy, mmp excluded) | **LOW** | MEDIUM | `Literature-informed hypothesis` | `OPEN_OPTIONAL` | Optionally upload local PGAP .faa for mba/mfi/mma to KofamKOALA web (step02_kofamkoala_6_strains_checklist.md). |
+| `R-19` | Intra-Guild METH_METH Competition & 0.0003 CCI Tie | 02154 (mac+mma; 0.9097) vs 01536 (mcj+mma+mvc; 0.9094); 01532 (mcj+mma) | **MEDIUM** | MEDIUM | `Literature-informed hypothesis` | `OPEN_MONITOR` | Treat 02154 and 01536 as a virtual tie in Bench Meas. #7; monitor mcj:mma ratio vs effluent acetate in Bench Meas. #1 & #3. |
+
+## Evidence-Class Breakdown (Risk Register)
+- **Design constraint**: `2`, **Literature-informed hypothesis**: `6`, **Model-predicted**: `8`, **To be computed**: `3`
+
+Full quantitative basis & source files: [step12_03_risk_register.tsv](step12_03_risk_register.tsv).

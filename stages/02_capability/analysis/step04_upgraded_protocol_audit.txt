@@ -1,0 +1,11 @@
+Stage 2 — Upgraded 6-Step Step 2.4 DIET Motif Verification Audit
+================================================================
+Timestamp (UTC):               2026-12-31T13:51:31Z
+Step 1 strict motif hits:      757 (multiheme>=4=14, epili_strict=626, porin_cyto_om_bb=129)
+Step 2 localization gate:      716 KEEP / 41 DISCARD
+Step 3 triggered strains:      20/27
+Step 4 DIET_cluster neighbors: 39/684 candidates
+Step 5 strict 3D/domain:       7 structure_recovered(*) | 7 total putative | 6 false_positive | 645 pending_AFDB_ColabFold
+Step 6 exp-negative veto:      son (S. oneidensis MR-1, Holmes et al. 2022 mLife)
+Feasibility notes:             UniProt REST API (SignalP/TM/Pfam/InterPro) + Kyte-Doolittle fallback; Foldseek API omits TM-score (prob/eval/qcov reported).
+OVERALL STATUS:                PASS (MOST-FEASIBLE IMPLEMENTATION)

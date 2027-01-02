@@ -1,0 +1,13 @@
+strain_code	canonical_organism_name	pool	metabolic_guild	h2_km_uM	h2_threshold_Pa	formate_km_mM	acetate_km_mM	acetate_threshold_mM	source_note
+mac	Methanosarcina acetivorans	Pool_A	TRUE_ACETOCLAST_M5	NA_NO_H2_UTIL	NA	NA	3.0-5.0_genus_typ	1.0	M. acetivorans C2A; Ack-Pta pathway; wild-type acetate threshold ~1.0 mM (lit; mutants ~20 mM)
+mba	Methanosarcina barkeri	Pool_A	TRUE_ACETOCLAST_M5_AND_M4	NA_NOT_REPORTED	2-10_typ	NA	3.0_Fusaro_ref	1.180	M. barkeri; Ack-Pta; threshold 1.180 mM (str. 227), apparent Km ~3.0 mM (Fusaro ref); lit
+mbg	Methanoculleus bourgensis	Pool_A	OBLIGATE_HYDROGENOTROPH_M4	2-10_genus_typ	2-10_typ	NA_NOT_REPORTED	NA_ASSIM_ONLY	NA	M. bourgensis MS2; obligate H2/formate; typical methanogen H2 Km 2-10 uM (strain-specific NA)
+mcj	Methanothrix soehngenii	Pool_A	OBLIGATE_ACETOCLAST_M5	NA_NO_H2_UTIL	NA	NA	0.86_acs_app	0.069	M. soehngenii; high-affinity ACS apparent Km ~0.86 mM; threshold 0.069 mM (69 uM, down to <10 uM); lit
+metz	Methanothermobacter sp. MT-2	Pool_B	OBLIGATE_HYDROGENOTROPH_M4	2-10_genus_typ	2-10_typ	NA	NA_ASSIM_ONLY	NA	Methanothermobacter sp. MT-2; thermophilic H2/CO2 (strain-specific Km NA_NOT_REPORTED)
+mfi	Methanobacterium formicicum	Pool_A	OBLIGATE_HYDROGENOTROPH_M4	5.0-6.0_approx	2-10_typ	0.58	NA_ASSIM_ONLY	NA	M. formicicum; H2 Km ~5-6 uM, formate Km ~0.58 mM (literature summary)
+mhu	Methanospirillum hungatei	Pool_A	OBLIGATE_HYDROGENOTROPH_M4	5.0-6.0_approx	2-10_typ	0.22	NA_ASSIM_ONLY	NA	M. hungatei JF-1; H2 Km ~5-6 uM, formate Km ~0.22 mM (syntrophic model; lit)
+mma	Methanosarcina mazei	Pool_A	TRUE_ACETOCLAST_M5_AND_M4	NA_NOT_REPORTED	2-10_typ	NA	3.0-5.0_genus_typ	0.396	M. mazei; Ack-Pta; acetate threshold 0.396 mM (S-6, lit); genus-typical Km ~3-5 mM
+mmp	Methanococcus maripaludis	Pool_A	OBLIGATE_HYDROGENOTROPH_M4	2-10_genus_typ	2-10_typ	NA_NOT_REPORTED	NA_ASSIM_ONLY	NA	M. maripaludis; marine H2/formate model; published GEM iMM518; strain H2 Km NA_NOT_REPORTED
+mth	Methanothermobacter thermautotrophicus	Pool_B	OBLIGATE_HYDROGENOTROPH_M4	2-10_genus_typ	2-10_typ	NA	NA_ASSIM_ONLY	NA	M. thermautotrophicus Delta H; obligate H2/CO2 thermophile (strain H2 Km NA_NOT_REPORTED)
+mthr	Methanosarcina thermophila	Pool_B	TRUE_ACETOCLAST_M5	NA_LIMITED_OR_NO	NA	NA	22.0_purified_Ack	0.700	M. thermophila TM-1; purified Ack apparent Km ~22 mM; in-situ acetate threshold ~0.7 mM; lit
+mvc	Methanosarcina vacuolata	Pool_A	TRUE_ACETOCLAST_M5_AND_M4	NA_NOT_REPORTED	2-10_typ	NA	3.0-5.0_genus_typ	NA_NOT_REPORTED	M. vacuolata Z-761; close relative of M. barkeri (strain-specific Km/threshold NA_NOT_REPORTED)

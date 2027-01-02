@@ -1,0 +1,4 @@
+Pool_A_K5_02155 (dpr,gme,mac,mvc,sfu) MIET re-check (timeout=15s):
+  status=INFEASIBLE, mu*=0.00000 h-1, CH4=0.0000 mmol/gDW/h
+  (Note: also returned INFEASIBLE/time_limit at 15s GLPK timeout — treat Pool_A_K5_02155 MIET as GLPK-stiff / DIET-favored!)
+  [Step 9.10 update, 2027-01-01]: Resolved in ../step10_resolved/step10_02155_multisolver.tsv — GLPK(presolve=True, 30s) proves MIET is FEASIBLE (mu*=0.07390 h-1, CH4=7.4542, 12.24 s) and DIET is FEASIBLE (mu*=0.11160 h-1, CH4=6.6893, +51.0% faster); earlier 0.00000 was strictly presolve=False cycling (31.52 s).

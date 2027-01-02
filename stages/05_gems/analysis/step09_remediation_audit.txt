@@ -1,0 +1,14 @@
+Stage 5 — Step 5.9 Remediation Audit (All 6 Problems Addressed)
+================================================================
+Timestamp (UTC):            2026-12-31T12:40:52Z
+Pre-remediation archive:    stages/05_gems/output/step08_final_models/ (untouched)
+Remediated export:          stages/05_gems/output/step09_remediated/ (18/18 SBML L3V1 FBCv2)
+Namespaces:                 {'ModelSEED': 14, 'BiGG': 4} (eliminated lone KEGG namespace)
+ATP loops eliminated:       18/18 ATPM_closed == 0.0 (mhu & sfu swapped to gapseq 2.1.0)
+libsbml consistency clean:  18/18 with 0 sev>=2 errors
+DIET stored dQ == 0:        11/11 (0 new ATP loops; mac & mba restored from BiGG+dH+stoich)
+Non-zero biomass:           18/18 PASS
+Archaea cofactors (5/5):    11/11 (mac H4SPT fixed)
+Archaea guild retests:      11/11 PASS (O2=0 everywhere, mbg/mfi flipped, mth/mac/mthr cleaned)
+Dead-end CH4 removed:       non-methanogenic gapseq Bacteria cleaned
+OVERALL STATUS:             PASS

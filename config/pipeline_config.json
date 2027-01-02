@@ -1,18 +1,33 @@
 {
   "pipeline": "DIET-SynCom v3 (genomes and reactions only)",
-  "config_status": "PDF defaults recorded; confirm the 6 pre-Stage-0 decisions before Stages 4, 7, 9, and 11.",
+  "config_status": "Executed settings locked as of 2027-01-01 (see config/decision_log.md). Items marked executed_default_pending_user_signoff reflect PDF defaults applied during runs and still require explicit PI/user confirmation before wet-lab handoff.",
   "pre_stage0_decisions": {
     "target_reactor": {
-      "value": "both_pools_defined_TBD",
-      "status": "pending_confirmation",
-      "options": ["mesophilic_only_pool_A", "thermophilic_only_pool_B", "both"],
-      "impacts_stages": [4]
+      "value": "both_pool_A_35C_and_pool_B_55C",
+      "status": "executed_default_pending_user_signoff",
+      "options": [
+        "mesophilic_only_pool_A",
+        "thermophilic_only_pool_B",
+        "both"
+      ],
+      "executed_note": "Both Pool A (35 C / 308.15 K, 14 strains) and Pool B (55 C / 328.15 K, 4 strains) were simulated in Stages 4-9.",
+      "impacts_stages": [
+        4,
+        7,
+        8,
+        9,
+        11
+      ]
     },
     "strain_sourcing_and_bsl": {
-      "value": "TBD_after_culture_collection_check",
-      "status": "pending_confirmation",
-      "note": "Pool C contains opportunistic pathogens (pae, smar); record BSL for all 27 strains in Stage 3.",
-      "impacts_stages": [3, 12]
+      "value": "109doi_bsl_and_step3_2_vfdb_only_pending_atcc_dsmz_certs_and_skipped_stage3",
+      "status": "partial_pending_external_certs_and_skipped_stage3",
+      "note": "All 18 active Pool A/B strains are literature BSL-1 with 0 strict VFDB hits (pae, smar = BSL-2 vetoed in Pool C). Stage 3 Steps 3.1 and 3.3-3.8 remain NOT_RUN / skipped (no Stage 3 changes per user instruction on 2027-01-01). Official ATCC/DSMZ sourcing and BSL certificates remain pending before Stage 12.",
+      "impacts_stages": [
+        3,
+        4,
+        12
+      ]
     },
     "growth_definition_and_cci_weights": {
       "value": {
@@ -20,57 +35,122 @@
         "w_G": 0.2,
         "w_T": 0.2,
         "w_S": 0.2,
-        "w_R": 0.2
+        "w_R": 0.2,
+        "mu_min_feasible_h1": 0.0005,
+        "mu_stage8_active_floor_h1": 0.001
       },
-      "status": "pdf_default_pending_confirmation",
-      "note": "Weights are a choice, not a result; repeat ranking over a weight grid in Stage 9.",
-      "impacts_stages": [9]
+      "status": "executed_default_pending_user_signoff",
+      "note": "Equal 0.2 weights applied in Stage 9.6 alongside a 20-weight sensitivity grid (median Kendall tau=0.7995) and flag-penalized CCI_adj (0.00/-0.05/-0.10 per flagged strain in Stage 9.10).",
+      "impacts_stages": [
+        8,
+        9
+      ]
     },
     "consortium_size_limits": {
       "min_size": 2,
       "max_size": 5,
       "max_oxidisers": 3,
       "max_methanogens": 3,
-      "status": "pdf_default_pending_confirmation",
-      "note": "Pool A search space is 12,495 for max_size=5 (vs 22,575 for max_size=6).",
-      "impacts_stages": [4, 9]
+      "status": "executed_default_pending_user_signoff",
+      "note": "Stage 4 v2 (109-DOI pools: Pool A 6 ox x 8 meth; Pool B 1 ox x 3 meth) produced 2,659 consortia (2,652 Pool A + 7 Pool B).",
+      "impacts_stages": [
+        4,
+        9
+      ]
     },
     "donor_substrate_mixture": {
-      "substrates": ["propionate", "butyrate", "ethanol", "acetate"],
-      "sweep_ratios_mol_per_mol": "TBD",
-      "status": "pending_confirmation",
-      "impacts_stages": [7, 9, 11]
+      "substrates": [
+        "propionate",
+        "butyrate",
+        "ethanol",
+        "acetate"
+      ],
+      "nominal_mmol_gDW_h": {
+        "propionate": -1.5,
+        "butyrate": -1.0,
+        "ethanol": -1.5,
+        "acetate": -1.0
+      },
+      "electron_equivalent_nominal_mmol_e_gDW_h": 67.0,
+      "sweep_regimes": [
+        "nominal",
+        "propionate_rich",
+        "ethanol_rich",
+        "vfa_acid_shock"
+      ],
+      "status": "executed_default_pending_user_signoff",
+      "note": "Applied in Stages 9.1-9.11; confirm target feedstock molar ratios before Stage 11 dFBA.",
+      "impacts_stages": [
+        7,
+        9,
+        11
+      ]
     },
     "pool_c_compartment_in_scope": {
       "value": false,
-      "default_role": "negative_controls_and_optional_signalling",
-      "status": "pdf_default_pending_confirmation",
-      "impacts_stages": [4, 11]
+      "default_role": "negative_controls_and_hard_veto_only",
+      "status": "executed_default_pending_user_signoff",
+      "impacts_stages": [
+        4,
+        9,
+        11
+      ]
     }
   },
   "thresholds": {
-    "stage0_transfer_scenarios": ["MIET", "DIET"],
+    "stage0_transfer_scenarios": [
+      "MIET",
+      "DIET"
+    ],
     "stage1_checkm2_min_completeness_pct": 90.0,
     "stage1_checkm2_max_contamination_pct": 5.0,
     "stage1_fastani_species_pct": 95.0,
     "stage2_full_carrier_score": 1.0,
     "stage2_partial_carrier_threshold": 0.67,
     "stage2_m6a_rounding_policy": "strict_0.67_never_round_up (|R_M6a|=3: 2/3=0.6667 is 0.0033 below 0.67; verified 0 strains hit 2/3 in Step 2.8)",
+    "stage3_diamond_strict_pct_id_qcov_scov": 80.0,
+    "stage3_diamond_relaxed_pct_id_qcov_scov": 60.0,
     "stage4_reactor_ph_target": 7.0,
     "stage4_pool_a_temp_C": 35.0,
-    "stage4_pool_a_temp_K": 308,
+    "stage4_pool_a_temp_K": 308.15,
     "stage4_pool_b_temp_C": 55.0,
-    "stage4_pool_b_temp_K": 328,
-    "stage9_abundance_floor": "TBD_before_stage_9",
+    "stage4_pool_b_temp_K": 328.15,
+    "stage8_pool_a_operating_box_pH2_Pa": [
+      0.39,
+      4.85
+    ],
+    "stage8_pool_a_operating_box_formate_uM_max": 3.99,
+    "stage9_abundance_floor": 0.05,
+    "stage9_nominal_aa_vit_cap_mmol_gDW_h": -0.05,
+    "stage9_tight_aa_vit_cap_mmol_gDW_h": -0.005,
+    "stage9_diet_nominal_cap_mmol_e_gDW_h": 80.0,
+    "stage9_solver": "glpk",
+    "stage9_solver_presolve": true,
+    "stage9_solver_timeout_s": 30,
+    "stage9_primal_bound_tol": 0.0001,
+    "stage9_sum_x_tol": 0.001,
+    "stage9_e_bal_tol": 0.0001,
     "stage9_tier_a_keep_top_n_per_mode": 20,
     "stage9_tier_a_within_pct_of_nth": 10.0,
     "stage9_rank_stability_min_kendall_tau": 0.6,
+    "stage9_random_seed": 42,
     "stage10_plddt_reliability_cutoff": 70
   },
   "provenance": {
     "raw_checksums": "raw-data/SHA256SUMS.txt",
+    "stage07_raw_checksums": "stages/07_baseline/raw-data/SHA256SUMS.txt",
+    "stage03_to_09_checksums": "analysis/STAGE_03_TO_09_SHA256SUMS.txt",
     "source_provenance": "raw-data/SOURCE_PROVENANCE.txt",
+    "decision_log": "config/decision_log.md",
+    "reproducibility_doc": "REPRODUCIBILITY.md",
+    "reproducibility_manifest": "analysis/reproducibility_manifest.json",
+    "validation_matrix": "analysis/validation_status_matrix.md",
     "kegg_cache": "stages/00_modules/raw-data/kegg_cache/",
-    "metacyc_cache": "stages/00_modules/raw-data/metacyc_cache/"
+    "metacyc_cache": "stages/00_modules/raw-data/metacyc_cache/",
+    "conda_env_exports": [
+      "code/envs/gem_carveme_from_history.yml",
+      "code/envs/memote_env_from_history.yml",
+      "code/envs/eq_env_from_history.yml"
+    ]
   }
 }

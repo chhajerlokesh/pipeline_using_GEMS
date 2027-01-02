@@ -1,0 +1,6 @@
+Stage 7 — Step 7.2 Baseline pFBA Audit
+======================================
+Timestamp (UTC): 2026-12-31T19:20:59Z
+Active flux TSVs: 18/18
+Solver: GLPK warm-start (presolve=False, timeout=5s), fraction_of_optimum = 1.0
+OVERALL STATUS: PASS

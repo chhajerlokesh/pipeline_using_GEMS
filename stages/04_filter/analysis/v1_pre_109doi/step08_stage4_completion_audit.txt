@@ -1,0 +1,12 @@
+Stage 4 — Completion Audit (Steps 4.1 through 4.8)
+==================================================
+Timestamp (UTC):            2026-12-29T06:08:26Z
+Deliverables verified:      20/20 present
+Active Pool_A (35 C):       17 strains (8 ox x 9 meth) -> 7164 consortia
+Active Pool_B (55 C):       4 strains  (1 ox x 3 meth) -> 7 consortia
+Pool_C (neg. controls):     4 strains  (cgt, pae, ppu, smar)
+Excluded with numbers:      2 strains  (rfr Tmax=30<35 C; son no Stage 0 VFA/EtOH donor)
+Total accounted for:        17 + 4 + 4 + 2 = 27/27 PASS
+Stage 3 status:             SKIPPED_NO_STAGE3_SCREEN (explicitly logged)
+Stage 8.4 dG' check:        PENDING_STAGE_8_4_EQUILIBRATOR
+STAGE 4 OVERALL STATUS:     COMPLETE — PASS

@@ -1,0 +1,8 @@
+Stage 9 — Step 9.11 Abundance Bounds & Schema Audit (Issue 1)
+=============================================================
+Timestamp (UTC): 2027-01-01T08:25:53Z
+Before (step03_tier_a_all_3075.tsv): negative_X=14, floor_violations=25, in_core51=0
+After (step11_tier_a_all_3075_validated.tsv): negative_X=0, bound_violations=0
+Re-solve outcome on 25 rows: {'FEASIBLE': 25}
+FVA schema split: fractions_only=198 rows (all in [0,1]), ch4_flux=48 rows (mmol/gDW/h)
+STATUS: PASS

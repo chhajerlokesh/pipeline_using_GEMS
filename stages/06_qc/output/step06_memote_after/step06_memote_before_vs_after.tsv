@@ -1,0 +1,19 @@
+strain_code	status	total_before	total_after	delta_total_pp	cons_before	cons_after	delta_cons_pp	stoich_before	stoich_after	mbal_before	mbal_after	cbal_before	cbal_after	egc_fail_before	egc_fail_after	egc_failed_ids_after	mass_bad_ids_after	html_kb	json_parsed
+dpr	PASS	88.43%	88.55%	+0.12	96.12%	96.43%	+0.31	passed	passed	99.94% (1)	99.94% (1)	100.00% (0)	100.00% (0)	6	0	NONE	DIET_e_export	4021.8	YES
+gme	PASS	89.44%	89.45%	+0.01	99.24%	99.28%	+0.04	passed	passed	99.83% (2)	99.92% (1)	99.83% (2)	100.00% (0)	7	1	MNXM558	DIET_e_export	3866.1	YES
+gsu	PASS	88.60%	88.60%	+0.00	96.52%	96.52%	+0.00	passed	passed	99.94% (1)	99.94% (1)	100.00% (0)	100.00% (0)	6	0	NONE	DIET_e_export	4014.5	YES
+mac	PASS	41.09%	42.14%	+1.05	96.14%	98.83%	+2.69	passed	passed	86.49% (102)	99.07% (7)	93.11% (52)	99.34% (5)	0	0	NONE	rna_met,carb_met,lipid_met,trace_met,dna_met	3852.3	YES
+mba	PASS	41.76%	42.15%	+0.39	97.85%	98.87%	+1.02	passed	passed	99.87% (1)	99.87% (1)	92.86% (53)	100.00% (0)	0	0	NONE	DIET_e_uptake	3890.5	YES
+mbg	PASS	89.46%	89.34%	-0.12	98.59%	98.28%	-0.31	passed	passed	100.00% (0)	100.00% (0)	100.00% (0)	100.00% (0)	0	0	NONE	NONE	3846.7	YES
+mcj	PASS	89.24%	89.24%	+0.00	98.08%	98.08%	+0.00	passed	passed	99.90% (1)	99.90% (1)	100.00% (0)	100.00% (0)	2	2	MNXM558,MNXM7517	DIET_e_uptake	3818.7	YES
+metz	PASS	89.40%	89.51%	+0.11	98.33%	98.60%	+0.27	passed	passed	100.00% (0)	100.00% (0)	100.00% (0)	100.00% (0)	0	0	NONE	NONE	3784.2	YES
+mfi	PASS	89.28%	89.26%	-0.02	98.09%	98.04%	-0.05	passed	passed	100.00% (0)	100.00% (0)	100.00% (0)	100.00% (0)	1	1	MNXM7517	NONE	3843.1	YES
+mhu	PASS	89.53%	89.26%	-0.27	98.76%	98.08%	-0.68	passed	passed	100.00% (0)	100.00% (0)	100.00% (0)	100.00% (0)	1	1	MNXM7517	NONE	3844.4	YES
+mma	PASS	88.98%	89.03%	+0.05	97.58%	97.72%	+0.14	passed	passed	99.72% (3)	99.91% (1)	100.00% (0)	100.00% (0)	7	1	MNXM7517	DIET_e_uptake	3878.4	YES
+mth	PASS	84.98%	84.98%	+0.00	98.92%	98.92%	+0.00	passed	passed	98.78% (7)	98.78% (7)	99.13% (5)	99.13% (5)	0	0	NONE	DNA_DH,RNA_DH,LIPID_DH,BIOMASSt_DH,PROTEIN_DH	3699.6	YES
+mthr	PASS	88.98%	88.99%	+0.01	97.57%	97.60%	+0.03	passed	passed	99.72% (3)	99.91% (1)	100.00% (0)	100.00% (0)	7	2	MNXM3,MNXM7517	DIET_e_uptake	3870.5	YES
+mvc	PASS	89.21%	88.91%	-0.30	98.35%	97.58%	-0.77	passed	passed	99.72% (3)	99.91% (1)	100.00% (0)	100.00% (0)	7	1	MNXM7517	DIET_e_uptake	3882.0	YES
+pth	PASS	89.13%	89.13%	+0.00	97.78%	97.78%	+0.00	passed	passed	100.00% (0)	100.00% (0)	100.00% (0)	100.00% (0)	0	0	NONE	NONE	3973.2	YES
+sat	PASS	88.94%	88.94%	+0.00	97.47%	97.47%	+0.00	passed	passed	99.93% (1)	99.93% (1)	100.00% (0)	100.00% (0)	5	0	NONE	DIET_e_export	3959.5	YES
+sfu	PASS	88.61%	88.61%	+0.00	96.52%	96.52%	+0.00	passed	passed	99.94% (1)	99.94% (1)	100.00% (0)	100.00% (0)	5	0	NONE	DIET_e_export	4065.4	YES
+swo	PASS	89.31%	84.41%	-4.90	98.33%	85.71%	-12.62	passed	passed	100.00% (0)	100.00% (0)	100.00% (0)	100.00% (0)	0	0	NONE	NONE	3931.8	YES

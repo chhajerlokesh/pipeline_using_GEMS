@@ -1,0 +1,563 @@
+query	database	target	seqId	alnLength	eval	score	prob
+dpr|DESPR_RS04265|A0A7U3YKK1	pdb100	7c1y-assembly1.cif.gz_B Pseudouridine and ADP bound structure of Pseudouridine kinase (PUKI) from Arabidopsis thaliana	11.1	108	2.451	34	0.126
+dpr|DESPR_RS04265|A0A7U3YKK1	pdb100	4q8n-assembly1.cif.gz_A-2 tRNA-Guanine Transglycosylase (TGT) Mutant V262C Apo Structure	16	25	4.818	32	0.106
+dpr|DESPR_RS04265|A0A7U3YKK1	afdb_swissprot	AF-P0A9I8-F1-model_v6 Nitrite reductase (NADH) small subunit	13.6	22	5.323	48	0.411
+dpr|DESPR_RS04265|A0A7U3YKK1	pdb100	2f6e-assembly1.cif.gz_A Clostridium difficile Toxin A C-terminal fragment 1 (TcdA-f1)	10.3	29	5.393	31	0.098
+dpr|DESPR_RS04265|A0A7U3YKK1	afdb_swissprot	AF-P0A9I9-F1-model_v6 Nitrite reductase (NADH) small subunit	13.6	22	6.667	46	0.353
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-Q6KZ41-F1-model_v6 Ribonuclease P protein component 4	14.8	27	2.029	44	0.301
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-O27958-F1-model_v6 Translation initiation factor 2 subunit beta	33.3	24	3.467	40	0.214
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-A5UKI8-F1-model_v6 Translation initiation factor 2 subunit beta	25	24	4.669	38	0.179
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-A4WI40-F1-model_v6 Translation initiation factor 2 subunit beta	25	24	4.955	39	0.196
+dpr|DESPR_RS06970|A0A7U3YLH1	afdb_swissprot	AF-A3MUE4-F1-model_v6 Translation initiation factor 2 subunit beta	25	24	4.955	38	0.179
+dpr|DESPR_RS13675|A0A7U3YNY0	afdb_swissprot	AF-C0SP90-F1-model_v6 Putative cytochrome bd menaquinol oxidase subunit I	15.2	400	8.164e-08	405	1
+dpr|DESPR_RS13675|A0A7U3YNY0	afdb_swissprot	AF-P94364-F1-model_v6 Cytochrome bd ubiquinol oxidase subunit 1	15.2	394	3.255e-06	323	1
+dpr|DESPR_RS13675|A0A7U3YNY0	afdb_swissprot	AF-P0ABK0-F1-model_v6 Cytochrome bd-I ubiquinol oxidase subunit 1	11.9	462	2.1e-05	274	1
+dpr|DESPR_RS13675|A0A7U3YNY0	afdb_swissprot	AF-P26459-F1-model_v6 Cytochrome bd-II ubiquinol oxidase subunit 1	12.2	465	2.193e-05	273	1
+dpr|DESPR_RS13675|A0A7U3YNY0	afdb_swissprot	AF-P0ABJ9-F1-model_v6 Cytochrome bd-I ubiquinol oxidase subunit 1	11.9	462	2.1e-05	271	1
+dpr|DESPR_RS13675|A0A7U3YNY0	pdb100	5ir6-assembly1.cif.gz_A The structure of bd oxidase from Geobacillus thermodenitrificans	15.9	394	4.28e-07	338	1
+dpr|DESPR_RS13675|A0A7U3YNY0	pdb100	7oy2-assembly1.cif.gz_C High resolution structure of cytochrome bd-II oxidase from E. coli	14.5	399	5.551e-07	330	1
+dpr|DESPR_RS13675|A0A7U3YNY0	pdb100	7d5i-assembly1.cif.gz_A Structure of Mycobacterium smegmatis bd complex in the apo-form.	17.2	366	1.265e-06	311	1
+dpr|DESPR_RS13675|A0A7U3YNY0	pdb100	6rx4-assembly1.cif.gz_A THE STRUCTURE OF BD OXIDASE FROM ESCHERICHIA COLI	13.2	414	2.761e-06	307	1
+dpr|DESPR_RS13675|A0A7U3YNY0	pdb100	6rko-assembly1.cif.gz_A Cryo-EM structure of the E. coli cytochrome bd-I oxidase at 2.68 A resolution	13.6	409	1.321e-06	304	1
+dpr|DESPR_RS05780|A0A7U4DNT5	afdb_swissprot	AF-P42787-3-F1-model_v6 Carboxypeptidase D	19.4	113	0.001487	142	1
+dpr|DESPR_RS05780|A0A7U4DNT5	afdb_swissprot	AF-P42787-8-F1-model_v6 Carboxypeptidase D	19.4	113	0.002481	136	1
+dpr|DESPR_RS05780|A0A7U4DNT5	afdb_swissprot	AF-P42787-5-F1-model_v6 Carboxypeptidase D	19.4	113	0.003297	131	1
+dpr|DESPR_RS05780|A0A7U4DNT5	afdb_swissprot	AF-P42787-F1-model_v6 Carboxypeptidase D	15.9	163	0.0008909	120	1
+dpr|DESPR_RS05780|A0A7U4DNT5	afdb_swissprot	AF-P0CG98-F1-model_v6 Uncharacterized protein MT3200	17.3	138	0.007314	116	1
+dpr|DESPR_RS05780|A0A7U4DNT5	pdb100	8bdw-assembly1.cif.gz_H-2 Crystal structure of CnaB2 domain from Lactobacillus plantarum	14.1	106	0.05771	82	0.988
+dpr|DESPR_RS05780|A0A7U4DNT5	pdb100	2x9y-assembly1.cif.gz_A STRUCTURE OF THE PILUS BACKBONE (RRGB) FROM STREPTOCOCCUS PNEUMONIAE	14.7	142	0.009343	78	0.978
+dpr|DESPR_RS05780|A0A7U4DNT5	pdb100	4u3s-assembly1.cif.gz_B Crystal structure of Coh3ScaB-XDoc_M1ScaA complex: A N-terminal interface mutant of type II Cohesin-X-Dockerin complex from Acetivibrio cellulolyticus	16	168	0.009343	76	0.971
+dpr|DESPR_RS05780|A0A7U4DNT5	pdb100	4fl4-assembly4.cif.gz_L Scaffoldin conformation and dynamics revealed by a ternary complex from the Clostridium thermocellum cellulosome	16.1	161	0.02754	76	0.971
+dpr|DESPR_RS05780|A0A7U4DNT5	pdb100	4wi0-assembly1.cif.gz_B Crystal structure of Coh3ScaB-XDoc_M2ScaA complex: A C-terminal interface mutant of type II Cohesin-X-Dockerin complex from Acetivibrio cellulolyticus	16	168	0.01242	74	0.961
+dpr|DESPR_RS18785|A0A7U3YMY7	afdb_swissprot	AF-P81894-F1-model_v6 Cytochrome c7	20.9	105	0.6869	50	0.473
+dpr|DESPR_RS18785|A0A7U3YMY7	pdb100	3ouq-assembly1.cif.gz_A Structure of N-terminal hexaheme fragment of GSU1996	28.9	176	7.763e-09	286	1
+dpr|DESPR_RS18785|A0A7U3YMY7	pdb100	3oue-assembly1.cif.gz_A Structure of C-terminal hexaheme fragment of GSU1996	35.6	171	3.506e-10	269	1
+dpr|DESPR_RS18785|A0A7U3YMY7	pdb100	3ov0-assembly1.cif.gz_A Structure of dodecaheme cytochrome c GSU1996	35.6	174	2.041e-09	247	1
+dpr|DESPR_RS18785|A0A7U3YMY7	pdb100	1rwj-assembly1.cif.gz_A c7-type three-heme cytochrome domain	40	85	0.0002673	179	1
+dpr|DESPR_RS18785|A0A7U3YMY7	pdb100	2mz9-assembly1.cif.gz_A Solution structure of oxidized triheme cytochrome PpcA from Geobacter sulfurreducens	26.8	82	1.488	44	0.301
+dpr|DESPR_RS03055|A0A7U4DN79	afdb_swissprot	AF-P24092-F1-model_v6 High-molecular-weight cytochrome c	26.7	172	5.195e-05	133	1
+dpr|DESPR_RS03055|A0A7U4DN79	afdb_swissprot	AF-B2UFL1-F1-model_v6 Holliday junction branch migration complex subunit RuvB	8.3	60	4.922	27	0.069
+dpr|DESPR_RS03055|A0A7U4DN79	afdb_swissprot	AF-B1W3G4-F1-model_v6 Holliday junction branch migration complex subunit RuvB	11.6	60	5.242	26	0.063
+dpr|DESPR_RS03055|A0A7U4DN79	afdb_swissprot	AF-A4G1U9-F1-model_v6 Holliday junction branch migration complex subunit RuvB	10	60	6.332	25	0.057
+dpr|DESPR_RS03055|A0A7U4DN79	afdb_swissprot	AF-A9AH73-F1-model_v6 Holliday junction branch migration complex subunit RuvB	9.6	62	7.181	24	0.051
+dpr|DESPR_RS03055|A0A7U4DN79	pdb100	2cvc-assembly1.cif.gz_A Crystal structure of High-Molecular Weight Cytochrome c from Desulfovibrio vulgaris (Hildenborough)	27.5	160	1.47e-05	138	1
+dpr|DESPR_RS03055|A0A7U4DN79	pdb100	1ofy-assembly1.cif.gz_B three dimensional structure of the reduced form of nine-heme cytochrome c at ph 7.5	29.5	159	4.862e-05	133	1
+dpr|DESPR_RS03055|A0A7U4DN79	pdb100	19hc-assembly1.cif.gz_B NINE-HAEM CYTOCHROME C FROM DESULFOVIBRIO DESULFURICANS ATCC 27774	30.2	129	0.0001824	126	1
+dpr|DESPR_RS03055|A0A7U4DN79	pdb100	3cao-assembly1.cif.gz_A OXIDISED STRUCTURE OF THE ACIDIC CYTOCHROME C3 FROM DESULFOVIBRIO AFRICANUS	26.6	124	0.001063	117	1
+dpr|DESPR_RS03055|A0A7U4DN79	pdb100	1gws-assembly1.cif.gz_A hexadecaheme high molecular weight cytochrome Hmc from Desulfovibrio vulgaris Hildenborough	28.8	170	9.125e-05	116	1
+dpr|DESPR_RS12650|A0A7U3YNK2	afdb_swissprot	AF-B2I5R5-F1-model_v6 Protein ApaG	15.1	152	2.66e-05	161	1
+dpr|DESPR_RS12650|A0A7U3YNK2	afdb_swissprot	AF-B0U354-F1-model_v6 Protein ApaG	15.1	152	3.782e-05	157	1
+dpr|DESPR_RS12650|A0A7U3YNK2	afdb_swissprot	AF-Q4UR38-F1-model_v6 Protein ApaG	10.6	150	5.378e-05	155	1
+dpr|DESPR_RS12650|A0A7U3YNK2	afdb_swissprot	AF-Q87C84-F1-model_v6 Protein ApaG	15.1	152	4.782e-05	155	1
+dpr|DESPR_RS12650|A0A7U3YNK2	afdb_swissprot	AF-Q8PCE4-F1-model_v6 Protein ApaG	10.5	151	6.412e-05	154	1
+dpr|DESPR_RS12650|A0A7U3YNK2	pdb100	1tza-assembly1.cif.gz_A X-ray structure of Northeast Structural Genomics Consortium target SoR45	9.8	152	2.298e-05	143	1
+dpr|DESPR_RS12650|A0A7U3YNK2	pdb100	5hdw-assembly1.cif.gz_A ApaG Domain of FBxo3	9.1	153	0.0001688	132	1
+dpr|DESPR_RS12650|A0A7U3YNK2	pdb100	1xq4-assembly1.cif.gz_A Crystal Structure of the Putative ApaA Protein from Bordetella pertussis, Northeast Structural Genomics Target BeR40	9.6	155	0.0001415	126	1
+dpr|DESPR_RS12650|A0A7U3YNK2	pdb100	3fn9-assembly2.cif.gz_C Crystal structure of putative beta-galactosidase from bacteroides fragilis	11.7	153	0.0008719	116	1
+dpr|DESPR_RS12650|A0A7U3YNK2	pdb100	6ed1-assembly2.cif.gz_C Bacteroides dorei Beta-glucuronidase	5.6	158	0.002229	116	1
+dpr|DESPR_RS01135|A0A7U3YJA5	afdb_swissprot	AF-P94690-F1-model_v6 Acidic cytochrome c3	22.5	102	0.001114	123	1
+dpr|DESPR_RS01135|A0A7U3YJA5	afdb_swissprot	AF-P00134-F1-model_v6 Cytochrome c3	24.5	110	0.003077	98	0.999
+dpr|DESPR_RS01135|A0A7U3YJA5	pdb100	3cao-assembly1.cif.gz_A OXIDISED STRUCTURE OF THE ACIDIC CYTOCHROME C3 FROM DESULFOVIBRIO AFRICANUS	26.8	97	0.003614	103	1
+dpr|DESPR_RS01135|A0A7U3YJA5	pdb100	3h4n-assembly2.cif.gz_B PpcD, A cytochrome c7 from Geobacter sulfurreducens	19.8	101	0.02952	79	0.981
+dpr|DESPR_RS01135|A0A7U3YJA5	pdb100	1gyo-assembly1.cif.gz_B Crystal structure of the di-tetraheme cytochrome c3 from Desulfovibrio gigas at 1.2 Angstrom resolution	17.9	117	0.02759	78	0.978
+dpr|DESPR_RS01135|A0A7U3YJA5	pdb100	2ldo-assembly1.cif.gz_A Solution structure of triheme cytochrome PpcA from Geobacter sulfurreducens reveals the structural origin of the redox-Bohr effect	22.1	104	0.02952	77	0.975
+dpr|DESPR_RS01135|A0A7U3YJA5	pdb100	1aqe-assembly1.cif.gz_A-2 CRYSTAL STRUCTURE OF THE Y73E MUTANT OF CYTOCHROME C OF CLASS III (AMBLER) 26 KD	21.3	117	0.08156	74	0.961
+dpr|DESPR_RS06860|A0A7U3YLD9	pdb100	6t5e-assembly1.cif.gz_A Hydroxylamine Oxidoreductase from Brocadia fulgida	21.4	98	0.03696	76	0.971
+dpr|DESPR_RS06860|A0A7U3YLD9	pdb100	4n4j-assembly1.cif.gz_A Kuenenia stuttgartiensis hydroxylamine oxidoreductase	21.6	83	0.2283	66	0.887
+dpr|DESPR_RS06860|A0A7U3YLD9	pdb100	4n4n-assembly1.cif.gz_A Nitrosomonas europea HAO	16.6	108	3.391	37	0.164
+dpr|DESPR_RS06860|A0A7U3YLD9	pdb100	1fgj-assembly1.cif.gz_A-3 X-RAY STRUCTURE OF HYDROXYLAMINE OXIDOREDUCTASE	16.5	127	3.391	32	0.106
+dpr|DESPR_RS09795|A0A7U3YMJ7	afdb_swissprot	AF-P00136-F1-model_v6 Cytochrome c3, 13 kDa	28.8	118	0.05052	77	0.975
+dpr|DESPR_RS09795|A0A7U3YMJ7	afdb_swissprot	AF-P00132-F1-model_v6 Cytochrome c3	28.2	152	0.03894	62	0.817
+dpr|DESPR_RS09795|A0A7U3YMJ7	pdb100	3cao-assembly1.cif.gz_A OXIDISED STRUCTURE OF THE ACIDIC CYTOCHROME C3 FROM DESULFOVIBRIO AFRICANUS	21	100	0.004892	108	1
+dpr|DESPR_RS09795|A0A7U3YMJ7	pdb100	3h34-assembly1.cif.gz_A PpcE, A cytochrome c7 from Geobacter sulfurreducens	19.8	101	0.0148	94	0.998
+dpr|DESPR_RS09795|A0A7U3YMJ7	pdb100	3h4n-assembly2.cif.gz_B PpcD, A cytochrome c7 from Geobacter sulfurreducens	25	100	0.007718	93	0.998
+dpr|DESPR_RS09795|A0A7U3YMJ7	pdb100	1w7o-assembly1.cif.gz_A cytochrome c3 from Desulfomicrobium baculatus	30.6	111	0.0205	83	0.99
+dpr|DESPR_RS09795|A0A7U3YMJ7	pdb100	1gyo-assembly1.cif.gz_B Crystal structure of the di-tetraheme cytochrome c3 from Desulfovibrio gigas at 1.2 Angstrom resolution	19.1	115	0.03233	80	0.984
+dpr|DESPR_RS09845|A0A7U3YMJ4	afdb_swissprot	AF-A8ERP8-F1-model_v6 Cytochrome c-552	56.9	499	6.53e-58	2788	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	afdb_swissprot	AF-C6BYZ2-F1-model_v6 Cytochrome c-552	54	501	3.572e-57	2771	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	afdb_swissprot	AF-Q9S1E5-F1-model_v6 Cytochrome c-552	56.8	501	2.027e-57	2724	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	afdb_swissprot	AF-Q6ARF1-F1-model_v6 Cytochrome c-552	56.2	500	2.36e-56	2608	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	afdb_swissprot	AF-Q9Z4P4-F1-model_v6 Cytochrome c-552	52.2	503	1.922e-53	2548	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	pdb100	3bng-assembly1.cif.gz_A W. succinogenes NrfA Y218F	60.1	457	2.765e-54	2619	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	pdb100	3bnf-assembly1.cif.gz_A W. succinogenes NrfA Sulfite Complex	59.7	462	2.638e-54	2611	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	pdb100	1qdb-assembly1.cif.gz_A CYTOCHROME C NITRITE REDUCTASE	55.7	457	2.071e-50	2406	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	pdb100	2rdz-assembly1.cif.gz_B High Resolution Crystal Structure of the Escherichia coli Cytochrome c Nitrite Reductase.	44.7	458	5.455e-43	1955	1
+dpr|DESPR_RS09845|A0A7U3YMJ4	pdb100	4wjy-assembly1.cif.gz_B Esherichia coli nitrite reductase NrfA H264N	45.1	450	3.437e-42	1940	1
+dpr|DESPR_RS09850|A0A7U3YMJ5	afdb_swissprot	AF-Q9S1E6-F1-model_v6 Cytochrome c-type protein NrfH	51.4	167	2.959e-16	608	1
+dpr|DESPR_RS09850|A0A7U3YMJ5	afdb_swissprot	AF-Q72EF4-F1-model_v6 Cytochrome c nitrite reductase subunit NrfH	23.6	165	1.985e-05	198	1
+dpr|DESPR_RS09850|A0A7U3YMJ5	afdb_swissprot	AF-P24038-F1-model_v6 Denitrification system component NirT	21	133	0.01166	91	0.997
+dpr|DESPR_RS09850|A0A7U3YMJ5	afdb_swissprot	AF-Q06536-F1-model_v6 Putative tetraheme cytochrome-c type	20.3	192	0.00262	84	0.991
+dpr|DESPR_RS09850|A0A7U3YMJ5	afdb_swissprot	AF-Q8E8S0-F1-model_v6 Tetraheme c-type cytochrome CymA	21.5	172	0.01386	82	0.988
+dpr|DESPR_RS09850|A0A7U3YMJ5	pdb100	2j7a-assembly2.cif.gz_I Crystal structure of cytochrome c nitrite reductase NrfHA complex from Desulfovibrio vulgaris	22.5	155	8.087e-06	204	1
+dpr|DESPR_RS01445|A0A7U4DMZ5	afdb_swissprot	AF-O29747-F1-model_v6 Hdr-like menaquinol oxidoreductase cytochrome c subunit	38.2	128	2.11e-09	317	1
+dpr|DESPR_RS01445|A0A7U4DMZ5	afdb_swissprot	AF-P13659-F1-model_v6 Mobilization protein MbeB	9.7	82	7.001	28	0.076
+dpr|DESPR_RS01445|A0A7U4DMZ5	afdb_swissprot	AF-D5A8I3-F1-model_v6 Antifungal protein ginkbilobin-like protein 2	11.6	86	7.947	21	0.034
+dpr|DESPR_RS01445|A0A7U4DMZ5	afdb_swissprot	AF-Q9SD20-F1-model_v6 Protein POLLENLESS 3-LIKE 2	23	39	8.466	21	0.034
+dpr|DESPR_RS01445|A0A7U4DMZ5	pdb100	8ewa-assembly1.cif.gz_A Crystal Structure of UDP-N-acetylmuramate-L-alanine ligase (UDP-N-acetylmuramoyl-L-alanine synthetase, MurC) Pseudomonas aeruginosa in complex with ligand AZ-13644923	16.9	59	5.095	26	0.063
+dpr|DESPR_RS01445|A0A7U4DMZ5	pdb100	2av8-assembly1.cif.gz_B Y122F MUTANT OF RIBONUCLEOTIDE REDUCTASE FROM ESCHERICHIA COLI	23	39	5.428	26	0.063
+dpr|DESPR_RS01445|A0A7U4DMZ5	pdb100	1piu-assembly1.cif.gz_B OXIDIZED RIBONUCLEOTIDE REDUCTASE R2-D84E MUTANT CONTAINING OXO-BRIDGED DIFERRIC CLUSTER	23	39	7.939	24	0.051
+dpr|DESPR_RS01445|A0A7U4DMZ5	pdb100	1r65-assembly1.cif.gz_B Crystal structure of ferrous soaked Ribonucleotide Reductase R2 subunit (wildtype) at pH 5 from E. coli	23	39	7.939	24	0.051
+dpr|DESPR_RS01445|A0A7U4DMZ5	pdb100	4jjj-assembly1.cif.gz_A The structure of T. fusca GH48 D224N mutant	6.8	29	9.601	24	0.051
+dpr|DESPR_RS06365|A0A7U3YL96	afdb_swissprot	AF-P81894-F1-model_v6 Cytochrome c7	25.5	98	0.002638	103	1
+dpr|DESPR_RS06365|A0A7U3YL96	afdb_swissprot	AF-P00131-F1-model_v6 Cytochrome c3	21	128	0.626	46	0.353
+dpr|DESPR_RS06365|A0A7U3YL96	afdb_swissprot	AF-O84125-F1-model_v6 Biotin carboxyl carrier protein of acetyl-CoA carboxylase	11.1	45	6.045	18	0.02
+dpr|DESPR_RS06365|A0A7U3YL96	afdb_swissprot	AF-Q4R6Q9-F1-model_v6 Coiled-coil domain-containing protein 181	13.6	44	7.384	18	0.02
+dpr|DESPR_RS06365|A0A7U3YL96	pdb100	1rwj-assembly1.cif.gz_A c7-type three-heme cytochrome domain	48.6	76	2.891e-07	264	1
+dpr|DESPR_RS06365|A0A7U3YL96	pdb100	3ov0-assembly1.cif.gz_A Structure of dodecaheme cytochrome c GSU1996	44.1	77	7.355e-07	262	1
+dpr|DESPR_RS06365|A0A7U3YL96	pdb100	3oue-assembly1.cif.gz_A Structure of C-terminal hexaheme fragment of GSU1996	49.3	75	2.612e-06	238	1
+dpr|DESPR_RS06365|A0A7U3YL96	pdb100	3ouq-assembly1.cif.gz_A Structure of N-terminal hexaheme fragment of GSU1996	51.9	77	2.792e-06	223	1
+dpr|DESPR_RS06365|A0A7U3YL96	pdb100	3h33-assembly1.cif.gz_A PpcC, A cytochrome c7 from Geobacter sulfurreducens	28.9	76	0.002353	108	1
+dpr|DESPR_RS06760|A0A7U3YLE7	afdb_swissprot	AF-Q57610-F1-model_v6 Uncharacterized ferredoxin MJ0146	38.8	67	2.305e-06	232	1
+dpr|DESPR_RS06760|A0A7U3YLE7	afdb_swissprot	AF-P80909-F1-model_v6 Ketoisovalerate oxidoreductase subunit VorC	31.6	79	1.754e-06	226	1
+dpr|DESPR_RS06760|A0A7U3YLE7	afdb_swissprot	AF-O26799-F1-model_v6 Ketoisovalerate oxidoreductase subunit VorC	32.4	77	2.828e-06	224	1
+dpr|DESPR_RS06760|A0A7U3YLE7	afdb_swissprot	AF-P08813-F1-model_v6 Ferredoxin-1	29.4	68	0.0003858	169	1
+dpr|DESPR_RS06760|A0A7U3YLE7	afdb_swissprot	AF-Q58566-F1-model_v6 Polyferredoxin protein FwdF	30.1	73	2.193e-05	166	1
+dpr|DESPR_RS06760|A0A7U3YLE7	pdb100	5t5i-assembly1.cif.gz_N TUNGSTEN-CONTAINING FORMYLMETHANOFURAN DEHYDROGENASE FROM METHANOTHERMOBACTER WOLFEII, ORTHORHOMBIC FORM AT 1.9 A	30.6	75	8.839e-05	148	1
+dpr|DESPR_RS06760|A0A7U3YLE7	pdb100	5t5i-assembly1.cif.gz_F TUNGSTEN-CONTAINING FORMYLMETHANOFURAN DEHYDROGENASE FROM METHANOTHERMOBACTER WOLFEII, ORTHORHOMBIC FORM AT 1.9 A	29.3	75	0.0001526	145	1
+dpr|DESPR_RS06760|A0A7U3YLE7	pdb100	5exe-assembly1.cif.gz_B Crystal structure of oxalate oxidoreductase from Moorella thermoacetica bound with carboxy-TPP adduct	24.2	70	0.0003969	140	1
+dpr|DESPR_RS06760|A0A7U3YLE7	pdb100	5t5m-assembly1.cif.gz_F-2 TUNGSTEN-CONTAINING FORMYLMETHANOFURAN DEHYDROGENASE FROM METHANOTHERMOBACTER WOLFEII, TRIGONAL FORM AT 2.5 A.	29.7	74	0.0001873	140	1
+dpr|DESPR_RS06760|A0A7U3YLE7	pdb100	7dr2-assembly1.cif.gz_aC Structure of GraFix PSI tetramer from Cyanophora paradoxa	28.5	70	0.001782	138	1
+dpr|DESPR_RS16710|A0A7U4DQP9	afdb_swissprot	AF-F7E728-F1-model_v6 Secretogranin-3	15.7	108	4.924	32	0.106
+dpr|DESPR_RS16710|A0A7U4DQP9	afdb_swissprot	AF-P47867-2-F1-model_v6 Secretogranin-3	13.5	103	9.1	28	0.076
+dpr|DESPR_RS16710|A0A7U4DQP9	pdb100	2ca4-assembly1.cif.gz_B Sulfite dehydrogenase from Starkeya Novella mutant	28	89	0.3411	74	0.961
+dpr|DESPR_RS16710|A0A7U4DQP9	pdb100	7oya-assembly1.cif.gz_R2 Cryo-EM structure of the 1 hpf zebrafish embryo 80S ribosome	10	80	5.258	34	0.126
+dpr|DESPR_RS16710|A0A7U4DQP9	pdb100	8scb-assembly1.cif.gz_RR Terminating ribosome with SRI-41315	9.7	72	3.977	32	0.106
+dpr|DESPR_RS16710|A0A7U4DQP9	pdb100	2khm-assembly1.cif.gz_B Structure of the C-terminal non-repetitive domain of the spider dragline silk protein ADF-3	9	111	8.217	28	0.076
+dpr|DESPR_RS16710|A0A7U4DQP9	pdb100	7oj0-assembly1.cif.gz_9 Cryo-EM structure of 70S ribosome stalled with TnaC peptide and RF2	10.7	65	6.216	25	0.057
+gme|GMET_RS11600|Q39T98	pdb100	3ov0-assembly1.cif.gz_A Structure of dodecaheme cytochrome c GSU1996	41.1	321	1.112e-25	636	1
+gme|GMET_RS11600|Q39T98	pdb100	3oue-assembly1.cif.gz_A Structure of C-terminal hexaheme fragment of GSU1996	46.7	156	6.607e-13	472	1
+gme|GMET_RS11600|Q39T98	pdb100	3ouq-assembly1.cif.gz_A Structure of N-terminal hexaheme fragment of GSU1996	40.4	163	3.061e-12	374	1
+gme|GMET_RS11600|Q39T98	pdb100	1rwj-assembly1.cif.gz_A c7-type three-heme cytochrome domain	55.1	78	1.909e-06	271	1
+gme|GMET_RS11600|Q39T98	pdb100	3bxu-assembly1.cif.gz_B PpcB, A Cytochrome c7 from Geobacter sulfurreducens	29.8	77	0.08741	86	0.993
+gme|GMET_RS02895|Q39Y51	pdb100	1mfa-assembly1.cif.gz_H STRUCTURE OF A SINGLE-CHAIN FV FRAGMENT COMPLEXED WITH A CARBOHYDRATE ANTIGEN AT 1.7 ANGSTROMS RESOLUTION	20.6	29	9.097	21	0.034
+gme|GMET_RS02895|Q39Y51	pdb100	5jz7-assembly1.cif.gz_C NGF IN COMPLEX WITH MEDI578 scFv	22.5	31	5.851	21	0.034
+gme|GMET_RS02895|Q39Y51	pdb100	3k8x-assembly1.cif.gz_A Crystal structure of the carboxyltransferase domain of acetyl-coenzyme A carboxylase in complex with tepraloxydim	12.7	47	6.534	19	0.024
+gme|GMET_RS02895|Q39Y51	pdb100	7t5f-assembly1.cif.gz_B Botulinum neurotoxin Type B Light Chain complexed with nanobodies JLJ-G3 and JNE-B10	12.7	55	7.296	18	0.02
+gme|GMET_RS02895|Q39Y51	pdb100	4nkd-assembly4.cif.gz_G Crystal structure of engineered anti-EE scFv antibody fragment	11.7	51	6.904	18	0.02
+gme|GMET_RS10335|Q39TZ7	afdb_swissprot	AF-P81894-F1-model_v6 Cytochrome c7	28.7	73	0.1587	70	0.933
+gme|GMET_RS10335|Q39TZ7	afdb_swissprot	AF-P00137-F1-model_v6 Cytochrome c3	21.3	75	0.3456	68	0.912
+gme|GMET_RS10335|Q39TZ7	afdb_swissprot	AF-Q8K990-F1-model_v6 ATP-dependent Clp protease proteolytic subunit	20.8	24	9.882	23	0.045
+gme|GMET_RS10335|Q39TZ7	afdb_swissprot	AF-Q1GGF6-F1-model_v6 ATP-dependent Clp protease proteolytic subunit	22.5	31	9.882	22	0.04
+gme|GMET_RS10335|Q39TZ7	pdb100	3ov0-assembly1.cif.gz_A Structure of dodecaheme cytochrome c GSU1996	78.3	318	8.009e-48	1715	1
+gme|GMET_RS10335|Q39TZ7	pdb100	3ouq-assembly1.cif.gz_A Structure of N-terminal hexaheme fragment of GSU1996	74.6	158	1.152e-23	890	1
+gme|GMET_RS10335|Q39TZ7	pdb100	3oue-assembly1.cif.gz_A Structure of C-terminal hexaheme fragment of GSU1996	81.6	158	5.465e-23	760	1
+gme|GMET_RS10335|Q39TZ7	pdb100	1rwj-assembly1.cif.gz_A c7-type three-heme cytochrome domain	82.7	81	3.101e-11	445	1
+gme|GMET_RS10335|Q39TZ7	pdb100	3bxu-assembly1.cif.gz_B PpcB, A Cytochrome c7 from Geobacter sulfurreducens	30	80	0.08036	78	0.978
+gme|GMET_RS14710|Q39RH6	pdb100	3ov0-assembly1.cif.gz_A Structure of dodecaheme cytochrome c GSU1996	48.7	324	1.034e-26	679	1
+gme|GMET_RS14710|Q39RH6	pdb100	3oue-assembly1.cif.gz_A Structure of C-terminal hexaheme fragment of GSU1996	50.9	157	3.322e-13	441	1
+gme|GMET_RS14710|Q39RH6	pdb100	3ouq-assembly1.cif.gz_A Structure of N-terminal hexaheme fragment of GSU1996	47.8	161	7.237e-12	340	1
+gme|GMET_RS14710|Q39RH6	pdb100	1rwj-assembly1.cif.gz_A c7-type three-heme cytochrome domain	59.2	76	6.657e-08	335	1
+gme|GMET_RS14710|Q39RH6	pdb100	3bxu-assembly1.cif.gz_B PpcB, A Cytochrome c7 from Geobacter sulfurreducens	33.7	74	0.1624	74	0.961
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-D7ALQ0-F1-model_v6 C-type polyheme cytochrome OmcB	23.2	701	3.097e-21	625	1
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-Q749K5-F1-model_v6 C-type polyheme cytochrome OmcB	22.7	703	3.797e-21	603	1
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-D7ALP6-F1-model_v6 C-type polyheme cytochrome OmcC	21.7	777	1.343e-19	503	1
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-Q749L1-F1-model_v6 C-type polyheme cytochrome OmcC	21.4	765	2.019e-19	534	1
+gme|GMET_RS04570|Q39X69	afdb_swissprot	AF-P27046-F1-model_v6 Alpha-mannosidase 2	12	108	5.386	25	0.057
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A212PHI6-F1-model_v6 Uncharacterized protein	70.7	195	6.35e-23	567	1
+gme|GMET_RS04565|Q39X70	afdb50	AF-A5GB57-F1-model_v6 Uncharacterized protein	60.9	233	4.284e-21	529	1
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A5C1MHZ0-F1-model_v6 Cytochrome C	53.7	229	2.4e-19	418	1
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A2M8B340-F1-model_v6 Cytochrome C	47.7	226	3.939e-19	523	1
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A3N9URB3-F1-model_v6 Cytochrome C (Fragment)	59.8	157	7.532e-16	428	1
+gme|GMET_RS04565|Q39X70	afdb50	AF-A0A212PHI6-F1-model_v6 Uncharacterized protein	NA	NA	6.35e-23	NA	1
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A0B5BBW0-F1-model_v6 Cytochrome C	69.5	364	1.788e-50	1560	1
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A964HJB5-F1-model_v6 Cytochrome C (Fragment)	89.5	288	5.023e-44	1240	1
+gme|GMET_RS02990|J7M081	afdb50	AF-Q39Y30-F1-model_v6 Cytochrome c	53.5	368	4.897e-39	1173	1
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A9W6FXT6-F1-model_v6 Cytochrome c	32.4	394	4.823e-24	672	1
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A923CIF4-F1-model_v6 Doubled CXXCH motif domain-containing protein	40.7	277	5.014e-22	697	1
+gme|GMET_RS02990|J7M081	afdb50	AF-A0A0B5BBW0-F1-model_v6 Cytochrome C	NA	NA	1.788e-50	NA	1
+gme|GMET_RS03005|Q39Y30	afdb50	AF-Q39Y30-F1-model_v6 Cytochrome c	100	349	4.416e-78	3026	1
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A0B5BBW0-F1-model_v6 Cytochrome C	46.7	368	4.231e-41	1368	1
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A964HJB5-F1-model_v6 Cytochrome C (Fragment)	54.5	286	1.485e-31	1052	1
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A522UWI4-F1-model_v6 Cytochrome C	37	278	7.539e-24	778	1
+gme|GMET_RS03005|Q39Y30	afdb50	AF-A0A923CIF4-F1-model_v6 Doubled CXXCH motif domain-containing protein	40.2	281	5.376e-23	751	1
+gme|GMET_RS03005|Q39Y30	afdb50	AF-Q39Y30-F1-model_v6 Cytochrome c	NA	NA	4.416e-78	NA	1
+gme|GMET_RS06025|Q39WE0	afdb_swissprot	AF-A8YW74-F1-model_v6 Adenosylcobalamin-dependent ribonucleoside-triphosphate reductase	21.5	51	5.559	26	0.063
+gme|GMET_RS06025|Q39WE0	afdb_swissprot	AF-Q035U1-F1-model_v6 Adenosylcobalamin-dependent ribonucleoside-triphosphate reductase	23.5	51	5.91	29	0.082
+gme|GMET_RS06025|Q39WE0	afdb_swissprot	AF-Q5FMX8-F1-model_v6 Adenosylcobalamin-dependent ribonucleoside-triphosphate reductase	17.6	51	6.283	26	0.063
+gme|GMET_RS06025|Q39WE0	pdb100	1f9t-assembly1.cif.gz_A CRYSTAL STRUCTURES OF KINESIN MUTANTS REVEAL A SIGNALLING PATHWAY FOR ACTIVATION OF THE MOTOR ATPASE	19.2	57	8.95	21	0.034
+gme|GMET_RS08570|Q39UZ0	pdb100	4hs6-assembly2.cif.gz_H Hepatitus C envelope glycoprotein E2 fragment 412-423 with humanized and affinity-matured antibody MRCT10.v362	10.3	184	0.08319	57	0.692
+gme|GMET_RS08570|Q39UZ0	pdb100	5vnw-assembly1.cif.gz_D Crystal structure of Nb.b201 bound to human serum albumin	6.6	181	0.09948	55	0.632
+gme|GMET_RS08570|Q39UZ0	pdb100	3qpx-assembly1.cif.gz_H Crystal structure of Fab C2507	8	187	0.1056	56	0.663
+gme|GMET_RS08570|Q39UZ0	afdb_swissprot	AF-P01822-F1-model_v6 Ig heavy chain V region MOPC 315	10.6	207	0.1081	64	0.855
+gme|GMET_RS08570|Q39UZ0	pdb100	7up9-assembly1.cif.gz_H Prefusion-stabilized Nipah virus fusion protein complexed with Fab 2D3	6.8	189	0.1603	54	0.601
+gme|GMET_RS04655|Q39X52	pdb100	8d9m-assembly1.cif.gz_A-1 Cryo-EM of the OmcZ nanowires from Geobacter sulfurreducens	49.4	277	1.888e-17	467	1
+gme|GMET_RS04655|Q39X52	pdb100	7lq5-assembly1.cif.gz_A Cryo-EM structure of OmcZ nanowire from Geobacter sulfurreducens	48.9	276	2.343e-15	426	1
+gme|GMET_RS04655|Q39X52	afdb_swissprot	AF-Q80ZA4-2-F1-model_v6 Fibrocystin-L	18	188	2.915e-08	200	1
+gme|GMET_RS04655|Q39X52	afdb_swissprot	AF-Q2QLH6-F1-model_v6 Hepatocyte growth factor receptor	13.4	193	3.857e-07	196	1
+gme|GMET_RS04655|Q39X52	afdb_swissprot	AF-Q108U6-F1-model_v6 Hepatocyte growth factor receptor	14.4	187	4.853e-07	198	1
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A0C1TQG3-F1-model_v6 Cytochrome C	70.3	155	2.584e-17	404	1
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A1G0M990-F1-model_v6 Cytochrome C (Fragment)	75.6	111	7.727e-14	422	1
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A2N6BRR8-F1-model_v6 Cytochrome C	46.4	157	4.431e-11	281	1
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A948FIL0-F1-model_v6 Cytochrome C	47.4	156	5.361e-11	256	1
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A0S8CFV6-F1-model_v6 Cytochrome C	49.6	143	1.224e-10	239	1
+gme|GMET_RS04140|Q39XF5	afdb50	AF-A0A0C1TQG3-F1-model_v6 Cytochrome C	NA	NA	2.584e-17	NA	1
+gme|GMET_RS18345|Q39UH7	pdb100	7tfs-assembly1.cif.gz_A-1 Cryo-EM of the OmcE nanowires from Geobacter sulfurreducens	29.1	230	1.081e-11	253	1
+gme|GMET_RS18345|Q39UH7	pdb100	8i02-assembly1.cif.gz_A Cryo-EM structure of the SIN3S complex from S. pombe	9	55	7.488	13	0.009
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A9W6G254-F1-model_v6 Cytochrome c	87.3	142	5.879e-19	392	1
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A6I2SSS0-F1-model_v6 Cytochrome C	42.9	142	1.828e-12	408	1
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A7K0J151-F1-model_v6 Cytochrome C	37.5	144	2.821e-11	379	1
+gme|GMET_RS18335|Q39UH9	afdb50	AF-Q74C89-F1-model_v6 Cytochrome c	40.6	150	1.003e-10	314	1
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A0A8WX94-F1-model_v6 Doubled CXXCH motif protein	37.1	159	3.016e-09	281	1
+gme|GMET_RS18335|Q39UH9	afdb50	AF-A0A9W6G254-F1-model_v6 Cytochrome c	NA	NA	5.879e-19	NA	1
+gme|GMET_RS01465|Q39YY7	pdb100	4yfg-assembly1.cif.gz_A Crystal structure of PTP delta meA3/meB minus variant Ig1-Fn1	12.7	511	9.693e-12	273	1
+gme|GMET_RS01465|Q39YY7	pdb100	2yn5-assembly1.cif.gz_B Structural insight into the giant calcium-binding adhesin SiiE: implications for the adhesion of Salmonella enterica to polarized epithelial cells	20.1	298	1.909e-11	288	1
+gme|GMET_RS01465|Q39YY7	pdb100	2yn3-assembly1.cif.gz_C Structural insight into the giant calcium-binding adhesin SiiE: implications for the adhesion of Salmonella enterica to polarized epithelial cells	20.4	299	1.063e-10	259	1
+gme|GMET_RS01465|Q39YY7	afdb_swissprot	AF-Q92626-2-F1-model_v6 Peroxidasin homolog	14	399	1.134e-10	244	1
+gme|GMET_RS01465|Q39YY7	pdb100	2yn3-assembly1.cif.gz_A Structural insight into the giant calcium-binding adhesin SiiE: implications for the adhesion of Salmonella enterica to polarized epithelial cells	20.5	287	1.217e-10	255	1
+gme|GMET_RS02710|Q39Y88	pdb100	2czs-assembly1.cif.gz_A Crystal Structure Analysis of the Diheme c-type Cytochrome DHC2	76.8	69	3.105e-09	350	1
+gme|GMET_RS02710|Q39Y88	afdb_swissprot	AF-Q9XFX4-F1-model_v6 Procardosin-B	13.5	74	5.946	23	0.045
+gme|GMET_RS08275|Q39V46	afdb_swissprot	AF-P55493-F1-model_v6 Uncharacterized protein y4iJ	13.5	644	2.641e-08	160	1
+gme|GMET_RS08275|Q39V46	pdb100	4b2n-assembly1.cif.gz_A Latex Oxygenase RoxA	13.3	674	8.379e-06	129	1
+gme|GMET_RS08275|Q39V46	pdb100	3sle-assembly1.cif.gz_A Crystal Structure of the P107C-MauG/pre-Methylamine Dehydrogenase Complex	17.3	368	7.249e-05	108	1
+gme|GMET_RS08275|Q39V46	afdb_swissprot	AF-Q51658-F1-model_v6 Methylamine utilization protein MauG	14.7	542	0.0001253	90	0.996
+gme|GMET_RS08275|Q39V46	pdb100	3rn1-assembly1.cif.gz_A Crystal Structure of the W199E-MauG/pre-Methylamine Dehydrogenase Complex	17.5	358	0.0001573	110	1
+gme|GMET_RS03680|Q39XP8	afdb_swissprot	AF-P15748-F1-model_v6 Type II secretion system protein I	13	138	0.06024	100	1
+gme|GMET_RS03680|Q39XP8	afdb_swissprot	AF-P48193-2-F1-model_v6 Protein 4.1	20.5	39	0.07185	84	0.991
+gme|GMET_RS03680|Q39XP8	afdb_swissprot	AF-Q9N179-F1-model_v6 Protein 4.1	20.5	39	0.09639	82	0.988
+gme|GMET_RS03680|Q39XP8	afdb_swissprot	AF-O43491-4-F1-model_v6 Band 4.1-like protein 2	16.6	66	0.03347	78	0.978
+gme|GMET_RS03680|Q39XP8	afdb_swissprot	AF-P48193-F1-model_v6 Protein 4.1	16.6	66	0.08081	73	0.956
+gme|GMET_RS03680|Q39XP8	pdb100	4wsp-assembly1.cif.gz_A Racemic crystal structure of Rv1738 from Mycobacterium tuberculosis (Form-I)	16.2	37	0.7327	61	0.795
+gme|GMET_RS03680|Q39XP8	pdb100	4ydz-assembly1.cif.gz_B Stress-induced protein 1 from Caenorhabditis elegans	11.7	34	0.362	61	0.795
+gme|GMET_RS03680|Q39XP8	pdb100	4m5t-assembly3.cif.gz_C Disulfide trapped human alphaB crystallin core domain in complex with C-terminal peptide	14.7	34	0.362	59	0.747
+gme|GMET_RS03680|Q39XP8	pdb100	5w8m-assembly6.cif.gz_F Crystal structure of Chaetomium thermophilum Vps29	10	40	1.106	57	0.692
+gme|GMET_RS03680|Q39XP8	pdb100	1y8c-assembly1.cif.gz_A Crystal structure of a S-adenosylmethionine-dependent methyltransferase from Clostridium acetobutylicum ATCC 824	11.4	70	0.4318	57	0.692
+gme|GMET_RS19160|Q39VU1	afdb_swissprot	AF-Q59589-F1-model_v6 Type IV major pilin protein PilA	47	68	0.002232	130	1
+gme|GMET_RS19160|Q39VU1	afdb_swissprot	AF-P02974-F1-model_v6 Type IV major pilin protein PilE1	45.1	62	0.01738	102	1
+gme|GMET_RS19160|Q39VU1	afdb_swissprot	AF-A5U124-F1-model_v6 Signal transduction histidine-protein kinase/phosphatase MprB	20.3	64	9.655	26	0.063
+mac|MA_RS03495|Q8TSX8	afdb_swissprot	AF-Q58838-F1-model_v6 UPF0132 membrane protein MJ1443	43.8	105	2.236e-08	387	1
+mac|MA_RS03495|Q8TSX8	afdb_swissprot	AF-Q58922-F1-model_v6 UPF0132 membrane protein MJ1527	41.5	106	8.757e-08	360	1
+mac|MA_RS03495|Q8TSX8	afdb_swissprot	AF-O30131-F1-model_v6 UPF0132 membrane protein AF_0105	34.9	103	3.808e-07	343	1
+mac|MA_RS03495|Q8TSX8	afdb_swissprot	AF-O29522-F1-model_v6 UPF0132 membrane protein AF_0736	34.7	92	0.0003504	218	1
+mac|MA_RS03495|Q8TSX8	afdb_swissprot	AF-Q54DE9-F1-model_v6 Putative uncharacterized protein DDB_G0292342	22.3	103	0.0006242	195	1
+mac|MA_RS03495|Q8TSX8	pdb100	7vcf-assembly1.cif.gz_W Cryo-EM structure of Chlamydomonas TOC-TIC supercomplex	14.5	144	0.4135	79	0.981
+mac|MA_RS03495|Q8TSX8	pdb100	7a24-assembly1.cif.gz_K Assembly intermediate of the plant mitochondrial complex I	17.9	78	6.339	32	0.106
+mac|MA_RS03495|Q8TSX8	pdb100	7ar7-assembly1.cif.gz_K Cryo-EM structure of Arabidopsis thaliana complex-I (open conformation)	17.7	79	7.041	31	0.098
+mac|MA_RS03495|Q8TSX8	pdb100	7arb-assembly1.cif.gz_K Cryo-EM structure of Arabidopsis thaliana Complex-I (complete composition)	17.9	89	6.339	30	0.09
+mac|MA_RS03495|Q8TSX8	pdb100	7b0n-assembly1.cif.gz_K A 3.7-angstrom structure of Yarrowia lipolytica complex I with an R121M mutation in NUCM.	19.4	77	9.648	29	0.082
+mac|MA_RS03615|Q8TSV5	afdb_swissprot	AF-Q58541-F1-model_v6 Uncharacterized protein MJ1141	29.2	202	3.23e-16	547	1
+mac|MA_RS03615|Q8TSV5	afdb_swissprot	AF-Q1CR79-F1-model_v6 NAD kinase	13.6	125	0.04531	73	0.956
+mac|MA_RS03615|Q8TSV5	afdb_swissprot	AF-B6JP37-F1-model_v6 NAD kinase	15.3	130	0.03134	72	0.949
+mac|MA_RS03615|Q8TSV5	afdb_swissprot	AF-O25944-F1-model_v6 NAD kinase	17.4	132	0.03134	69	0.923
+mac|MA_RS03615|Q8TSV5	afdb_swissprot	AF-B2UVU0-F1-model_v6 NAD kinase	16.4	128	0.1139	69	0.923
+mac|MA_RS03615|Q8TSV5	pdb100	1nxo-assembly1.cif.gz_A-2 MicArec pH7.0	11.9	117	0.1272	64	0.855
+mac|MA_RS03615|Q8TSV5	pdb100	1mb0-assembly1.cif.gz_A CRYSTAL STRUCTURE OF THE RESPONSE REGULATOR DIVK AT PH 8.0 IN COMPLEX WITH MN2+	10.5	133	0.1627	62	0.817
+mac|MA_RS03615|Q8TSV5	pdb100	2nt3-assembly1.cif.gz_A Receiver domain from Myxococcus xanthus social motility protein FrzS (Y102A Mutant)	11.6	154	0.03095	62	0.817
+mac|MA_RS03615|Q8TSV5	pdb100	8fk2-assembly1.cif.gz_B The N-terminal VicR from Streptococcus mutans	11.2	125	0.1272	61	0.795
+mac|MA_RS03615|Q8TSV5	pdb100	2j48-assembly1.cif.gz_A NMR structure of the pseudo-receiver domain of the CikA protein.	12.1	140	0.07782	59	0.747
+mac|MA_RS07770|Q8TQP3	afdb_swissprot	AF-F1SVL1-F1-model_v6 F(420)H(2) dehydrogenase subunit C	89.2	158	3.607e-32	1198	1
+mac|MA_RS07770|Q8TQP3	afdb_swissprot	AF-A5UZH8-F1-model_v6 NADH-quinone oxidoreductase subunit C	35.1	148	1.69e-15	566	1
+mac|MA_RS07770|Q8TQP3	afdb_swissprot	AF-A7NIW0-F1-model_v6 NADH-quinone oxidoreductase subunit C	32.4	148	1.426e-14	534	1
+mac|MA_RS07770|Q8TQP3	afdb_swissprot	AF-Q2RJU5-F1-model_v6 NADH-quinone oxidoreductase subunit C	30.7	143	1.426e-14	528	1
+mac|MA_RS07770|Q8TQP3	afdb_swissprot	AF-A5G9B7-F1-model_v6 NADH-quinone oxidoreductase subunit C	36	150	1.181e-14	524	1
+mac|MA_RS07770|Q8TQP3	pdb100	7zmg-assembly1.cif.gz_G CryoEM structure of mitochondrial complex I from Chaetomium thermophilum (state 1)	29.4	146	3.325e-12	427	1
+mac|MA_RS07770|Q8TQP3	pdb100	7v2f-assembly1.cif.gz_P Deactive state complex I from Q10-NADH dataset	30.1	146	5.492e-12	424	1
+mac|MA_RS07770|Q8TQP3	pdb100	7ard-assembly1.cif.gz_C Cryo-EM structure of Polytomella Complex-I (complete composition)	30.4	151	1.166e-11	422	1
+mac|MA_RS07770|Q8TQP3	pdb100	8esw-assembly1.cif.gz_S3 Structure of mitochondrial complex I from Drosophila melanogaster, Flexible-class 1	28	146	1.322e-11	415	1
+mac|MA_RS07770|Q8TQP3	pdb100	7zd6-assembly1.cif.gz_5 Complex I from Ovis aries, at pH7.4, Open state	30.1	146	1.322e-11	415	1
+mac|MA_RS16985|Q8TKY7	afdb_swissprot	AF-O28699-F1-model_v6 Uncharacterized protein AF_1573	14.2	119	0.0004003	130	1
+mac|MA_RS16985|Q8TKY7	afdb_swissprot	AF-O30140-F1-model_v6 Uncharacterized protein AF_0096	16.8	95	0.007305	104	1
+mac|MA_RS16985|Q8TKY7	afdb_swissprot	AF-Q7MSR3-F1-model_v6 Tetraacyldisaccharide 4'-kinase	7.2	96	2.144	30	0.09
+mac|MA_RS16985|Q8TKY7	afdb_swissprot	AF-A8Z6M1-F1-model_v6 Tetraacyldisaccharide 4'-kinase	11.4	96	2.76	28	0.076
+mac|MA_RS16985|Q8TKY7	afdb_swissprot	AF-B1LYS1-F1-model_v6 Tetraacyldisaccharide 4'-kinase	7	99	3.132	27	0.069
+mac|MA_RS16985|Q8TKY7	pdb100	7qw7-assembly1.cif.gz_A Adenine-specific DNA methyltransferase M.BseCI complexed with AdoHcy and cognate fully methylated DNA duplex	9.1	87	1.291	38	0.179
+mac|MA_RS16985|Q8TKY7	pdb100	7qw6-assembly1.cif.gz_A Adenine-specific DNA methyltransferase M.BseCI complexed with AdoHcy and cognate hemimethylated DNA duplex	8.9	89	1.291	37	0.164
+mac|MA_RS16985|Q8TKY7	pdb100	6zy3-assembly1.cif.gz_I Cryo-EM structure of MlaFEDB in complex with phospholipid	9	55	3.328	36	0.15
+mac|MA_RS16985|Q8TKY7	pdb100	7qw5-assembly1.cif.gz_A Adenine-specific DNA methyltransferase M.BseCI complexed with AdoHcy and cognate unmethylated DNA duplex	7.1	84	3.328	32	0.106
+mac|MA_RS16985|Q8TKY7	pdb100	2z0r-assembly7.cif.gz_B Crystal structure of hypothetical protein TTHA0547	5.5	90	1.77	29	0.082
+mac|MA_RS22220|Q8TI99	afdb_swissprot	AF-Q16348-F1-model_v6 Solute carrier family 15 member 2	14.2	112	0.0006458	142	1
+mac|MA_RS22220|Q8TI99	afdb_swissprot	AF-P46029-F1-model_v6 Solute carrier family 15 member 2	10	110	0.0005462	140	1
+mac|MA_RS22220|Q8TI99	afdb_swissprot	AF-Q63424-F1-model_v6 Solute carrier family 15 member 2	12	116	0.0002794	136	1
+mac|MA_RS22220|Q8TI99	afdb_swissprot	AF-Q83A32-F1-model_v6 Uncharacterized protein CBU_2079	17.8	95	0.00101	117	1
+mac|MA_RS22220|Q8TI99	afdb_swissprot	AF-Q9ES07-F1-model_v6 Solute carrier family 15 member 2	11.8	118	0.001867	116	1
+mac|MA_RS22220|Q8TI99	pdb100	7pmy-assembly1.cif.gz_A HsPepT2 bound to Ala-Phe in the inward facing partially occluded conformation	12.5	112	0.0003731	143	1
+mac|MA_RS22220|Q8TI99	pdb100	5a9h-assembly1.cif.gz_A-2 Crystal structure of the extracellular domain of PepT2	10.5	114	0.0006898	126	1
+mac|MA_RS22220|Q8TI99	pdb100	5a9i-assembly3.cif.gz_C Crystal structure of the extracellular domain of PepT2	11.2	116	0.0006523	124	1
+mac|MA_RS22220|Q8TI99	pdb100	4q14-assembly1.cif.gz_B Crystal structure of 5-hydroxyisourate hydrolase from Brucella melitensis	8.5	129	0.008521	94	0.998
+mac|MA_RS22220|Q8TI99	pdb100	4g5a-assembly1.cif.gz_B Crystal structure of a putative member of duf 3244 protein family (BT_1867) from Bacteroides thetaiotaomicron VPI-5482 at 1.69 A resolution	10	70	0.03642	93	0.998
+mba|MSBRM_RS05925|A0A0E3QTQ8	afdb_swissprot	AF-B2UPE7-F1-model_v6 GTPase HflX	13.5	59	0.2661	73	0.956
+mba|MSBRM_RS05925|A0A0E3QTQ8	afdb_swissprot	AF-Q3A9R2-F1-model_v6 Elongation factor G	8.1	222	0.001109	71	0.941
+mba|MSBRM_RS05925|A0A0E3QTQ8	afdb_swissprot	AF-B2VK36-F1-model_v6 Elongation factor G	9	211	0.002012	70	0.933
+mba|MSBRM_RS05925|A0A0E3QTQ8	afdb_swissprot	AF-Q8R602-F1-model_v6 Elongation factor G	9.6	218	0.003053	69	0.923
+mba|MSBRM_RS05925|A0A0E3QTQ8	afdb_swissprot	AF-C0QQM0-F1-model_v6 Elongation factor G	9.4	222	0.001786	68	0.912
+mba|MSBRM_RS05925|A0A0E3QTQ8	pdb100	7uvp-assembly1.cif.gz_A Cryo-EM structure of the ribosome-bound Bacteroides thetaiotaomicron EF-G2	10.6	94	0.05861	68	0.912
+mba|MSBRM_RS05925|A0A0E3QTQ8	pdb100	6wns-assembly1.cif.gz_A The structure of a CoA-dependent acyl-homoserine lactone synthase, MesI	10.6	141	0.009246	62	0.817
+mba|MSBRM_RS05925|A0A0E3QTQ8	pdb100	3zzu-assembly1.cif.gz_A Crystal structure of Staphylococcus aureus elongation factor G with mutations M16I and F88L	7.7	206	0.006094	61	0.795
+mba|MSBRM_RS05925|A0A0E3QTQ8	pdb100	3zz0-assembly2.cif.gz_B Crystal structure of ribosomal elongation factor (EF)-G from Staphylococcus aureus with a fusidic acid hyper-sensitivity mutation M16I	7.3	205	0.007733	60	0.772
+mba|MSBRM_RS05925|A0A0E3QTQ8	pdb100	3zzt-assembly2.cif.gz_B Crystal structure of Staphylococcus aureus elongation factor G with a fusidic-acid-resistant mutation F88L	8.3	204	0.009246	60	0.772
+mba|MSBRM_RS14880|A0A0E3QY93	afdb_swissprot	AF-Q9CK30-F1-model_v6 Uncharacterized protein PM1805	16.2	148	0.07753	92	0.997
+mba|MSBRM_RS14880|A0A0E3QY93	afdb_swissprot	AF-Q8Y9T5-F1-model_v6 Listeria nuclear targeted protein A	11.6	154	0.1689	83	0.99
+mba|MSBRM_RS14880|A0A0E3QY93	afdb_swissprot	AF-P37488-F1-model_v6 Uncharacterized lipoprotein YybP	10.5	151	0.4527	77	0.975
+mba|MSBRM_RS14880|A0A0E3QY93	afdb_swissprot	AF-G5EBR8-F1-model_v6 Protein eak-4	8.4	130	0.9362	68	0.912
+mba|MSBRM_RS14880|A0A0E3QY93	afdb_swissprot	AF-Q0DJC5-F1-model_v6 Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 1A	13	161	0.6857	65	0.872
+mba|MSBRM_RS14880|A0A0E3QY93	pdb100	7c1i-assembly2.cif.gz_E Crystal structure of histidine-containing phosphotransfer protein B (HptB) from Pseudomonas aeruginosa PAO1	11.6	120	0.9196	69	0.923
+mba|MSBRM_RS14880|A0A0E3QY93	pdb100	2hsq-assembly1.cif.gz_A Human vinculin (head domain, Vh1, residues 1-258) in complex with Shigella's IpaA vinculin binding site 2 (residues 565-587)	12.3	138	0.4008	68	0.912
+mba|MSBRM_RS14880|A0A0E3QY93	pdb100	8dt0-assembly2.cif.gz_B Scaffolding protein functional sites using deep learning	15.6	134	0.4933	66	0.887
+mba|MSBRM_RS14880|A0A0E3QY93	pdb100	6egc-assembly1.cif.gz_A Single-chain version of 2L4HC2_23 (PDB 5J0K)	16.7	137	0.3257	66	0.887
+mba|MSBRM_RS14880|A0A0E3QY93	pdb100	6iui-assembly2.cif.gz_B Crystal structure of GIT1 PBD domain in complex with Paxillin LD4 motif	9.7	113	1.902	62	0.817
+mba|MSBRM_RS15955|A0A0E3QWU3	afdb_swissprot	AF-P76066-F1-model_v6 Protein YdaW	15.9	44	0.88	62	0.817
+mba|MSBRM_RS15955|A0A0E3QWU3	afdb_swissprot	AF-Q6DC61-F1-model_v6 Meiotic nuclear division protein 1 homolog	17.3	46	1.125	58	0.72
+mba|MSBRM_RS15955|A0A0E3QWU3	afdb_swissprot	AF-B7MLJ6-F1-model_v6 HTH-type transcriptional regulator UlaR	20.4	44	1.437	58	0.72
+mba|MSBRM_RS15955|A0A0E3QWU3	afdb_swissprot	AF-C4ZR68-F1-model_v6 HTH-type transcriptional regulator UlaR	20.4	44	1.437	58	0.72
+mba|MSBRM_RS15955|A0A0E3QWU3	afdb_swissprot	AF-Q9BWT6-F1-model_v6 Meiotic nuclear division protein 1 homolog	12.7	47	1.528	57	0.692
+mba|MSBRM_RS15955|A0A0E3QWU3	pdb100	1p6r-assembly1.cif.gz_A Solution structure of the DNA binding domain of the repressor BlaI.	17.3	46	0.5317	61	0.795
+mba|MSBRM_RS15955|A0A0E3QWU3	pdb100	7kym-assembly1.cif.gz_A Crystal structure of the MarR family transcriptional regulator from Bradyrhizobium japonicum	22.7	44	1.334	58	0.72
+mba|MSBRM_RS15955|A0A0E3QWU3	pdb100	3i59-assembly1.cif.gz_A Crystal structure of MtbCRP in complex with N6-cAMP	20.4	44	0.7225	58	0.72
+mba|MSBRM_RS15955|A0A0E3QWU3	pdb100	2ek5-assembly1.cif.gz_B Crystal structure of the transcriptional factor from C.glutamicum at 2.2 angstrom resolution	20	40	1.334	56	0.663
+mba|MSBRM_RS15955|A0A0E3QWU3	pdb100	5n35-assembly1.cif.gz_A Gadolinium phased PBP2 (SSO6202) at 2.2 Ang	15.5	45	1.705	54	0.601
+mcj|MCON_RS12940|F4BT86	afdb_swissprot	AF-A0A2T4VDP8-F1-model_v6 Probable protease Ga0334635_1659	14.2	450	2.078e-16	447	1
+mcj|MCON_RS12940|F4BT86	afdb_swissprot	AF-Q96AY4-F1-model_v6 Tetratricopeptide repeat protein 28	11.4	532	7.23e-10	210	1
+mcj|MCON_RS12940|F4BT86	afdb_swissprot	AF-Q80XJ3-F1-model_v6 Tetratricopeptide repeat protein 28	11.8	516	9.832e-10	205	1
+mcj|MCON_RS12940|F4BT86	afdb_swissprot	AF-P0DV49-F1-model_v6 Roc-COR-CHAT protease	13.1	229	5.201e-07	176	1
+mcj|MCON_RS12940|F4BT86	afdb_swissprot	AF-P0DV53-F1-model_v6 Roc-COR-CHAT protease	17.7	208	2.139e-06	162	1
+mcj|MCON_RS12940|F4BT86	pdb100	7zoq-assembly1.cif.gz_A Cryo-EM structure of a CRISPR effector in complex with a caspase regulator	14.2	379	1.396e-11	263	1
+mcj|MCON_RS12940|F4BT86	pdb100	8d9f-assembly1.cif.gz_A gRAMP-TPR-CHAT (Craspase)	10.7	362	5.252e-10	247	1
+mcj|MCON_RS12940|F4BT86	pdb100	7y84-assembly1.cif.gz_C CryoEM structure of type III-E CRISPR Craspase gRAMP-crRNA in complex with TPR-CHAT protease	11.1	367	1.321e-09	239	1
+mcj|MCON_RS12940|F4BT86	pdb100	7y85-assembly1.cif.gz_D CryoEM structure of type III-E CRISPR Craspase gRAMP-crRNA in complex with TPR-CHAT protease bound to self RNA target	11.6	369	1.405e-09	236	1
+mcj|MCON_RS12940|F4BT86	pdb100	8eex-assembly1.cif.gz_B Cas7-11 in complex with Csx29	12.2	374	2.089e-10	232	1
+mcj|MCON_RS13155|F4BTM8	afdb_swissprot	AF-Q9ZPV9-F1-model_v6 Syntaxin-112	8.9	234	0.7098	52	0.537
+mcj|MCON_RS13155|F4BTM8	afdb_swissprot	AF-Q6F3B4-F1-model_v6 Syntaxin-121	13	191	1.471	49	0.442
+mcj|MCON_RS13155|F4BTM8	afdb_swissprot	AF-Q658H5-F1-model_v6 SPX domain-containing membrane protein Os06g0129400	9.8	192	1.471	46	0.353
+mcj|MCON_RS13155|F4BTM8	afdb_swissprot	AF-P0DX81-F1-model_v6 CD-NTase-associated protein 19	10	160	1.811	45	0.326
+mcj|MCON_RS13155|F4BTM8	afdb_swissprot	AF-P32854-F1-model_v6 Syntaxin PEP12	12.3	203	6.651	44	0.301
+mcj|MCON_RS13155|F4BTM8	pdb100	5lg4-assembly1.cif.gz_A Crystal structure of the Sec3/Sso2 complex at 2.9 angstrom resolution	9.4	191	0.7352	51	0.505
+mcj|MCON_RS13155|F4BTM8	pdb100	7kl9-assembly1.cif.gz_F Structure of the SARS-CoV-2 S 6P trimer in complex with the ACE2 protein decoy, CTC-445.2 (State 4)	10.7	158	0.9053	42	0.254
+mcj|MCON_RS13155|F4BTM8	pdb100	5m4y-assembly2.cif.gz_C Crystal structure of the Sec3/Sso2 complex at 2.20 angstrom resolution	10.6	197	2.433	41	0.233
+mcj|MCON_RS13155|F4BTM8	pdb100	5oen-assembly1.cif.gz_B Crystal Structure of STAT2 in complex with IRF9	12.2	180	0.7745	40	0.214
+mcj|MCON_RS13155|F4BTM8	pdb100	5m4y-assembly1.cif.gz_A Crystal structure of the Sec3/Sso2 complex at 2.20 angstrom resolution	9.3	182	2.193	40	0.214
+mma|MSMAS_RS10575|Q8PTI1	afdb_swissprot	AF-A9UYK7-F1-model_v6 FHIP family protein 36947	14	100	4.247	55	0.632
+mma|MSMAS_RS10575|Q8PTI1	afdb_swissprot	AF-Q9VEV4-F1-model_v6 Protein CLEC16A homolog	13.6	88	1.201	55	0.632
+mma|MSMAS_RS10575|Q8PTI1	afdb_swissprot	AF-Q10475-F1-model_v6 Eukaryotic translation initiation factor 4 gamma	10.3	87	1.137	55	0.632
+mma|MSMAS_RS10575|Q8PTI1	afdb_swissprot	AF-Q8RWY6-F1-model_v6 CLIP-associated protein	15.1	79	2.591	53	0.569
+mma|MSMAS_RS10575|Q8PTI1	afdb_swissprot	AF-C4QV62-F1-model_v6 Enhancer of translation termination 1	12.5	88	1.201	51	0.505
+mma|MSMAS_RS10575|Q8PTI1	pdb100	8fiq-assembly1.cif.gz_A Multi-state design of two-state switchable hinge proteins	8.6	92	1.273	57	0.692
+mma|MSMAS_RS10575|Q8PTI1	pdb100	5woz-assembly1.cif.gz_A NMR solution structure of Rtt103 (RTT) protein using two 4D-spectra	15.1	99	0.9675	54	0.601
+mma|MSMAS_RS10575|Q8PTI1	pdb100	5m9d-assembly1.cif.gz_A Solution structure of Rtt103 CTD-interacting domain bound to a Ser2Ser7 phosphorylated CTD peptide	13.6	95	0.9158	52	0.537
+mma|MSMAS_RS10575|Q8PTI1	pdb100	3qml-assembly2.cif.gz_D The structural analysis of Sil1-Bip complex reveals the mechanism for Sil1 to function as a novel nucleotide exchange factor	14.1	85	1.345	51	0.505
+mma|MSMAS_RS10575|Q8PTI1	pdb100	8f6q-assembly1.cif.gz_A CryoEM structure of designed modular protein oligomer C8-71	10	90	1.501	47	0.382
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	afdb_swissprot	AF-A9QPJ1-F1-model_v6 Hydrogenase-4 component F homolog	27.9	493	5.616e-29	1424	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	afdb_swissprot	AF-O05229-F1-model_v6 Na(+)/H(+) antiporter subunit D	22.3	502	1.621e-23	1089	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	afdb_swissprot	AF-P48915-F1-model_v6 NADH-ubiquinone oxidoreductase chain 4	23.4	516	4.207e-23	1037	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	afdb_swissprot	AF-Q1RKE5-F1-model_v6 NADH-quinone oxidoreductase subunit M	21.7	511	1.046e-22	1029	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	afdb_swissprot	AF-F1SVH9-F1-model_v6 F(420)H(2) dehydrogenase subunit M	22.9	509	1.046e-22	1026	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	pdb100	7qru-assembly1.cif.gz_D Structure of Bacillus pseudofirmus Mrp antiporter complex, monomer	22.4	507	8.786e-21	941	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	pdb100	8e9g-assembly1.cif.gz_M Mycobacterial respiratory complex I with both quinone positions modelled	18.6	520	4.977e-20	927	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	pdb100	6z16-assembly1.cif.gz_d Structure of the Mrp antiporter complex	22.9	502	5.428e-20	918	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	pdb100	8e73-assembly1.cif.gz_4M Vigna radiata supercomplex I+III2 (full bridge)	19	504	1.349e-19	895	1
+mvc|MSVAZ_RS01210|A0A0E3Q1X6	pdb100	6u8y-assembly1.cif.gz_h Structure of the membrane-bound sulfane sulfur reductase (MBS), an archaeal respiratory membrane complex	23.2	499	2.475e-19	883	1
+mvc|MSVAZ_RS09870|A0A0E3LHE6	pdb100	6r2g-assembly1.cif.gz_A Crystal structure of a single-chain protein mimetic of the gp41 NHR trimer in complex with the synthetic CHR peptide C34	8.2	170	5.571	31	0.098
+mvc|MSVAZ_RS09870|A0A0E3LHE6	pdb100	1i4t-assembly1.cif.gz_B CRYSTAL STRUCTURE ANALYSIS OF RAC1-GMPPNP IN COMPLEX WITH ARFAPTIN	11	190	5.571	27	0.069
+mvc|MSVAZ_RS09870|A0A0E3LHE6	pdb100	1i4d-assembly1.cif.gz_B CRYSTAL STRUCTURE ANALYSIS OF RAC1-GDP COMPLEXED WITH ARFAPTIN (P21)	10.8	203	7.279	26	0.063
+mvc|MSVAZ_RS14710|A0A0E3LHX7	afdb_swissprot	AF-Q58541-F1-model_v6 Uncharacterized protein MJ1141	36.2	207	2.184e-18	614	1
+mvc|MSVAZ_RS14710|A0A0E3LHX7	afdb_swissprot	AF-B2UVU0-F1-model_v6 NAD kinase	13	123	0.0928	65	0.872
+mvc|MSVAZ_RS14710|A0A0E3LHX7	afdb_swissprot	AF-Q3ZZJ0-F1-model_v6 NAD kinase	15.8	120	0.1185	62	0.817
+mvc|MSVAZ_RS14710|A0A0E3LHX7	afdb_swissprot	AF-P48259-F1-model_v6 Probable transcriptional regulator ycf27	10.9	110	0.1514	61	0.795
+mvc|MSVAZ_RS14710|A0A0E3LHX7	afdb_swissprot	AF-Q1CR79-F1-model_v6 NAD kinase	11.4	131	0.09866	61	0.795
+mvc|MSVAZ_RS14710|A0A0E3LHX7	pdb100	4b09-assembly5.cif.gz_J Structure of unphosphorylated BaeR dimer	9.6	135	0.03439	68	0.912
+mvc|MSVAZ_RS14710|A0A0E3LHX7	pdb100	6ifh-assembly1.cif.gz_A Unphosphorylated Spo0F from Paenisporosarcina sp. TG-14	8.8	124	0.03439	66	0.887
+mvc|MSVAZ_RS14710|A0A0E3LHX7	pdb100	1nxo-assembly1.cif.gz_A-2 MicArec pH7.0	10	119	0.05963	65	0.872
+mvc|MSVAZ_RS14710|A0A0E3LHX7	pdb100	8fk2-assembly1.cif.gz_B The N-terminal VicR from Streptococcus mutans	10.5	123	0.03886	63	0.837
+mvc|MSVAZ_RS14710|A0A0E3LHX7	pdb100	3r0j-assembly1.cif.gz_B Structure of PhoP from Mycobacterium tuberculosis	10.2	147	0.02862	62	0.817
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	afdb_swissprot	AF-Q2UNX8-F1-model_v6 Fucose-specific lectin	14.8	336	3.566e-14	466	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	afdb_swissprot	AF-Q8TGE0-F1-model_v6 Fucose-specific lectin	14	335	7.874e-14	456	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	afdb_swissprot	AF-Q4WW81-F1-model_v6 Fucose-specific lectin	15.1	337	1.499e-13	447	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	afdb_swissprot	AF-G1X5Y2-F1-model_v6 Fucose-specific lectin g276	15	340	1.114e-13	446	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	afdb_swissprot	AF-Q8NJT4-F1-model_v6 Fucose-specific lectin	14.8	336	3.309e-13	435	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	pdb100	6t96-assembly1.cif.gz_A Photorhabdus laumondii subsp. laumondii lectin PLL3	12.2	384	4.756e-15	547	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	pdb100	6rg2-assembly1.cif.gz_B Photorhabdus laumondii lectin PLL2 in complex with 3-O-methyl-D-glucose	11.9	385	3.997e-14	505	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	pdb100	6fhx-assembly1.cif.gz_A Photorhabdus asymbiotica lectin (PHL) in complex with synthetic C-fucoside	11.5	391	2.826e-14	502	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	pdb100	6rg2-assembly1.cif.gz_A Photorhabdus laumondii lectin PLL2 in complex with 3-O-methyl-D-glucose	12	389	6.24e-14	495	1
+mvc|MSVAZ_RS14840|A0A0E3Q7W4	pdb100	6rgr-assembly1.cif.gz_A-2 Photorhabdus asymbiotica lectin PHL in complex with L-rhamnose	10.8	388	1.854e-13	481	1
+sfu|SFUM_RS08395|A0LIQ7	afdb_swissprot	AF-Q1Q0T4-F1-model_v6 Hydrazine synthase subunit beta	29	354	2.017e-32	1260	1
+sfu|SFUM_RS08395|A0LIQ7	afdb_swissprot	AF-Q8YTC2-F1-model_v6 Uncharacterized WD repeat-containing protein alr2800	15.1	356	9.147e-18	670	1
+sfu|SFUM_RS08395|A0LIQ7	afdb_swissprot	AF-Q8YRI1-F1-model_v6 Uncharacterized WD repeat-containing protein alr3466	11.3	352	3.454e-15	568	1
+sfu|SFUM_RS08395|A0LIQ7	afdb_swissprot	AF-Q04726-4-F1-model_v6 Transducin-like enhancer protein 3	11.3	353	1.135e-15	563	1
+sfu|SFUM_RS08395|A0LIQ7	afdb_swissprot	AF-Q04726-F1-model_v6 Transducin-like enhancer protein 3	11.2	346	1.645e-15	553	1
+sfu|SFUM_RS08395|A0LIQ7	pdb100	5c2w-assembly1.cif.gz_E Kuenenia stuttgartiensis Hydrazine Synthase Pressurized with 20 bar Xenon	28.8	354	3.59e-30	1145	1
+sfu|SFUM_RS08395|A0LIQ7	pdb100	1l0q-assembly3.cif.gz_C Tandem YVTN beta-propeller and PKD domains from an archaeal surface layer protein	25.5	344	3.1e-24	909	1
+sfu|SFUM_RS08395|A0LIQ7	pdb100	2ymu-assembly2.cif.gz_B Structure of a highly repetitive propeller structure	13.6	360	5.352e-16	569	1
+sfu|SFUM_RS08395|A0LIQ7	pdb100	5yzv-assembly1.cif.gz_B Biophysical and structural characterization of the thermostable WD40 domain of a prokaryotic protein, Thermomonospora curvata PkwA	15	345	2.122e-15	555	1
+sfu|SFUM_RS08395|A0LIQ7	pdb100	1gxr-assembly1.cif.gz_A WD40 Region of Human Groucho/TLE1	11.4	341	9.091e-16	553	1
+sfu|SFUM_RS00470|A0LEE1	afdb_swissprot	AF-O29031-F1-model_v6 Uncharacterized protein AF_1237	20.7	309	1.821e-09	243	1
+sfu|SFUM_RS00470|A0LEE1	afdb_swissprot	AF-Q9N4C2-F1-model_v6 Probable cleavage and polyadenylation specificity factor subunit 1	12.9	77	8.864	16	0.014
+sfu|SFUM_RS00470|A0LEE1	pdb100	1sp3-assembly1.cif.gz_A Crystal structure of octaheme cytochrome c from Shewanella oneidensis	43.8	461	6.565e-49	1717	1
+sfu|SFUM_RS13200|A0LLC6	afdb_swissprot	AF-Q1PX48-F1-model_v6 Hydroxylamine oxidoreductase	17.3	502	1.194e-13	444	1
+sfu|SFUM_RS13200|A0LLC6	afdb_swissprot	AF-Q50925-F1-model_v6 Hydroxylamine oxidoreductase	18.6	530	3.509e-13	409	1
+sfu|SFUM_RS13200|A0LLC6	afdb_swissprot	AF-P0DV45-F1-model_v6 Probable nitrite reductase-hydroxylamine oxidoreductase fusion protein	18.4	542	2.114e-12	384	1
+sfu|SFUM_RS13200|A0LLC6	afdb_swissprot	AF-Q1PW30-F1-model_v6 Hydrazine dehydrogenase	15.1	527	8.893e-12	368	1
+sfu|SFUM_RS13200|A0LLC6	afdb_swissprot	AF-L0DSL2-F1-model_v6 Cytochrome c-552	11.2	685	0.003557	72	0.949
+sfu|SFUM_RS13200|A0LLC6	pdb100	4qo5-assembly1.cif.gz_A Hypothetical multiheme protein	41.4	512	3.534e-48	2029	1
+sfu|SFUM_RS13200|A0LLC6	pdb100	4n4j-assembly1.cif.gz_A Kuenenia stuttgartiensis hydroxylamine oxidoreductase	16.8	500	3.261e-13	433	1
+sfu|SFUM_RS13200|A0LLC6	pdb100	6h5l-assembly1.cif.gz_A Kuenenia stuttgartiensis reducing HAO-like protein complex Kustc0457/Kustc0458	17.9	530	3.098e-13	424	1
+sfu|SFUM_RS13200|A0LLC6	pdb100	1fgj-assembly1.cif.gz_A-3 X-RAY STRUCTURE OF HYDROXYLAMINE OXIDOREDUCTASE	18.8	515	7.04e-13	404	1
+sfu|SFUM_RS13200|A0LLC6	pdb100	1fgj-assembly2.cif.gz_B-3 X-RAY STRUCTURE OF HYDROXYLAMINE OXIDOREDUCTASE	18.8	520	1.684e-12	392	1
+sfu|SFUM_RS03145|A0LFV8	afdb_swissprot	AF-P0DOV3-F1-model_v6 Menaquinone reductase, multiheme cytochrome c subunit	43.6	204	4.566e-20	656	1
+sfu|SFUM_RS03145|A0LFV8	afdb_swissprot	AF-Q028M4-F1-model_v6 Histidine--tRNA ligase	21.4	28	7.43	25	0.057
+sfu|SFUM_RS03145|A0LFV8	afdb_swissprot	AF-A1S4R2-F1-model_v6 Proline--tRNA ligase	26.6	30	6.545	23	0.045
+sfu|SFUM_RS03145|A0LFV8	afdb_swissprot	AF-F4JCC1-F1-model_v6 Pre-mRNA-processing protein 40B	21.2	33	9.574	22	0.04
+sfu|SFUM_RS03145|A0LFV8	afdb_swissprot	AF-O68032-F1-model_v6 Nuclease SbcCD subunit C	15.9	44	7.916	20	0.029
+sfu|SFUM_RS03145|A0LFV8	pdb100	6f0k-assembly1.cif.gz_A Alternative complex III	22.3	188	1.391e-05	162	1
+sfu|SFUM_RS03145|A0LFV8	pdb100	6loe-assembly1.cif.gz_A Cryo-EM structure of the dithionite-reduced photosynthetic alternative complex III from Roseiflexus castenholzii	18.2	225	8.373e-06	160	1
+sfu|SFUM_RS03145|A0LFV8	pdb100	6btm-assembly1.cif.gz_A Structure of Alternative Complex III from Flavobacterium johnsoniae (Wild Type)	25.9	231	1.419e-06	160	1
+sfu|SFUM_RS03145|A0LFV8	pdb100	6h78-assembly5.cif.gz_I E1 enzyme for ubiquitin like protein activation.	20.4	44	6.54	17	0.016
+sfu|SFUM_RS03145|A0LFV8	pdb100	7ejs-assembly1.cif.gz_B Structure of ERH-2 bound to PICS-1	18.9	37	8.98	16	0.014
+sfu|SFUM_RS12410|A0LKX8	afdb_swissprot	AF-Q72EF4-F1-model_v6 Cytochrome c nitrite reductase subunit NrfH	27.5	156	7.26e-08	290	1
+sfu|SFUM_RS12410|A0LKX8	afdb_swissprot	AF-Q9S1E6-F1-model_v6 Cytochrome c-type protein NrfH	28.9	159	1.321e-07	258	1
+sfu|SFUM_RS12410|A0LKX8	pdb100	2j7a-assembly2.cif.gz_I Crystal structure of cytochrome c nitrite reductase NrfHA complex from Desulfovibrio vulgaris	30.1	146	5.117e-07	262	1
+sfu|SFUM_RS22230|A0LQL1	pdb100	3cao-assembly1.cif.gz_A OXIDISED STRUCTURE OF THE ACIDIC CYTOCHROME C3 FROM DESULFOVIBRIO AFRICANUS	27.3	117	5.472e-05	167	1
+sfu|SFUM_RS22230|A0LQL1	pdb100	2cy3-assembly1.cif.gz_A CRYSTAL STRUCTURE OF CYTOCHROME C3 FROM DESULFOVIBRIO DESULFURICANS NORWAY AT 1.7 ANGSTROMS RESOLUTION	29	131	0.0006365	128	1
+sfu|SFUM_RS22230|A0LQL1	pdb100	3bxu-assembly1.cif.gz_B PpcB, A Cytochrome c7 from Geobacter sulfurreducens	21.7	115	0.04233	83	0.99
+sfu|SFUM_RS22230|A0LQL1	pdb100	1h29-assembly2.cif.gz_B Sulfate respiration in Desulfovibrio vulgaris Hildenborough: Structure of the 16-heme Cytochrome c HmcA at 2.5 A resolution and a view of its role in transmembrane electron transfer	23.7	122	0.01241	83	0.99
+sfu|SFUM_RS22230|A0LQL1	pdb100	2e84-assembly1.cif.gz_A Crystal structure of High-Molecular Weight Cytochrome c from Desulfovibrio vulgaris (Miyazaki F) in the presence of zinc ion	25.7	128	0.0195	78	0.978
+sfu|SFUM_RS22430|A0LI83	afdb_swissprot	AF-Q9Z4P0-F1-model_v6 Probable fumarate reductase Ifc3	33	118	1.63e-05	153	1
+sfu|SFUM_RS22430|A0LI83	afdb_swissprot	AF-C8WLM0-F1-model_v6 Cytochrome c-type protein Cgr1	25	120	0.000931	127	1
+sfu|SFUM_RS22430|A0LI83	pdb100	1d4c-assembly2.cif.gz_B CRYSTAL STRUCTURE OF THE UNCOMPLEXED FORM OF THE FLAVOCYTOCHROME C FUMARATE REDUCTASE OF SHEWANELLA PUTREFACIENS STRAIN MR-1	34	94	0.0001812	148	1
+sfu|SFUM_RS22430|A0LI83	pdb100	1jrx-assembly2.cif.gz_B Crystal structure of Arg402Ala mutant flavocytochrome c3 from Shewanella frigidimarina	29	100	0.0009013	130	1
+sfu|SFUM_RS05975|A0LHD9	afdb_swissprot	AF-O29747-F1-model_v6 Hdr-like menaquinol oxidoreductase cytochrome c subunit	34	141	3.647e-09	274	1
+sfu|SFUM_RS05975|A0LHD9	afdb_swissprot	AF-Q61469-F1-model_v6 Phospholipid phosphatase 1	14.6	82	9.074	26	0.063
+sfu|SFUM_RS05975|A0LHD9	afdb_swissprot	AF-P32179-F1-model_v6 3'(2'),5'-bisphosphate nucleotidase	15.2	46	8.518	26	0.063
+sfu|SFUM_RS05975|A0LHD9	afdb_swissprot	AF-P59735-F1-model_v6 3'(2'),5'-bisphosphate nucleotidase CysQ	19.3	62	5.828	23	0.045
+sfu|SFUM_RS05975|A0LHD9	afdb_swissprot	AF-Q2UMG1-F1-model_v6 Pre-rRNA-processing protein pno1	14.8	54	9.667	23	0.045
+sfu|SFUM_RS05975|A0LHD9	pdb100	1oxy-assembly1.cif.gz_A CRYSTALLOGRAPHIC ANALYSIS OF OXYGENATED AND DEOXYGENATED STATES OF ARTHROPOD HEMOCYANIN SHOWS UNUSUAL DIFFERENCES	16.9	65	5.127	21	0.034
+sfu|SFUM_RS05975|A0LHD9	pdb100	1pk5-assembly2.cif.gz_B Crystal structure of the orphan nuclear receptor LRH-1	16.6	48	9.06	20	0.029
+sfu|SFUM_RS05975|A0LHD9	pdb100	5xga-assembly1.cif.gz_A Crystal structure of the EnvZ periplasmic domain with CHAPS	13.4	52	9.06	19	0.024
+sfu|SFUM_RS05975|A0LHD9	pdb100	6zqa-assembly1.cif.gz_JJ Cryo-EM structure of the 90S pre-ribosome from Saccharomyces cerevisiae, state A (Poly-Ala)	10.7	65	9.652	19	0.024
+sfu|SFUM_RS05975|A0LHD9	pdb100	5unj-assembly1.cif.gz_A Structure of Human Liver Receptor Homolog 1 in complex with PGC1a and RJW100	18.6	59	8.505	19	0.024
+sfu|SFUM_RS00105|A0LE69	afdb_swissprot	AF-Q57610-F1-model_v6 Uncharacterized ferredoxin MJ0146	45.5	68	3.642e-06	227	1
+sfu|SFUM_RS00105|A0LE69	afdb_swissprot	AF-P80909-F1-model_v6 Ketoisovalerate oxidoreductase subunit VorC	35.6	73	1.159e-05	218	1
+sfu|SFUM_RS00105|A0LE69	afdb_swissprot	AF-O26799-F1-model_v6 Ketoisovalerate oxidoreductase subunit VorC	35.6	73	3.691e-05	203	1
+sfu|SFUM_RS00105|A0LE69	afdb_swissprot	AF-Q332S6-F1-model_v6 Photosystem I iron-sulfur center	37.3	67	0.000266	170	1
+sfu|SFUM_RS00105|A0LE69	afdb_swissprot	AF-Q2JWZ0-F1-model_v6 Photosystem I iron-sulfur center	36	75	0.0001768	170	1
+sfu|SFUM_RS00105|A0LE69	pdb100	8h2u-assembly1.cif.gz_C X-ray Structure of photosystem I-LHCI super complex from Chlamydomonas reinhardtii.	34.7	72	0.0004405	158	1
+sfu|SFUM_RS00105|A0LE69	pdb100	5t5i-assembly1.cif.gz_N TUNGSTEN-CONTAINING FORMYLMETHANOFURAN DEHYDROGENASE FROM METHANOTHERMOBACTER WOLFEII, ORTHORHOMBIC FORM AT 1.9 A	29.7	84	1.565e-05	157	1
+sfu|SFUM_RS00105|A0LE69	pdb100	5t61-assembly1.cif.gz_R TUNGSTEN-CONTAINING FORMYLMETHANOFURAN DEHYDROGENASE FROM METHANOTHERMOBACTER WOLFEII, TRICLINIC FORM AT 2.55 A	31.5	73	9.844e-05	155	1
+sfu|SFUM_RS00105|A0LE69	pdb100	5t61-assembly2.cif.gz_p TUNGSTEN-CONTAINING FORMYLMETHANOFURAN DEHYDROGENASE FROM METHANOTHERMOBACTER WOLFEII, TRICLINIC FORM AT 2.55 A	31.5	73	0.0001054	155	1
+sfu|SFUM_RS00105|A0LE69	pdb100	4y28-assembly1.cif.gz_C The structure of plant photosystem I super-complex at 2.8 angstrom resolution.	31.5	73	0.0005784	154	1
+sfu|SFUM_RS11110|A0LK77	afdb_swissprot	AF-Q6LXQ2-F1-model_v6 F420-dependent formate dehydrogenase 1 subunit beta	21.4	364	5.801e-13	434	1
+sfu|SFUM_RS11110|A0LK77	afdb_swissprot	AF-P06130-F1-model_v6 F420-dependent formate dehydrogenase subunit beta	20.4	377	1.128e-12	430	1
+sfu|SFUM_RS11110|A0LK77	afdb_swissprot	AF-Q50570-F1-model_v6 F420-dependent formate dehydrogenase subunit beta	21.4	369	2.823e-13	429	1
+sfu|SFUM_RS11110|A0LK77	afdb_swissprot	AF-Q60316-F1-model_v6 F420-dependent formate dehydrogenase subunit beta	19.5	364	6.64e-12	394	1
+sfu|SFUM_RS11110|A0LK77	afdb_swissprot	AF-F1SVF6-F1-model_v6 F420-dependent formate dehydrogenase 2 subunit beta	20.7	356	1.093e-11	383	1
+sfu|SFUM_RS11110|A0LK77	pdb100	7bkb-assembly1.cif.gz_E Formate dehydrogenase - heterodisulfide reductase - formylmethanofuran dehydrogenase complex from Methanospirillum hungatei (hexameric, composite structure)	17.6	368	1.583e-12	423	1
+sfu|SFUM_RS11110|A0LK77	pdb100	6qgr-assembly1.cif.gz_B The F420-reducing [NiFe] hydrogenase complex from Methanosarcina barkeri at the Nia-S state	19	126	0.01616	98	0.999
+sfu|SFUM_RS11110|A0LK77	pdb100	6qii-assembly1.cif.gz_B Xenon derivatization of the F420-reducing [NiFe] hydrogenase complex from Methanosarcina barkeri	19	126	0.01908	97	0.999
+sfu|SFUM_RS11110|A0LK77	pdb100	4omf-assembly1.cif.gz_B-2 The F420-reducing [NiFe]-hydrogenase complex from Methanothermobacter marburgensis, the first X-ray structure of a group 3 family member	17.4	126	0.03142	90	0.996
+sfu|SFUM_RS11110|A0LK77	pdb100	5dqr-assembly2.cif.gz_E The crystal structure of Arabidopsis 7-hydroxymethyl chlorophyll a reductase (HCAR)	22.4	107	0.08516	90	0.996
+sfu|SFUM_RS04795|A0LGR8	afdb_swissprot	AF-Q6L4D2-F1-model_v6 Membrane protein PM19L	20.2	158	0.4539	51	0.505
+sfu|SFUM_RS04795|A0LGR8	afdb_swissprot	AF-O15243-F1-model_v6 Leptin receptor gene-related protein	12.4	137	1.261	43	0.277
+sfu|SFUM_RS04795|A0LGR8	afdb_swissprot	AF-Q9PPI1-F1-model_v6 Magnesium transport protein CorA	8.4	107	3.006	43	0.277
+sfu|SFUM_RS04795|A0LGR8	afdb_swissprot	AF-Q5HV55-F1-model_v6 Magnesium transport protein CorA	8.4	107	3.504	42	0.254
+sfu|SFUM_RS04795|A0LGR8	afdb_swissprot	AF-Q3SYT0-F1-model_v6 Leptin receptor gene-related protein	12.5	136	1.47	41	0.233
+sfu|SFUM_RS04795|A0LGR8	pdb100	8dt0-assembly1.cif.gz_A Scaffolding protein functional sites using deep learning	15	153	0.4434	53	0.569
+sfu|SFUM_RS04795|A0LGR8	pdb100	5j7y-assembly1.cif.gz_BC Architecture of loose respirasome	15.2	164	0.3614	50	0.473
+sfu|SFUM_RS04795|A0LGR8	pdb100	6q58-assembly1.cif.gz_A Copper loading to a cytosolic copper storage protein from Streptomyces lividans (five coppers)	17.1	146	1.365	41	0.233
+sfu|SFUM_RS04795|A0LGR8	pdb100	6r01-assembly1.cif.gz_A Streptomyces lividans Ccsp mutant - H107A/H111A	16.1	142	1.365	40	0.214
+sfu|SFUM_RS04795|A0LGR8	pdb100	3t6g-assembly2.cif.gz_D Structure of the complex between NSP3 (SHEP1) and p130Cas	9.4	138	1.232	39	0.196
+sfu|SFUM_RS07740|A0LID2	afdb_swissprot	AF-P0AEJ4-F1-model_v6 Sensor histidine kinase EnvZ	14.5	144	0.4913	46	0.353
+sfu|SFUM_RS07740|A0LID2	afdb_swissprot	AF-Q35134-F1-model_v6 Probable intron-encoded endonuclease 2	14.5	55	0.2448	41	0.233
+sfu|SFUM_RS07740|A0LID2	afdb_swissprot	AF-Q58867-F1-model_v6 Uncharacterized protein MJ1472	11.6	154	0.2297	41	0.233
+sfu|SFUM_RS07740|A0LID2	afdb_swissprot	AF-Q00516-F1-model_v6 Type II secretion system protein I	10	160	1.192	40	0.214
+sfu|SFUM_RS07740|A0LID2	afdb_swissprot	AF-Q54QE8-F1-model_v6 Heat shock protein DDB_G0283913	12.5	64	1.637	40	0.214
+sfu|SFUM_RS07740|A0LID2	pdb100	6yf7-assembly1.cif.gz_AA Virus-like particle of bacteriophage AC	11.5	69	0.6736	41	0.233
+sfu|SFUM_RS07740|A0LID2	pdb100	4m5t-assembly3.cif.gz_E Disulfide trapped human alphaB crystallin core domain in complex with C-terminal peptide	8	62	2.714	33	0.116
+sfu|SFUM_RS07740|A0LID2	pdb100	8a4b-assembly1.cif.gz_A Structure of human Rep15:Rab3B_Q81L complex.	10.9	82	0.8678	33	0.116
+sfu|SFUM_RS07740|A0LID2	pdb100	4id2-assembly1.cif.gz_A Crystal structure of a DUF4738 family protein (BACOVA_05496) from Bacteroides ovatus ATCC 8483 at 2.15 A resolution	14.2	56	6.182	30	0.09
+sfu|SFUM_RS07740|A0LID2	pdb100	8a4c-assembly1.cif.gz_A Structure of human Rep15:Rab3B complex.	10.8	83	1.352	30	0.09
+gsu|GS_RS11100|Q74AY9	pdb100	3ov0-assembly1.cif.gz_A Structure of dodecaheme cytochrome c GSU1996	34.5	397	1.624e-24	665	1
+gsu|GS_RS11100|Q74AY9	pdb100	3oue-assembly1.cif.gz_A Structure of C-terminal hexaheme fragment of GSU1996	39.2	153	3.33e-12	388	1
+gsu|GS_RS11100|Q74AY9	pdb100	3ouq-assembly1.cif.gz_A Structure of N-terminal hexaheme fragment of GSU1996	42.5	160	1.696e-11	347	1
+gsu|GS_RS11100|Q74AY9	pdb100	1rwj-assembly1.cif.gz_A c7-type three-heme cytochrome domain	41.5	77	9.62e-06	254	1
+gsu|GS_RS11100|Q74AY9	pdb100	3bxu-assembly1.cif.gz_B PpcB, A Cytochrome c7 from Geobacter sulfurreducens	27.1	81	0.2633	68	0.912
+gsu|GS_RS16185|Q747N7	afdb_swissprot	AF-Q9JLC4-3-F1-model_v6 VPS10 domain-containing receptor SorCS1	17.4	206	1.31e-06	172	1
+gsu|GS_RS16185|Q747N7	afdb_swissprot	AF-Q8WY21-4-F1-model_v6 VPS10 domain-containing receptor SorCS1	16.7	203	1.72e-06	169	1
+gsu|GS_RS16185|Q747N7	afdb_swissprot	AF-Q14956-2-F1-model_v6 Transmembrane glycoprotein NMB	11.2	239	8.023e-07	167	1
+gsu|GS_RS16185|Q747N7	afdb_swissprot	AF-Q9JLC4-2-F1-model_v6 VPS10 domain-containing receptor SorCS1	17.2	203	2.258e-06	167	1
+gsu|GS_RS16185|Q747N7	afdb_swissprot	AF-Q8WY21-F1-model_v6 VPS10 domain-containing receptor SorCS1	16	206	1.72e-06	167	1
+gsu|GS_RS16185|Q747N7	pdb100	4tn9-assembly1.cif.gz_A Crystal structure of Clostridium histolyticum ColG collagenase polycystic kidney disease-like domain at 1.4 Angstrom resolution	24.2	103	0.001645	152	1
+gsu|GS_RS16185|Q747N7	pdb100	2y72-assembly2.cif.gz_B Crystal structure of the PKD Domain of Collagenase G from Clostridium Histolyticum at 1.18 Angstrom Resolution.	21.5	102	0.002544	147	1
+gsu|GS_RS16185|Q747N7	pdb100	4jgu-assembly2.cif.gz_B Crystal structure of Clostridium histolyticum ColH collagenase polycystic kidney-disease-like domain 2b at 1.4 Angstrom resolution in the presence of calcium	17.8	101	0.001645	141	1
+gsu|GS_RS16185|Q747N7	pdb100	8afp-assembly1.cif.gz_A Structure of fibronectin 2 and 3 of L1CAM at 3.0 Angstrom	10.4	229	1.31e-06	138	1
+gsu|GS_RS16185|Q747N7	pdb100	8afo-assembly1.cif.gz_A Structure of fibronectin 2 and 3 of L1CAM at 2.0 Angstrom	10.3	222	2.139e-06	137	1
+gsu|GS_RS16205|Q747N2	afdb_swissprot	AF-Q9KMU6-F1-model_v6 Pre-pro-metalloprotease PrtV	13	300	3.102e-07	162	1
+gsu|GS_RS16205|Q747N2	afdb_swissprot	AF-C3LUP3-F1-model_v6 Pre-pro-metalloprotease PrtV	12.9	302	5.582e-07	157	1
+gsu|GS_RS16205|Q747N2	afdb_swissprot	AF-Q8N3G9-3-F1-model_v6 Transmembrane protein 130	12.3	218	1.06e-06	152	1
+gsu|GS_RS16205|Q747N2	afdb_swissprot	AF-Q8N3G9-F1-model_v6 Transmembrane protein 130	12.6	285	2.505e-07	151	1
+gsu|GS_RS16205|Q747N2	afdb_swissprot	AF-Q8N3G9-2-F1-model_v6 Transmembrane protein 130	13.3	285	1.723e-07	149	1
+gsu|GS_RS16205|Q747N2	pdb100	2y72-assembly2.cif.gz_B Crystal structure of the PKD Domain of Collagenase G from Clostridium Histolyticum at 1.18 Angstrom Resolution.	19.2	104	0.00286	142	1
+gsu|GS_RS16205|Q747N2	pdb100	4u6t-assembly1.cif.gz_A Crystal structure of the Clostridium histolyticum colH collagenase polycystic kidney disease-like domain 2a at 1.76 Angstrom resolution	16.3	98	0.003182	141	1
+gsu|GS_RS16205|Q747N2	pdb100	4tn9-assembly1.cif.gz_A Crystal structure of Clostridium histolyticum ColG collagenase polycystic kidney disease-like domain at 1.4 Angstrom resolution	20.9	105	0.003017	140	1
+gsu|GS_RS16205|Q747N2	pdb100	4a2m-assembly1.cif.gz_B Structure of the periplasmic domain of the heparin and heparan sulphate sensing hybrid two component system BT4663 in apo and ligand bound forms	13.3	218	8.919e-06	139	1
+gsu|GS_RS16205|Q747N2	pdb100	4a2m-assembly2.cif.gz_C Structure of the periplasmic domain of the heparin and heparan sulphate sensing hybrid two component system BT4663 in apo and ligand bound forms	12	216	1.368e-05	136	1
+gsu|GS_RS00620|Q74GX5	afdb_swissprot	AF-Q02481-F1-model_v6 Uncharacterized protein Sfri_3691	23.4	128	3.85e-09	326	1
+gsu|GS_RS00620|Q74GX5	afdb_swissprot	AF-O07918-F1-model_v6 Uncharacterized protein YraH	20.4	127	1.528e-08	301	1
+gsu|GS_RS00620|Q74GX5	afdb_swissprot	AF-O31535-F1-model_v6 Uncharacterized protein YetH	25.4	122	1.732e-08	295	1
+gsu|GS_RS00620|Q74GX5	afdb_swissprot	AF-O32161-F1-model_v6 Uncharacterized protein YurT	23.4	128	2.226e-08	285	1
+gsu|GS_RS00620|Q74GX5	afdb_swissprot	AF-Q56415-F1-model_v6 Glutathione transferase FosA	22.3	121	3.044e-08	268	1
+gsu|GS_RS00620|Q74GX5	pdb100	5umq-assembly1.cif.gz_A Crystal structure of TnmS1, an antibiotic binding protein from Streptomyces sp. CB03234	31.4	124	2.078e-12	424	1
+gsu|GS_RS00620|Q74GX5	pdb100	5uhj-assembly2.cif.gz_B-3 The crystal structure of a natural product biosynthetic enzyme from Streptomyces sp. CB03234	29.5	122	1.299e-10	360	1
+gsu|GS_RS00620|Q74GX5	pdb100	5uhj-assembly1.cif.gz_A-2 The crystal structure of a natural product biosynthetic enzyme from Streptomyces sp. CB03234	30.8	123	1.669e-10	357	1
+gsu|GS_RS00620|Q74GX5	pdb100	4hc5-assembly2.cif.gz_C Crystal structure of member of Glyoxalase/bleomycin resistance protein/dioxygenase superfamily from Sphaerobacter thermophilus DSM 20745	30	123	5.157e-10	329	1
+gsu|GS_RS00620|Q74GX5	pdb100	5umw-assembly3.cif.gz_D Crystal structure of TnmS2, an antibiotic binding protein from Streptomyces sp. CB03234	23.8	134	4.078e-09	296	1
+gsu|GS_RS05965|Q74DW9	afdb_swissprot	AF-P41775-F1-model_v6 Cytochrome c oxidase subunit 3	7.9	126	0.258	74	0.961
+gsu|GS_RS05965|Q74DW9	afdb_swissprot	AF-Q1MX18-5-F1-model_v6 Protein inscuteable homolog	7	127	1.087	70	0.933
+gsu|GS_RS05965|Q74DW9	afdb_swissprot	AF-Q1I4R8-F1-model_v6 Protein-methionine-sulfoxide reductase heme-binding subunit MsrQ	13.2	136	0.4017	65	0.872
+gsu|GS_RS05965|Q74DW9	afdb_swissprot	AF-Q2FVZ6-F1-model_v6 Membrane-stabilizing protein A	10.8	111	0.2186	59	0.747
+gsu|GS_RS05965|Q74DW9	afdb_swissprot	AF-Q1MX18-4-F1-model_v6 Protein inscuteable homolog	7	113	2.232	59	0.747
+gsu|GS_RS05965|Q74DW9	pdb100	7au3-assembly1.cif.gz_C Cytochrome c oxidase structure in F-state	11.1	126	0.1578	80	0.984
+gsu|GS_RS05965|Q74DW9	pdb100	8dt0-assembly2.cif.gz_B Scaffolding protein functional sites using deep learning	11.9	126	0.533	74	0.961
+gsu|GS_RS05965|Q74DW9	pdb100	8dt0-assembly1.cif.gz_A Scaffolding protein functional sites using deep learning	12.7	133	0.6292	69	0.923
+gsu|GS_RS05965|Q74DW9	pdb100	8q1b-assembly1.cif.gz_c III2-IV1 respiratory supercomplex from S. pombe	8.9	123	0.8769	66	0.887
+gsu|GS_RS05965|Q74DW9	pdb100	6y5b-assembly1.cif.gz_D 5-HT3A receptor in Salipro (apo, asymmetric)	9.3	160	0.2199	66	0.887
+gsu|GS_RS08870|Q74C98	afdb_swissprot	AF-Q9K923-F1-model_v6 Competence protein ComGC	31.3	83	0.0003797	167	1
+gsu|GS_RS08870|Q74C98	afdb_swissprot	AF-Q72JC0-F1-model_v6 Type IV wide pilus major component PilA4	35.8	81	0.001033	144	1
+gsu|GS_RS08870|Q74C98	afdb_swissprot	AF-Q59589-F1-model_v6 Type IV major pilin protein PilA	28.9	121	0.0001143	134	1
+gsu|GS_RS08870|Q74C98	afdb_swissprot	AF-P57039-F1-model_v6 Fimbrial protein	38.8	72	0.001104	133	1
+gsu|GS_RS08870|Q74C98	afdb_swissprot	AF-P02974-F1-model_v6 Type IV major pilin protein PilE1	40.2	72	0.001541	130	1
+gsu|GS_RS08870|Q74C98	pdb100	1ay2-assembly1.cif.gz_A STRUCTURE OF THE FIBER-FORMING PROTEIN PILIN AT 2.6 ANGSTROMS RESOLUTION	40.2	77	0.004567	103	1
+gsu|GS_RS08870|Q74C98	pdb100	6xxd-assembly1.cif.gz_A CryoEM structure of the type IV pilin PilA4 from Thermus thermophilus	34.2	70	0.1466	72	0.949
+gsu|GS_RS08870|Q74C98	pdb100	5vxx-assembly1.cif.gz_A Cryo-EM reconstruction of Neisseria gonorrhoeae Type IV pilus	36.2	113	0.003739	68	0.912
+gsu|GS_RS08870|Q74C98	pdb100	2hil-assembly1.cif.gz_A Structure of the Neisseria gonorrhoeae Type IV pilus filament from x-ray crystallography and electron cryomicroscopy	26.1	149	0.01622	64	0.855
+gsu|GS_RS08870|Q74C98	pdb100	4lw9-assembly1.cif.gz_A Crystal structure of Vibrio cholera major pseudopilin EpsG	18.8	117	0.2672	55	0.632
+sat|SYN_RS00460|Q2LYA4	afdb_swissprot	AF-P0DSN3-F1-model_v6 Multiheme cytochrome MtrA	19.5	235	0.05923	62	0.817
+sat|SYN_RS00460|Q2LYA4	afdb_swissprot	AF-A0A0P0XII1-F1-model_v6 Chitin elicitor receptor kinase 1	8.8	68	3.981	20	0.029
+sat|SYN_RS00460|Q2LYA4	afdb_swissprot	AF-Q96GD3-F1-model_v6 Polycomb protein SCMH1	11.6	77	3.981	19	0.024
+sat|SYN_RS00460|Q2LYA4	afdb_swissprot	AF-Q9UQR0-F1-model_v6 Sex comb on midleg-like protein 2	13.6	73	4.224	19	0.024
+sat|SYN_RS00460|Q2LYA4	pdb100	6h5l-assembly1.cif.gz_A Kuenenia stuttgartiensis reducing HAO-like protein complex Kustc0457/Kustc0458	16.9	201	0.549	32	0.106
+sat|SYN_RS00460|Q2LYA4	pdb100	7w8u-assembly1.cif.gz_A Crystal Structure of Indole Prenyltransferase IptA	11.5	52	7.019	22	0.04
+sat|SYN_RS00460|Q2LYA4	pdb100	7w8y-assembly1.cif.gz_A DMSPP- and Naplha-Me-Trp-bound 6-dimethylallyl tryptophan synthase, IptA	11.5	52	7.448	21	0.034
+sat|SYN_RS00460|Q2LYA4	pdb100	2p0k-assembly1.cif.gz_A Crystal structure of SCMH1	11.2	62	4.919	18	0.02
+sat|SYN_RS00460|Q2LYA4	pdb100	2rdz-assembly1.cif.gz_B High Resolution Crystal Structure of the Escherichia coli Cytochrome c Nitrite Reductase.	19.4	118	8.385	18	0.02
+sat|SYN_RS00475|Q2LQK1	afdb_swissprot	AF-P0AEK8-F1-model_v6 Formate dehydrogenase, nitrate-inducible, cytochrome b556(Fdn) subunit	15.1	244	5.207e-05	247	1
+sat|SYN_RS00475|Q2LQK1	afdb_swissprot	AF-P0AEK7-F1-model_v6 Formate dehydrogenase, nitrate-inducible, cytochrome b556(Fdn) subunit	15.1	244	7.286e-05	242	1
+sat|SYN_RS00475|Q2LQK1	afdb_swissprot	AF-P0AEK9-F1-model_v6 Formate dehydrogenase, nitrate-inducible, cytochrome b556(Fdn) subunit	15.1	244	6.424e-05	240	1
+sat|SYN_RS00475|Q2LQK1	afdb_swissprot	AF-P0AEL0-F1-model_v6 Formate dehydrogenase, cytochrome b556(fdo) subunit	16.2	234	0.0001759	235	1
+sat|SYN_RS00475|Q2LQK1	afdb_swissprot	AF-P0AEL1-F1-model_v6 Formate dehydrogenase, cytochrome b556(fdo) subunit	16.2	234	0.0002263	231	1
+sat|SYN_RS00475|Q2LQK1	pdb100	1kqf-assembly1.cif.gz_C FORMATE DEHYDROGENASE N FROM E. COLI	14.1	241	0.0006444	200	1
+sat|SYN_RS00475|Q2LQK1	pdb100	7e1v-assembly1.cif.gz_G Cryo-EM structure of apo hybrid respiratory supercomplex consisting of Mycobacterium tuberculosis complexIII and Mycobacterium smegmatis complexIV	13.8	246	3.523	45	0.326
+sat|SYN_RS00475|Q2LQK1	pdb100	6adq-assembly1.cif.gz_S Respiratory Complex CIII2CIV2SOD2 from Mycobacterium smegmatis	13.5	244	3.996	42	0.254
+sat|SYN_RS00475|Q2LQK1	pdb100	1m56-assembly1.cif.gz_C Structure of cytochrome c oxidase from Rhodobactor sphaeroides (Wild Type)	9.5	242	2.041	41	0.233
+sat|SYN_RS00475|Q2LQK1	pdb100	8ucd-assembly1.cif.gz_C Cryo-EM structure of human STEAP1 in complex with AMG 509 Fab	7.4	188	5.59	38	0.179
+sat|SYN_RS00465|Q2LQK3	pdb100	1sp3-assembly1.cif.gz_A Crystal structure of octaheme cytochrome c from Shewanella oneidensis	14.5	530	6.49e-06	121	1
+sat|SYN_RS00465|Q2LQK3	pdb100	3nc1-assembly1.cif.gz_A Crystal structure of the CRM1-RanGTP complex	18.8	53	3.737	25	0.057
+sat|SYN_RS00465|Q2LQK3	pdb100	3nc0-assembly2.cif.gz_A Crystal structure of the HIV-1 Rev NES-CRM1-RanGTP nuclear export complex (crystal II)	20	60	4.185	22	0.04
+sat|SYN_RS00465|Q2LQK3	pdb100	5dkt-assembly1.cif.gz_A N-terminal His tagged apPOL exonuclease mutant	12.7	86	5.556	22	0.04
+sat|SYN_RS00465|Q2LQK3	afdb_swissprot	AF-Q53956-F1-model_v6 Protein translocase subunit SecF	10.2	78	7.262	29	0.082
+sat|SYN_RS09525|Q2LUW8	afdb_swissprot	AF-P31736-F1-model_v6 Type II secretion system protein H	14.2	154	3.187e-06	238	1
+sat|SYN_RS09525|Q2LUW8	afdb_swissprot	AF-P33554-F1-model_v6 Prepilin peptidase-dependent protein A	19.6	153	4.166e-05	204	1
+sat|SYN_RS09525|Q2LUW8	afdb_swissprot	AF-P25956-F1-model_v6 Competence protein ComGD	18.2	148	3.013e-06	202	1
+sat|SYN_RS09525|Q2LUW8	afdb_swissprot	AF-P31735-F1-model_v6 Type II secretion system protein H	18.4	184	3.151e-05	197	1
+sat|SYN_RS09525|Q2LUW8	afdb_swissprot	AF-P44079-F1-model_v6 Uncharacterized protein HI_0938	13.1	167	0.0001992	171	1
+sat|SYN_RS09525|Q2LUW8	pdb100	4ipu-assembly2.cif.gz_B Crystal structure of Pseudomonas aeruginosa (strain: PAO1) type IV minor pilin FimU in space group P21	12.2	122	0.01006	117	1
+sat|SYN_RS09525|Q2LUW8	pdb100	2qv8-assembly1.cif.gz_A Structure of the minor pseudopilin EpsH from the Type 2 Secretion System of Vibrio cholerae	13.2	143	0.01663	109	1
+sat|SYN_RS09525|Q2LUW8	pdb100	4exr-assembly1.cif.gz_A-2 Crystal structure of a putative lipoprotein (CD1622) from Clostridium difficile 630 at 1.85 A resolution	9	144	0.2432	44	0.301
+sat|SYN_RS09525|Q2LUW8	pdb100	4me8-assembly1.cif.gz_A Crystal structure of a signal peptidase I (EF3073) from Enterococcus faecalis V583 at 2.27 A resolution	35	20	3.179	42	0.254
+sat|SYN_RS09525|Q2LUW8	pdb100	7uct-assembly1.cif.gz_B The Crystal Structure of Apo Domain-Swapped Dimer F57:H:H:H:H:H:H:R58 Mutant of HCRBPII with Histidine Insertion in the Hinge Loop Region at 2.5 Angstrom Resolution	10.5	104	0.7031	34	0.126
+sat|SYN_RS16930|Q2LVP5	afdb_swissprot	AF-P33554-F1-model_v6 Prepilin peptidase-dependent protein A	17.8	151	0.0005951	119	1
+sat|SYN_RS16930|Q2LVP5	afdb_swissprot	AF-G3XD43-F1-model_v6 Type IV pilus non-core minor pilin PilE	23.3	137	0.01295	100	1
+sat|SYN_RS16930|Q2LVP5	afdb_swissprot	AF-Q59589-F1-model_v6 Type IV major pilin protein PilA	17.6	204	0.01465	92	0.997
+sat|SYN_RS16930|Q2LVP5	afdb_swissprot	AF-P02974-F1-model_v6 Type IV major pilin protein PilE1	26.6	139	0.008416	91	0.997
+sat|SYN_RS16930|Q2LVP5	afdb_swissprot	AF-P57039-F1-model_v6 Fimbrial protein	27.7	137	0.01657	86	0.993
+sat|SYN_RS16930|Q2LVP5	pdb100	6xxd-assembly1.cif.gz_A CryoEM structure of the type IV pilin PilA4 from Thermus thermophilus	25.5	129	0.004779	100	1
+sat|SYN_RS16930|Q2LVP5	pdb100	5lhz-assembly2.cif.gz_B PB3 Domain of Human PLK4 in Complex with Coiled-Coil Domain of STIL	9.8	61	1.223	36	0.15
+sat|SYN_RS16930|Q2LVP5	pdb100	3p2z-assembly1.cif.gz_A Polo-like kinase I Polo-box domain in complex with PLHSpTA phosphopeptide from PBIP1	10.6	94	0.3794	35	0.138
+sat|SYN_RS16930|Q2LVP5	pdb100	4yyp-assembly1.cif.gz_A Crystal structure of human PLK4-PB3 in complex with STIL-CC	12.5	64	1.383	34	0.126
+sat|SYN_RS16930|Q2LVP5	pdb100	4o9w-assembly1.cif.gz_A Crystal structure of polo-like kinase(PLK1)PBD in complex with phospho peptide	11	100	0.4564	34	0.126

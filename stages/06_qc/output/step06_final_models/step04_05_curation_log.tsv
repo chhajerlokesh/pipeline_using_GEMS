@@ -1,0 +1,28 @@
+strain_code	action	target	old	new	reason
+mba	REWIRE_DIET	DIET_e_uptake	2.0 e_diet_e + h_c + nad_c --> nadh_c	2.0 e_diet_e + 2.0 fdox_c --> 2.0 fdred_c	Connect DIET e- directly to Fd_ox/Fd_red (ΔQ=0.0, atom-balanced, 0 EGCs)
+mbg	ADD_RXN	rxn05740_c0	ABSENT	cpd00089_c0 + cpd15302_c0 --> cpd00009_c0 + cpd00155_c0	Unblocks sole missing biomass precursor (glycogen) on H2/CO2 without glucose
+mbg	CLOSE_EX	EX_cpd00027_e0	(-5.0, 1000.0)	(0.0, 1000.0)	Non-physiological D-Glucose default uptake in obligate hydrogenotroph
+mbg	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mcj	REWIRE_DIET	DIET_e_uptake	cpd00003_c0 + cpd00067_c0 + 2.0 e_diet_e0 --> cpd00004_c0	2.0 cpd11621_c0 + 2.0 e_diet_e0 --> 2.0 cpd11620_c0	Connect DIET e- directly to Fd_ox/Fd_red (ΔQ=0.0, atom-balanced, 0 EGCs)
+mcj	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+metz	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mfi	ADD_RXN	rxn05740_c0	ABSENT	cpd00089_c0 + cpd15302_c0 --> cpd00009_c0 + cpd00155_c0	Unblocks sole missing biomass precursor (glycogen) on H2/CO2 without glucose
+mfi	CLOSE_EX	EX_cpd00027_e0	(-5.0, 1000.0)	(0.0, 1000.0)	Non-physiological D-Glucose default uptake in obligate hydrogenotroph
+mfi	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mhu	ADD_RXN	rxn05740_c0	ABSENT	cpd00089_c0 + cpd15302_c0 --> cpd00009_c0 + cpd00155_c0	Unblocks sole missing biomass precursor (glycogen) on H2/CO2 without glucose
+mhu	CLOSE_EX	EX_cpd00027_e0	(-5.0, 1000.0)	(0.0, 1000.0)	Non-physiological D-Glucose default uptake in obligate hydrogenotroph
+mhu	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mhu	BLOCK_IMPORT	rxn08427_c0	(0.0, 1000.0)	(0.0, 0.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mma	CLOSE_EX	EX_cpd00450_e0	(-10.0, 1000.0)	(0.0, 1000.0)	Methyl sulfide default leak (+CH4 excess over M4/M5)
+mma	CLOSE_EX	EX_cpd00324_e0	(-10.0, 1000.0)	(0.0, 1000.0)	Methanethiol (MTTL) default leak (+CH4 excess over M4/M5)
+mma	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mth	CLOSE_TX	FORt	(-1000.0, 1000.0)	(0.0, 0.0)	Lacks fdhC formate transporter (Stage 4.5); preserves ISG35_05410/05415 FDH_F420
+mthr	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mvc	CLOSE_EX	EX_cpd00450_e0	(-10.0, 1000.0)	(0.0, 1000.0)	Methyl sulfide default leak (+CH4 excess over M4/M5)
+mvc	CLOSE_EX	EX_cpd00324_e0	(-10.0, 1000.0)	(0.0, 1000.0)	Methanethiol (MTTL) default leak (+CH4 excess over M4/M5)
+mvc	CLOSE_EX	EX_cpd00027_e0	(-5.0, 1000.0)	(0.0, 1000.0)	Non-physiological D-Glucose default uptake in Methanosarcina
+mvc	BLOCK_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+mvc	BLOCK_IMPORT	rxn08427_c0	(0.0, 1000.0)	(0.0, 0.0)	Prevents spurious ethanol -> CH4 bypass in Stages 8/9/11
+sat	SET_BOUNDS	rxn90001_c0	(0.0, 1000.0)	(-1000.0, 1000.0)	Enable thermodynamically reversible butyryl-CoA oxidation (tested 0 EGCs!)
+swo	SET_BOUNDS	rxn90001_c0	(0.0, 1000.0)	(-1000.0, 1000.0)	Enable thermodynamically reversible butyryl-CoA oxidation (tested 0 EGCs!)
+swo	CLOSE_EX	EX_cpd00027_e0	(-5.0, 1000.0)	(0.0, 1000.0)	Non-physiological D-Glucose default uptake in S. wolfei

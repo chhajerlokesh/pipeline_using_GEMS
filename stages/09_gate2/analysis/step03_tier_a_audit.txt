@@ -1,0 +1,14 @@
+Stage 9 — Step 9.3 Tier A SteadyCom Screen Audit (r_M*>0 & dG_base exact-verified)
+===================================================================================
+Timestamp (UTC): 2027-01-01T06:29:26Z
+Total solves: 3075
+Pool A MIET feasible: 2538/2645
+Pool A DIET feasible: 398/423
+Pool B MIET feasible: 7/7
+Max e_diet conservation error: 4.31e-14
+Full Tier-A survivors (top20 + 10% + PoolB + 4 ctrl): 599
+Core Tier-B/PyCoMo set (top20 each + PoolB + 4 ctrl): 51
+OVERALL STATUS: SUPERSEDED_BY_STEP_9_11
+[Step 9.11 audit, 2027-01-01]: v1 contained 25 floor-violating rows (14 strictly < 0, worst mma:-1.339) and 132 unclassified non-optimal rows.
+Repaired in stages/09_gate2/output/step11_repaired/step11_tier_a_all_3075_validated.tsv (GLPK presolve=True, timeout=30s):
+0 negative X, 0 bound violations, 125/132 recovered FEASIBLE, 7 TIME_LIMIT, 0 PROVEN_INFEASIBLE.

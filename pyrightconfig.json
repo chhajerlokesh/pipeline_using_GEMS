@@ -1,0 +1,12 @@
+{
+  "pythonVersion": "3.10",
+  "pythonPlatform": "Darwin",
+  "extraPaths": [
+    "/Users/lokeshchhajer/.local/share/mamba/envs/gem_carveme/lib/python3.10/site-packages",
+    "code/stage06",
+    "code/stage07",
+    "code/stage08",
+    "code/stage09",
+    "code/stage11"
+  ]
+}

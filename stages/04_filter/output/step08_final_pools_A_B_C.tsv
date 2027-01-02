@@ -1,0 +1,28 @@
+strain_code	canonical_organism_name	domain	final_pool	final_role	verdict	step45_decision	bsl	vfdb_strict_80_80
+cgt	Corynebacterium glutamicum	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	VETO_AEROBIC_POOL_C	VETO (Aerobic)	BSL-1	15
+ckl	Clostridium kluyveri	d__Bacteria	EXCLUDED_CHAIN_ELONGATOR	EXCLUDED_COMPETITOR	VETO_CHAIN_ELONGATOR	VETO (Misclassified Chain Elongator)	BSL-1	3
+dpr	Desulfobulbus propionicus	d__Bacteria	Pool_A	OXIDISER	INCLUDED_POOL_A_CAUTION	CAUTION (SRB Competition Risk)	BSL-1	0
+dsy	Desulfitobacterium hafniense	d__Bacteria	EXCLUDED_OFF_TARGET	EXCLUDED_OFF_TARGET	EXCLUDED_DECHLORINATOR	EXCLUDE (Off-Target Dechlorinator)	BSL-1	5
+gme	Geobacter metallireducens	d__Bacteria	Pool_A	OXIDISER	INCLUDED_POOL_A_KEEP	KEEP (Pool A DIET Donor Core)	BSL-1	0
+gsu	Geobacter sulfurreducens	d__Bacteria	Pool_A	OXIDISER	INCLUDED_POOL_A_KEEP	KEEP (Pool A DIET / Ac Donor)	BSL-1	0
+mac	Methanosarcina acetivorans	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (Pool A Salinity Check)	BSL-1	0
+mba	Methanosarcina barkeri	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (Pool A Core)	BSL-1	0
+mbg	Methanoculleus bourgensis	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (Pool A MIET / H2 Sink)	BSL-1	0
+mcj	Methanothrix soehngenii	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (Pool A High-Affinity Ac)	BSL-1	0
+metz	Methanothermobacter sp. MT-2	d__Archaea	Pool_B	METHANOGEN	INCLUDED_POOL_B_NO_KINETICS	POOL B ONLY (No Kinetics)	BSL-1	0
+mfi	Methanobacterium formicicum	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (MIET Benchmark / Competitor)	BSL-1	0
+mhu	Methanospirillum hungatei	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (Pool A MIET Partner)	BSL-1	0
+mma	Methanosarcina mazei	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_KEEP	KEEP (Pool A Candidate)	BSL-1	0
+mmp	Methanococcus maripaludis	d__Archaea	EXCLUDED_MARINE_SALINITY	EXCLUDED_SALINITY	EXCLUDED_MARINE_SALINITY	EXCLUDE (Marine Salinity)	BSL-1	0
+mth	Methanothermobacter thermautotrophicus	d__Archaea	Pool_B	METHANOGEN	INCLUDED_POOL_B	POOL B ONLY (Thermophilic)	BSL-1	0
+mthr	Methanosarcina thermophila	d__Archaea	Pool_B	METHANOGEN	INCLUDED_POOL_B	POOL B ONLY (Thermophilic)	BSL-1	0
+mvc	Methanosarcina vacuolata	d__Archaea	Pool_A	METHANOGEN	INCLUDED_POOL_A_HOLD	HOLD (Missing Kinetics)	BSL-1	0
+pae	Pseudomonas aeruginosa	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	HARD_VETO_BSL2_PATHOGEN	HARD VETO (BSL-2 Pathogen)	BSL-2 (PATHOGEN)	408
+ppu	Pseudomonas putida	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	VETO_AEROBIC_POOL_C	VETO (Obligate Aerobe)	BSL-1 (HV1)	170
+pth	Pelotomaculum thermopropionicum	d__Bacteria	Pool_B	OXIDISER	INCLUDED_POOL_B	POOL B ONLY (Thermophilic)	BSL-1	0
+rfr	Rhodoferax ferrireducens	d__Bacteria	EXCLUDED_TEMP_AND_NO_DIET	EXCLUDED_OR_CONTROL	EXCLUDED_TEMP_AND_NO_DIET	EXCLUDE (No AD DIET Evidence)	BSL-1	1
+sat	Syntrophus aciditrophicus	d__Bacteria	Pool_A	OXIDISER	INCLUDED_POOL_A_HOLD	HOLD (Secondary Syntroph)	BSL-1	0
+sfu	Syntrophobacter fumaroxidans	d__Bacteria	Pool_A	OXIDISER	INCLUDED_POOL_A_KEEP	KEEP (Pool A VFA-DIET Core)	BSL-1	0
+smar	Serratia marcescens	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	HARD_VETO_BSL2_PATHOGEN	HARD VETO (BSL-2 Pathogen)	BSL-2 (PATHOGEN)	52
+son	Shewanella oneidensis	d__Bacteria	Pool_C	NEGATIVE_CONTROL_NO_DIET	VETO_NEGATIVE_CONTROL_NO_DIET	VETO / NEGATIVE CONTROL	BSL-1	8
+swo	Syntrophomonas wolfei	d__Bacteria	Pool_A	OXIDISER	INCLUDED_POOL_A_KEEP	KEEP (Pool A Butyrate Syntroph)	BSL-1	0

@@ -1,0 +1,10 @@
+Stage 8 — Step 8.6 Resolved SteadyCom & Bug-Fix Audit
+=====================================================
+Timestamp (UTC): 2027-01-01T05:14:08Z
+Critical fix: e_diet strictly conserved via e_diet_pool (max |v_a+v_b| = 3.55e-15)
+Guards added: EX_cpd00204_e0 (CO)=0, AA/Vit trace cap=+-0.05, gsu fum=0, L-Cys>=-0.05
+Feasible SteadyCom runs: 99/110 (variable X_i in [0.05, 0.95], mu>=0.001)
+Verdicts: BOTH=12, CUT_H2_COMPETITOR=4, MIET-only=36, NEITHER=3
+Unmapped BiGG-only audit: 38/2204 (0 central AD/syntrophy/AA/vitamin gaps; ni2_e noted)
+Elapsed: 156.4 s
+OVERALL STATUS: PASS

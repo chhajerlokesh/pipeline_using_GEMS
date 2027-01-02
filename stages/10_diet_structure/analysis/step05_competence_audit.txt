@@ -1,0 +1,8 @@
+Stage 10 — Step 10.5 DIET Competence Calls Audit
+================================================
+Timestamp (UTC): 2027-01-01T14:05:26Z
+Shortlist strains graded: 8 (['dpr', 'gme', 'mac', 'mba', 'mcj', 'mma', 'mvc', 'sfu'])
+Reference strains graded: 3 (['gsu', 'sat', 'mthr'])
+Shortlist PDF-capped call counts: {'partial': 6, 'unsupported': 2}
+Cap enforced: colabfold_batch unavailable -> max call = 'partial' (PDF p. 19)
+OVERALL STATUS: PASS_CAPPED_AT_PARTIAL

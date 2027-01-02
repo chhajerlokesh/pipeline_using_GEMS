@@ -1,0 +1,10 @@
+Stage 9 — Step 9.11 Solver Timeout vs Infeasibility Audit (Issue 2)
+===================================================================
+Timestamp (UTC): 2027-01-01T08:25:53Z
+Solver: GLPK(presolve=True, timeout=30s) + classify_lp_solution()
+Tier A old-INFEASIBLE (132): {'OPTIMAL': 112, 'OPTIMAL_BISECT_UNCERTAIN_UPPER': 13, 'TIME_LIMIT': 7} | recovered_FEASIBLE=125
+LOO old-INFEASIBLE (6): {'OPTIMAL': 3, 'INFEASIBLE': 3} | recovered_FEASIBLE=3
+Stage 8.6 old-INFEASIBLE (11): {'OPTIMAL': 1, 'INFEASIBLE': 10} | recovered_FEASIBLE=1
+TOP20 MIET diff=0 | TOP20 DIET diff=4
+Elapsed: 406.7 s
+STATUS: COMPLETE_CLASSIFIED

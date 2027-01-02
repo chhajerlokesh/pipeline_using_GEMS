@@ -1,0 +1,8 @@
+Stage 12 — Step 12.6 Falsification Plan Audit (v2 Remediated)
+=============================================================
+Timestamp (UTC): 2027-01-01T11:39:24Z
+Ordered bench measurements: 7/7
+Per-member Meas. #6 dropout predictions written: 30 rows
+02154 -mac SteadyCom retained: 100.0% (NOT 0.9037 mean R!); Stage 11b t=6h KO: 79.7% (3.64187/4.571 mmol)
+Meas. #2 (02154 Ac-only), Meas. #4 (box vs uncalibrated spikes), Meas. #7 (0.0003 tie + NO p-value) all clarified.
+STATUS: DONE (v2 remediated; documentation only, no simulation)

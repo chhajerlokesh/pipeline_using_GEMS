@@ -1,0 +1,14 @@
+Stage 4 — Step 4.4 Donor-Substrate Capability Audit
+===================================================
+Timestamp (UTC):               2026-12-29T05:59:47Z
+Strains evaluated:             27/27
+Pool A (35 C):                 8 oxidisers x 9 methanogens
+  oxidisers:                   ckl, dpr, dsy, gme, gsu, sat, sfu, swo
+  methanogens:                 mac, mba, mbg, mcj, mfi, mhu, mma, mmp, mvc
+Pool B (55 C):                 1 oxidisers x 3 methanogens
+  oxidisers:                   pth
+  methanogens:                 metz, mth, mthr
+Key genome-vs-lit catches:     sat (YES butyrate lit vs M2 2/5), son (prefers lactate/formate),
+                               dsy (needs external EA), gsu (M1 4/5 vs NO prop lit), 5 M5 hydrog. FPs
+Stage 8.4 dG' < 0 check:       PENDING_STAGE_8_4_EQUILIBRATOR
+OVERALL STATUS: PASS

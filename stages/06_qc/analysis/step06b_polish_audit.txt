@@ -1,0 +1,19 @@
+Stage 6 (GATE 1) — Step 6.6b Polish Audit
+=========================================
+Timestamp (UTC): 2026-12-31T18:53:26Z
+Edits logged:    11 (step06b_polish_log.tsv)
+Models verified: 18/18 (100.00% Mbal/Cbal, 0 libsbml err, 0 CBS/EGC hits)
+  GME_ETOH_DIET: mu=0.13304
+  GME_AC_DIET: mu=0.05396
+  GME_ETOH_FE3: mu=0.06646
+  GME_AC_NO_SINK: mu=-0.01088
+  GSU_FUM_SOLO: mu=0.44211
+  GSU_ETOH_FUM: mu=0.44211
+  GSU_PROP_FUM: mu=0.50323
+  GSU_BUT_FUM: mu=0.44211
+  MCJ_FOR_NET: 0.000
+  MMA_FOR_NET: 0.000
+  MTHR_FOR_NET: 0.000
+  MVC_FOR_NET: 0.000
+  SWO_DEFAULT_MU: 0.00028
+  SWO_NO_SINK_MU: 0.00000

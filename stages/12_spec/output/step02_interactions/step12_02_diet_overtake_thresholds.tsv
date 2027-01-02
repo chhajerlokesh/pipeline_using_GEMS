@@ -1,0 +1,22 @@
+consortium_id	members	MIET_mu_ref_h1	MIET_CH4_ref	DIET_mu_at_80	DIET_CH4_at_80	diet_overtakes_miet_mu_at_cap_e_gDW_h	diet_overtakes_miet_CH4_at_cap_e_gDW_h	caveat_note	evidence_class
+Pool_A_K5_01144	dpr,gme,mcj,mma,mvc	0.07707	7.4972	0.11155	6.8392	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_02170	dpr,gme,mcj,mvc,sfu	0.07736	7.5011	0.11155	6.8395	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_01536	gme,mcj,mma,mvc,sfu	0.07746	7.5165	0.11155	6.8459	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_01128	dpr,gme,mba,mma,mvc	0.07346	7.5211	0.11155	6.7531	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K4_00896	gme,mma,mvc,sfu	0.07463	7.5352	0.11155	6.7406	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_01505	gme,mac,mma,mvc,sfu	0.03781	8.3904	0.11155	6.7350	<= 5	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_02176	dpr,gme,mma,mvc,sfu	0.07453	7.5318	0.11155	6.7337	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K4_00700	dpr,gme,mma,mvc	0.07424	7.4441	0.11155	6.7300	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_01113	dpr,gme,mac,mma,mvc	0.07346	7.5254	0.11155	6.7244	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_02155	dpr,gme,mac,mvc,sfu	0.00000	0.0000	0.11155	6.6903	<= 0	<= 0	CAVEAT: Stage 9.4 MIET_mu_ref=0.00000 was presolve=False cycling; Stage 9.10 GLPK presolve=True gives MIET mu*=0.07390, CH4=7.4542 vs DIET mu*=0.11160, CH4=6.6893 -> true mu* crossover ~<=40, NOT <=0!	Model-predicted
+Pool_A_K5_02169	dpr,gme,mcj,mma,sfu	0.07736	7.5212	0.11155	6.8528	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K4_00679	dpr,gme,mac,mvc	0.07346	7.4406	0.11155	6.6850	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K4_00685	dpr,gme,mba,mvc	0.07346	7.4361	0.11155	6.6630	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K3_00616	gme,mvc,sfu	0.07463	7.4398	0.11155	6.6090	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K4_00694	dpr,gme,mcj,mvc	0.07697	7.4877	0.11155	6.8446	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K4_01956	dpr,gme,mvc,sfu	0.07453	7.4365	0.11155	6.6036	<= 80	<= 40	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K3_00560	dpr,gme,mvc	0.07424	7.4193	0.11155	6.5984	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K3_00615	gme,mma,sfu	0.07463	7.5428	0.11155	6.5963	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K3_00559	dpr,gme,mma	0.07414	7.5238	0.11155	6.5826	<= 80	<= 40	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K5_02154	dpr,gme,mac,mma,sfu	0.07385	7.5488	0.11155	6.5635	<= 40	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted
+Pool_A_K2_00010	gme,mba	0.02855	6.3306	0.14749	3.4152	<= 5	NEVER_IN_0_80	SteadyCom 0-80 mmol e-/gDW/h sweep (Stage 9.4).	Model-predicted

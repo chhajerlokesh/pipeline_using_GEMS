@@ -1,0 +1,8 @@
+Stage 10 — Step 10.2 Structure Retrieval & pLDDT Audit
+======================================================
+Timestamp (UTC): 2027-01-01T09:13:18Z
+colabfold_batch available: NO (AFDB API + Stage 2.5 reuse used; PDF p. 19 cap rule applies)
+Total candidates: 132
+Status counts: {'AFDB_PLDDT_GE70': 86, 'PENDING_GPU_COLABFOLD': 36, 'LOW_PLDDT_DO_NOT_INTERPRET': 10}
+Source counts: {'REUSED_STAGE25_AFDB': 17, 'FETCHED_AFDB_API_STAGE10': 79, 'ABSENT_AFDB': 36}
+OVERALL STATUS: PASS_AFDB_ONLY_COLABFOLD_UNAVAILABLE

@@ -1,0 +1,13 @@
+strain_code	winner	rxn_carveme	rxn_gapseq	ec_carveme	ec_gapseq	ec_shared	ec_jaccard	name_shared	genes_carveme	genes_gapseq	genes_shared	gene_jaccard	key_ex_carveme	key_ex_gapseq	ex_only_gapseq	ex_only_carveme
+dpr	gapseq_2.1.0	1696	1859	642	633	341	0.365	111	789	493	346	0.370	10/15	14/15	acetate,butyrate,ch4,propionate	none
+gsu	CarveMe_gramneg	1527	1783	576	638	324	0.364	81	795	532	385	0.409	13/15	14/15	ch4	none
+mbg	gapseq_2.1.0	1057	1154	499	362	186	0.276	50	498	353	221	0.351	9/15	13/15	acetate,ch4,ethanol,propionate	none
+mcj	gapseq_2.1.0	935	1061	468	379	180	0.270	42	471	320	193	0.323	12/15	13/15	ch4,ethanol	butyrate
+metz	gapseq_2.1.0	787	980	456	352	171	0.268	39	366	306	191	0.397	9/15	13/15	ch4,ethanol,formate,propionate	none
+mfi	gapseq_2.1.0	926	1114	485	382	183	0.268	40	461	352	210	0.348	10/15	13/15	ch4,ethanol,propionate	none
+mma	gapseq_2.1.0	999	1188	508	411	207	0.291	43	593	473	271	0.341	8/15	13/15	acetate,ch4,ethanol,formate,propionate	none
+mthr	gapseq_2.1.0	993	1171	502	408	207	0.294	39	544	432	253	0.350	9/15	13/15	acetate,ch4,ethanol,propionate	none
+mvc	gapseq_2.1.0	1020	1196	508	413	205	0.286	42	606	495	278	0.338	9/15	13/15	acetate,ch4,formate,propionate	none
+pth	gapseq_2.1.0	1446	1671	582	571	309	0.366	86	643	429	314	0.414	11/15	14/15	butyrate,ch4,propionate	none
+sat	CarveMe_gramneg	1576	1595	623	555	321	0.375	91	682	440	320	0.399	12/15	14/15	ch4,propionate	none
+swo	gapseq_2.1.0	1352	1508	569	499	283	0.361	83	588	370	281	0.415	12/15	14/15	butyrate,ch4,propionate	hco3

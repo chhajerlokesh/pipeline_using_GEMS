@@ -1,0 +1,8 @@
+Stage 4 — Step 4.1 Oxygen Requirement Split Audit
+==================================================
+Timestamp (UTC):                2026-12-29T05:59:47Z
+Total strains classified:       27/27
+Anaerobic candidates (A/B):     23 (incl. 2 facultative Fe-reducers flagged: rfr, son)
+Pool C (outside reactor):       4 (cgt, pae, ppu, smar)
+Aerotolerant strict anaerobe:   gsu (eligible, kept noted)
+OVERALL STATUS: PASS

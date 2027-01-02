@@ -1,0 +1,11 @@
+Stage 6 (GATE 1) — Step 6.2 Mass & Charge Repair Audit
+======================================================
+Timestamp (UTC):                 2026-12-31T17:27:46Z
+Total atomic/charge/stoich edits:147
+Metabolic Mbal == 100.00%:       18/18
+Metabolic Cbal == 100.00%:       18/18
+Metabolic BOTH == 100.00%:       18/18
+Residual metabolic issues:       0
+libsbml sev>=2 errors:           0/18
+Anaerobic biomass > 0:           18/18
+OVERALL STATUS:                  PASS_100PCT_METABOLIC

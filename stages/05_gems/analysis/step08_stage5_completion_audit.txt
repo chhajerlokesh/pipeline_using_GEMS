@@ -1,0 +1,11 @@
+Stage 5 — Completion Audit (Steps 5.1 through 5.8)
+==================================================
+Timestamp (UTC):            2026-12-31T11:59:24Z
+Final GEMs exported:        18/18 SBML L3V1 FBCv2 (round-trip PASS)
+Non-zero biomass criterion: 18/18 PASS (mhu verified on defined H2/CO2 medium)
+Sources:                    6 Published + 10 gapseq 2.1.0 + 2 CarveMe 1.6.6
+DIET bookkeeping (5.7):     5 donors + 6 acceptors + 7 MIET-only (0 new ATP loops; 9/11 stored dQ=0, mac/mba legacy charge=0 flagged)
+M4/M5 curation (5.4):       11/11 Archaea balanced MCR + HDR (10/11 5/5 cofactors; 6 flagged for Stage 6.4-6.5)
+Dual recon diff (5.5-5.6):  12/12 CarveMe vs gapseq diffed + 18-model Exchange ID Map verified
+Next stage:                 Stage 6 — Quality Control GATE 1 (MEMOTE, charge repair gsu/sat + mac/mba charge annotation, ATP loops mhu/sfu, phenotypes, SId warning mhu/sfu)
+STAGE 5 OVERALL STATUS:     COMPLETE — PASS

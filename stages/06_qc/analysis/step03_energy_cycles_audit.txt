@@ -1,0 +1,11 @@
+Stage 6 (GATE 1) — Step 6.3 Expanded EGC & Canonicalization Audit
+=================================================================
+Timestamp (UTC):               2026-12-31T17:31:20Z
+Models tested:                 18/18 (SBML L3V1 FBCv2, 0 libsbml errors)
+Backward-irrev rxns flipped:   1133 (|dmu| < 1e-6 everywhere)
+MEMOTE-CBS 6-sink EGC hits:    46 -> 0
+Mode A (OFF) + B (OPEN):       29 runs, 0 hits > 1e-05
+Mode C (DIET BIDIR stress):    11 runs, 0 hits > 1e-05
+Sinks tested per run:          15 (BIOMASS + NATIVE_ATPM + 13 energy/redox sinks)
+Cycle details logged:          step03_detected_cycles_detail.tsv (0 rows)
+OVERALL STATUS:                PASS_ZERO_EGC_AB_AND_CBS

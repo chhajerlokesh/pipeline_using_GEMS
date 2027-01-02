@@ -1,0 +1,9 @@
+Stage 8 — Step 8.1 SMETANA (MIP/MRO) Audit
+==========================================
+Timestamp (UTC): 2026-12-31T20:17:08Z
+Tool: smetana 1.2.1 + reframed 1.6.0 + SCIP MILP (use_lp=False)
+Pairs scored: 55/55 OK (48 Pool A + 3 Pool B + 4 H2-comp)
+OX_METH mean MIP=4.71, mean MRO=0.2237
+H2_COMP mean MIP=4.25, mean MRO=0.4526
+Elapsed: 51.9 s
+OVERALL STATUS: PASS

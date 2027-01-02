@@ -1,0 +1,8 @@
+Stage 4 — Step 4.3 pH (7.0) & Salinity Overlap Audit
+====================================================
+Timestamp (UTC):               2026-12-29T05:59:47Z
+Pool A/B failing pH 7.0:       0 (all 22 active Pool A/B strains overlap pH 7.0!)
+pH opt shift >= 0.5 flagged:   mba(opt=6.3), mcj(opt=7.6), mfi(opt=7.6)
+Salinity clash flags (non-blocking, document for Stage 4/12):
+  mac(opt 1.2% NaCl), mba(opt 1.0% NaCl), mcj(salt-sensitive), mmp(marine 0.5-4%)
+OVERALL STATUS: PASS

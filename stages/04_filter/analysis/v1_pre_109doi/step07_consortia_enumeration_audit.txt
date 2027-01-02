@@ -1,0 +1,12 @@
+Stage 4 — Step 4.7 Candidate Consortium Enumeration Audit
+========================================================
+Timestamp (UTC):            2026-12-29T06:08:26Z
+Pool_A (8 ox x 9 meth):     7164 consortia (size 2=72, 3=540, 4=2184, 5=4368)
+  - Full M1-M5 (5/5):       2359
+  - Plan B (pub. archaea):  588
+  - Salinity clash mmp+mcj: 344 (flagged)
+Pool_B (1 ox x 3 meth):     7 consortia (exact match PDF p. 10: 7!)
+  - Full M1-M5 (5/5):       0
+Total frozen list:          7171 consortia
+PDF math check (10x9):      12495 == 12,495 PASS
+OVERALL STATUS: PASS

@@ -1,0 +1,405 @@
+reaction_id	flux_mmol_gDW_h	lb	ub	name
+MVHHDR	9.750138	-1000.0	1000.0	MvhADG: F420-non reducing [NiFe]-hydrogenase associated with HdrABC: h
+FRH	10.872721	-1000.0	1000.0	FrhABG: F420 reducing NiFe hydrogenase
+HMD	9.627937	-1000.0	1000.0	Hmd: Fe hydrogenase H2 forming methylene H4MPT dehydrogenase
+FTRM	9.627937	-1000.0	1000.0	Ftr: Formylmethanofuran: H4MPT formyltransferase
+FWD	9.627937	0.0	1000.0	FwdA-DFGH: Tungsten-dependent formyl-MFR dehydrogenase; formed constit
+MCH	9.627937	-1000.0	1000.0	Mch: Methenyl-H4MPT cyclohydrolase
+MER	9.732940	-1000.0	1000.0	Mer: F420-dependent methylene-H4MPT reductase
+MTR	9.629898	-1000.0	1000.0	MtrA-H:Methyl-H4MPT:coenzymeMmethyltransferase; membrane-associated; N
+MCR	9.629898	0.0	1000.0	McrAGCDB/MrtAGDB: Methyl-coenzyme Mreductase isoenzyme I; contains 5 p
+NAt3_1	-2.014118	-1000.0	1000.0	NhaA: Sodium ion/proton antiporter; pH regulation
+NAATP	4.305659	-1000.0	1000.0	AhaA-IK: A1A0 ATP synthase complex
+CBPS	0.040636	0.0	1000.0	CarAB: Carbamoyl-phosphate synthase
+MoaA	0.000080	-1000.0	1000.0	MoaA: GTP 3',8-cyclase
+MoaC	0.000080	-1000.0	1000.0	MoaC: cyclic pyranopterin monophosphate synthase
+MoaE	0.000080	0.0	1000.0	MoaE: molybdopterin synthase
+MPTAT	0.000025	0.0	1000.0	MoaB: Molybdopterin adenylyltransferase
+MoeAB	0.000025	0.0	1000.0	MoeA: molybdopterin molybdotransferase
+MobAB	0.000025	0.0	1000.0	MobA: molybdenum cofactor guanylyltransferase
+PPBNGS	0.000247	0.0	1000.0	HemB: delta-Aminolevulinic acid dehydratase
+HMBS	0.000062	-1000.0	1000.0	HemC: Porphobilinogen deaminase
+UPP3S	0.000062	-1000.0	1000.0	HemD: Uroporphyrinogen-III synthase
+UPP3MT	0.000062	-1000.0	1000.0	CysG: Uroporphyrin-III C-methyltransferase (precorrin-2 synthesis)
+SHCHD2	0.000062	-1000.0	1000.0	CysG: Sirohydrochlorin dehydrogenase (NAD)
+SHCHF	0.000024	-1000.0	1000.0	CysG: Sirohydrochlorin ferrochelatase
+CFBA	0.000024	-1000.0	1000.0	CfbA: Sirohydrochlorin cobalt chelatase (Ni-sirohydrochlorin synthesis
+CFBB	0.000024	0.0	1000.0	CfbB: Cobyrinic acid a,c-diamide synthase
+CFBDC	0.000024	0.0	1000.0	CfbDC: Ni-sirohydrochlorin a,c-diamide reductive cyclo-ligase (ADP-for
+F430S	0.000024	0.0	1000.0	CfbE: coenzyme F430 synthase
+CbiX	0.000014	-1000.0	1000.0	CbiX: Sirohydrochlorin cobalt chelatase
+CbiL	0.000014	-1000.0	1000.0	CbiL: cobalt-precorrin-2 C(20)-methyltransferase
+CPC3MT	0.000014	-1000.0	1000.0	CbiH: Precorrin-3B C17 methylase
+CODSCL4MT	0.000014	-1000.0	1000.0	CbiF: Precorrin-4 methylase
+CODSCL5DA	0.000014	-1000.0	1000.0	CbiG: Cobalamin biosynthesis protein, Cobalt precorrin 5a deacetylatio
+CODSCL5BMT	0.000014	-1000.0	1000.0	CbiD: Precorrin-6A synthase
+CPC6R	0.000014	-1000.0	1000.0	CbiJ: Precorrin-6X reductase
+CODSCL6BMT2	0.000014	-1000.0	1000.0	CbiT: Cobalt-precorrin-6Y C(15)-methyltransferase
+CODSCL7MTDC2	0.000014	0.0	1000.0	CbiE: Cobalt precorrin 7 methyltransferase decarboxylase
+CODSCL8XI	0.000014	0.0	1000.0	CbiC: Precorrin-8X methylmutase
+CYRDAS	0.000014	0.0	1000.0	CbiA: Cobyrinic acid a,c-diamide synthase, Cob(II)yrinate a,c-diamide 
+CYRDAR	0.000007	0.0	1000.0	Cob(II)yrinic acid a,c-diamide reductase
+CYRDAAT	0.000014	0.0	1000.0	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+ADCYRS	0.000014	0.0	1000.0	CbiP: Adenosylcobyric acid synthase (glutamine-hydrolysing)
+CobD	0.000014	0.0	1000.0	CobD: L threonine kinase/L threonine phosphate decarboxylase
+ADCPS2	0.000014	0.0	1000.0	CbiB: Cobalamin biosynthesis protein
+ACBIPGT	0.000014	0.0	1000.0	CobU: Adenosyl cobinamide phosphate guanyltransferase
+bzaAB	0.000014	-1000.0	1000.0	BzaAB:5-hydroxybenzimidazole synthase
+NN5HBPRT	0.000014	-1000.0	1000.0	CobT: Nicotinate-nucleotide 5-hydroxybenzimidazole phosphoribosyltrans
+RZ5PP2_2	0.000014	-1000.0	1000.0	CobS: Adenosylcobalamin phosphate synthase, Cobalamin-5-phosphate synt
+ADOCBLS2_2	0.000014	-1000.0	1000.0	CobC(Z): Adenosylcobalamin 5' phosphate phosphatase
+LALDO3	0.000144	-1000.0	1000.0	GRE2: L-Lactaldehyde:NADP+ 1-oxidoreductase
+LCADi	0.000144	-1000.0	1000.0	CofA: Lactaldehyde dehydrogenase
+2PLS	0.000144	0.0	1000.0	CofB: l-Lactate kinase
+LPPGS	0.000144	0.0	1000.0	CofC: 2-phospho-l-lactate guanylyltransferase
+CofGH	0.000144	-1000.0	1000.0	CofGH: F0 synthase, 7,8-didemethyl-8-hydroxy-5-deazariboflavin synthas
+LPFPLT	0.000144	-1000.0	1000.0	CofD: LPPG:FO 2-phospho-l-lactate transferase
+GF4GL_0	0.000101	0.0	1000.0	CofE: F420 0: gamma glutamyl ligase
+GF4GL_1	0.000067	0.0	1000.0	CofE: F420 0: gamma glutamyl ligase
+GTPCIII2	0.000277	0.0	1000.0	ArfA/Gch3: GTP cyclohydrolase III
+ArfB	0.000277	-1000.0	1000.0	ArfB: 2-amino-5-formylamino-6-ribosylaminopyrimidin-4(3H)-one 5'-monop
+DROPPRx	0.000277	-1000.0	1000.0	ArfC/RibD: 5-amino-6-(5-phosphoribosylamino)uracil reductase, 2,5-diam
+DRTPPD	0.000277	0.0	1000.0	2,5-diamino-6-(5-phospho-D-ribitylamino)pyrimidin-4(3H)-one 2-aminohyd
+PMDPHT	0.000277	-1000.0	1000.0	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphohydrolase
+DB4PS	0.000267	0.0	1000.0	RibB: 3,4-Dihydroxy-2-butanone-4-phosphate synthase
+RBFSa	0.000267	0.0	1000.0	RibH: 6,7-dimethyl-8-ribityllumazine synthase
+RBFSb	0.000133	0.0	1000.0	RibC: riboflavin synthase, 6,7-Dimethyl-8-(1-D-ribityl)lumazine:6,7-di
+RBFLVK	0.000076	-1000.0	1000.0	RibK: riboflavin kinase
+FMNAT	0.000028	0.0	1000.0	RibL: FMN adenylyltransferase, FAD synthase
+MfnA	0.000029	0.0	1000.0	MfnA: l-Tyrosine decarboxylase
+MfnD	0.000029	0.0	1000.0	MfnD: Tyramine--L-glutamate ligase
+FPAS	0.000029	-1000.0	1000.0	MfnB: 2-furaldehyde phosphate synthase
+FPAT	0.000029	-1000.0	1000.0	MfnC: 2-furaldehyde phosphate aminotransferase
+MfnE	0.000029	0.0	1000.0	MfnE: [5-(aminomethyl)furan-3-yl]methyl phosphate kinase
+MfnF	0.000029	-1000.0	1000.0	MfnF: (4-{4-[2-(gamma-L-glutamylamino)ethyl]phenoxymethyl}furan-2-yl)m
+HTCAF	0.000029	-1000.0	1000.0	HTCA formation
+FMfr	0.000029	-1000.0	1000.0	Addition of HTCA and glutamate
+MptA	0.000028	0.0	1000.0	MptA: GTP cyclohydrolase
+MptB2	0.000028	0.0	1000.0	MptB: Cyclic phosphodiesterase
+DHNP2F	0.000028	-1000.0	1000.0	DHNP formation from dihydroneopterin 2'-monophosphate
+DHNPA2r	0.000028	-1000.0	1000.0	MptD: dihydroneopterin aldolase
+HPPK2	0.000028	0.0	1000.0	MptE: 6-hydroxmethyl-7,8-dihydropterin pyrophosphokinase
+BRFAPS	0.000028	0.0	1000.0	RFAP: Ribofuranosylaminobenzene 5-P-synthase
+dhrfapF	0.000028	-1000.0	1000.0	H4MPTS: methylated 7,8 dihydropteroate synthase (ref 356, compound 3' 
+dhadrpF	0.000028	-1000.0	1000.0	H4MPTS: compound 4' synthesis (methylated)
+dhadrF	0.000028	0.0	1000.0	H4MPTS: compound 5' synthesis (methylated)
+dhadrprF	0.000028	-1000.0	1000.0	H4MPTS: compound 9' synthesis
+dhadrdprF	0.000028	0.0	1000.0	H4MPTS: dhadrdpr synthesis
+AHGDx	-0.000028	-1000.0	1000.0	SerA: (S)-alpha-hydroxyglutarate dehydrogenase
+h2mpt	0.000028	0.0	1000.0	H4MPTS: H2MPT synthesis
+H2MPTR	0.000028	-1000.0	1000.0	DmrX: dihydromethanopterin reductase
+PSLS	0.000154	-1000.0	1000.0	ComA: Phosphosulfolactate synthase
+PSLP	0.000154	-1000.0	1000.0	ComB: 2-Phosphosulfolactate phosphatase
+SLDx	0.000154	-1000.0	1000.0	ComC: Sulfolactate dehydrogenase
+SPDC	0.000154	-1000.0	1000.0	ComDE: Sulfopyruvate decarboxylase
+CoMF	0.000154	-1000.0	1000.0	Sulfoacetaldehyde dehydrogenase, CoM formation (SUM)
+HCITS	0.000064	0.0	1000.0	aksA: Homocitrate synthase
+SHCD2	0.000064	-1000.0	1000.0	hacAB: Methanogen homoaconitase
+CHACH2	0.000064	-1000.0	1000.0	hacAB: Homoisocitrate hydro-lyase
+HICITD	0.000064	-1000.0	1000.0	aksF: homoisocitrate dehydrogenase
+AKACAL2	0.000064	-1000.0	1000.0	aksA: Homocitrate synthase
+RH2CD	0.000064	-1000.0	1000.0	hacAB: dihomocitrate dehydrate
+CH2ACH	0.000064	-1000.0	1000.0	hacAB: (-)-threo-iso(homo)2-citrate hydro-lyase
+TIH2CD	0.000064	-1000.0	1000.0	aksF: (-)-threo-iso(homo)2-citrate:NAD+ oxidoreductase (decarboxylatin
+AKPCAL	0.000064	0.0	1000.0	aksA: Homocitrate synthase
+RH3CD	0.000064	-1000.0	1000.0	hacAB: (R)-(homo)3-citrate hydro-lyase
+CH3ACH	0.000064	-1000.0	1000.0	hacAB: (-)-threo-iso(homo)3-citrate hydro-lyase
+TIH3CD	0.000064	-1000.0	1000.0	aksF:(-)-threo-iso(homo)3-citrate:NAD+ oxidoreductase (decarboxylating
+AKSDC	0.000064	0.0	1000.0	7-Oxoheptanoic acid formation
+7MHS	0.000064	-1000.0	1000.0	7-mercaptoheptanoic formation
+7MHTS	0.000064	0.0	1000.0	7mercaptoheptanozlthreonine formation
+COBS	0.000064	0.0	1000.0	COB formation, ATP:7-mercaptoheptanoylthreonine 3-phosphotransferase
+CF3Ha	-0.000020	-1000.0	1000.0	coenzyme F390-A hydrolase
+CF3Hg	-0.000019	-1000.0	1000.0	coenzyme F390-G hydrolase
+MOHMT2	0.000028	-1000.0	1000.0	3-methyl-2-oxobutanoate hydroxymethyltransferase
+DRP2	0.000028	-1000.0	1000.0	2-dehydropantoate 2-reductase
+PoK	0.000028	0.0	1000.0	PoK: ATP:(R)-pantoate 4-phosphotransferase
+ASP1DC	0.000028	-1000.0	1000.0	MfnA: Aspartate 1-decarboxylase
+PPSL	0.000028	0.0	1000.0	PPS: (R)-4-phosphopantoate:beta-alanine ligase (AMP-forming)
+PPNCL2	0.000028	-1000.0	1000.0	CoaB: Phosphopantothenate-cysteine ligase
+PPCDC	0.000028	-1000.0	1000.0	CoaC: Phosphopantothenoylcysteine decarboxylase
+PTPATi	0.000028	0.0	1000.0	CoaD: Pantetheine-phosphate adenylyltransferase
+DPCOAK	0.000028	0.0	1000.0	CoaE: Dephospho-CoA kinase
+ACS3	0.069177	-1000.0	1000.0	CO-methylating acetyl-CoA synthase/CODH/ACS or CdhABCDE: carbon monoxi
+CODHr2	0.017523	-1000.0	1000.0	CODH/ACS or CdhABCDE: carbon monoxide dehydrogenase acetyl CoA synthas
+POR2	-0.095451	-1000.0	1000.0	Por: Pyruvate synthase
+PC	0.522753	0.0	1000.0	pycAB: Pyruvate carboxylase
+MDH	0.077914	0.0	1000.0	Mdh: malate dehydrogenase (NADH)
+FUM	0.077914	-1000.0	1000.0	Fum: fumarate hydratase
+FRD	0.120240	-1000.0	1000.0	Tfr:thio fumarate reductase
+SUCOAS	0.120240	0.0	1000.0	SucCD: Succinate--CoA ligase ADP-forming
+PPC	-0.241646	-1000.0	1000.0	PEPC:Phosphoenolpyruvate carboxylase
+OOR3r	0.120240	-1000.0	1000.0	Kor: 2-oxoglutarate synthase
+FDHf420	0.040725	0.0	1000.0	FdhAB: Formate dehydrogenase for purine synthesis
+ENO	0.241492	-1000.0	1000.0	Eno: enolase or phosphopyruvate hydratase
+PGM	0.241492	-1000.0	1000.0	PGM: Phosphoglycerate mutase, 2,3-bisphosphoglycerate-independent phos
+PGK	0.144094	0.0	1000.0	pgk: phosphoglycerate kinase
+GAPDP	0.144094	-1000.0	1000.0	gap: Glyceraldehyde-3-phosphate dehydrogenase, NADP dependent
+TPI	0.073359	-1000.0	1000.0	tpiA:Triosephosphate isomerase
+FBA	0.070444	-1000.0	1000.0	FBA: Fructose-bisphosphate aldolase
+FBP	0.070444	-1000.0	1000.0	FBP: Fructose-bisphosphate phosphatase
+PGI	-0.002576	-1000.0	1000.0	Glucose-6-phosphate isomerase (gap filled)
+PGMT	0.002475	-1000.0	1000.0	Phosphoglucomutase
+GALUi	0.002475	-1000.0	1000.0	UTP-glucose-1-phosphate uridylyltransferase (irreversible)
+ACLS	0.093494	-1000.0	1000.0	ilvH: acetolactate synthase
+KARA1_2	0.093494	-1000.0	1000.0	ilvC: Ketol-acid reductoisomerase
+KARA2_2	0.093494	-1000.0	1000.0	ilvC: Ketol-acid reductoisomerase
+DHAD1	0.093494	0.0	1000.0	ilvD: Dihydroxy-acid dehydratase
+VALTA	0.043038	-1000.0	1000.0	ilvE: branched-chain-amino-acid aminotransferase,  Valine transaminase
+IPPS	0.050428	-1000.0	1000.0	LeuA: 2-isopropylmalate synthase
+IPPMIb	0.050428	-1000.0	1000.0	IPMI: 2-isopropylmalate hydratase
+IPPMIa	0.050428	-1000.0	1000.0	IPMI: 3-isopropylmalate dehydratase
+IPMD	0.050428	-1000.0	1000.0	LeuB: 3-isopropylmalate dehydrogenase
+OMCDC	0.050428	-1000.0	1000.0	2-Oxo-4-methyl-3-carboxypentanoate decarboxylation
+LEUTA	0.050428	-1000.0	1000.0	ilvE: branched-chain-amino-acid aminotransferase, Leucine transaminase
+CITMS	0.033590	-1000.0	1000.0	CimA: citramalate synthase
+CITCIa	0.033590	-1000.0	1000.0	IPMI2: Citramalate dehydratase ((R)-2-Methylmalate hydro-lyase (2-meth
+CITCIb	0.033590	-1000.0	1000.0	IPMI2: citramalate isomerase
+M3MOR	0.033590	-1000.0	1000.0	IPMDH: (2R,3S)-3-methylmalate NAD+ oxidoreductase
+ACHBS	0.033590	-1000.0	1000.0	2-aceto-2-hydroxybutanoate synthase, acetolactate synthase
+KARA2	0.033590	-1000.0	1000.0	Ketol-acid reductoisomerase (2-Acetolactate)
+DHAD2	0.033590	0.0	1000.0	Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylpentanoate)
+ILETA	0.033590	-1000.0	1000.0	Isoleucine transaminase
+ASPTA	0.203005	-1000.0	1000.0	Aspartate transaminase
+ASNS1	0.026074	0.0	1000.0	AsnB: Asparagine synthase (glutamine-hydrolysing)
+ASPK	0.096214	0.0	1000.0	Aspartokinase, aspartate kinase
+ASAD	0.096214	-1000.0	1000.0	Aspartate-semialdehyde dehydrogenase
+H4THDPS	0.052313	-1000.0	1000.0	DapA: 4-hydroxy-tetrahydrodipicolinate synthase
+H4THDPR2	0.052313	0.0	1000.0	DapB: 4-hydroxy-tetrahydrodipicolinate reductase
+LDAPAT	0.052313	0.0	1000.0	DapL: LL-diaminopimelate aminotransferase
+DAPE	0.052313	-1000.0	1000.0	DapF: Diaminopimelate epimerase
+DAPDC	0.052313	-1000.0	1000.0	LysA: Diaminopimelate decarboxylase
+GLNS	0.167994	0.0	1000.0	GlnA: Glutamine synthetase
+ACGK	0.029748	0.0	1000.0	ArgB: Acetylglutamate kinase
+AGPR	0.029748	-1000.0	1000.0	ArgC: N-acetyl-gamma-glutamyl-phosphate reductase
+ACOTA	0.029748	-1000.0	1000.0	ArgD: Acetylornithine transaminase
+ORNTAC	0.029748	-1000.0	1000.0	ArgJ: Ornithine transacetylase, N2-Acetyl-L-ornithine:L-glutamate N-ac
+OCBT	0.029748	-1000.0	1000.0	ArgF: Ornithine carbamoyltransferase
+ARGSS	0.029748	0.0	1000.0	ArgG: Argininosuccinate synthase
+ARGSL	0.029748	-1000.0	1000.0	ArgH: Argininosuccinate lyase
+ARGDC	0.000285	-1000.0	1000.0	PdaD: arginine decarboxylase
+AGMT	0.000285	0.0	1000.0	SepB: Agmatinase, Agmatine amidinohydrolase, Agmatine ureohydrolase
+AH6PI	0.036137	-1000.0	1000.0	Phi: 3-hexulose-6-phosphate isomerase
+HPS	0.036137	-1000.0	1000.0	fae-hps: Bifunctional enzyme Fae/Hps
+RPI	0.035782	-1000.0	1000.0	RPIA: Ribose-5-phosphate isomerase
+PRPPS	0.035782	0.0	1000.0	Prs: Ribose-phosphate pyrophosphokinase
+ATPPRT	0.012005	0.0	1000.0	hisG: ATP phosphoribosyltransferase
+PRATPP	0.012005	0.0	1000.0	HisE: Phosphoribosyl-ATP pyrophosphatase
+PRAMPC	0.012005	-1000.0	1000.0	HisI: Phosphoribosyl-AMP cyclohydrolase
+PRMICI	0.012005	-1000.0	1000.0	HisA: 1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]
+IG3PS	0.012005	-1000.0	1000.0	HisHF: Imidazole-glycerol-3-phosphate synthase
+IGPDH	0.012005	0.0	1000.0	HisB: Imidazoleglycerol-phosphate dehydratase
+HSTPT	0.012005	-1000.0	1000.0	HisC: Histidinol-phosphate transaminase
+HISTP	0.012005	-1000.0	1000.0	Histidinol-phosphatase
+HISTD	0.012005	-1000.0	1000.0	Histidinol dehydrogenase (sum)
+PGCD	0.097398	-1000.0	1000.0	serA: Phosphoglycerate dehydrogenase
+PSERT	0.097398	-1000.0	1000.0	AspAT: Phosphoserine transaminase, or aspartate transaminase,
+PSP_L	0.097398	-1000.0	1000.0	Phosphoserine phosphatase (L-serine)
+SHMT	0.068894	-1000.0	1000.0	glyA: Serine hydroxymethyltransferase
+ALAD_L	-0.093525	-1000.0	1000.0	Ala: Alanine dehydrogenase
+HSDxi	0.028678	0.0	1000.0	Hom: Homoserine dehydrogenase NADH irreversible
+HSK	0.028678	0.0	1000.0	ThrB: Threonine kinase/Homoserine kinase
+THRS	0.028678	-1000.0	1000.0	ThrC: Threonine synthase
+HcysS	0.015223	0.0	1000.0	biosynthesis of homocysteine from aspartate semialdehyde and hydrogen 
+CoMetS	0.015486	-1000.0	1000.0	MetE: Methionine Synthase
+ACHi	0.000263	-1000.0	1000.0	AhcY: Adenosylhomocysteinase
+MGS	0.000144	0.0	1000.0	Methylglyoxal synthase
+E2M	0.000144	0.0	1000.0	spotaneous enolaldehyde to methylglyoxal
+PHETA1	0.021203	-1000.0	1000.0	Phenylalanine transaminase
+IOR2	-0.021203	-1000.0	1000.0	IorAB: Indolepyruvate oxidoreductase (phenypyruvate)
+PACCOAL	0.021203	0.0	1000.0	Phenylacetate-CoA ligase
+IOR3	-0.016893	-1000.0	1000.0	IorAB: Indolepyruvate oxidoreductase (hydroxyphenypyruvate)
+PACCOAL2	0.016893	0.0	1000.0	Phenylacetate-CoA ligase (hydroxyphenylacetate)
+TYRTA	0.016893	-1000.0	1000.0	Tyrosine transaminase
+IOR	-0.005265	-1000.0	1000.0	IorAB: Indolepyruvate oxidoreductase (indolepyruvate)
+TRPTA	-0.005265	-1000.0	1000.0	Aminotransferase (Tryptophan transaminass)
+PACCOAL3	0.005265	0.0	1000.0	Phenylacetate-CoA ligase (indoleacetate)
+ALATA_L	-0.026471	-1000.0	1000.0	AlaAt: L-alanine transaminase (glutamate pyruvate transaminase)
+PPA	0.237733	-1000.0	1000.0	Ppa: Inorganic diphosphatase
+PPA2	0.000014	-1000.0	1000.0	Ppa: Inorganic triphosphatase
+MI1PS	0.000102	0.0	1000.0	Ino1: inositol-3-phosphate synthase
+HCO3E	0.575967	-1000.0	1000.0	HCO3 equilibration reaction/Carbonic Anhydrase
+CYSDS	0.332427	-1000.0	1000.0	Cysteine Desulfhydrase or L-cysteine desulfidase
+CYSTA	0.658533	-1000.0	1000.0	Cysteine transaminase
+MCPST2	0.658533	-1000.0	1000.0	3-mercaptopyruvate sulfurtransferase
+FAE	0.036137	-1000.0	1000.0	Fae: H4MPT hydro-lyase
+GLUPRT	0.012643	-1000.0	1000.0	PurF: Glutamine phosphoribosyldiphosphate amidotransferase, Amidophosp
+PPRGL	0.012643	0.0	1000.0	PurD: Phosphoribosylamine---glycine ligase
+GART	0.012643	0.0	1000.0	Phosphoribosylglycinamide formyltransferase, GAR transformylase-T
+PRFGS	0.012643	0.0	1000.0	PurSLQ: Phosphoribosylformylglycinamidine synthase, (sum)
+PRAIS	0.012643	0.0	1000.0	PurM: Phosphoribosylaminoimidazole synthase
+AIRC2	0.012578	0.0	1000.0	PurE: Phosphoribosylaminoimidazole carboxylase (synthase rxn)
+AIRC3	0.012578	0.0	1000.0	PurE: Phosphoribosylaminoimidazole carboxylase (mutase rxn)
+PRASCSi	0.012578	0.0	1000.0	PurC: Phosphoribosylaminoimidazolesuccinocarboxamide synthase
+ADSL2r	0.012578	-1000.0	1000.0	PurB: Adenylosuccinate lyase
+AICART2	0.024583	0.0	1000.0	PurP: 5-formaminoimidazole-4-carboxamide-1-beta-D-ribofuranosyl 5'-mon
+IMPC	0.024583	0.0	1000.0	PurO: IMP cyclohydrolase
+IMPD	0.007162	-1000.0	1000.0	guaB: IMP dehydrogenase
+GMPS2	0.007162	0.0	1000.0	guaAA: GMP synthase [glutamine-hydrolyzing] subunit A
+NTD7	-0.000263	-1000.0	1000.0	SurE: 5'-nucleotidase (AMP)
+GK1	0.007300	0.0	1000.0	Guanylate kinase (GMP:ATP)
+HXPRT	-0.017421	-1000.0	1000.0	hpt: Hypoxanthine phosphoribosyltransferase (Hypoxanthine)
+ADD	-0.017421	-1000.0	1000.0	Ade: Adenine deaminase
+ADPT	0.017421	-1000.0	1000.0	Adenine phosphoribosyltransferase
+ADK1	0.160127	0.0	1000.0	AdkA: Adenylate kinase
+NDPK1	0.007613	0.0	1000.0	Ndk: Nucleoside-diphosphate kinase (ATP:GDP)
+ARTRADP	0.000855	0.0	1000.0	Anaerobic ribonucleoside-triphosphate reductase (dadp)
+PFL2	-0.000750	-1000.0	1000.0	Pfl: Pyruvate formate lyase w/ SAM (sum)
+ARTRGDP	0.000838	0.0	1000.0	Anaerobic ribonucleoside-triphosphate reductase (dgdp)
+ASPCT	0.010888	-1000.0	1000.0	PyrBI: Aspartate carbamoyltransferase
+DHORTS	0.010888	-1000.0	1000.0	PyrC: Dihydroorotase
+DHORD72	0.010888	-1000.0	1000.0	PyrDK: Dihydroorotate dehydrogenase
+ORPT	0.010888	-1000.0	1000.0	PyrE: Orotate phosphoribosyltransferase
+OMPDC	0.010888	0.0	1000.0	PyrF: Orotidine-5'-phosphate decarboxylase
+UMPK	0.010888	0.0	1000.0	PyrH: Uridylate kinase
+NDPK2	0.045211	0.0	1000.0	Ndk: Nucleoside-diphosphate kinase (ATP:UDP)
+DCTPD2	-0.004364	-1000.0	1000.0	Dcd: deoxycytidine triphosphate deaminase, CTP aminohydrolase
+NDPK3	0.002829	0.0	1000.0	Ndk: Nucleoside-diphosphate kinase (ATP:CDP)
+CYTK1	0.000455	0.0	1000.0	Cmk: Cytidylate kinase (CMP)
+ARTRUTP	0.001693	0.0	1000.0	Anaerobic ribonucleoside-triphosphate reductase (dutp)
+DCTPD	-0.000838	-1000.0	1000.0	Dcd: deoxycytidine triphosphate deaminase, dCTP aminohydrolase
+DUTPDP	0.000855	-1000.0	1000.0	Dut: deoxyuridine 5'-triphosphate nucleotidohydrolase, DUTP diphosphat
+NDPK4	0.000855	0.0	1000.0	Ndk: Nucleoside-diphosphate kinase (ATP:dTDP)
+TMDS2	0.000855	-1000.0	1000.0	ThyA/TSase: Thymidylate synthase
+DTMPK	0.000855	0.0	1000.0	Tmk: DTMP kinase
+F420SR	-0.000154	-1000.0	1000.0	Fsr: F420H2-dependent sulfite reductase
+F4NPR	1.099461	-1000.0	1000.0	Fno: F420H2-dependent NADP reductase
+ACACT1r	0.021801	-1000.0	1000.0	AACT: Acetyl-CoA C-acetyltransferase/Acetyl-CoA thiolase
+HMGCOAS	0.021801	-1000.0	1000.0	HMGS: Hydroxymethylglutaryl CoA synthase
+HMGCOAR	0.021801	-1000.0	1000.0	HmgA/HMGR: Hydroxymethylglutaryl CoA reductase
+MEVK1	0.021801	0.0	1000.0	Mvk: Mevalonate kinase atp
+PMD	0.021801	0.0	1000.0	PMD: phosphomevalonate decarboxylase or Diphosphomevalonate decarboxyl
+IPK	0.021801	0.0	1000.0	IPK: Isopentenyl phosphate kinase
+IPDDI	0.005450	-1000.0	1000.0	IDI2: Isopentenyl-diphosphate D-isomerase
+DMATT	0.005450	0.0	1000.0	IdsA: Dimethylallyltranstransferase
+GRTT	0.005450	0.0	1000.0	IdsA: Geranyltranstransferase
+FRTT	0.005450	0.0	1000.0	IdsA: Farnesyltranstransferase
+G1PDH	0.002726	0.0	1000.0	EgsA: Glycerol-1-phosphate dehydrogenase (NADH)
+GGGPS	0.002725	0.0	1000.0	Geranylgeranylglycerly diphosphate (GGGP) synthase
+DGGGPS	0.002725	0.0	1000.0	di-0-Geranylgeranylglycerly diphosphate (DGGGP) synthase
+CDGGGS	0.002725	-1000.0	1000.0	CarS: CDP archeol synthase (unsaturated)
+CDGGGSAT	0.000324	0.0	1000.0	Archaetidylserine (AS) synthase
+ATSH2	0.000050	-1000.0	1000.0	Archaetidylserine (AS) reduction, saturated archaetidylserine
+AtdenS	0.000275	0.0	1000.0	Asd: archaetidylserine decarboxylase, unsaturated archaetidylethanolam
+AtdensS	0.000275	-1000.0	1000.0	archaetidylethanolamine reduction, (saturated archaetidylethanolamine 
+CDGGIPT3	0.000102	0.0	1000.0	archaetidylinositol (AIP) biosynthesis (unsat)
+AIS	0.000102	-1000.0	1000.0	unsaturated archaetidylinositol phosphate phosphatase, AI biosynthesis
+ATIH2	0.000102	-1000.0	1000.0	archaetidylinositol reduction, (saturated archaetidylinositol biosynth
+CDGGGPP3	0.000000	-1000.0	1000.0	archaetidylglycerol (AG) (phosphate) synthase
+DGGPGP	0.000000	-1000.0	1000.0	unsaturated archaetidylglycerol phosphate phosphatase, AG biosynthesis
+ATGH2	0.000000	-1000.0	1000.0	archaetidylglycerol (AG) reduction, saturated archaetidylglycerol
+SATARFr	0.002299	-1000.0	1000.0	Digeranylgeranylglycerophospholipid reductase (DGGR): saturation of CD
+ARS	0.002299	-1000.0	1000.0	de-phosphorylation and removal CDP of saturated CDP-Archaeol, core arc
+MGAS	0.001588	-1000.0	1000.0	monoglucosylarchaeol (MGA) synthase
+DGAS	0.000886	-1000.0	1000.0	Diglucosylarchaeol (DGA) synthase
+DOGAS	0.000117	-1000.0	1000.0	Deoxyglucosylarchaeol synthase (invented)
+FUDPDGLC	0.000117	-1000.0	1000.0	fake udp-deoxyglycosyl biosynthesis
+CARS	0.000079	-1000.0	1000.0	Caldarchaeol synthesis
+GCARS	0.000066	-1000.0	1000.0	alpha-D-glucosylcaldarchaeol (G-GDGT) synthesis
+2GCARS	0.000062	-1000.0	1000.0	Gentiobiosyl-caldarchaeol (2G-GDGT) synthesis
+PECARS	0.000103	-1000.0	1000.0	(saturated) sn-Caldarchaeo-1-phosphoethanolamine (PE-GDGT) synthesis
+2PECARS	0.000014	-1000.0	1000.0	2x sn-Caldarchaeo-1-phosphoethanolamine (PE PE-GDGT) synthesis
+PICARS	0.000042	-1000.0	1000.0	saturated archaetidylinositol and archaeol, PI-GDGT synthesis
+2GPICARS	0.000053	-1000.0	1000.0	saturated archaetidylinositol and Diglucosylarchaeol (DGA) synthesis
+GPECARS	0.000038	-1000.0	1000.0	monoglucosylarchaeol (MGA) and saturated archaetidylethanolamine (PE) 
+2GPECARS	0.000057	-1000.0	1000.0	Diglucosylarchaeol (DGA) and saturated archaetidylethanolamine (PE) sy
+PYDXS	0.000089	0.0	1000.0	pdxT and pdxS: Pyridoxal 5-phosphate synthase (vitamin B6)
+GF6PTA	0.031731	-1000.0	1000.0	GlmS: Glutamine-fructose-6-phosphate transaminase
+PGAMT	0.031731	-1000.0	1000.0	GlmM: Phosphoglucosamine mutase
+G1PACT	0.031731	-1000.0	1000.0	GlmU: Glucosamine-1-phosphate N-acetyltransferase (bifunctional)
+UAGDP	0.031731	-1000.0	1000.0	GlmU: UDP-N-acetylglucosamine diphosphorylase (bifunctional)
+OAAS	-0.000189	-1000.0	1000.0	spontaneous iminoaspartate to oxaloacetate
+QULNS	0.000189	0.0	1000.0	NadA: Quinolinate synthase
+NNDPR	0.000189	-1000.0	1000.0	NadC: Nicotinate-nucleotide diphosphorylase (carboxylating)
+NNATr	0.000175	0.0	1000.0	NadD: Nicotinate-nucleotide adenylyltransferase
+NADS1	0.000175	0.0	1000.0	NadE: NAD synthase (nh3)
+NADK	0.000059	0.0	1000.0	NadK: NAD kinase (ATP)
+TRDR	0.658533	-1000.0	1000.0	Thioredoxin reductase (NADPH)
+UAG4Ei	0.015865	-1000.0	1000.0	UDP N acetylglucosamine 4 epimerase
+ACGALS	0.015865	-1000.0	1000.0	N-ACETYL-D-acetylgalactosamine synthesis (epimerase and hydrolysis)
+ACALTROS	0.015865	-1000.0	1000.0	N-acetylaltrosaminuronic acid synthesis  (just intermediate)
+NACTALS	0.015865	-1000.0	1000.0	N-Acetyltalosaminuronic acid from N-acetylaltrosaminuronic (N-ACETYL-D
+UACNACS	0.015865	-1000.0	1000.0	binding of the UDP-N-acetyl-D-glucosamine and N-Acetyltalosaminuronic 
+PSMNS	0.007933	0.0	1000.0	Pseudomurein biosynthesis (sum) glucosamine only
+ThiC	0.000051	-1000.0	1000.0	ThiC: 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis
+PMPK	0.000051	0.0	1000.0	ThiD: Phosphomethylpyrimidine kinase, 4-amino-2-methyl-5-diphosphometh
+AHZS	0.000051	-1000.0	1000.0	Thi4: sulfide-dependent adenosine diphosphate thiazole synthase
+4MPETZS	0.000051	-1000.0	1000.0	4-methyl-5-(2-phosphooxyethyl)thiazole synthesis
+TMPPP	0.000051	-1000.0	1000.0	ThiN: Thiamine-phosphate diphosphorylase
+TMPK	0.000051	0.0	1000.0	ThiL: Thiamine-phosphate kinase
+NIabc	0.000192	0.0	1000.0	Ni2+ ABC transporter NikMNOQ (=CbiM1N1O1Q1)
+Coabc	0.000382	0.0	1000.0	Co2+ ABC transporter CbiM2N2O2Q2
+FE2abc	0.000413	0.0	1000.0	Fe2+ ABC transporter FeoAB (ATP)
+ZNabc	0.000332	0.0	1000.0	Zn2+ ABC transporter ZnuABC/ZupT import
+MGt5	0.000893	0.0	1000.0	Mg2+ transporter MgtE
+CA2abc	0.000542	0.0	1000.0	PacL: Ca2+ transporter (ATPase)
+TrkAH	0.000555	-1000.0	1000.0	K+ transporter TrkAH
+MOBDabc	0.000161	0.0	1000.0	MoO2 minus 4 ABC transporter ModA1B1C1
+WO4abc	0.000088	0.0	1000.0	WO2 minus 4 ABC transporter ModA2B2C2
+PIabc	0.024592	0.0	1000.0	HPO4 (2-) minus 4 ABC transport system PstABCS1S2/PhoU1U2
+CO2t	9.787844	-1000.0	1000.0	transport of CO2 into the cell
+CH4t	9.629898	-1000.0	1000.0	transport of CH4 out of the cell
+tH2	40.000000	-1000.0	1000.0	transport of H2 into the cell
+tBTN	0.000089	-1000.0	1000.0	BioY:symporter of biotin into the cell
+t2DGLC	0.000117	-1000.0	1000.0	transport of 2-deoxyglucose
+PROt4	0.023041	-1000.0	1000.0	PutP: Na+/Proline-L symporter
+NH3te	-0.048603	-1000.0	1000.0	Ammonia Transporter (often listed as NH4t)
+CYSt2r	1.000000	-1000.0	1000.0	L cysteine reversible transport via proton symport
+H2Ot	-20.012407	-1000.0	1000.0	H2O transport via diffusion
+H2St1	0.975217	-1000.0	1000.0	H2s transport (diffusion)
+COt	0.069126	-1000.0	1000.0	CO transporter via diffusion
+PACt2r	0.021203	-1000.0	1000.0	phenylacetate transport in via proton symporter
+HPACt2r	0.016893	-1000.0	1000.0	Hydroxyphenylacetate transport in via proton symporter
+IND3ACt2r	0.005265	-1000.0	1000.0	Indole-3-acetate transport via proton symport
+5AOPt2	0.000495	-1000.0	1000.0	5 Aminolevulinate transport in via proton symport
+4ABZt2r	0.000028	-1000.0	1000.0	4-Aminobenzoate transport via symport
+NCAMt	0.000051	-1000.0	1000.0	Transport of ncam_c (nicotinamide), Diffusion
+UREAt	0.000285	-1000.0	1000.0	Urea transport via facilitate diffusion
+NACt	0.000014	-1000.0	1000.0	Nicotinic acid transport (diffusion)
+GCALDt	0.000028	-1000.0	1000.0	Glycoaldehydye (ir)reversible transport
+DHGLYt	0.000144	-1000.0	1000.0	Transport of dhgly (Dehydroglycine), diffusion
+ACALDt	0.000014	-1000.0	1000.0	Acetaldehyde (ir)reversible transport
+DAD5t	-0.000317	-1000.0	1000.0	transport of dad_5_e
+PROTEIN_DH	0.062527	0.0	1000.0	protein synthesis biomass rxn (DH)
+DNA_DH	0.001042	0.0	1000.0	dna synthesis biomass rxn (DH)
+RNA_DH	0.006340	0.0	1000.0	rna synthesis biomass rxn (DH)
+SMP_DH	0.000782	0.0	1000.0	smp synthesis biomass rxn (DH)
+LIPID_DH	0.002258	0.0	1000.0	lipid synthesis biomass rxn (DH)
+CELLWALL_DH	0.013895	0.0	1000.0	cell wall synthesis biomass rxn (DH)
+BIOMASS_DH	0.086844	0.0	1000.0	sum biomass rxn (DH)
+BIOMASSt_DH	0.086844	0.0	1000.0	biomass transport (DH)
+EX_dhgly_e	0.000144	0.0	1000.0	dhgly_e Exchange Reaction
+EX_acald_e	0.000014	-0.1	1000.0	acald_e Exchange Reaction
+EX_nac_e	0.000014	-0.1	1000.0	nac_e Exchange Reaction
+EX_gcald_e	0.000028	-0.1	1000.0	gcald_e Exchange Reaction
+EX_urea_e	0.000285	0.0	1000.0	urea_e Exchange Reaction
+EX_biomass_e	0.086844	0.0	1000.0	biomass_e Exchange Reaction
+EX_ncam_e	0.000051	-0.1	1000.0	ncam_e Exchange Reaction
+EX_co2_e	-9.787844	-100.0	1000.0	co2_e Exchange Reaction
+EX_ch4_e	9.629898	0.0	1000.0	ch4_e Exchange Reaction
+EX_h2_e	-40.000000	-40.0	1000.0	h2_e Exchange Reaction
+EX_ni2_e	-0.000192	-10.0	1000.0	ni2_e Exchange Reaction
+EX_cobalt2_e	-0.000382	-10.0	1000.0	cobalt2_e Exchange Reaction
+EX_fe2_e	-0.000413	-10.0	1000.0	fe2_e Exchange Reaction
+EX_zn2_e	-0.000332	-10.0	1000.0	zn2_e Exchange Reaction
+EX_mg2_e	-0.000893	-100.0	1000.0	mg2_e Exchange Reaction
+EX_ca2_e	-0.000542	-100.0	1000.0	ca2_e Exchange Reaction
+EX_k_e	-0.000555	-100.0	1000.0	k_e Exchange Reaction
+EX_mobd_e	-0.000161	-10.0	1000.0	mobd_e Exchange Reaction
+EX_tungs_e	-0.000088	-10.0	1000.0	tungs_e Exchange Reaction
+EX_pi_e	-0.024592	-100.0	1000.0	pi_e Exchange Reaction
+EX_h_e	0.970145	-1000.0	1000.0	h_e Exchange Reaction
+EX_btn_e	-0.000089	-0.1	1000.0	btn_e Exchange Reaction
+EX_2dglc_e	-0.000117	-0.1	1000.0	2dglc_e Exchange Reaction
+EX_cys__L_e	-1.000000	-1.0	1000.0	cys__L_e Exchange Reaction
+EX_h2o_e	20.012407	-1000.0	1000.0	h2o_e Exchange Reaction
+EX_nh3_e	0.048603	-100.0	1000.0	nh3_e Exchange Reaction
+EX_5aop_e	-0.000495	-0.1	1000.0	5aop_e Exchange Reaction
+EX_co_e	-0.069126	-0.1	1000.0	co_e Exchange Reaction
+EX_h2s_e	0.975217	-20.0	1000.0	h2s_e Exchange Reaction
+EX_pac_e	-0.021203	-0.1	1000.0	pac_e Exchange Reaction
+EX_4hphac_e	-0.016893	-0.1	1000.0	4hphac_e Exchange Reaction
+EX_ind3ac_e	-0.005265	-0.1	1000.0	ind3ac_e Exchange Reaction
+EX_4abz_e	-0.000028	-0.1	1000.0	4abz_e Exchange Reaction
+EX_pro__L_e	-0.023041	-0.1	1000.0	pro__L_e Exchange Reaction
+EX_dad_5_e	-0.000317	-0.1	1000.0	dad_5_e Exchange Reaction

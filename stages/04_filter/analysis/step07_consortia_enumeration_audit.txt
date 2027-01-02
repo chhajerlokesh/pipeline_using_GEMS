@@ -1,0 +1,16 @@
+Stage 4 — Step 4.7 Candidate Consortium Enumeration Audit (v2 — 109-DOI)
+=======================================================================
+Timestamp (UTC):            2026-12-31T07:37:07Z
+Pool_A (6 ox x 8 meth):     2652 consortia (size 2=48, 3=288, 4=916, 5=1400)
+  - Oxidisers (6):          dpr,gme,gsu,sat,sfu,swo
+  - Methanogens (8):        mac,mba,mbg,mcj,mfi,mhu,mma,mvc
+  - Full M1-M5 (5/5):       1073
+  - Strict KEEP-only (4x7): 742 (full M1-M5: 191)
+  - Plan B (mac, mba):      123
+  - mmp+mcj salinity clash: 0 (eliminated; was 344 in v1)
+  - mac+mcj salinity note:  167 (2-4 g/L NaCl window)
+Pool_B (1 ox x 3 meth):     7 consortia (exact match PDF p. 10: 7)
+  - Full M1-M5 (5/5):       0
+Total v2 frozen list:       2659 consortia (vs v1=7171, delta=-4512)
+PDF math check (10x9):      12495 == 12,495 PASS
+OVERALL STATUS: PASS (v2 VERIFIED)

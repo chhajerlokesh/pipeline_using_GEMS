@@ -1,0 +1,361 @@
+reaction_id	flux_mmol_gDW_h	lb	ub	name
+rxn00001_c0	0.181717	0.0	1000.0	diphosphate phosphohydrolase
+rxn00029_c0	0.001463	0.0	1000.0	5-aminolevulinate hydro-lyase (adding 5-aminolevulinate and cyclizing;
+rxn00060_c0	0.000366	0.0	1000.0	porphobilinogen:(4-[2-carboxyethyl]-3-[carboxymethyl]pyrrol-2-yl)methy
+rxn00077_c0	0.000027	0.0	1000.0	ATP:NAD+ 2'-phosphotransferase
+rxn00097_c0	0.326745	-1000.0	1000.0	ATP:AMP phosphotransferase
+rxn00102_c0	-0.275184	-1000.0	1000.0	carbonate hydro-lyase (carbon-dioxide-forming)
+rxn00103_c0	0.206874	0.0	1000.0	formate:NADP+ oxidoreductase
+rxn00104_c0	-0.000256	-1000.0	1000.0	polyphosphate kinase
+rxn00117_c0	0.022406	-1000.0	1000.0	ATP:UDP phosphotransferase
+rxn00119_c0	0.021552	-1000.0	1000.0	ATP:UMP phosphotransferase
+rxn00126_c0	0.005195	0.0	1000.0	ATP:L-methionine S-adenosyltransferase
+rxn00138_c0	0.000153	0.0	1000.0	deamido-NAD+:ammonia ligase (AMP-forming)
+rxn00139_c0	0.005195	0.0	1000.0	AMP:diphosphate phospho-D-ribosyltransferase
+rxn00141_c0	0.002270	-1000.0	1000.0	S-Adenosyl-L-homocysteine hydrolase
+rxn00147_c0	0.179899	0.0	1000.0	ATP:pyruvate,water phosphotransferase
+rxn00172_c0	8.004036	-1000.0	1000.0	Acetate:CoA ligase (ADP-forming)
+rxn00173_c0	-0.010277	-1000.0	1000.0	acetyl-CoA:phosphate acetyltransferase
+rxn00178_c0	0.025067	-1000.0	1000.0	Acetyl-CoA:acetyl-CoA C-acetyltransferase
+rxn00182_c0	-0.172506	-1000.0	1000.0	L-glutamate:NAD+ oxidoreductase (deaminating)
+rxn00187_c0	0.093011	0.0	1000.0	L-Glutamate:ammonia ligase (ADP-forming)
+rxn00202_c0	-0.000027	-1000.0	1000.0	acetyl-CoA:2-oxoglutarate C-acetyltransferase (thioester-hydrolysing, 
+rxn00237_c0	0.038141	-1000.0	1000.0	ATP:GDP phosphotransferase
+rxn00250_c0	0.204985	0.0	1000.0	Pyruvate:carbon-dioxide ligase (ADP-forming)
+rxn00256_c0	0.063867	0.0	1000.0	acetyl-CoA:oxaloacetate C-acetyltransferase (thioester-hydrolysing)
+rxn00272_c0	0.000005	0.0	1000.0	L-Alanine:glyoxylate aminotransferase
+rxn00293_c0	0.000855	-1000.0	1000.0	UTP:N-acetyl-alpha-D-glucosamine-1-phosphate uridylyltransferase
+rxn00337_c0	0.024458	-1000.0	1000.0	ATP:L-aspartate 4-phosphotransferase
+rxn00340_c0	0.011939	0.0	1000.0	L-aspartate:ammonia ligase (AMP-forming)
+rxn00346_c0	0.000011	0.0	1000.0	L-aspartate 1-carboxy-lyase (beta-alanine-forming)
+rxn00364_c0	0.003133	0.0	1000.0	ATP:CMP phosphotransferase
+rxn00405_c0	0.001943	0.0	1000.0	L-arginine carboxy-lyase (agmatine-forming)
+rxn00409_c0	0.003133	-1000.0	1000.0	ATP:CDP phosphotransferase
+rxn00410_c0	0.010035	0.0	1000.0	UTP:ammonia ligase (ADP-forming)
+rxn00459_c0	-0.159345	-1000.0	1000.0	2-phospho-D-glycerate hydro-lyase (phosphoenolpyruvate-forming)
+rxn00506_c0	0.003182	0.0	1000.0	Acetaldehyde:NAD+ oxidoreductase
+rxn00527_c0	-0.008938	-1000.0	1000.0	L-tyrosine:2-oxoglutarate aminotransferase
+rxn00555_c0	0.000855	-1000.0	1000.0	L-glutamine:D-fructose-6-phosphate isomerase (deaminating)
+rxn00558_c0	-0.002060	-1000.0	1000.0	D-glucose-6-phosphate aldose-ketose-isomerase
+rxn00566_c0	0.994253	0.0	1000.0	L-Cysteine hydrogen-sulfide-lyase (deaminating; pyruvate-forming)
+rxn00692_c0	0.015107	-1000.0	1000.0	5,10-Methylenetetrahydrofolate:glycine hydroxymethyltransferase
+rxn00693_c0	0.011406	0.0	1000.0	5-Methyltetrahydrofolate:L-homocysteine S-methyltransferase
+rxn00704_c0	-0.000351	-1000.0	1000.0	alpha-D-Glucose 1-phosphate 1,6-phosphomutase
+rxn00710_c0	0.021552	0.0	1000.0	orotidine-5'-phosphate carboxy-lyase (UMP-forming)
+rxn00735_c0	0.023055	0.0	1000.0	(2R,3S)-3-methylmalate:NAD+ oxidoreductase
+rxn00747_c0	0.079576	-1000.0	1000.0	D-glyceraldehyde-3-phosphate aldose-ketose-isomerase
+rxn00770_c0	0.067723	0.0	1000.0	ATP:D-ribose-5-phosphate diphosphotransferase
+rxn00777_c0	-0.065453	-1000.0	1000.0	D-ribose-5-phosphate aldose-ketose-isomerase
+rxn00778_c0	0.002270	-1000.0	1000.0	D-Ribose 1,5-phosphomutase
+rxn00781_c0	-0.158220	-1000.0	1000.0	D-glyceraldehyde-3-phosphate:NAD+ oxidoreductase (phosphorylating)
+rxn00789_c0	0.006596	0.0	1000.0	1-(5-phospho-D-ribosyl)-ATP:diphosphate phospho-alpha-D-ribosyl-transf
+rxn00790_c0	0.031395	0.0	1000.0	5-phosphoribosylamine:diphosphate phospho-alpha-D-ribosyltransferase (
+rxn00800_c0	0.021131	-1000.0	1000.0	N6-(1,2-dicarboxyethyl)AMP AMP-lyase (fumarate-forming)
+rxn00802_c0	0.017509	-1000.0	1000.0	2-(Nomega-L-arginino)succinate arginine-lyase (fumarate-forming)
+rxn00806_c0	-0.027967	-1000.0	1000.0	L-Leucine:2-oxoglutarate aminotransferase
+rxn00830_c0	0.004273	-1000.0	1000.0	Isopentenyl-diphosphate delta3-delta2-isomerase
+rxn00838_c0	0.021131	0.0	1000.0	IMP:L-aspartate ligase (GDP-forming)
+rxn00859_c0	0.006596	0.0	1000.0	L-Histidinol:NAD+ oxidoreductase
+rxn00902_c0	0.027967	0.0	1000.0	acetyl-CoA:3-methyl-2-oxobutanoate C-acetyltransferase (thioester-hydr
+rxn00903_c0	-0.024768	-1000.0	1000.0	L-Valine:2-oxoglutarate aminotransferase
+rxn00916_c0	0.016604	0.0	1000.0	Xanthosine-5'-phosphate:ammonia ligase (AMP-forming)
+rxn00979_c0	0.001293	-1000.0	1000.0	glycolaldehyde:NAD+ oxidoreductase
+rxn01018_c0	0.021552	-1000.0	1000.0	carbamoyl-phosphate:L-aspartate carbamoyltransferase
+rxn01019_c0	0.017509	0.0	1000.0	Carbamoyl-phosphate:L-ornithine carbamoyltransferase
+rxn01069_c0	0.015323	-1000.0	1000.0	O-phospho-L-homoserine phosphate-lyase (adding water;L-threonine-formi
+rxn01100_c0	0.158220	-1000.0	1000.0	ATP:3-phospho-D-glycerate 1-phosphotransferase
+rxn01101_c0	0.001124	-1000.0	1000.0	3-Phospho-D-glycerate:NAD+ 2-oxidoreductase
+rxn01106_c0	0.159345	-1000.0	1000.0	2-Phospho-D-glycerate 2,3-phosphomutase
+rxn01138_c0	0.002270	-1000.0	1000.0	Adenosine:phosphate alpha-D-ribosyltransferase
+rxn01213_c0	0.004273	-1000.0	1000.0	GPPSYN-RXN
+rxn01231_c0	0.001124	0.0	1000.0	3-Sulfo-L-alanine carboxy-lyase (taurine-forming)
+rxn01255_c0	0.010277	0.0	1000.0	5-O-(1-Carboxyvinyl)-3-phosphoshikimate phosphate-lyase (chorismate-fo
+rxn01256_c0	0.008984	0.0	1000.0	Chorismate pyruvatemutase
+rxn01257_c0	0.000005	-1000.0	1000.0	chorismate:L-glutamine aminotransferase
+rxn01268_c0	0.008984	0.0	1000.0	Prephenate:NAD+ oxidoreductase(decarboxylating)
+rxn01300_c0	0.015323	0.0	1000.0	ATP:L-homoserine O-phosphotransferase
+rxn01301_c0	0.015323	0.0	1000.0	L-Homoserine:NAD+ oxidoreductase
+rxn01361_c0	0.021552	0.0	1000.0	(S)-dihydroorotate:NAD+ oxidoreductase
+rxn01362_c0	0.021552	0.0	1000.0	Orotidine-5'-phosphate:diphosphate phospho-alpha-D-ribosyl-transferase
+rxn01419_c0	0.000027	0.0	1000.0	(1R,2S)-1-hydroxybutane-1,2,4-tricarboxylate:NAD+ oxidoreductase (deca
+rxn01434_c0	0.017509	0.0	1000.0	L-Citrulline:L-aspartate ligase (AMP-forming)
+rxn01454_c0	0.025067	0.0	1000.0	acetyl-CoA:acetoacetyl-CoA C-acetyltransferase (thioester-hydrolysing,
+rxn01465_c0	-0.021552	-1000.0	1000.0	(S)-dihydroorotate amidohydrolase
+rxn01466_c0	0.004273	0.0	1000.0	Geranyl-diphosphate:isopentenyl-diphosphate geranyltrans-transferase
+rxn01485_c0	-0.000855	-1000.0	1000.0	D-Glucosamine 1-phosphate 1,6-phosphomutase
+rxn01486_c0	0.004273	0.0	1000.0	trans,trans-Farnesyl-diphosphate:isopentenyl-diphosphate farnesyltrans
+rxn01501_c0	0.025067	0.0	1000.0	(R)-Mevalonate:NADP+ oxidoreductase (CoA acylating)
+rxn01512_c0	0.002283	-1000.0	1000.0	ATP:dTDP phosphotransferase
+rxn01513_c0	0.002283	-1000.0	1000.0	ATP:dTMP phosphotransferase
+rxn01517_c0	-0.002283	-1000.0	1000.0	ATP:dUMP phosphotransferase
+rxn01575_c0	-0.021767	-1000.0	1000.0	L-Isoleucine:2-oxoglutarate aminotransferase
+rxn01607_c0	0.025067	0.0	1000.0	ATP:(R)-mevalonate 5-phosphotransferase
+rxn01629_c0	-0.002925	-1000.0	1000.0	(S)-4-Amino-5-oxopentanoate 4,5-aminomutase
+rxn01636_c0	0.017509	0.0	1000.0	N2-Acetyl-L-ornithine:L-glutamate N-acetyltransferase
+rxn01637_c0	-0.017509	-1000.0	1000.0	N2-Acetyl-L-ornithine:2-oxoglutarate aminotransferase
+rxn01643_c0	-0.024458	-1000.0	1000.0	L-Aspartate-4-semialdehyde:NADP+ oxidoreductase (phosphorylating)
+rxn01678_c0	-0.002283	-1000.0	1000.0	ATP:dUDP phosphotransferase
+rxn01739_c0	0.010277	0.0	1000.0	ATP:shikimate 3-phosphotransferase
+rxn01740_c0	-0.010277	-1000.0	1000.0	Shikimate:NADP+ 3-oxidoreductase
+rxn01917_c0	0.017509	-1000.0	1000.0	ATP:N-acetyl-L-glutamate 5-phosphotransferase
+rxn02155_c0	0.000153	-1000.0	1000.0	ATP:nicotinamide-nucleotide adenylyltransferase
+rxn02160_c0	0.006596	0.0	1000.0	L-Histidinol-phosphate phosphohydrolase
+rxn02175_c0	0.000011	-1000.0	1000.0	ATP:pantetheine-4'-phosphate adenylyltransferase
+rxn02213_c0	0.010277	0.0	1000.0	3-Dehydroquinate hydro-lyase
+rxn02264_c0	0.000366	-1000.0	1000.0	Hydroxymethylbilane hydro-lyase(cyclizing)
+rxn02287_c0	0.000366	-1000.0	1000.0	S-adenosyl-L-methionine:uroporphyrin-III C-methyltransferase
+rxn02320_c0	-0.006596	-1000.0	1000.0	5-Amino-2-oxopentanoate:2-oxoglutarate aminotransferase
+rxn02341_c0	0.000011	0.0	1000.0	N-[(R)-4'-Phosphopantothenoyl]-L-cysteine carboxy-lyase
+rxn02402_c0	0.000153	0.0	1000.0	Nicotinate-nucleotide:pyrophosphate phosphoribosyltransferase (carboxy
+rxn02430_c0	-0.003864	-1000.0	1000.0	R03388
+rxn02431_c0	-0.086963	-1000.0	1000.0	Formylmethanofuran:5,6,7,8-tetrahydromethanopterin 5-formyltransferase
+rxn02465_c0	-0.017509	-1000.0	1000.0	N-acetyl-L-glutamate-5-semialdehyde:NADP+ 5-oxidoreductase (phosphryla
+rxn02466_c0	0.000027	-1000.0	1000.0	2-Hydroxybutane-1,2,4-tricarboxylate hydro-lyase
+rxn02473_c0	0.006596	0.0	1000.0	D-erythro-1-(Imidazol-4-yl)glycerol 3-phosphate hydro-lyase
+rxn02476_c0	0.010277	-1000.0	1000.0	Phosphoenolpyruvate:3-phosphoshikimate 5-O-(1-carboxyvinyl)-transferas
+rxn02480_c0	0.086963	-1000.0	1000.0	5,10-Methenyltetrahydromethanopterin 10-hydrolase (decyclizing)
+rxn02749_c0	0.023055	-1000.0	1000.0	(R)-2-Methylmalate hydro-lyase
+rxn02751_c0	0.023055	-1000.0	1000.0	R03898
+rxn02774_c0	0.000109	0.0	1000.0	S-Adenosyl-L-methionine:uroporphyrin-III C-methyltransferase
+rxn02834_c0	0.006596	0.0	1000.0	Phosphoribosyl-ATP pyrophosphohydrolase
+rxn02835_c0	0.006596	-1000.0	1000.0	1-(5-phospho-D-ribosyl)-AMP 1,6-hydrolase
+rxn02895_c0	0.031395	0.0	1000.0	5-Phospho-D-ribosylamine:glycine ligase (ADP-forming)
+rxn02914_c0	-0.001124	-1000.0	1000.0	3-Phosphoserine:2-oxoglutarate aminotransferase
+rxn02937_c0	0.031395	0.0	1000.0	2-(Formamido)-N1-(5-phosphoribosyl)acetamidine cyclo-ligase (ADP-formi
+rxn02988_c0	0.000153	0.0	1000.0	glycerone phosphate:iminosuccinate alkyltransferase (cyclizing)
+rxn03034_c0	-0.000027	-1000.0	1000.0	Homoisocitrate hydro-lyase
+rxn03079_c0	0.007294	-1000.0	1000.0	5,10-Methylenetetrahydromethanopterin:coenzyme-F420 oxidoreductase
+rxn03084_c0	0.031395	0.0	1000.0	5'-Phosphoribosylformylglycinamide:L-glutamine amido-ligase (ADP-formi
+rxn03085_c0	0.007294	-1000.0	1000.0	5,10-Methylenetetrahydromethanopterin:coenzyme-F420 oxidoreductase
+rxn03127_c0	8.259061	0.0	1000.0	2-(Methylthio)ethanesulfonate:N-(7-thioheptanoyl)-3-O-phosphothreonine
+rxn03135_c0	-0.006596	-1000.0	1000.0	R04558
+rxn03136_c0	0.031138	-1000.0	1000.0	1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole AMP-l
+rxn03147_c0	0.031138	0.0	1000.0	1-(5-Phosphoribosyl)-5-amino-4-carboxyimidazole:L-aspartate ligase (AD
+rxn03167_c0	0.001293	0.0	1000.0	2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl) dihydropteridine 
+rxn03175_c0	0.006596	-1000.0	1000.0	N-(5'-Phospho-D-ribosylformimino)-5-amino-1- (5''-phospho-D-ribosyl)-4
+rxn03437_c0	0.021767	0.0	1000.0	(R)-2,3-Dihydroxy-3-methylpentanoate hydro-lyase
+rxn03535_c0	0.000256	-1000.0	1000.0	ATP:cob(I)yrinic acid-a,c-diamide Cobeta-adenosyltransferase
+rxn03540_c0	0.000256	0.0	1000.0	R05225
+rxn03638_c0	0.000855	0.0	1000.0	Acetyl-CoA:D-glucosamine-1-phosphate N-acetyltransferase
+rxn03643_c0	-0.065453	-1000.0	1000.0	D-arabino-hex-3-ulose-6-phosphate formaldehyde-lyase (D-ribulose-5-pho
+rxn04045_c0	0.000256	0.0	1000.0	Cobaltochelatase
+rxn04047_c0	0.000256	-1000.0	1000.0	R05809
+rxn04048_c0	0.000256	0.0	1000.0	cobalt-precorrin-4 methyltransferase
+rxn04050_c0	0.000256	-1000.0	1000.0	R05812
+rxn04051_c0	0.000256	-1000.0	1000.0	R05813
+rxn04052_c0	0.000256	0.0	1000.0	R05814
+rxn04385_c0	0.000256	0.0	1000.0	L-threonine-O-3-phosphate carboxy-lyase
+rxn04783_c0	0.031395	0.0	1000.0	glycinamide ribonucleotide transformylase
+rxn04784_c0	0.037734	0.0	1000.0	5-formaminoimidazole-4-carboxamide-1-beta-D-ribofuranosyl 5'-monophosp
+rxn04952_c0	-0.161535	-1000.0	1000.0	L-aspartate:NAD+ oxidoreductase (deaminating)
+rxn05109_c0	0.023055	0.0	1000.0	R07399
+rxn05119_c0	0.000153	0.0	1000.0	L-aspartate:NAD+ oxidoreductase (deaminating)
+rxn05151_c0	0.026054	0.0	1000.0	ATP phosphohydrolase (polar-amino-acid-importing)
+rxn05165_c0	0.012961	0.0	1000.0	nonpolar-amino-acid-transporting ATPase
+rxn05174_c0	0.000109	0.0	1000.0	nickel transport via ABC system
+rxn05237_c0	1.000000	0.0	1000.0	ATP phosphohydrolase (polar-amino-acid-importing)
+rxn05289_c0	0.001124	0.0	1000.0	NADPH:oxidized-thioredoxin oxidoreductase
+rxn05466_c0	-0.509993	-1000.0	1000.0	TRANS-RXN-173.ce
+rxn05559_c0	0.000046	0.0	1000.0	formate transport in via proton symport
+rxn05938_c0	-0.437479	-1000.0	1000.0	pyruvate ferredoxin oxidoreductase
+rxn05940_c0	0.001288	0.0	1000.0	2-oxobutanoate:ferredoxin 2-oxidoreductase (CoA-propionylating)
+rxn06149_c0	-0.011406	-1000.0	1000.0	5-Methyltetrahydrofolate:Corrinoid Co-methyltransferase
+rxn06294_c0	-0.230183	-1000.0	1000.0	Formylmethanofuran:(acceptor) oxidoreductase
+rxn06591_c0	0.002925	0.0	1000.0	L-glutamate-semialdehyde: NADP+ oxidoreductase(L-glutamyl-tRNA(Glu)-fo
+rxn06696_c0	-0.079668	-1000.0	1000.0	hydrogen:N5,N10-methenyltetraydromethanopterin oxidoreductase
+rxn06937_c0	0.002925	0.0	1000.0	L-glutamate:tRNA(Glu) ligase (AMP-forming)
+rxn06979_c0	0.000256	0.0	1000.0	cobyrinate:L-glutamine amido-ligase (ADP-forming)
+rxn07189_c0	8.263172	-1000.0	1000.0	carbon-monoxide,water:ferredoxin oxidoreductase
+rxn07456_c0	0.039061	0.0	1000.0	R07641
+rxn08043_c0	0.021767	0.0	1000.0	pyruvate:2-oxobutanoate acetaldehydetransferase (decarboxylating)
+rxn08062_c0	8.000000	-1000.0	1000.0	Na+/Acetate symport (periplasm)
+rxn08094_c0	0.000003	0.0	1000.0	2-Oxoglutarate dehydrogenase complex
+rxn08173_c0	12.441101	0.0	1000.0	F(1)-ATPase
+rxn08764_c0	0.021767	-1000.0	1000.0	ketol-acid reductoisomerase (2-Acetolactate)
+rxn10442_c0	0.000997	-1000.0	1000.0	archaetidylinositol hydrogenase
+rxn10456_c0	0.001139	0.0	1000.0	CDP-2,3-di-O-geranylgeranyl-sn-glycerol synthase
+rxn10466_c0	0.000001	0.0	1000.0	coenzyme F390 synthetase (ATP)
+rxn10467_c0	0.000001	0.0	1000.0	coenzyme F390 synthetase (GTP)
+rxn10468_c0	0.000027	-1000.0	1000.0	R213-RXN.c
+rxn10469_c0	0.000027	-1000.0	1000.0	R217-RXN.c
+rxn10486_c0	0.001994	0.0	1000.0	2-O-(3'-hydroxy)geranyl-3-O-geranyl-sn-glycerol synthase
+rxn10506_c0	0.000046	0.0	1000.0	2,5-diamino-6-ribitylamino-4(3H)-pyrimidinone 5'-phosphate deaminase
+rxn10525_c0	0.000046	0.0	1000.0	gamma-F420-0:gamma-L-glutamate ligase
+rxn10526_c0	0.000046	0.0	1000.0	gamma-F420-1:gamma-L-glutamate ligase
+rxn10532_c0	0.003133	0.0	1000.0	geranylgeranylglyceryl phosphate synthase
+rxn10543_c0	0.001288	0.0	1000.0	tetrahydromethanopterin:alpha-L-glutamate ligase (ADP-forming)
+rxn10582_c0	0.000256	0.0	1000.0	Nicotinate-nucleotide 5-hydroxybenzimidazole phosphoribosyltransferase
+rxn10595_c0	0.000027	-1000.0	1000.0	R212-RXN.c
+rxn10596_c0	0.000027	-1000.0	1000.0	R216-RXN.c
+rxn10609_c0	0.000256	0.0	1000.0	threonine-phosphate synthase
+rxn10951_c0	0.002412	0.0	1000.0	PDH2
+rxn11245_c0	0.027967	0.0	1000.0	RXN-13158.c
+rxn11268_c0	0.031302	0.0	1000.0	phosphate ABC transporter permease protein
+rxn11650_c0	0.000128	-1000.0	1000.0	cob(II)yrinic acid-a,c-diamide:FMN oxidoreductase
+rxn11938_c0	0.317146	0.0	1000.0	Formylmethanofuran:(NAD) oxidoreductase
+rxn12080_c0	0.011406	-1000.0	1000.0	acetyl-CoA:corrinoid protein O-acetyltransferase
+rxn12193_c0	0.027967	-1000.0	1000.0	3-isopropylmalate dehydratase
+rxn12512_c0	0.000011	0.0	1000.0	(R)-4'-Phosphopantothenate:L-cysteine ligase
+rxn13772_c0	0.023073	0.0	1000.0	anhydromevalonate phosphate decarboxylase
+rxn15021_c0	0.052746	0.0	1000.0	pyruvate:pyruvate acetaldehydetransferase (decarboxylating)
+rxn15056_c0	0.063867	0.0	1000.0	Isocitrate:NAD+ oxidoreductase (decarboxylating)
+rxn15116_c0	-0.078645	-1000.0	1000.0	beta-D-fructose-1,6-bisphosphate D-glyceraldehyde-3-phosphate-lyase (g
+rxn15171_c0	0.063867	-1000.0	1000.0	citrate hydroxymutase
+rxn15466_c0	-0.052746	-1000.0	1000.0	(R)-2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase (isomerizing)
+rxn15467_c0	0.052746	0.0	1000.0	(R)-2,3-Dihydroxy-3-methylbutanoate hydro-lyase
+rxn15961_c0	8.259061	0.0	1000.0	hydrogen:2-(2,3-dihydropentaprenyloxy)phenazine oxidoreductase
+rxn15962_c0	8.251766	0.0	1000.0	carbon monoxide dehydrogenase/acetyl-CoA synthase (CODH/ACS)
+rxn15964_c0	0.096833	0.0	1000.0	5,10-methylenetetrahydromethanopterin:glycine hydroxymethyltransferase
+rxn16218_c0	0.000011	0.0	1000.0	(R)-4-phosphopantoate:beta-alanine ligase (AMP-forming)
+rxn16233_c0	0.000046	0.0	1000.0	4-hydroxyphenylpyruvate:5-amino-6-(D-ribitylamino)uracil 4-hydroxybenz
+rxn16234_c0	0.000046	-1000.0	1000.0	GTP:2-phospho-L-lactate guanylyltransferase
+rxn16235_c0	0.000046	0.0	1000.0	(2S)-lactyl-2-diphospho-5'-guanosine:7,8-didemethyl-8-hydroxy-5-deazar
+rxn16371_c0	0.001124	0.0	1000.0	sulfite:O-phospho-L-serine sulfotransferase (phosphate-hydrolysing, L-
+rxn20839_c0	0.023073	-1000.0	1000.0	isopentenyl phosphate kinase
+rxn27362_c0	-0.000046	-1000.0	1000.0	oxalate formate antiporter
+rxn33927_c0	0.001709	0.0	1000.0	myo-Inositol Synthesis
+rxn39250_c0	0.002925	0.0	1000.0	5-deoxyadenosine phosphorylase
+rxn39251_c0	0.002925	-1000.0	1000.0	S-methyl-5-thioribose-1-phosphate isomerase
+rxn41427_c0	0.009135	0.0	1000.0	L-aspartate semialdehyde sulfurtransferase
+rxn42137_c0	0.001288	0.0	1000.0	beta-ribofuranosylaminobenzene-5'-phosphate synthase
+rxn44776_c0	0.000109	0.0	1000.0	sirohydrochlorin nickelchelatase
+rxn46006_c0	0.000256	0.0	1000.0	adenosylcobinamide-GDP ribazoletransferase
+rxn46441_c0	0.000109	0.0	1000.0	Ni-sirohydrochlorin a,c-diamide reductive cyclase
+rxn46469_c0	0.001288	0.0	1000.0	4-(beta-D-ribofuranosyl)-N-succinylaminobenzene 5'-phosphate lyase
+rxn47116_c0	0.000109	0.0	1000.0	coenzyme F430 synthetase
+rxn48136_c0	0.000109	0.0	1000.0	Ni-sirohydrochlorin a,c-diamide synthase
+rxn48494_c0	0.000256	0.0	1000.0	adenosylcobalamin/?-ribazole phosphatase
+rxn90013_c0	0.002283	0.0	1000.0	Anaerobic Adenosine desoxribonucleotide-triphosphate reductase
+rxn90014_c0	0.001483	0.0	1000.0	Anaerobic Cytosine desoxribonucleotide-triphosphate reductase
+rxn90015_c0	0.001483	0.0	1000.0	Anaerobic Guanine desoxribonucleotide-triphosphate reductase
+rxn90016_c0	0.002283	0.0	1000.0	Anaerobic Uridine desoxribonucleotide-triphosphate reductase
+rxn90052_c0	8.259061	0.0	1000.0	sodium-pumping CH3-THSPT:HS-CoM methyltransferase
+rxn90057_c0	8.179393	-1000.0	1000.0	ferredoxin hydrogenase (chemiosmosis)
+rxn90058_c0	8.259061	-1000.0	1000.0	Coenzyme B:coenzyme M:methanophenazine oxidoreductase (chemiosmosis)
+rxn90070_c0	0.281940	0.0	1000.0	formate dehydrogenase (ferredoxin)
+rxn90109_c0	0.023073	0.0	1000.0	phosphomevalonate dehydratase
+rxn90143_c0	0.000011	0.0	1000.0	GTP-dependent dephospho-CoA kinase
+rxn05467_c0	-8.716326	-1000.0	1000.0	CO2 transporter via diffusion
+rxn05667_c0	-0.001943	-1000.0	1000.0	TRANS-RXN4LZ-7041.ce
+rxn08461_c0	0.065442	-1000.0	1000.0	formaldehyde transport via diffusion (extracellular to periplasm)
+rxn08689_c0	0.985118	-1000.0	1000.0	h2s transport (periplasm)
+rxn10471_c0	-8.259061	-1000.0	1000.0	Methane Transport
+EX_cpd00009_e0	-0.119198	-100.0	1000.0	Phosphate-e0 Exchange
+EX_cpd00039_e0	-0.026054	-0.1	1000.0	L-Lysine-e0 Exchange
+EX_cpd00129_e0	-0.012961	-0.1	1000.0	L-Proline-e0 Exchange
+EX_cpd00149_e0	-0.000256	-10.0	1000.0	Co2+-e0 Exchange
+EX_cpd00244_e0	-0.000109	-10.0	1000.0	Ni2+-e0 Exchange
+EX_cpd00067_e0	-7.504575	-1000.0	1000.0	H+-e0 Exchange
+EX_cpd00084_e0	-1.000000	-1.0	1000.0	L-Cysteine-e0 Exchange
+EX_cpd00013_e0	0.509993	-100.0	1000.0	NH3-e0 Exchange
+EX_cpd00029_e0	-8.000000	-8.0	1000.0	Acetate-e0 Exchange
+EX_cpd00012_e0	0.031302	0.0	1000.0	PPi-e0 Exchange
+EX_cpd00054_e0	-0.100000	-0.1	1000.0	L-Serine-e0 Exchange
+EX_cpd00180_e0	0.000046	0.0	1000.0	Oxalate-e0 Exchange
+EX_cpd00011_e0	8.716326	-100.0	1000.0	CO2-e0 Exchange
+EX_cpd00073_e0	0.001943	0.0	1000.0	Urea-e0 Exchange
+EX_cpd00055_e0	0.065442	0.0	1000.0	Formaldehyde-e0 Exchange
+EX_cpd00239_e0	0.985118	-20.0	1000.0	H2S-e0 Exchange
+EX_cpd01024_e0	8.259061	0.0	1000.0	Methane-e0 Exchange
+bio1	0.058176	0.0	1000.0	Archaeal biomass reaction
+EX_cpd00048_e0	-0.001124	-0.1	1000.0	Sulfate Exchange
+EX_cpd00065_e0	-0.004386	-0.1	1000.0	L-Tryptophan Exchange
+EX_cpd00066_e0	-0.014181	-0.1	1000.0	L-Phenylalanine Exchange
+EX_cpd11416_c0	0.058176	0.0	1000.0	EX cpd11416 c0
+rxn00015_c0	0.000256	-1000.0	1000.0	putrescine:putrescine 4-aminobutyltransferase (ammonia-forming)
+rxn00239_c0	0.016906	-1000.0	1000.0	ATP:GMP phosphotransferase
+rxn00282_c0	-0.020417	-1000.0	1000.0	L-alanine:oxaloacetate aminotransferase
+rxn00299_c0	0.001293	0.0	1000.0	GTP 7,8-8,9-dihydrolase
+rxn00300_c0	0.000046	0.0	1000.0	GTP 7,8-8,9-dihydrolase (diphosphate-forming)
+rxn00324_c0	0.001293	-1000.0	1000.0	glycolate:NADP+ oxidoreductase
+rxn00379_c0	0.001124	-1000.0	1000.0	ATP:sulfate adenylyltransferase
+rxn00499_c0	-0.000046	-1000.0	1000.0	(S)-Lactate:NAD+ oxidoreductase
+rxn00548_c0	0.010277	0.0	1000.0	D-fructose-6-phosphate D-erythrose-4-phosphate-lyase (adding phosphate
+rxn00611_c0	0.003703	0.0	1000.0	sn-Glycerol-3-phosphate:NAD+ 2-oxidoreductase
+rxn00684_c0	-0.000005	-1000.0	1000.0	5,6,7,8-tetrahydrofolate:NAD+ oxidoreductase
+rxn00832_c0	-0.037734	-1000.0	1000.0	IMP 1,2-hydrolase (decyclizing)
+rxn00834_c0	0.016604	-1000.0	1000.0	IMP:NAD+ oxidoreductase
+rxn00858_c0	0.001943	0.0	1000.0	Agmatine amidinohydrolase
+rxn00905_c0	0.000011	0.0	1000.0	2-dehydropantoate formaldehyde-lyase (3-methyl-2-oxobutanoate-forming)
+rxn00966_c0	0.001288	0.0	1000.0	chorismate pyruvate-lyase (4-hydroxybenzoate-forming)
+rxn01265_c0	0.000256	0.0	1000.0	Nicotinate D-ribonucleotide:diphosphate phosphoribosyltransferase
+rxn01332_c0	0.010277	0.0	1000.0	Phosphoenolpyruvate:D-erythrose-4-phosphate C-(1-carboxyvinyl)transfer
+rxn01603_c0	0.000005	0.0	1000.0	7,8-dihydropteroate:L-glutamate ligase (ADP-forming)
+rxn01790_c0	-0.000011	-1000.0	1000.0	(R)-Pantoate:NADP+ 2-oxidoreductase
+rxn02200_c0	0.000005	0.0	1000.0	2-amino-4-hydroxy-6-hydroxymethyl-7,8-dihydropteridine:4-aminobenzoate
+rxn02212_c0	0.010277	0.0	1000.0	2-Dehydro-3-deoxy-D-arabino-heptonate 7-phosphate phosphate-lyase (cyc
+rxn02322_c0	0.001994	-1000.0	1000.0	ATP:(R)-5-phosphomevalonate phosphotransferase
+rxn02504_c0	0.001293	0.0	1000.0	2-amino-4-hydroxy-6-(D-erythro-1,2,3-trihydroxypropyl)-7,8-dihydropter
+rxn03537_c0	0.000256	-1000.0	1000.0	R05222
+rxn03644_c0	-0.065453	-1000.0	1000.0	D-arabino-hex-3-ulose-6-phosphate isomerase
+rxn03841_c0	0.000005	0.0	1000.0	4-amino-4-deoxychorismate pyruvate-lyase
+rxn03924_c0	0.001124	-1000.0	1000.0	taurine:pyruvate aminotransferase
+rxn04046_c0	0.000256	0.0	1000.0	Cobalt-precorrin-2 C(20)-methyltransferase
+rxn04049_c0	0.000256	-1000.0	1000.0	R05811
+rxn04384_c0	0.000256	0.0	1000.0	adenosylcobyric acid:(R)-1-aminopropan-2-yl phosphate ligase
+rxn05039_c0	0.000046	0.0	1000.0	R07280
+rxn05153_c0	0.001124	0.0	1000.0	sulfate-transporting ATPase
+rxn05229_c0	0.031138	0.0	1000.0	NCAIR synthetase and NCAIR mutase
+rxn05256_c0	0.001124	0.0	1000.0	AMP,sulfite:thioredoxin-disulfide oxidoreductase(adenosine-5'-phosphos
+rxn05306_c0	0.014181	-1000.0	1000.0	TRANS-RXNBWI-115637.ce.maizeexp.PHE_PHE
+rxn05561_c0	-0.071066	-1000.0	1000.0	Transport of dicarboxylates, extracellular
+rxn05663_c0	0.004386	-1000.0	1000.0	TRANS-RXNBWI-115637.ce.maizeexp.TRP_TRP
+rxn05740_c0	0.000070	0.0	1000.0	1,4-alpha-glucan-branching enzyme
+rxn10424_c0	0.000027	-1000.0	1000.0	7-mercaptoheptanoate synthase
+rxn10425_c0	0.000027	0.0	1000.0	R08323
+rxn10430_c0	0.000855	0.0	1000.0	archaeatidylinositol N-acetylglucosaminyltransferase
+rxn10431_c0	0.000855	0.0	1000.0	N-acetylglucosaminylarchaeatidylinositol deacetylase
+rxn10435_c0	0.000027	0.0	1000.0	alpha-ketopimelate:CoA ligase
+rxn10437_c0	0.000027	0.0	1000.0	alpha-ketosubmerate decarboxylase
+rxn10440_c0	0.000037	0.0	1000.0	archaetidylserine decarboxylase
+rxn10441_c0	0.000037	-1000.0	1000.0	archaetidylglycerol hydrogenase
+rxn10444_c0	0.000106	-1000.0	1000.0	archaetidylserine hydrogenase
+rxn10454_c0	0.000037	0.0	1000.0	CDP-alcohol phosphatidyltransferase (glycerol 1-phosphate)
+rxn10455_c0	0.000533	0.0	1000.0	CDP-alcohol phosphatidyltransferase (glycerol 1-phosphate) (hydroxy)
+rxn10457_c0	0.001994	0.0	1000.0	CDP-2-O-(3'-hydroxy)geranyl-3-O-geranyl-sn-glycerol synthase
+rxn10458_c0	0.000106	0.0	1000.0	CDP-2,3-di-O-geranylgeranyl-sn-glyceroserine O-archaetidyltransferase
+rxn10459_c0	0.000749	0.0	1000.0	CDP-2-O-(3'-hydroxy)geranyl-3-O-geranyl-sn-glyceroserine O-archaetidyl
+rxn10460_c0	0.000997	0.0	1000.0	CDP-digeranyl-sn-glycero-myo-inositol 3-phosphatidyltransferase
+rxn10461_c0	0.000712	0.0	1000.0	CDP-digeranyl-sn-glycero-myo-inositol 3-phosphatidyltransferase (3' hy
+rxn10475_c0	0.000027	0.0	1000.0	R08217
+rxn10479_c0	0.001124	0.0	1000.0	coenzyme M synthase
+rxn10485_c0	0.001139	0.0	1000.0	digeranylgeranylglyceryl phosphate synthase
+rxn10487_c0	0.000037	0.0	1000.0	digeranyl-sn-glycerol-1-phospho-3'-sn-glycerol phosphatase
+rxn10488_c0	0.000533	0.0	1000.0	digeranyl-sn-glycerol-1-phospho-3'-sn-glycerol phosphatase (hydroxy)
+rxn10498_c0	0.001994	0.0	1000.0	dimethylallyltranstransferase (3-hydroxy)
+rxn10503_c0	0.001994	0.0	1000.0	diphosphomevalonate decarboxylase 2
+rxn10504_c0	0.000046	-1000.0	1000.0	2,5-diamino-6-(5-phospho-D-ribitylamino)pyrimidin-4(3H)-one:NAD+ 1'-ox
+rxn10523_c0	0.001994	0.0	1000.0	farnesyltranstransferase (3-hyroxy)
+rxn10538_c0	0.001994	0.0	1000.0	geranyltranstransferase (3-hydroxy)
+rxn10553_c0	0.000142	0.0	1000.0	hydroxyarchaetidylserine decarboxylase
+rxn10554_c0	0.000533	-1000.0	1000.0	hydroxyarchaetidylglycerol hydrogenase
+rxn10555_c0	0.000712	-1000.0	1000.0	hydroxyarchaetidylinositol hydrogenase
+rxn10556_c0	0.000749	-1000.0	1000.0	hydroxyarchaetidylserine hydrogenase
+rxn10598_c0	0.001124	-1000.0	1000.0	sulfoethylcysteine synthase
+rxn10603_c0	0.001124	0.0	1000.0	R232-RXN.c
+rxn10610_c0	0.000027	0.0	1000.0	threo-iso(homo)2citrate dehydrogenase
+rxn10611_c0	0.000027	0.0	1000.0	threo-iso(homo)3citrate dehydrogenase
+rxn11007_c0	0.002283	-1000.0	1000.0	TMDSf
+rxn11858_c0	0.000027	0.0	1000.0	R08331
+rxn15093_c0	0.001288	0.0	1000.0	propanoyl-CoA:glyoxylate C-propanoyltransferase (thioester-hydrolysing
+rxn16217_c0	0.000011	0.0	1000.0	ATP:(R)-pantoate 4-phosphotransferase
+rxn33589_c0	0.078645	0.0	1000.0	Fructose-bisphosphatase
+rxn39252_c0	0.002925	-1000.0	1000.0	5-deoxyribulose-1-phosphate aldolase
+rxn41668_c0	0.000256	0.0	1000.0	5-hydroxybenzimidazole synthase
+rxn42782_c0	0.001288	0.0	1000.0	RXN-10014
+rxn44185_c0	0.001288	0.0	1000.0	6-hydroxymethyl-7,8-dihydropterin 7,9-dimethyltransferase
+rxn44206_c0	0.001288	0.0	1000.0	4-(beta-D-ribofuranosyl)hydroxybenzene 5'-phosphate ligase
+rxn45543_c0	0.001288	0.0	1000.0	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase
+rxn45700_c0	0.001288	0.0	1000.0	[1-(2-amino-7-methyl-4-oxo-7,8-dihydro-3H-pteridin-6-yl)]ethyl-4-(beta
+rxn46822_c0	0.001288	0.0	1000.0	7,8-dihydropterin-6-yl-methyl-4-(?-D-ribofuranosyl)aminobenzene 5'-pho
+rxn90047_c0	0.000046	0.0	1000.0	L-lactate kinase
+rxn90048_c0	0.001288	0.0	1000.0	[1-(2-amino-7-methyl-4-oxo-7,8-dihydro-3H-pteridin-6-yl)]ethyl-(4-amin
+rxn90049_c0	0.001288	0.0	1000.0	[1-(2-amino-7-methyl-4-oxo-7,8-dihydro-3H-pteridin-6-yl)]ethyl-(4-amin
+rxn90050_c0	0.001288	0.0	1000.0	[1-(2-amino-7-methyl-4-oxo-7,8-dihydro-3H-pteridin-6-yl)]ethyl-(4-amin
+rxn90051_c0	0.000070	0.0	1000.0	
+EX_cpd00106_e0	0.071066	0.0	1000.0	Fumarate-e0 Exchange
+rxn00908_c0	0.017390	0.0	1000.0	glycine synthase
+rxn05210_c0	4.259061	-1000.0	1000.0	phosphate Na+ symporter
+rxn05312_c0	-4.139863	-1000.0	1000.0	Inorganic phosphate transporter
+rxn08240_c0	-0.000256	-1000.0	1000.0	cobalt (Co+2) transport out via proton antiport (periplasm)
+rxn05307_c0	0.100000	-1000.0	1000.0	TRANS-RXNBWI-115637.ce.maizeexp.SER_SER

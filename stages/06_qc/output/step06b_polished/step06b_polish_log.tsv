@@ -1,0 +1,12 @@
+strain_code	action	target	old	new	reason
+gme	REWIRE_DIET_OMCYT	DIET_e_export	nadh_c --> 2.0 e_diet_e + h_c + nad_c	2.0 omchr_e --> 2.0 e_diet_e + 2.0 omcho_e	Routes through real OmcB/OmcZ + PpcA + NADH17pp/CYTMQOR3pp PMF chain (dQ=0.0)
+gsu	BLOCK_ETOH_IMPORT	rxn08428_c0	(-1000.0, 1000.0)	(0.0, 1000.0)	Block ethanol diffusion import (PCA cannot use ethanol, Stage 4.5); export preserved
+gsu	BLOCK_ETOH_IMPORT	rxn08427_c0	(0.0, 1000.0)	(0.0, 0.0)	Block ethanol proton-symport import (PCA cannot use ethanol, Stage 4.5)
+mac	BACKFILL_MIRIAM_SBO	all_mets_rxns_genes	0 annotations	met_miriam=656/716,rxn_miriam=648/827,sbo=2288	Exact-ID local BiGG/API MIRIAM + standard SBO terms (zero stoichiometry/bound edits)
+mba	BACKFILL_MIRIAM_SBO	all_mets_rxns_genes	0 annotations	met_miriam=667/719,rxn_miriam=644/818,sbo=2287	Exact-ID local BiGG/API MIRIAM + standard SBO terms (zero stoichiometry/bound edits)
+mcj	BLOCK_FOR_IMPORT	rxn05559_c0	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0 (-1000.0, 1000.0)	cpd00047_c0 + cpd00067_c0 --> cpd00047_e0 + cpd00067_e0 (0.0, 1000.0)	Prevents formate->CH4 bypass in non-formate methanogen
+mma	BLOCK_FOR_IMPORT	rxn05559_c0	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0 (-1000.0, 1000.0)	cpd00047_c0 + cpd00067_c0 --> cpd00047_e0 + cpd00067_e0 (0.0, 1000.0)	Prevents formate->CH4 bypass in non-formate methanogen
+mthr	BLOCK_FOR_IMPORT	rxn05559_c0	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0 (-1000.0, 1000.0)	cpd00047_c0 + cpd00067_c0 --> cpd00047_e0 + cpd00067_e0 (0.0, 1000.0)	Prevents formate->CH4 bypass in non-formate methanogen
+mthr	DELETE_GAPFILL_RXN	rxn06696_c0	cpd02655_c0 + cpd11640_c0 --> cpd00067_c0 + cpd02679_c0 (0.0, 0.0) gpr=''	REMOVED	Unannotated (gpr='') disabled Hmd that MEMOTE close_boundaries_sensibly() turned back on -> MNXM3 passed!
+mvc	BLOCK_FOR_IMPORT	rxn05559_c0	cpd00047_e0 + cpd00067_e0 <=> cpd00047_c0 + cpd00067_c0 (-1000.0, 1000.0)	cpd00047_c0 + cpd00067_c0 --> cpd00047_e0 + cpd00067_e0 (0.0, 1000.0)	Prevents formate->CH4 bypass in non-formate methanogen
+swo	SET_DEFAULT_SYNTROPH_MEDIUM	EX_cpd00211_e0,EX_cpd00048_e0	but=(0.0, 1000.0),so4=(-10.0, 1000.0)	but=(-0.708,1000),so4=(-0.1,1000),glc=(0,1000)	Stage 7.1 workbook butyrate default (restores MEMOTE bio1>0 w/o fake glucose; mu=0 when H2/for sink closed!)

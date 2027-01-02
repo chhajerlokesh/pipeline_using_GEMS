@@ -1,0 +1,19 @@
+temp_pool	rxn_id	reaction	dG_prime_0_kJ_mol	dG_feasibility_rule	pH2_0.1Pa	pH2_1Pa	pH2_5Pa	pH2_10Pa	pH2_50Pa	pH2_100Pa	pH2_1000Pa	pH2_10000Pa
+Pool_A_35C	M1_Prop_to_H2	Propionate + 2 H2O -> Acetate + CO2 + 3 H2	+135.48	pH2 < 8.25 Pa	-33.91	-16.22	-3.85	+1.48	+13.85	+19.18	+36.88	+54.58
+Pool_A_35C	M2_But_to_H2	Butyrate + 2 H2O -> 2 Acetate + 2 H2	+84.54	pH2 < 59.32 Pa	-32.72	-20.92	-12.67	-9.12	-0.88	+2.68	+14.47	+26.27
+Pool_A_35C	M3_EtOH_to_H2	Ethanol + H2O -> Acetate + 2 H2	+41.34	pH2 < 19239.37 Pa	-62.35	-50.55	-42.30	-38.75	-30.50	-26.95	-15.15	-3.35
+Pool_A_35C	SAOB_Ac_to_H2	Acetate + 2 H2O -> 2 CO2 + 4 H2	+185.87	pH2 < 4.85 Pa	-39.77	-16.17	+0.32	+7.43	+23.92	+31.02	+54.62	+78.22
+Pool_A_35C	M4_H2_CO2_CH4	4 H2 + CO2 -> CH4 + 2 H2O	-195.10	pH2 > 0.39 Pa	+14.05	-9.55	-26.04	-33.14	-49.64	-56.74	-80.34	-103.94
+Pool_A_35C	M4f_For_to_CH4	4 Formate + 4 H+ -> CH4 + 3 CO2 + 2 H2O	-104.90	YES (H2-indep)	-64.17	-64.17	-64.17	-64.17	-64.17	-64.17	-64.17	-64.17
+Pool_A_35C	M5_Ac_to_CH4	Acetate + H+ -> CH4 + CO2	-9.22	YES (H2-indep)	-25.72	-25.72	-25.72	-25.72	-25.72	-25.72	-25.72	-25.72
+Pool_A_35C	H2_CO2_to_For	H2 + CO2 -> Formate	-22.55	pH2 > 206.48 Pa	+19.56	+13.66	+9.53	+7.76	+3.63	+1.86	-4.04	-9.94
+Pool_A_35C	M1_Prop_to_For	Propionate + 2 H2O + 2 CO2 -> Acetate + 3 Formate	+67.83	NO	+24.75	+24.75	+24.75	+24.75	+24.75	+24.75	+24.75	+24.75
+Pool_B_55C	M1_Prop_to_H2	Propionate + 2 H2O -> Acetate + CO2 + 3 H2	+135.48	pH2 < 26.65 Pa	-45.72	-26.87	-13.70	-8.02	+5.15	+10.82	+29.67	+48.52
+Pool_B_55C	M2_But_to_H2	Butyrate + 2 H2O -> 2 Acetate + 2 H2	+81.71	pH2 < 300.91 Pa	-43.71	-31.14	-22.36	-18.58	-9.79	-6.01	+6.55	+19.12
+Pool_B_55C	M3_EtOH_to_H2	Ethanol + H2O -> Acetate + 2 H2	+38.51	pH2 < 58360.41 Pa	-72.45	-59.88	-51.10	-47.32	-38.54	-34.76	-22.19	-9.63
+Pool_B_55C	SAOB_Ac_to_H2	Acetate + 2 H2O -> 2 CO2 + 4 H2	+188.70	pH2 < 12.46 Pa	-52.66	-27.53	-9.97	-2.40	+15.16	+22.73	+47.86	+72.99
+Pool_B_55C	M4_H2_CO2_CH4	4 H2 + CO2 -> CH4 + 2 H2O	-195.10	pH2 > 1.39 Pa	+28.71	+3.58	-13.99	-21.55	-39.12	-46.68	-71.81	-96.94
+Pool_B_55C	M4f_For_to_CH4	4 Formate + 4 H+ -> CH4 + 3 CO2 + 2 H2O	-93.56	YES (H2-indep)	-50.20	-50.20	-50.20	-50.20	-50.20	-50.20	-50.20	-50.20
+Pool_B_55C	M5_Ac_to_CH4	Acetate + H+ -> CH4 + CO2	-6.39	YES (H2-indep)	-23.96	-23.96	-23.96	-23.96	-23.96	-23.96	-23.96	-23.96
+Pool_B_55C	H2_CO2_to_For	H2 + CO2 -> Formate	-25.38	pH2 > 137.97 Pa	+19.73	+13.44	+9.05	+7.16	+2.77	+0.88	-5.40	-11.69
+Pool_B_55C	M1_Prop_to_For	Propionate + 2 H2O + 2 CO2 -> Acetate + 3 Formate	+59.32	NO	+13.46	+13.46	+13.46	+13.46	+13.46	+13.46	+13.46	+13.46

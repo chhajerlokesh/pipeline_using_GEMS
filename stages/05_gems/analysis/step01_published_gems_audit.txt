@@ -1,0 +1,15 @@
+Stage 5 — Step 5.1 Published GEM Retrieval Audit
+================================================
+Timestamp (UTC):            2026-12-31T10:11:52Z
+Active Pool A+B strains:    18
+Published GEMs evaluated:   12 candidate SBML files
+Selected primary GEMs:      7 (gme,gsu,mac,mba,mhu,mth,sfu)
+  - Bacteria (3):           gme (iAF987), gsu (iRM588), sfu (iSfu648)
+  - Archaea (4):            mac (iMB745), mba (iMG746*), mhu (iMhu428), mth (iMTD22IC)
+  (* mba iMG746 is str. Fusaro vs local str. MS — caveat recorded)
+Rejected duplicates/flawed: iJS747 (GSU* tags, not Gmet*), iVS941 (0 GPR genes)
+Queued for CarveMe+gapseq:  11 (dpr,mbg,mcj,metz,mfi,mma,mthr,mvc,pth,sat,swo)
+  - Bacteria (4):           dpr, pth, sat, swo
+  - Archaea (7):            mbg, mcj, metz, mfi, mma, mthr, mvc
+All selected models saved as SBML L3 FBC v2 and round-trip verified.
+OVERALL STATUS: PASS

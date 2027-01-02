@@ -1,0 +1,19 @@
+strain_code	pool	selected_source	has_carveme_sbml	has_gapseq_sbml	step55_status	note
+dpr	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (gramneg) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+gme	Pool_A	Published_iAF987_BiGG	NO	NO	PUBLISHED_GEM_PRIMARY_GAPSEQ_OPTIONAL_IF_SHORTLISTED	Curated literature GEM primary; optional gapseq 2.1.0 cross-check only if shortlisted in Stage 9
+gsu	Pool_A	CarveMe_gramneg	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (gramneg) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+mac	Pool_A	Published_iMB745_opencobra	NO	NO	PUBLISHED_GEM_PRIMARY_GAPSEQ_OPTIONAL_IF_SHORTLISTED	Curated literature GEM primary; optional gapseq 2.1.0 cross-check only if shortlisted in Stage 9
+mba	Pool_A	Published_iMG746_PhysiCelldFBA	NO	NO	PUBLISHED_GEM_PRIMARY_GAPSEQ_OPTIONAL_IF_SHORTLISTED	Curated literature GEM primary; optional gapseq 2.1.0 cross-check only if shortlisted in Stage 9
+mbg	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+mcj	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+metz	Pool_B	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+mfi	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+mhu	Pool_A	Published_iMhu428_Hamilton2015	NO	NO	PUBLISHED_GEM_PRIMARY_GAPSEQ_OPTIONAL_IF_SHORTLISTED	Curated literature GEM primary; optional gapseq 2.1.0 cross-check only if shortlisted in Stage 9
+mma	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+mth	Pool_B	Published_iMTD22IC_BioModels	NO	NO	PUBLISHED_GEM_PRIMARY_GAPSEQ_OPTIONAL_IF_SHORTLISTED	Curated literature GEM primary; optional gapseq 2.1.0 cross-check only if shortlisted in Stage 9
+mthr	Pool_B	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+mvc	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (archaea) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+pth	Pool_B	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (grampos) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+sat	Pool_A	CarveMe_gramneg	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (gramneg) and gapseq 2.1.0 built & scored before Stage 9 shortlist
+sfu	Pool_A	Published_iSfu648_Hamilton2015	NO	NO	PUBLISHED_GEM_PRIMARY_GAPSEQ_OPTIONAL_IF_SHORTLISTED	Curated literature GEM primary; optional gapseq 2.1.0 cross-check only if shortlisted in Stage 9
+swo	Pool_A	gapseq_2.1.0	YES	YES	DONE_EARLY_IN_STEPS_5_2_5_3	Both CarveMe (grampos) and gapseq 2.1.0 built & scored before Stage 9 shortlist

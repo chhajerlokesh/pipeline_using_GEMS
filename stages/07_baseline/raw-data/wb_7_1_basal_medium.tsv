@@ -1,0 +1,22 @@
+Category	Metabolite Name	BiGG Exchange ID	ModelSEED Exchange ID	KEGG ID	COBRApy Lower Bound (mmol/gDW/h)	COBRApy Upper Bound (mmol/gDW/h)	Role in Anaerobic GEMs	Step 7.4 Dropout?	Verified Source DOI(s)
+Anoxic Control	Oxygen (O2)	EX_o2_e	EX_cpd00007_e0	C00007	0	0	Strict anoxia enforced (zero O2 uptake)	No (Fixed 0)	10.1038/msb4100046; 10.1371/journal.pcbi.1003575
+Inorganic Base	Water (H2O)	EX_h2o_e	EX_cpd00001_e0	C00001	-1000	1000	Unconstrained solvent exchange	No	10.1038/msb4100046
+Inorganic Base	Proton (H+)	EX_h_e	EX_cpd00067_e0	C00067	-1000	1000	pH 7.0 proton balance & PMF coupling	No	10.1038/msb4100046; 10.1371/journal.pcbi.1003575
+Carbon / Buffer	CO2 / Bicarbonate	EX_co2_e	EX_cpd00011_e0	C00011	-100	1000	Electron acceptor for hydrogenotrophs & anaplerosis; unconstrained in iAF692	No	10.1038/msb4100046; 10.1371/journal.pcbi.1004364
+Nitrogen Source	Ammonium (NH4+)	EX_nh4_e	EX_cpd00013_e0	C00013	-100	1000	Primary inorganic nitrogen source	No	10.1038/msb4100046; 10.1128/aem.72.2.1558-1568.2006
+Phosphorus Source	Orthophosphate (Pi)	EX_pi_e	EX_cpd00009_e0	C00009	-100	1000	ATP synthesis & nucleic acid biosynthesis	No	10.1038/msb4100046
+Sulfur / Reductant	Hydrogen sulfide (H2S)	EX_h2s_e	EX_cpd00239_e0	C00283	-20	1000	Reduced sulfur source & redox poise (strictly no SO4 unless testing SRB acceptor)	No	10.1038/msb4100046; 10.1371/journal.pcbi.1004364
+Sulfur / Reductant	L-Cysteine (reducing agent)	EX_cys__L_e	EX_cpd00084_e0	C00097	-1	1000	Standard minimal-media supplement in iAF692 (set to 0 during Cys auxotrophy test)	Yes (Step 7.4)	10.1038/msb4100046
+Macro-Ion	Sodium (Na+)	EX_na1_e	EX_cpd00971_e0	C01330	-100	1000	Essential for methanogen Mtr Na+ pump & DIET (2-4 g/L NaCl optimal)	No	10.1038/msb4100046; 10.1016/j.wasman.2023.09.017
+Macro-Ion	Potassium (K+)	EX_k_e	EX_cpd00205_e0	C00238	-100	1000	Osmoregulation and intracellular ionic balance	No	10.1038/msb4100046
+Macro-Ion	Magnesium (Mg2+)	EX_mg2_e	EX_cpd00254_e0	C00305	-100	1000	ATP complexation and kinase cofactor	No	10.1038/msb4100046
+Macro-Ion	Calcium (Ca2+)	EX_ca2_e	EX_cpd00063_e0	C00076	-100	1000	Cell wall/granule stability and enzyme cofactor	No	10.1038/msb4100046
+Macro-Ion	Chloride (Cl-)	EX_cl_e	EX_cpd00099_e0	C00698	-100	1000	Charge balance counter-ion	No	10.1038/msb4100046
+Trace Metal	Iron (Fe2+)	EX_fe2_e	EX_cpd10515_e0	C14818	-10	1000	Essential for [FeFe]/[NiFe] hydrogenases, Fe-S clusters, and c-type cytochromes	No	10.1038/msb4100046; 10.1371/journal.pcbi.1003575
+Trace Metal	Nickel (Ni2+)	EX_ni2_e	EX_cpd00244_e0	C00291	-10	1000	Essential for F430 (Mcr), CODH/ACS, and [NiFe] hydrogenases	No	10.1038/msb4100046; 10.18174/139194
+Trace Metal	Cobalt (Co2+)	EX_cobalt2_e	EX_cpd00149_e0	C00175	-10	1000	Essential for corrinoid/cobalamin methyltransferases in methanogens	No	10.1038/msb4100046
+Trace Metal	Tungstate (WO4 2-)	EX_tungs_e	EX_cpd15574_e0	C06232	-10	1000	Critical for W-Se formate dehydrogenases (FDH1/2) in S. fumaroxidans & methanogens	No	10.18174/139194; 10.18174/157273
+Trace Metal	Molybdate (MoO4 2-)	EX_mobd_e	EX_cpd11574_e0	C06232	-10	1000	Required for Mo-dependent Fdh and formylmethanofuran dehydrogenase	No	10.18174/139194; 10.1007/s00203-008-0428-9
+Trace Metal	Selenite (SeO3 2-)	EX_sel_e	EX_cpd03396_e0	C05697	-10	1000	Required for selenocysteine-containing Fdh in S. fumaroxidans & S. wolfei	No	10.18174/139194; 10.1371/journal.pone.0056905
+Trace Metal	Zinc / Manganese / Copper	EX_zn2_e / EX_mn2_e / EX_cu2_e	EX_cpd00034_e0 / cpd00030 / cpd00058	C00038	-10	1000	Standard Balch/Wolin trace-element metal cofactors	No	10.1038/msb4100046
+Gas Sink / Product	Methane (CH4)	EX_ch4_e	EX_cpd01024_e0	C01438	0	1000	Primary methanogenic end product (secretion only, lb = 0)	No	10.1038/msb4100046

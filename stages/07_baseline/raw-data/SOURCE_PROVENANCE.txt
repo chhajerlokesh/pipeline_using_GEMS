@@ -1,0 +1,7 @@
+Source File: /Users/lokeshchhajer/.gemini/antigravity/brain/a359bfaf-c02d-461b-90f5-5848abd9a06b/.user_uploaded/media_1798742483131_5143cb04.xlsx
+Archived Copy: stages/07_baseline/raw-data/stage07_medium_bounds_auxotrophy_50doi.xlsx
+SHA-256: cd9be0bb3496c05aaadeed8487b1118c3b2649758aa620fa810c565a1497fe30
+Archived (UTC): 2027-01-01 (user upload, local 00:11 IST)
+Contents: 5 sheets, 50 verified peer-reviewed DOIs (basal anaerobic medium, organism uptake/NGAM/GAM bounds, 30-entry [31 split] auxotrophy dropout panel, obligate-syntrophy ground truth + 7.2-7.4 COBRApy config, verified DOIs).
+Extracted TSVs: wb_7_1_basal_medium.tsv, wb_7_1_uptake_ngam_bounds.tsv, wb_7_4_auxotrophy_panel.tsv, wb_7_5_syntrophy_ground_truth.tsv, wb_7_2_3_config.tsv, stage07_verified_sources_50_dois.tsv.
+Notes: Workbook lists 15 strains (14 active + excluded ckl); omits Pool B metz/mth and Pool A mvc (handled with documented defaults). Sheet 1 tungstate lists EX_cpd15574_e0 (mapped cleanly to actual SBML IDs EX_wo4_e / EX_tungs_e / EX_cpd01557_e0). Active GEMs remain Stage 6 Gate-1 step06_final_models/ (gsu/sat/sfu/mhu = gapseq 2.1.0, mba = iMG746, mac = iMB745).

@@ -1,0 +1,9 @@
+Stage 8 — Step 8.4 eQuilibrator 3.0 Exchange dG' Audit
+=====================================================
+Timestamp (UTC): 2026-12-31T20:12:28Z
+Conditions: pH=7.0, I=0.15 M, pMg=3.0, [For]=10 uM, pH2=5 Pa (35C) / 10 Pa (55C)
+Exchange rxns evaluated: 28 (14 rxns x 2 temps)
+Feasible at nominal AD (dG' < 0): 26/28
+Balanced DIET half-reactions added: 4 donors (Prop, But, EtOH, Ac) + 1 acceptor (CO2/CH4)
+328 K uncertainty: MOD-HIGH (+/-5-10 kJ/mol, missing dH0 in eq 0.6.0; RTlnQ & k_H exact)
+OVERALL STATUS: PASS

@@ -1,0 +1,28 @@
+strain_code	canonical_organism_name	domain	final_pool	final_role	verdict
+cgt	Corynebacterium glutamicum	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	EXCLUDED_TO_POOL_C
+ckl	Clostridium kluyveri	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+dpr	Desulfobulbus propionicus	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+dsy	Desulfitobacterium hafniense	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+gme	Geobacter metallireducens	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+gsu	Geobacter sulfurreducens	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+mac	Methanosarcina acetivorans	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mba	Methanosarcina barkeri	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mbg	Methanoculleus bourgensis	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mcj	Methanothrix soehngenii	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+metz	Methanothermobacter sp. MT-2	d__Archaea	Pool_B	METHANOGEN	INCLUDED_ACTIVE
+mfi	Methanobacterium formicicum	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mhu	Methanospirillum hungatei	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mma	Methanosarcina mazei	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mmp	Methanococcus maripaludis	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+mth	Methanothermobacter thermautotrophicus	d__Archaea	Pool_B	METHANOGEN	INCLUDED_ACTIVE
+mthr	Methanosarcina thermophila	d__Archaea	Pool_B	METHANOGEN	INCLUDED_ACTIVE
+mvc	Methanosarcina vacuolata	d__Archaea	Pool_A	METHANOGEN	INCLUDED_ACTIVE
+pae	Pseudomonas aeruginosa	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	EXCLUDED_TO_POOL_C
+ppu	Pseudomonas putida	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	EXCLUDED_TO_POOL_C
+pth	Pelotomaculum thermopropionicum	d__Bacteria	Pool_B	OXIDISER	INCLUDED_ACTIVE
+rfr	Rhodoferax ferrireducens	d__Bacteria	EXCLUDED_TEMP_FAIL	EXCLUDED_OR_CONTROL	EXCLUDED_TEMP_CEILING
+sat	Syntrophus aciditrophicus	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+sfu	Syntrophobacter fumaroxidans	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE
+smar	Serratia marcescens	d__Bacteria	Pool_C	EXCLUDED_OR_CONTROL	EXCLUDED_TO_POOL_C
+son	Shewanella oneidensis	d__Bacteria	EXCLUDED_SUBSTRATE	EXCLUDED_OR_CONTROL	EXCLUDED_NO_STAGE0_DONOR
+swo	Syntrophomonas wolfei	d__Bacteria	Pool_A	OXIDISER	INCLUDED_ACTIVE

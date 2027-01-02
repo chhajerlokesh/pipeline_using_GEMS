@@ -1,0 +1,14 @@
+solver	mode	mu_probe	status	v_CH4	elapsed_s
+glpk_presolve_true	MIET	0.0005	optimal	9.2403	0.83
+glpk_presolve_true	MIET	0.0010	optimal	9.2306	0.69
+glpk_presolve_true	MIET	0.0100	optimal	9.0556	0.75
+glpk_presolve_true	MIET	0.0300	optimal	8.6266	0.75
+glpk_presolve_true	MIET	0.0500	optimal	8.0158	0.73
+glpk_presolve_true	MIET	0.0700	optimal	7.5585	0.85
+glpk_presolve_true	MIET	0.0730	optimal	7.4793	0.78
+glpk_presolve_true	MIET	0.0750	infeasible	0.0000	0.79
+glpk_presolve_true	MIET	0.0800	infeasible	0.0000	0.79
+glpk_presolve_true	MIET	0.1000	infeasible	0.0000	0.79
+glpk_presolve_true_bisect	MIET	0.07390	FEASIBLE	7.4542	12.24
+glpk_presolve_false_bisect	MIET	0.00000	INFEASIBLE	0.0000	31.52
+glpk_presolve_true_bisect	DIET	0.11160	FEASIBLE	6.6893	12.59

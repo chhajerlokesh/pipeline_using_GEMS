@@ -1,0 +1,11 @@
+pool	mode	consortium_id	members	C	G	T	S	R	CCI_default
+Pool_A	MIET	Pool_A_K5_01147	dpr,gme,mfi,mma,mvc	1.0000	0.8510	0.6501	0.9350	0.9079	0.8688
+Pool_A	MIET	Pool_A_K5_01539	gme,mfi,mma,mvc,sfu	0.9849	0.8513	0.6501	0.9200	0.9097	0.8632
+Pool_A	MIET	Pool_A_K4_00892	gme,mfi,mma,sfu	0.9576	0.8521	0.6501	0.9350	0.8868	0.8563
+Pool_A	MIET	Pool_A_K5_01533	gme,mcj,mfi,mvc,sfu	0.9483	0.8533	0.6501	0.9350	0.9052	0.8584
+Pool_A	MIET	Pool_A_K5_01532	gme,mcj,mfi,mma,sfu	0.9462	0.8541	0.6501	0.9350	0.9078	0.8586
+Pool_A	DIET	Pool_A_K5_01144	dpr,gme,mcj,mma,mvc	1.0000	0.6796	1.0000	0.9600	0.8421	0.8963
+Pool_A	DIET	Pool_A_K5_02170	dpr,gme,mcj,mvc,sfu	1.0000	0.6796	1.0000	0.9750	0.8173	0.8944
+Pool_A	DIET	Pool_A_K5_01536	gme,mcj,mma,mvc,sfu	0.9987	0.6800	1.0000	0.9750	0.8931	0.9094
+Pool_A	DIET	Pool_A_K5_02169	dpr,gme,mcj,mma,sfu	0.9911	0.6803	1.0000	0.9850	0.6298	0.8572
+Pool_B	MIET	Pool_B_K3_00005	metz,mthr,pth	0.8631	0.9828	1.0000	0.9200	0.4981	0.8528

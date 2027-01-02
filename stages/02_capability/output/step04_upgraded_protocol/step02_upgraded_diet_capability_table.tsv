@@ -1,0 +1,28 @@
+strain_code	domain	s_annotated_only	s_with_hypotheticals	delta_s	triage_trigger	n_putative_recovered	n_rejected_fp	n_pending_3d	upgraded_diet_tier	note
+cgt	d__Bacteria	0.00	0.50	+0.50	YES	0	0	22	pending_structure_check	22 triggered localized candidate(s) await AFDB/ColabFold lookup.
+ckl	d__Bacteria	0.50	0.75	+0.25	YES	0	0	21	pending_structure_check	21 triggered localized candidate(s) await AFDB/ColabFold lookup.
+dpr	d__Bacteria	0.75	1.00	+0.25	YES	0	2	15	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+dsy	d__Bacteria	0.75	1.00	+0.25	YES	0	0	30	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+gme	d__Bacteria	1.00	1.00	+0.00	NO	5	2	14	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+gsu	d__Bacteria	1.00	1.00	+0.00	NO	0	0	16	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+mac	d__Archaea	1.00	1.00	+0.00	NO	0	0	54	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+mba	d__Archaea	0.00	0.50	+0.50	YES	0	0	45	pending_structure_check	45 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mbg	d__Archaea	0.00	0.50	+0.50	YES	0	0	18	pending_structure_check	18 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mcj	d__Archaea	0.00	0.50	+0.50	YES	0	0	19	pending_structure_check	19 triggered localized candidate(s) await AFDB/ColabFold lookup.
+metz	d__Archaea	0.00	0.50	+0.50	YES	0	0	22	pending_structure_check	22 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mfi	d__Archaea	0.00	0.50	+0.50	YES	0	0	19	pending_structure_check	19 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mhu	d__Archaea	0.25	0.50	+0.25	YES	0	0	27	pending_structure_check	27 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mma	d__Archaea	0.25	0.75	+0.50	YES	0	0	26	pending_structure_check	26 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mmp	d__Archaea	0.00	0.25	+0.25	YES	0	0	30	pending_structure_check	30 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mth	d__Archaea	0.25	0.50	+0.25	YES	0	0	19	pending_structure_check	19 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mthr	d__Archaea	0.00	0.50	+0.50	YES	0	0	25	pending_structure_check	25 triggered localized candidate(s) await AFDB/ColabFold lookup.
+mvc	d__Archaea	0.00	0.50	+0.50	YES	0	0	26	pending_structure_check	26 triggered localized candidate(s) await AFDB/ColabFold lookup.
+pae	d__Bacteria	0.75	1.00	+0.25	YES	1	1	60	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+ppu	d__Bacteria	0.75	0.75	+0.00	NO	0	0	11	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+pth	d__Bacteria	0.00	0.50	+0.50	YES	0	0	33	pending_structure_check	33 triggered localized candidate(s) await AFDB/ColabFold lookup.
+rfr	d__Bacteria	1.00	1.00	+0.00	NO	0	1	17	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+sat	d__Bacteria	0.75	1.00	+0.25	YES	1	0	19	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+sfu	d__Bacteria	0.75	1.00	+0.25	YES	0	0	22	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+smar	d__Bacteria	1.00	1.00	+0.00	NO	0	0	19	confirmed_annotated	DIET capability supported by annotated non-hypothetical machinery.
+son	d__Bacteria	1.00	1.00	+0.00	NO	0	0	0	REJECTED_EXPERIMENTAL_NEGATIVE_VETO	Holmes et al. (2022) mLife: S. oneidensis MR-1 carries verified OM multiheme cytochromes (MtrCAB/OmcA) yet experimentally FAILS methanogenic DIET.
+swo	d__Bacteria	0.00	0.25	+0.25	YES	0	0	16	pending_structure_check	16 triggered localized candidate(s) await AFDB/ColabFold lookup.

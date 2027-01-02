@@ -1,0 +1,39 @@
+strain_code	source_ns	old_met_id	old_name	canon_base	new_met_id	map_method	category
+gme	BiGG	ddca_e	Dodecanoate (n-C12:0)	bigg_ddca	bigg_ddca_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	elao_e	Anode (oxidized)	bigg_elao	bigg_elao_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	elar_e	Anode  (reduced)	bigg_elar	bigg_elar_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	elco_e	Cathode (Oxidized)	bigg_elco	bigg_elco_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	elcr_e	Cathode (reduced)	bigg_elcr	bigg_elcr_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	3httdca_e	3-hydroxy tetradecanoate (n-C14:0)	bigg_3httdca	bigg_3httdca_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	gm1lipa_e	4-Amino-4-deoxy-L-arabinose modified core oligosaccharide lipid A (G. metallireducens, variant 1)	bigg_gm1lipa	bigg_gm1lipa_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	gm1lipb_e	4-Amino-4-deoxy-L-arabinose modified core oligosaccharide lipid B (G. metallireducens, variant 1)	bigg_gm1lipb	bigg_gm1lipb_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	gm2lipa_e	4-Amino-4-deoxy-L-arabinose modified core oligosaccharide lipid A (G. metallireducens, variant 2)	bigg_gm2lipa	bigg_gm2lipa_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	hdcea_e	Hexadecenoate (n-C16:1)	bigg_hdcea	bigg_hdcea_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	lipb_e	KDO(2)-lipid (B)	bigg_lipb	bigg_lipb_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	mn4_e	Mn4+	bigg_mn4	bigg_mn4_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+gme	BiGG	omcho_e	Outer Membrane Cytochrome c type oxidized (high potential)	bigg_omcho	bigg_omcho_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	omchr_e	Outer Membrane Cytochrome c reduced (high potential)	bigg_omchr	bigg_omchr_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	omclo_e	Outer Membrane Cytochrome c type oxidized (low potential)	bigg_omclo	bigg_omclo_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	omclr_e	Outer Membrane Cytochrome c type reduced 1(low potential)	bigg_omclr	bigg_omclr_e0	unmapped_bigg_kept	ELECTRODE_OR_OM_CYTOCHROME_POOL
+gme	BiGG	tc4_e	Technetium(IV)	bigg_tc4	bigg_tc4_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+gme	BiGG	tc7_e	Technetium(VII)	bigg_tc7	bigg_tc7_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+gme	BiGG	ttdca_e	Tetradecanoate (n-C14:0)	bigg_ttdca	bigg_ttdca_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+gme	BiGG	ttdcea_e	Tetradecenoate (n-C14:1)	bigg_ttdcea	bigg_ttdcea_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+gme	BiGG	u4_e	Uranium(IV)	bigg_u4	bigg_u4_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+gme	BiGG	u6_e	Uranium(VI)	bigg_u6	bigg_u6_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+gme	BiGG	v4_e	Vanadium(IV)	bigg_v4	bigg_v4_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+gme	BiGG	v5_e	Vanadium(V)	bigg_v5	bigg_v5_e0	unmapped_bigg_kept	NON_AD_HEAVY_METAL_ACCEPTOR
+mac	BiGG	biomass_met_e	biomass_met[e]	bigg_biomass_met	bigg_biomass_met_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK
+mac	BiGG	cbi_e	cbi[e]	bigg_cbi	bigg_cbi_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mba	BiGG	cbi_e	Cobinamide	bigg_cbi	bigg_cbi_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mba	BiGG	cbl1deg_e	unknown-degradation-product-of-cbl1-for-adocbl-HBI-synthesis	bigg_cbl1deg	bigg_cbl1deg_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mba	BiGG	rbfdeg_e	unknown-riboflavin-degradation-product	bigg_rbfdeg	bigg_rbfdeg_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mba	BiGG	12dca_e	1,2-Dichloroethane	bigg_12dca	bigg_12dca_e0	unmapped_bigg_kept	DECHLORINATION_OR_HYDROCARBON
+mba	BiGG	ceth_e	Chloroethane	bigg_ceth	bigg_ceth_e0	unmapped_bigg_kept	DECHLORINATION_OR_HYDROCARBON
+mba	BiGG	ethy_e	Ethylene	bigg_ethy	bigg_ethy_e0	unmapped_bigg_kept	DECHLORINATION_OR_HYDROCARBON
+mba	BiGG	eth_e	Ethane	bigg_eth	bigg_eth_e0	unmapped_bigg_kept	DECHLORINATION_OR_HYDROCARBON
+mth	BiGG	ni2_e	Nickel ion, Ni2+_e	bigg_ni2	bigg_ni2_e0	unmapped_bigg_kept	TRACE_METAL_NI2_MAP_TO_cpd00244
+mth	BiGG	5aop_e	5-Aminolevulinate (extracellular), 5-amino-4-oxopentanoate, 5-amino-4-oxo-pentanoic acid, 5-amino-levulinic acid	bigg_5aop	bigg_5aop_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mth	BiGG	gcald_e	Glycolaldehyde, Hydroxyacetaldehyde	bigg_gcald	bigg_gcald_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mth	BiGG	dad_5_e	5'-Deoxyadenosine, 5'-da	bigg_dad_5	bigg_dad_5_e0	unmapped_bigg_kept	MINOR_COFACTOR_OR_DEGRADATION_PROD
+mth	BiGG	biomass_e	biomass (Extracellular)	bigg_biomass	bigg_biomass_e0	unmapped_bigg_kept	LIPID_LPS_OR_BIOMASS_SINK

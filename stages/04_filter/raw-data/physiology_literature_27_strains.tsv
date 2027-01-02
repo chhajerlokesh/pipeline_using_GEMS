@@ -1,0 +1,28 @@
+strain_code	oxygen_class	temp_min_C	temp_opt_C	temp_max_C	ph_min	ph_opt	ph_max	nacl_opt_pct	nacl_range_pct	lit_propionate	lit_butyrate	lit_ethanol	lit_acetate	lit_h2_formate	source_note
+cgt	aerobic_preferred	25.0	30.0	37.0	6.5	7.5	8.0	low	freshwater	NO	NO	LIMITED	YES_AEROBIC	NO	C. glutamicum ATCC 13032; aerobic optimal (mixed-acid ferment. under O2 deprivation); DSMZ/literature
+ckl	strict_anaerobe	25.0	37.0	40.0	6.0	6.9	7.5	low	freshwater	NO	PRODUCT_CHAIN_ELONG	YES	YES_CO_SUBSTRATE	H2_PROD	C. kluyveri DSM 555; ethanol+acetate chain elongation; exact Tmax/pH bounds approximate; DSMZ/literature
+dpr	strict_anaerobe	10.0	39.0	43.0	6.0	7.3	8.6	low	0-1.5% (fresh/brackish)	YES	STRAIN_VAR	YES	NO_PRIMARY	H2_PROD	D. propionicus DSM 2032; opt 39 C (10-43 C), pH 7.1-7.5 (6.0-8.6); Widdel/DSMZ literature
+dsy	strict_anaerobe	20.0	37.0	45.0	6.5	7.1	7.8	low	freshwater	NO	WITH_EA_ONLY	WITH_EA_ONLY	PRODUCT_OR_MINOR	H2_DONOR	D. hafniense DCB-2 (DSM 10664); 20-45 C opt 37 C, pH 6.5-7.8; organohalide respirer; DSMZ/literature
+gme	strict_anaerobe	15.0	30.0	40.0	6.5	6.9	7.5	low	freshwater	YES	YES	YES	YES	NO_H2_USE	G. metallireducens GS-15; 15-40 C opt 30-35 C, opt pH 6.7-7.0; DIET model donor; Lovley/DSMZ
+gsu	aerotolerant_anaerobe	25.0	30.0	35.0	6.0	6.9	8.1	low	freshwater	NO	NO	SUBSP_ONLY	YES	H2_DONOR	G. sulfurreducens PCA; opt 30 C (25-35 C), pH 6.8-7.0; tolerates microaerobic O2; Caccavo/Lin/literature
+mac	strict_anaerobe	20.0	37.5	45.0	6.0	6.8	8.0	1.2	0-3.5% (0.2 M opt)	NO	NO	NO	YES	NO_H2_UTIL	M. acetivorans C2A; marine/saline opt ~0.2 M (1.2%) NaCl; opt 35-40 C, pH 6.5-7.0; Sowers/literature
+mba	strict_anaerobe	15.0	36.0	45.0	5.0	6.3	7.5	1.0	0-3.1% (0.17 M opt)	NO	NO	NO	YES	YES_H2	M. barkeri MS; 15-45 C opt 35-37 C, pH 5.0-7.5 opt 6.0-6.5; acetate Km ~3.0 mM (Fusaro ref); DSMZ/lit
+mbg	strict_anaerobe	25.0	41.0	50.0	6.2	7.3	8.0	0.9	0.6-1.2% (0.1-0.2 M)	NO	NO	NO	ASSIM_ONLY	YES_H2_FORMATE	M. bourgensis MS2; opt 37-45 C (source variance noted), pH 6.2-8.0; obligate H2/formate; lit
+mcj	strict_anaerobe	25.0	37.0	45.0	6.8	7.6	8.3	low	freshwater_salt_sensitive	NO	NO	NO	YES	NO	M. soehngenii (M. concilii GP-6); obligate acetoclast, Km <0.7-1.0 mM, threshold 12-21 uM; lit
+metz	strict_anaerobe	40.0	60.0	75.0	6.8	7.3	7.8	low	freshwater	NO	NO	NO	ASSIM_ONLY	YES_H2	Methanothermobacter sp. MT-2; genus/strain range 40-75 C opt 55-65 C; TYGS pending (Stage 1.6); lit
+mfi	strict_anaerobe	28.0	37.5	45.0	6.5	7.6	8.6	low	0.5-2.0%	NO	NO	NO	ASSIM_ONLY	YES_H2_FORMATE	M. formicicum; growth 28-40 C (CH4 up to 56 C), pH 6.5-8.6 opt 6.8-8.0; obligate H2/formate; lit
+mhu	strict_anaerobe	20.0	37.0	45.0	5.5	7.1	7.5	low	freshwater (<=0.3%)	NO	NO	NO	ASSIM_ONLY	YES_H2_FORMATE	M. hungatei JF-1 (DSM 864); 20-45 C opt 35-45 C (source variance noted), pH 5.5-7.5; lit
+mma	strict_anaerobe	10.0	35.0	45.0	6.0	7.0	8.3	0.6	0-4.7% (0.1 M opt)	NO	NO	NO	YES	YES_H2	M. mazei; 10-45 C opt 30-40 C, pH 6.0-8.3 opt 6.8-7.2; versatile acetoclast/H2; DSMZ/lit
+mmp	strict_anaerobe	20.0	38.0	45.0	6.0	7.0	8.0	2.0	0.5-4.0% (MARINE_REQ)	NO	NO	NO	ASSIM_ONLY	YES_H2_FORMATE	M. maripaludis; marine NaCl required (0.5-4%, ~110 mM Na+); opt 38 C, pH 6.8-7.2; DOE/lit
+mth	strict_anaerobe	40.0	65.0	75.0	6.0	7.4	8.7	low	freshwater	NO	NO	NO	ASSIM_ONLY	YES_H2	M. thermautotrophicus Delta H (DSM 1053); 40-75 C opt 65 C, pH 6.0-8.7 opt 7.2-7.6; lit
+mthr	strict_anaerobe	30.0	52.5	55.0	6.0	6.8	8.0	low	freshwater/low-salt	NO	NO	NO	YES	LIMITED_OR_NO	M. thermophila TM-1; opt 50-55 C (no growth at 60 C), opt pH 6.5-7.0; thermophilic acetoclast; lit
+mvc	strict_anaerobe	18.0	35.0	42.0	6.0	6.9	8.0	0.4	0-2.1% (0.07 M opt)	NO	NO	NO	YES	YES_H2	M. vacuolata Z-761; source variance: opt 30-35 vs 37-40 C, pH opt 6.0-6.5 vs 7.5; lit
+pae	facultative_pathogen	4.0	37.0	42.0	6.0	7.1	8.0	low	broad	YES_AEROBIC	YES_AEROBIC	YES_AEROBIC	YES_AEROBIC	NO	P. aeruginosa PAO1; opportunistic pathogen (Pool C); 4-42 C opt 37 C, nitrate anaer. resp.; lit
+ppu	obligate_aerobe	20.0	30.0	37.0	4.5	7.1	8.0	low	broad	YES_AEROBIC	YES_AEROBIC	YES_AEROBIC	YES_AEROBIC	NO	P. putida KT2440; obligate aerobe (Pool C); 20-37 C opt 30 C, pH 6.0-8.0 (acid stress 4.5); lit
+pth	strict_anaerobe	45.0	55.0	65.0	6.5	7.0	8.0	low	freshwater	YES	NO_OR_SYNTH	YES_OR_VAR	NO	H2_PROD	P. thermopropionicum SI; 45-65 C opt 55 C, pH 6.5-8.0 opt 7.0; thermophilic propionate syntroph; lit
+rfr	facultative_anaerobe_fe	4.0	25.0	30.0	6.7	6.9	7.1	low	freshwater	YES	NO	NO	YES	NO	R. ferrireducens T118; psychrotolerant 4-30 C opt 25 C, pH 6.7-7.1; FAIL 35 C ceiling!; Finneran/lit
+sat	strict_anaerobe	25.0	35.0	40.0	6.5	7.1	7.8	low	freshwater	NO	YES	NO	NO	H2_PROD	S. aciditrophicus SB (DSM 26646); opt 35 C, pH 7.0-7.3; butyrate/benzoate syntroph; McInerney/lit
+sfu	strict_anaerobe	20.0	37.0	40.0	6.0	7.0	8.0	low	freshwater	YES	NO	NO	NO	H2_FORMATE_PROD	S. fumaroxidans MPOB (DSM 10017); 20-40 C opt 37 C, pH 6.0-8.0 opt 7.0; propionate syntroph; Harmsen/lit
+smar	facultative_pathogen	10.0	30.0	37.0	5.0	6.8	9.0	low	broad	YES_AEROBIC	YES_AEROBIC	TOLERATED	YES_AEROBIC	NO	S. marcescens SM39; opportunistic pathogen (Pool C); 10-37 C opt 25-30 C, pH 5.0-9.0; lit
+son	facultative_anaerobe_fe	4.0	29.0	35.0	6.0	7.2	8.5	low	fresh/brackish	NO	NO	NO	POOR_OR_NO	H2_OR_FORMATE	S. oneidensis MR-1; opt 28-30 C, max ~35 C (upper edge!); prefers lactate/formate; lit
+swo	strict_anaerobe	25.0	36.0	40.0	6.5	7.2	7.8	low	freshwater	NO	YES	NO	NO	H2_FORMATE_PROD	S. wolfei Goettingen (DSM 2245); opt 35-37 C, pH 6.5-7.8; classic butyrate syntroph; McInerney/DSMZ

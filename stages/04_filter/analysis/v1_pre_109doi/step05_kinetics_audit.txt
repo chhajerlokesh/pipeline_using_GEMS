@@ -1,0 +1,9 @@
+Stage 4 — Step 4.5 H2 & Acetate Kinetics Audit
+==============================================
+Timestamp (UTC):            2026-12-29T06:08:26Z
+Methanogens documented:     12/12
+True M5 acetoclasts:        6 (mac, mba, mcj, mma, mthr, mvc)
+  r/K contrast confirmed:   Methanothrix mcj (Km=0.86 mM, thr=0.069 mM) vs Methanosarcina (Km~3-5/22 mM, thr=0.40-1.18 mM)
+H2/formate scavengers:      mfi (H2 ~5-6 uM, form 0.58 mM), mhu (H2 ~5-6 uM, form 0.22 mM); others genus-typical/NA
+Zero kinetic values fabricated (missing explicitly marked NA_NOT_REPORTED).
+OVERALL STATUS: PASS

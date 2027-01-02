@@ -1,0 +1,11 @@
+Stage 7 — Step 7.6 Deep Resolution Audit
+========================================
+Timestamp (UTC):           2026-12-31T19:39:15Z
+cycleFreeFlux key-EX rows: 231 (18/18 models)
+mth full-genome unbounded: 31 -> 2 (cycleFreeFlux)
+AUX+mbg KO cross-check:    9 LIKELY_TRUE_GENOMIC_AUX / 21 LIKELY_MODEL_ANNOTATION_GAP
+Vitamin masked checks:     4
+NR sensitivity sweep runs: 42
+mbg synthetic-lethal pair: (Glycine, L-Serine) -> mu=0.00000
+gsu fum fermentation root: rxn05938_c0 (PFOR gpr='') + rxn90057_c0 (Ech gpr='')
+OVERALL STATUS:            PASS

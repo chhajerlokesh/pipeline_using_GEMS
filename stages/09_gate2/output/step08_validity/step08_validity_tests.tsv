@@ -1,0 +1,36 @@
+test	item	metric	pass_criterion	status
+T1_POSITIVE_CONTROL	sfu+mhu (propionate, MIET)	rank 28/45 (62.2%)	Top 20% of K=2 & pool (or #1/3 in Pool B)	FAIL
+T1_POSITIVE_CONTROL	swo+mhu (butyrate, MIET)	rank 40/45 (88.9%)	Top 20% of K=2 & pool (or #1/3 in Pool B)	FAIL
+T1_POSITIVE_CONTROL	pth+mth (Pool B 55C, MIET)	rank 3/3 (100.0%)	Top 20% of K=2 & pool (or #1/3 in Pool B)	FAIL
+T1_POSITIVE_CONTROL	gme+mba (ethanol, DIET)	rank 5/12 (41.7%)	Top 20% of K=2 & pool (or #1/3 in Pool B)	FAIL
+T2_NEGATIVE_CONTROL	pae+mba	HARD_VETO_BSL2_VFDB_408_AND_AEROBE (Stage 3.2/4.1)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	smar+mba	HARD_VETO_BSL2_VFDB_52 (Stage 3.2/4.6)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	ppu+mba	HARD_VETO_OBLIGATE_AEROBE_VFDB_170 (Stage 4.1)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	son+mba	VETO_NEGATIVE_CONTROL_NO_AD_DIET (Stage 4.8)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	cgt+mba	VETO_AEROBIC_POOL_C (Stage 4.1)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	pth+mhu	VETO_TEMP_MISMATCH_55C_vs_35C (Stage 4.2)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	sfu+mth	VETO_TEMP_MISMATCH_35C_vs_55C (Stage 4.2)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_CONTROL	gme+mthr	VETO_TEMP_MISMATCH_35C_vs_55C (Stage 4.2)	Infeasible / hard-vetoed or bottom half	PASS
+T2_NEGATIVE_OX_ONLY	dpr+sfu	mu*=0.0293, CH4=0.0000	CH4 == 0 (no methanogen)	PASS
+T2_NEGATIVE_OX_ONLY	gme+sfu	mu*=0.0291, CH4=0.0000	CH4 == 0 (no methanogen)	PASS
+T2_NEGATIVE_OX_ONLY	dpr+gme+sfu	mu*=0.0291, CH4=0.0000	CH4 == 0 (no methanogen)	PASS
+T2_NEGATIVE_METH_ONLY	mbg+mhu	VFA-only status=FEASIBLE, mu*=0.0021, CH4=0.0733	No VFA/EtOH-to-CH4 (infeasible or <0.05)	FAIL
+T2_NEGATIVE_METH_ONLY	mfi+mhu	VFA-only status=FEASIBLE, mu*=0.0021, CH4=0.0988	No VFA/EtOH-to-CH4 (infeasible or <0.05)	FAIL
+T2_NEGATIVE_METH_ONLY	mba+mac	VFA-only status=INFEASIBLE, mu*=0.0000, CH4=0.0000	No VFA/EtOH-to-CH4 (infeasible or <0.05)	PASS
+T3_RANDOM_NULL_1000	Pool_A_MIET_K2	top=0.8215 vs p95=0.7423 (n_pop=45)	top > 95th percentile of 1,000 draws	PASS
+T3_RANDOM_NULL_1000	Pool_A_MIET_K3	top=0.8171 vs p95=0.7862 (n_pop=280)	top > 95th percentile of 1,000 draws	PASS
+T3_RANDOM_NULL_1000	Pool_A_MIET_K4	top=0.8265 vs p95=0.7867 (n_pop=881)	top > 95th percentile of 1,000 draws	PASS
+T3_RANDOM_NULL_1000	Pool_A_MIET_K5	top=0.8337 vs p95=0.7619 (n_pop=1332)	top > 95th percentile of 1,000 draws	PASS
+T3_RANDOM_NULL_1000	Pool_A_DIET_K2	top=0.8696 vs p95=0.8696 (n_pop=12)	top > 95th percentile of 1,000 draws	FAIL
+T3_RANDOM_NULL_1000	Pool_A_DIET_K3	top=0.8890 vs p95=0.8888 (n_pop=63)	top > 95th percentile of 1,000 draws	PASS
+T3_RANDOM_NULL_1000	Pool_A_DIET_K4	top=0.8914 vs p95=0.8872 (n_pop=153)	top > 95th percentile of 1,000 draws	PASS
+T3_RANDOM_NULL_1000	Pool_A_DIET_K5	top=0.8932 vs p95=0.8905 (n_pop=170)	top > 95th percentile of 1,000 draws	PASS
+T4_PARAM_STABILITY	pH2_low_1Pa	Kendall tau=0.8003	Median tau >= 0.60	PASS
+T4_PARAM_STABILITY	pH2_high_4Pa	Kendall tau=0.8458	Median tau >= 0.60	PASS
+T4_PARAM_STABILITY	sub_prop_rich	Kendall tau=0.8254	Median tau >= 0.60	PASS
+T4_PARAM_STABILITY	sub_etoh_rich	Kendall tau=0.7972	Median tau >= 0.60	PASS
+T4_PARAM_STABILITY	sub_vfa_shock	Kendall tau=0.7454	Median tau >= 0.60	PASS
+T4_PARAM_STABILITY	X_ox_0.35	Kendall tau=0.8191	Median tau >= 0.60	PASS
+T4_PARAM_STABILITY	X_ox_0.65	Kendall tau=0.7736	Median tau >= 0.60	PASS
+T4_WEIGHT_STABILITY_20	20 weight vectors (seed=42)	median tau=0.7995 (min=0.5000)	median tau >= 0.60	PASS
+T5_REDUNDANCY_SANITY	TOP5 MIET + TOP5 DIET (41 redundant drops)	41/41 show gain in G or R buffer	>=80% show G/S/R gain	PASS

@@ -1,0 +1,7 @@
+Stage 10 — Step 10.4 Pilin & Cytochrome Metrics Audit
+=====================================================
+Timestamp (UTC): 2027-01-01T14:05:26Z
+Pilin candidates evaluated: 23 (4/4 e-pili heuristic met: 3)
+Cytochrome candidates (CxxCH>=2): 71 (inferred 3D spacing @ pLDDT>=70: 51)
+All 3D spacings labeled: INFERRED_FROM_AF2_MOTIF_COORDS_NO_HEME_PLACED
+OVERALL STATUS: PASS

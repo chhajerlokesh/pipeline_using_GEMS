@@ -1,0 +1,8 @@
+Stage 12 — Step 12.5 Evidence-Tagged Specification Audit (v2 Remediated)
+=======================================================================
+Timestamp (UTC): 2027-01-01T14:46:35Z
+Total UNIQUE evidence-tagged rows: 268 (0 duplicates asserted)
+Evidence-class counts: {'Design constraint': 12, 'Literature-informed hypothesis': 70, 'Model-predicted': 168, 'To be computed': 18}
+All 4 PDF p. 20 classes populated: True
+M5 restored, complete C(K,2) interactions, 19 risks, regime-split envelopes, exact replay commands included.
+STATUS: DONE (v2 remediated; documentation only, no simulation)

@@ -1,0 +1,7 @@
+Stage 6 (GATE 1) — Step 6.5 Methanogenesis CH4 & Guild Audit
+============================================================
+Timestamp (UTC):  2026-12-31T18:23:18Z
+Archaea tested:   11/11 (11/11 PASS)
+M4/M5/DIET:       Exact theoretical yields (0.250 / 1.000 / 0.125)
+Note:             Stage 7.1 replaces baseline bounds with reactor bounds.
+OVERALL STATUS:   PASS

@@ -1,0 +1,10 @@
+Stage 10 — Step 10.1 Candidate Protein Extraction Audit
+=======================================================
+Timestamp (UTC): 2027-01-01T09:13:18Z
+Shortlisted DIET strains (8): ['dpr', 'gme', 'mac', 'mba', 'mcj', 'mma', 'mvc', 'sfu']
+Reference wired strains (3): ['gsu', 'sat', 'mthr']
+Total candidates pulled: 132 (shortlist=101, reference=31)
+Per-strain counts: {'dpr': 17, 'gme': 33, 'mac': 11, 'mba': 5, 'mcj': 5, 'mma': 8, 'mvc': 5, 'sfu': 17, 'gsu': 11, 'mthr': 5, 'sat': 15}
+Reused Stage 2.5 AFDB PDBs: 17
+New candidates queued for Step 10.2: 115
+OVERALL STATUS: PASS

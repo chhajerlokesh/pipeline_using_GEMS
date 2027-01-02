@@ -1,0 +1,8 @@
+Stage 12 — Step 12.2 Interactions Audit (v2 Remediated)
+=======================================================
+Timestamp (UTC): 2027-01-01T11:39:24Z
+Complete C(K,2) pair coverage: 61/61 (100%)
+Pair-type counts: {'H2_COMPETITOR': 1, 'METH_METH': 13, 'OX_METH': 37, 'OX_OX': 10}
+MU crossover counts: <=40:16/21, <=5:2/21, <=80:2/21, 02155_corrected:1/21 | CH4 NEVER_IN_0_80: 18/21
+True genomic auxotrophies cited: 9 (model gaps: 21)
+STATUS: DONE (v2 remediated; documentation only, no simulation)

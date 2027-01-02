@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DIET-SynCom · Pipeline explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#172b40;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#12293e;color:white}header div,main{max-width:1350px;margin:auto;padding:0 4vw}header div,.row,.tag,nav{display:flex;align-items:center;gap:12px}header div{height:58px}header b{font-size:18px;letter-spacing:-.4px}header span{color:#bed0dd;border-left:1px solid #536576;padding-left:15px}header a{margin-left:auto;color:white;font-size:13px}svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}header svg{color:#69e1c9;width:31px;height:31px}main{padding-bottom:48px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,38px);letter-spacing:-1.35px;line-height:1.2}h2{font-size:23px;letter-spacing:-.6px}.intro{margin:28px 0 19px;justify-content:space-between;flex-wrap:wrap}p{color:#53677b}.intro p{margin-top:5px}button{font:inherit;color:inherit;border:1px solid #d5dde6;border-radius:9px;background:white;cursor:pointer;padding:8px 13px}button:hover{border-color:#688199;background:#f6fcff}button:focus-visible,a:focus-visible{outline:3px solid #e29934}button:disabled{opacity:.45;cursor:default}nav{gap:6px;font-size:14px}#play{background:#123952;color:white;border-color:transparent;min-width:109px}#map{display:grid;grid-template-columns:repeat(5,1fr);gap:22px 26px;background:radial-gradient(#cad6df .85px,transparent 1px) 0 0/14px 14px,#edf2f6;padding:23px 31px;border:1px solid #d5dfe6;border-radius:16px}.node{position:relative;color:var(--ink);border-color:#cddae2;text-align:left;box-shadow:0 2px 3px #17354a09;padding:10px 13px 12px;min-width:0;transition:box-shadow .15s}.node[aria-pressed=true]{background:var(--ink);color:white;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink)}.tag,h3,.mono{font:600 11px ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}.tag{gap:8px}.tag em{margin-left:auto;font:600 10px system-ui;letter-spacing:0;text-transform:none;background:#fff0cd;color:#87540a;padding:2px 5px;border-radius:4px}.node b,.node small{display:block}.node b{color:#172b40;margin:6px 0 1px;font-size:16px;letter-spacing:-.35px}.node small{color:#566b7f;font-size:13px}.node[aria-pressed=true] :is(b,small){color:white}.node:last-child{grid-column:span 2;border-style:dashed}.node:after{position:absolute;color:#647f92;font-size:20px;top:calc(50% - 15px);right:-24px;content:'→';pointer-events:none}.node:nth-child(n+6):nth-child(-n+10):after{content:'←';right:auto;left:-24px}.node:is(:nth-child(5),:nth-child(10)):after{content:'↓';top:calc(100% - 3px);left:48%;right:auto}.node:last-child:after{display:none}.legend{flex-wrap:wrap;font-size:12px;color:#53677b;margin:12px 0 18px;gap:8px 20px}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.legend small{margin-left:auto;font-size:12px}article{background:white;border:1px solid #d9e2ea;border-radius:15px;padding:20px 24px}#badge{border-radius:6px;color:white;padding:6px 9px}.flow{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:24px;margin:18px 0}.flow section+section{border-left:1px solid #dce4eb;padding-left:24px}h3{color:#617589;margin-bottom:8px}ul{padding:0;margin:0;list-style:none}li{margin:3px 0}li:before{content:'•';color:var(--ink);margin-right:8px}aside{background:#fff7e7;border-left:3px solid #deb35e;padding:10px 14px;margin:12px 0;font-size:14px}a{color:#106685;text-decoration:none}a:hover{text-decoration:underline}details{border-top:1px solid #e3e9ed;padding-top:12px}summary{cursor:pointer;font-weight:600}#files{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin:10px 0;overflow-wrap:anywhere}.scroll{overflow:auto;max-height:260px}table{border-collapse:collapse;font:12px monospace;width:100%}td,th{white-space:nowrap;max-width:330px;overflow:hidden;text-overflow:ellipsis;padding:8px;text-align:left;border:1px solid #dae4ea}th{background:#edf4f7}footer{color:#5c7082;font-size:12px;padding:14px 0}
+@media(max-width:1160px){#map{gap:22px 24px;padding:18px}.node{padding:9px}.node b{font-size:14px}.node small{font-size:12px}.tag{gap:4px;letter-spacing:0}.tag em{font-size:9px}}
+@media(max-width:850px){#map{display:flex;overflow:auto;scroll-snap-type:x proximity}.node{min-width:180px;scroll-snap-align:start}#map .node:after{content:'→';left:auto;right:-23px;top:calc(50% - 15px)}.flow{grid-template-columns:1fr;gap:14px}.flow section+section{border:none;padding:0}.legend small{margin:0}header span{display:none}article{padding:16px}.intro{margin-top:18px}.intro p{font-size:14px}.row{flex-wrap:wrap}}
+ 
+#result{border:1px solid #bcdad5;background:#fff;border-radius:14px;margin:0 0 18px;overflow:hidden}
+#result summary{padding:14px 18px;background:#e3f5f0;color:#145b56}
+#result summary span{float:right;font-size:13px}
+#compare{padding:18px}
+#compare select{font:inherit;color:#16364c;background:white;padding:7px;border:1px solid #bdcfd9;border-radius:7px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.tools label{display:grid;gap:4px;font-size:13px}
+.chartgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-bottom:12px}
+#bars button{display:grid;grid-template-columns:125px 1fr 78px;gap:10px;align-items:center;text-align:left;width:100%;font-size:13px;margin:3px 0;border-color:transparent}
+#bars button[aria-pressed=true]{background:#eff8f6;border-color:#80bdb3}
+#bars i{height:12px;border-radius:3px;background:#e6eef1}
+#bars u{display:block;background:#157f76;height:100%;border-radius:3px}
+#bars strong{text-align:right;font-variant-numeric:tabular-nums}
+#team{padding:16px;border-radius:10px;background:#f1f5fa;font-size:14px}
+#team ul{margin:8px 0}
+#compare p{font-size:14px}
+.takeaways{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:9px 0 18px}
+.takeaways div{padding:12px 14px;background:#f1f5f8;border-radius:9px;font-size:14px}
+.takeaways b{color:var(--ink);display:block;margin-bottom:4px}
+#files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+#files a{padding:6px 0}
+#files small{display:block;color:#576879;font-size:12px}
+@media(max-width:760px){.takeaways,.chartgrid{grid-template-columns:1fr}#result summary span{display:block;float:none}#bars button{grid-template-columns:106px 1fr 62px;padding:7px 3px;font-size:12px;gap:3px}}
+
+.node:last-child{border-style:solid}
+.highlights{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.highlights section{padding:15px;border-radius:9px;background:#e8f6f1}
+.highlights section+section{background:#fff4df}
+.highlights h3{color:#166851;margin-bottom:6px}
+.highlights section+section h3,.skip{color:#935500}
+#steps{margin:20px 0;border:0;padding:0}
+#steps summary{color:var(--ink);font-size:17px}
+#steps summary small{font:400 13px system-ui;color:#566c82}
+.step{display:grid;grid-template-columns:60px minmax(140px,.85fr) 1.4fr 1.4fr;gap:14px;padding:14px 0;border-bottom:1px solid #dfe7ed;font-size:14px}
+.step b{color:var(--ink);font-size:13px;background:#edf2f6;border-radius:6px;align-self:start;text-align:center;padding:5px}
+.step a{display:block;font-size:12px;margin-top:4px;overflow-wrap:anywhere}
+.step h3{font-size:10px;margin:0 0 5px}
+.step section:last-child h3{color:#975901}
+.find{margin-top:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.find input{border:1px solid #cdd8e2;background:white;border-radius:8px;font:inherit;padding:9px 12px;width:min(100%,410px)}
+.find span{color:#53677b;font-size:13px}
+#matches{max-height:260px;overflow:auto}#matches button{display:block;text-align:left;width:100%;font-size:14px}
+.step:target,.spot{background:#fdf4d8}
+@media(max-width:780px){.highlights{grid-template-columns:1fr}.step{grid-template-columns:44px 1fr;gap:8px}.step section{grid-column:2}.step b{padding:4px 1px}.step a{display:inline-block;margin-right:10px}}
+.node.done em{color:#09644d;background:#d6f5e7}
+.finish{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;background:#e5f6ef;color:#105947;padding:14px;border-radius:9px;margin-top:15px}
+.finish a{text-decoration:underline}
+
+#conclusion{padding-top:20px}
+#conclusion .row{justify-content:space-between;flex-wrap:wrap}
+#conclusion h1{margin:15px 0 8px;font-size:clamp(25px,3vw,35px)}
+#conclusion p{margin:6px 0}
+#conclusion h3{color:#36556c}
+#conclusion button,#goFinal{font-size:14px}
+#goFinal,#compareAll{background:#08786e;color:white}
+#leaders{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+#leaders article{border-top:4px solid var(--accent);padding:15px 18px}
+#leaders h2{color:var(--accent);font-size:21px}
+#leaders p{font-size:14px}
+#leaders strong{font-size:24px;color:var(--accent);letter-spacing:-.7px}
+.measure{margin:10px 0;background:#f2f6f9;padding:9px 12px;border-radius:9px}
+.measure span{font-size:13px;display:block}
+#conclusion .score{background:#172f46;color:white;padding:14px 18px;border-radius:10px}
+#conclusion .score p{color:#e1eaf1}
+#conclusion details{padding:10px 0}
+#conclusion .toolsUsed{font-size:14px;line-height:1.65}
+#conclusion .formula{font:14px/1.6 ui-monospace,monospace;color:#114f51;background:#ebf5f4;padding:12px}
+@media(max-width:800px){#leaders{grid-template-columns:1fr}}
+@media print{header,#conclusion button{display:none}#conclusion{font-size:12px}#leaders{grid-template-columns:1fr 1fr}#conclusion .score,#conclusion .score p{color:black;background:white}}
+</style>
+<header><div><svg viewBox="0 0 24 24"><path d="M3 2c0 11 18 9 18 20M21 2C21 13 3 11 3 22M4 5h16M4 19h16M7 9h10M7 15h10"/></svg><b>DIET-SynCom</b><span>Pipeline explorer</span><a href="../README.md">Project README ↗</a></div></header>
+<main id="conclusion" hidden>
+<div class="row"><button id="back">← Pipeline</button><h3>Conclusion · Simulated results</h3><button id="compareAll">Compare all seven →</button></div>
+<h1>Which community converts feed to methane most effectively?</h1>
+<p>We used 27 genomes to identify candidate communities for anaerobic digestion. We compared seven non-control communities in two reactor models to see which recovered the largest share of substrate potential and which produced the most CH₄.</p>
+<div id="leaders"></div>
+<div class="score" id="score"></div>
+<aside id="limits"></aside>
+<details open><summary>How the numbers were calculated</summary><div id="math"></div></details>
+<details open><summary>Tools and evidence</summary>
+<p class="toolsUsed"><b>Genome quality and annotation</b> · QUAST, CheckM2, FastANI, KEGG and Prodigal<br>
+<b>Metabolic and community models</b> · gapseq, CarveMe, MEMOTE, SMETANA, PyCoMo and SteadyCom<br>
+<b>Simulation and validation</b> · Python, COBRApy, GLPK, SciPy Radau, dynamic flux balance analysis and independent carbon and COD checks</p>
+<a href="../stages/11_dynamics/output/step07_remediated/step07_all_simulations_summary.tsv">Simulation table ↗</a> ·
+<a href="../stages/12_spec/output/step01_members_roles/step12_01_members_and_roles.tsv">Microbial roles ↗</a> ·
+<a href="../stages/12_spec/output/step01_members_roles/step12_01_consortia_overview.tsv">Community scores ↗</a> ·
+<a href="../stages/12_spec/output/step05_specification/PRELIMINARY_IN_SILICO_CONSORTIUM_SPECIFICATION.md">Full specification ↗</a>
+</details></main>
+<main id="explorer"><div class="row intro"><div><h1>From genomes to methane yield</h1><p>Compare simulated methane (CH₄) production across microbial communities. The project reports no methanol (CH₃OH) yield.</p></div><nav><button id="goFinal">Conclusion ↗</button><button id="prev" aria-label="Previous stage">←</button><button id="play">▶ Play flow</button><button id="next" aria-label="Next stage">→</button></nav></div>
+<details id="result"><summary id="headline">Compare methane results</summary>
+<div id="compare"><h2>Which consortium leads?</h2>
+<p>Seven non-control candidates from Stage 11.7, runs R01–R07. Batch runs last 120 h and continuous stirred-tank reactor (CSTR) runs last 240 h. Compare totals within a reactor type.</p>
+<div class="tools">
+<label>Reactor<select id="reactor"><option value="batch">Batch · 120 h</option><option value="cstr">CSTR · 240 h</option></select></label>
+<label>Rank by<select id="metric"><option value="buswell_pct_uncapped">Substrate yield · % Buswell</option><option value="CH4_total_mmol">Total methane · mmol</option><option value="avg_CH4_rate_mmol_L_h">Mean rate · mmol/L/h</option><option value="ch4_pct_total_e_uncapped">All-input electron recovery · %</option></select></label>
+<label>Temperature<select id="pool"><option value="">Both pools</option><option value="35">35 °C</option><option value="55">55 °C</option></select></label>
+</div>
+<div class="chartgrid"><div><h3 id="ranking"></h3><div id="bars"></div></div><div id="team"></div></div>
+<p id="interpret"></p><aside>Buswell yield compares methane with the theoretical potential of consumed substrates. The all-input measure also counts other electron inputs. Total methane measures amount, not efficiency. Only one 55 °C candidate was tested here.</aside>
+<p>Each result belongs to the whole community. There is no matched single-microbe yield ranking. These predictions have not been confirmed experimentally. <a href="../stages/11_dynamics/output/step07_remediated/step07_all_simulations_summary.tsv">Results ↗</a> · <a href="../stages/11_dynamics/output/step08_independent_validation/stage11b_independent_validation_report.md">Validation ↗</a></p></div></details>
+<div class="find"><input id="query" type="search" aria-label="Find a pipeline step" placeholder="Find a step, finding or limitation…"><span id="count" aria-live="polite"></span></div>
+<div id="matches"></div><br>
+<div id="map" aria-label="Pipeline stages"></div>
+<div class="row legend"><span><i style="background:#08786e"></i>Source &amp; evidence</span><span><i style="background:#305ca1"></i>Filtering &amp; models</span><span><i style="background:#70499c"></i>Community analysis</span><small>Arrows show reading order. Inputs show dependencies.</small></div>
+<article aria-live="polite" id="panel"></article>
+<footer>Repository snapshot · Counts describe saved records. They do not certify validation. Use ← and → to move between stages.</footer></main>
+<script>
+const data=/*DATA*/;
+const paths=[
+'M3 6a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 6v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0',
+'M5 7l7 5 7-5M12 12v7M2 5h6v4H2zM16 5h6v4h-6zM9 17h6v5H9z',
+'M4 2c0 10 16 10 16 20M20 2C20 12 4 12 4 22M5 5h14M5 19h14M8 9h8M8 15h8',
+'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 17l3 3 5-6',
+'M12 2l9 4v6q-1 7-9 10Q4 19 3 12V6zM8 12l3 3 5-6',
+'M2 4h20l-8 10v6l-4 2v-8z',
+'M12 2l10 5v10l-10 5-10-5V7zM2 7l10 5 10-5M12 12v10M7 5l10 5',
+'M3 4h18v16H3zM7 12l4 4 6-8',
+'M2 12h5l3-9 4 18 3-9h5',
+'M12 6a8 8 0 1 0 0 12M12 6a8 8 0 1 1 0 12M12 6q-6 6 0 12 6-6 0-12',
+'M3 20h18M5 16V9h3v7zM11 16V3h3v13zM17 16v-5h3v5z',
+'M3 15Q3 2 10 7T21 9Q20 23 13 17T3 15M6 4l12 16',
+'M2 5h20M2 12q5-5 10 0t10 0M2 19q5-5 10 0t10 0',
+'M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6'];
+const $=s=>document.getElementById(s),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+let current=0,timer;
+const label=i=>i?'Stage '+String(i-1).padStart(2,'0'):'Start',color=i=>i<5?'#08786e':i<10?'#305ca1':i===13?'#586b7b':'#70499c';
+const nodes=data.map((d,i)=>{
+let b=document.createElement('button');b.className=d.complete?'node done':'node';b.style.setProperty('--ink',color(i));
+if(i>=5&&i<=9)b.style.cssText+=';grid-row:2;grid-column:'+(10-i);
+let tag=({4:'Partial',7:'Gate 1',10:'Hold',11:'Optional',12:'Review',13:d.status})[i];
+b.innerHTML='<span class="tag"><svg viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>'+label(i)+(tag?'<em>'+tag+'</em>':'')+'</span><b>'+d.title+'</b><small>'+d.metric+'</small>';
+b.onclick=()=>{stop();show(i)};$('map').append(b);return b});
+function steps(d){
+ const missed=d.steps.filter(s=>s.skipped).length;
+ const cards=d.steps.map((s,k)=>{
+ const links=s.sources.map(path=>'<a href="../'+encodeURI(path)+'" target="_blank" rel="noopener">'+esc(path.split('/').pop().replace(/^step[0-9b]+_/,'').replace(/_audit.txt$/,'').replaceAll('_',' '))+' ↗</a>').join('');
+ return '<div class="step" id="item'+k+'"><b>'+s.id+'</b><div><strong>'+esc(s.title)+'</strong>'+links+'</div><section><h3>'+ (s.skipped?'Status':'Recorded result')+'</h3>'+esc(s.finding)+'</section><section><h3>Limitation</h3>'+esc(s.caution)+'</section></div>';
+ }).join('');
+ return '<details id="steps" open><summary>Step-by-step review <small> · '+d.steps.length+' entries'+(missed?' · '+missed+' skipped':'')+'</small></summary>'+cards+'</details>';
+}
+function show(i){
+if(i>13){finish();return}
+current=Math.max(0,Math.min(i,13));i=current;let d=data[i],f=d.files[0],list=s=>'<ul>'+s.split('|').map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+nodes.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+if(innerWidth<=850)$('map').scrollLeft=nodes[i].offsetLeft-nodes[0].offsetLeft;
+$('prev').disabled=!i;$('next').textContent=i===13?'Conclusion →':'→';
+let links=d.files.map(x=>'<a href="../'+encodeURI(x.path)+'" target="_blank" rel="noopener">'+esc(x.path.split('/').pop())+' ↗<small>'+(x.sample?x.count.toLocaleString()+' rows · '+x.sample[0].length+' fields · '+esc(x.sample[0].slice(0,3).join(', '))+' …':'Supporting document')+'</small></a>').join('');
+let table=f?.sample?'<div class="scroll"><table>'+f.sample.map((r,j)=>'<tr>'+r.map(c=>j?'<td>'+esc(c)+'</td>':'<th>'+esc(c)+'</th>').join('')+'</tr>').join('')+'</table></div>':'';
+$('panel').style.setProperty('--ink',color(i));
+$('panel').innerHTML='<div class="row"><span class="mono" id="badge" style="background:'+color(i)+'">'+label(i)+'</span><h2>'+d.title+'</h2></div><div class="highlights"><section><h3>Strongest result</h3>'+esc(d.best)+'</section><section><h3>Stage limitation</h3>'+esc(d.limit)+'</section></div><div class="flow"><section><h3>Inputs</h3>'+list(d.inputs)+'</section><section><h3>Transformation</h3>'+d.action+'</section><section><h3>Outputs</h3>'+list(d.outputs)+'</section></div>'+ '<h3>Three key insights</h3><div class="takeaways">'+d.insights.map((v,j)=>'<div><b>0'+(j+1)+'</b>'+esc(v)+'</div>').join('')+'</div>'+(i>=12?'<button id="jump">Compare methane yields and microbes ↑</button>':'')+(d.note?'<aside>'+d.note+'</aside>':'')+steps(d)+(f?'<details open><summary>Project files'+(table?' · preview of '+f.path.split('/').pop():'')+'</summary><div id="files">'+links+'</div>'+table+'</details>':'');
+if(d.complete){
+ const banner=document.createElement('div');banner.className='finish';
+ banner.innerHTML='<strong>✓ Stage 12 complete · 7/7 steps</strong><span>Preliminary design · Experimental calibration pending</span><a href="../'+d.files[1].path+'">Open specification ↗</a><a href="../'+d.files.at(-1).path+'">Completion audit ↗</a>';
+ $('panel').querySelector('.highlights').before(banner);
+}
+if(i>=12)$('jump').onclick=()=>{stop();$('result').open=true;$('result').scrollIntoView()}
+if(i===13){
+ const end=document.createElement('button');end.textContent='View conclusion →';end.onclick=finish;
+ $('panel').querySelector('.highlights').after(end)
+}
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Play flow'}
+function move(n){stop();if(!$('conclusion').hidden){if(n<0)leave();return}show(current+n)}
+$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);
+$('play').onclick=()=>{if(timer)return stop();if(current===13)show(0);$('play').textContent='Ⅱ Pause';timer=setInterval(()=>show(current+1),5200)};
+document.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(!e.metaKey&&!e.altKey&&['ArrowLeft','ArrowRight'].includes(e.key))move(e.key==='ArrowLeft'?-1:1)};
+const runs=/*RUNS*/;
+function draw(pick){
+ const metric=$('metric').value,mode=$('reactor').value,pool=$('pool').value;
+ const group=runs.filter(r=>r.reactor_mode===mode&&(!pool||r.temp==pool));
+ const sorted=k=>[...group].sort((a,b)=>Number(b[k])-Number(a[k]));
+ const ordered=sorted(metric),winner=ordered[0],yieldTop=sorted('buswell_pct_uncapped')[0],totalTop=sorted('CH4_total_mmol')[0];
+ const id=r=>r.consortium_id.split('_').pop(),value=r=>Number(r[metric]).toFixed(metric==='avg_CH4_rate_mmol_L_h'?5:2)+(metric.includes('pct')?'%':'');
+ const selected=ordered.find(r=>r.id===pick)||winner;
+ $('headline').innerHTML='<span>Compare results &amp; microbes ↕</span>'+ (mode==='batch'?'Batch':'CSTR')+' · '+(pool?pool+' °C':'Both pools')+' · '+(group.length===1?'Only candidate':'Highest yield')+' '+id(yieldTop)+' · '+yieldTop.buswell_pct_uncapped+'% Buswell · '+(group.length===1?'Total':'Highest total')+' '+id(totalTop)+' · '+Number(totalTop.CH4_total_mmol).toFixed(2)+' mmol CH₄';
+ $('ranking').textContent=group.length+' candidate'+(group.length===1?'':'s')+' · select a bar for member names';
+ $('bars').replaceChildren();
+ ordered.forEach(r=>{
+  let b=document.createElement('button');
+  b.setAttribute('aria-pressed',r===selected);
+  b.innerHTML='<span>'+id(r)+' · '+r.mode+' · '+r.temp+'°</span><i><u style="width:'+100*r[metric]/(metric.includes('pct')?100:winner[metric])+'%"></u></i><strong>'+value(r)+'</strong>';
+  b.onclick=()=>{draw(r.id);$('bars').children[ordered.indexOf(r)].focus({preventScroll:true})};
+  $('bars').append(b)
+ });
+ const r=selected;
+ $('team').innerHTML='<h3>'+r.id+' · '+r.mode+' · '+r.temp+' °C</h3><b>'+r.consortium_id+'</b><ul>'+r.species.map(n=>'<li><em>'+esc(n)+'</em></li>').join('')+'</ul><b>'+r.buswell_pct_uncapped+'% Buswell · '+Number(r.CH4_total_mmol).toFixed(2)+' mmol CH₄</b><br>'+r.avg_CH4_rate_mmol_L_h+' mmol/L/h · '+r.ch4_pct_total_e_uncapped+'% all-input recovery<br>'+r.n_members_ge_5pct+' members ended at ≥5% abundance.'+(Number(r.n_steps_atpm_relaxed)?'<aside>The model relaxed ATP maintenance in '+r.n_steps_atpm_relaxed+' time steps. Interpret this prediction cautiously.</aside>':'');
+ $('interpret').textContent=group.length===1?'This filter contains one candidate. It cannot establish a temperature advantage.':'Consortium '+id(yieldTop)+' leads on the share of substrate potential recovered as methane. Consortium '+id(totalTop)+' produced the most methane over '+r.t_end_h+' hours.';
+}
+for(const key of ['reactor','metric','pool'])$(key).onchange=()=>draw();
+$('result').ontoggle=()=>{if($('result').open)stop()};
+function search(){
+ const q=$('query').value.trim().toLowerCase();
+ const results=[];
+ $('matches').replaceChildren();
+ data.forEach((d,i)=>d.steps.forEach((s,k)=>{
+ if(!q||[d.title,s.id,s.title,s.finding,s.caution].join(' ').toLowerCase().includes(q))results.push({s,i,k});
+ }));
+ $('count').textContent=q?results.length+' matching entries':'99 numbered steps · 7 skipped · 3 input checks';
+ if(!q)return;
+ stop();
+ for(const {s,i,k} of results){
+ const b=document.createElement('button');
+ b.textContent=label(i)+' / '+s.id+' · '+s.title+(s.skipped?' · Skipped':'');
+ b.onclick=()=>{show(i);$('query').value='';search();const el=$('item'+k);el.classList.add('spot');el.scrollIntoView({block:'center'});el.querySelector('a').focus({preventScroll:true})};
+ $('matches').append(b)
+ }
+}
+$('query').oninput=search;
+$('panel').onclick=()=>stop();
+function renderConclusion(){
+ const rank=(mode,key)=>runs.filter(r=>r.reactor_mode===mode&&Number.isFinite(+r[key])).sort((a,b)=>b[key]-a[key]);
+ const short=r=>r.consortium_id.split('_').pop();
+ const y='buswell_pct_uncapped',m='CH4_total_mmol';
+ const [a,b]=rank('batch','cci');
+ const names=list=>list.map(n=>'<em>'+esc(n)+'</em>').join(', ');
+ const digits=(n,k=2)=>Number(n).toFixed(k);
+ const results=[['batch','Batch'],['cstr','Continuous']].map(([mode,name])=>{
+   const [eff,runner]=rank(mode,y), [vol,second]=rank(mode,m);
+   return {name,eff,vol,gap:digits(eff[y]-runner[y]),gain:digits(100*(vol[m]/second[m]-1),1),runner,second}
+ });
+ const [batch,continuous]=results;
+ $('leaders').innerHTML=['eff','vol'].map((type,k)=>{
+   const r=batch[type], metric=k?m:y;
+   const numbers=results.map(x=>'<div><span>'+x.name+' · '+x[type].t_end_h+' h</span><strong>'+digits(x[type][metric])+(k?' mmol':'%')+'</strong></div>').join('');
+   return '<article style="--accent:'+(k?'#315a9a':'#08786e')+'"><h3>'+(k?'Most total methane':'Highest yield · % Buswell')+'</h3><h2>'+short(r)+' · '+r.mode+' · '+r.temp+' °C</h2><div class="row measure">'+numbers+'</div><p><b>Methanogens</b> · '+names(r.methanogens)+'</p><p><b>Partners</b> · '+names(r.species.filter(n=>!r.methanogens.includes(n)))+'</p><p>'+(k?'ATP maintenance was relaxed in '+r.n_steps_atpm_relaxed+' batch and '+continuous.vol.n_steps_atpm_relaxed+' continuous time steps.':'Only one 55 °C candidate was tested. Its temperature effect cannot be separated from its membership.')+'</p></article>'
+ }).join('');
+ $('score').innerHTML='<b>Highest composite score · '+short(a)+' ('+a.mode+') · '+a.cci+'</b><p>Among the six candidates with a numeric community score, '+short(a)+' narrowly led '+short(b)+' ('+b.cci+') by '+digits(a.cci-b.cci,4)+'. The score combines cooperation, growth and methane performance, thermodynamics, stability and robustness. Its leader produced '+digits(a[m])+' mmol in batch.</p><p>'+names(a.species)+'</p>';
+ $('limits').textContent='These are community predictions. The runs cannot identify one best methane-producing microbe or establish a ready-to-use culture. Gate 2 remains on hold after 0/4 strict positive controls passed and seven screening steps were skipped. Experimental calibration is pending.';
+ $('math').innerHTML='<p>Yield is the percentage of consumed substrate electron equivalents recovered in methane. Each mmol of CH₄ represents 8 mmol of electrons. Other electron inputs are excluded from this denominator.</p><div class="formula">'+results.map(x=>x.name+' · '+short(x.eff)+' yield = 100 × 8 × '+x.eff[m]+' ÷ '+x.eff.substrate+' = '+x.eff[y]+'%').join('<br>')+'</div><p>'+results.map(x=>x.name+' yield led '+short(x.runner)+' by '+x.gap+' percentage points. '+short(x.vol)+' produced '+x.gain+'% more methane than the next highest total ('+short(x.second)+', '+digits(x.second[m])+' mmol).').join(' ')+'</p><p>Compare totals within each reactor type. In continuous operation, '+short(continuous.vol)+' consumed '+continuous.vol.substrate+' mmol of substrate electron equivalents versus '+continuous.eff.substrate+' for '+short(continuous.eff)+'. This explains how a lower percentage yield ('+continuous.vol[y]+'%) still produced more methane.</p>';
+}
+function finish(){
+ stop();$('explorer').hidden=true;$('conclusion').hidden=false;
+ history.replaceState(null,'','#conclusion');window.scrollTo(0,0)
+}
+function leave(){
+ $('conclusion').hidden=true;$('explorer').hidden=false;
+ history.replaceState(null,'',current===13?'#stage12':'#pipeline');window.scrollTo(0,0)
+}
+$('goFinal').onclick=finish;$('back').onclick=leave;
+$('compareAll').onclick=()=>{leave();$('pool').value='';$('metric').value='buswell_pct_uncapped';draw();$('result').open=true;$('result').scrollIntoView()};
+search();draw();show(['#stage12','#conclusion'].includes(location.hash)?13:0);renderConclusion();
+if(location.hash==='#conclusion')finish()
+</script></html>

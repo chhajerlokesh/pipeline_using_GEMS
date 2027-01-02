@@ -1,0 +1,12 @@
+STAGE 10 COMPLETION AUDIT (OPTIONAL DIET STRUCTURE & COMPETENCE CHECK)
+======================================================================
+Timestamp (UTC): 2027-01-01T14:05:26Z
+Step 10.1 candidates: stages/10_diet_structure/output/step01_candidates/ (PASS)
+Step 10.2 AFDB PDBs + pLDDT: stages/10_diet_structure/output/step02_structures/ (PASS_AFDB_ONLY_COLABFOLD_UNAVAILABLE)
+Step 10.3 Foldseek API: stages/10_diet_structure/output/step03_foldseek/ (PASS)
+Step 10.4 pilin + cyt metrics: stages/10_diet_structure/output/step04_metrics/ (PASS, INFERRED spacing)
+Step 10.5 competence calls: stages/10_diet_structure/output/step05_competence/ (PASS_CAPPED_AT_PARTIAL)
+Shortlist 8 calls (PDF-capped): {'partial': 6, 'unsupported': 2}
+Pass criterion (every Stage 9 DIET strain has a call + evidence): 8/8 MET
+Caveat: structure support ONLY; never replaces Stage 12 Measurement 5.
+STAGE 10 OVERALL STATUS: COMPLETE_CAPPED_AT_PARTIAL

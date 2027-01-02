@@ -1,0 +1,14 @@
+DIET-SynCom Pipeline (v3) — STOP-CHECK B / GATE 1 EVALUATION (FINAL POLISHED v6.6b)
+===================================================================================
+Timestamp (UTC):                         2026-12-31T18:54:42Z
+Final Gate-1 models directory:           stages/06_qc/output/step06b_polished/ (18 SBML L3V1 FBCv2)
+Prior snapshot preserved untouched:      stages/06_qc/output/step06_final_models/
+1. Stoichiometric consistency (MEMOTE):  18/18 passed
+2. Metabolic mass & charge balance:      18/18 == 100.00% (mac/mba/gme 0 metabolic Cbad)
+3. libsbml strict consistency (sev>=2):  18/18 with 0 errors
+4. Expanded 15-sink EGC + MEMOTE-CBS:    18/18 with 0 hits (Mode A/B/C + CBS)
+5. TRUE official MEMOTE EGC failures:    54 -> 0 REAL (verified standalone gsu & mthr MNXM3 = 0.000000e+00 / []; pytest 2 flags were >0.0 warm-start noise; 8 MNXM2178/MNXM12235 RuntimeError lookup misses are NOT loops)
+6. Mean MEMOTE total score:              83.58% -> 88.56% (+4.99 pp; mac 41.09%->86.63%, mba 41.76%->86.68%, swo 84.41%->88.98%!)
+7. Growth phenotypes & syntroph no-sink: polished checks in step06b_polish_audit.txt (GME_ETOH_DIET=0.13304, GSU_ETOH_FUM=0.44211==FUM_SOLO, swo default=0.00028 / no-sink=0.00000)
+8. Methanogenesis CH4 & guild tests:     11/11 PASS (M4=0.250, M5=1.000, DIET=0.125; FOR=0.000 on mcj/mma/mthr/mvc!)
+GATE 1 / STOP-CHECK B STATUS:            PASS_WITH_DOCUMENTED_GAPS — CLEARED FOR STAGE 7 (100/109 pheno PASS, 7 NOTE, 2 documented GAPs; gsu gapseq fum ferm 0.442 & +0.061 prop)

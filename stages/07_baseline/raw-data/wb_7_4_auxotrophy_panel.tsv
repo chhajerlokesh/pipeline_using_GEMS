@@ -1,0 +1,31 @@
+#	Class	Metabolite Name	BiGG Exchange ID	ModelSEED Exchange ID	KEGG ID	Baseline Scan lb (mmol/gDW/h)	Dropout lb (mmol/gDW/h)	Anaerobic / Cross-Feeding Relevance (Verified Literature)
+1	Amino Acid	L-Alanine	EX_ala__L_e	EX_cpd00035_e0	C00041	-1	0	Core amino acid; cross-fed in AD consortia (Zampieri 2023)
+2	Amino Acid	L-Arginine	EX_arg__L_e	EX_cpd00051_e0	C00062	-1	0	High ATP-cost amino acid; frequent cross-feeding target
+3	Amino Acid	L-Asparagine	EX_asn__L_e	EX_cpd00132_e0	C00152	-1	0	Standard proteinogenic amino acid
+4	Amino Acid	L-Aspartate	EX_asp__L_e	EX_cpd00041_e0	C00049	-1	0	Precursor for pyrimidines and lysine/threonine
+5	Amino Acid	L-Cysteine	EX_cys__L_e	EX_cpd00084_e0	C00097	-1	0	Sulfur-containing AA; included in iAF692 minimal media (Feist 2006)
+6	Amino Acid	L-Glutamate	EX_glu__L_e	EX_cpd00023_e0	C00025	-1	0	Central nitrogen donor; key archaeal exchange metabolite
+7	Amino Acid	L-Glutamine	EX_gln__L_e	EX_cpd00053_e0	C00064	-1	0	Amide nitrogen donor for purines/cofactors
+8	Amino Acid	Glycine	EX_gly_e	EX_cpd00033_e0	C00037	-1	0	C1-metabolism linked amino acid
+9	Amino Acid	L-Histidine	EX_his__L_e	EX_cpd00119_e0	C00135	-1	0	High-cost biosynthetic pathway; frequent auxotrophy in anaerobes
+10	Amino Acid	L-Isoleucine	EX_ile__L_e	EX_cpd00322_e0	C00407	-1	0	Unusual citramalate pathway in G. metallireducens/sulfurreducens (Tang 2007)
+11	Amino Acid	L-Leucine	EX_leu__L_e	EX_cpd00107_e0	C00123	-1	0	Branched-chain AA; condition-dependent archaeal requirement (Zampieri 2023)
+12	Amino Acid	L-Lysine	EX_lys__L_e	EX_cpd00039_e0	C00047	-1	0	DAP pathway in bacteria/archaea
+13	Amino Acid	L-Methionine	EX_met__L_e	EX_cpd00060_e0	C00073	-1	0	B12-dependent synthesis; common cross-fed metabolite
+14	Amino Acid	L-Phenylalanine	EX_phe__L_e	EX_cpd00066_e0	C00079	-1	0	Aromatic AA (critical for conductive e-pili PilA synthesis!)
+15	Amino Acid	L-Proline	EX_pro__L_e	EX_cpd00129_e0	C00148	-1	0	Osmoprotectant under high-OLR/salinity stress (proP in Piao 2025)
+16	Amino Acid	L-Serine	EX_ser__L_e	EX_cpd00054_e0	C00065	-1	0	Precursor for cysteine and glycine
+17	Amino Acid	L-Threonine	EX_thr__L_e	EX_cpd00161_e0	C00188	-1	0	Standard proteinogenic amino acid
+18	Amino Acid	L-Tryptophan	EX_trp__L_e	EX_cpd00065_e0	C00078	-1	0	Highest-cost aromatic AA; key aromatic residue in conductive PilA
+19	Amino Acid	L-Tyrosine	EX_tyr__L_e	EX_cpd00069_e0	C00082	-1	0	Key aromatic residue governing e-pili conductivity (Dang 2026)
+20	Amino Acid	L-Valine	EX_val__L_e	EX_cpd00156_e0	C00183	-1	0	Branched-chain amino acid
+21	Vitamin / Cofactor	Thiamine (Vitamin B1)	EX_thm_e	EX_cpd00305_e0	C00378	-0.1	0	Wolin vitamin mix; required for PFOR/OOR in syntrophs & methanogens
+22	Vitamin / Cofactor	Riboflavin (Vitamin B2)	EX_ribflv_e	EX_cpd00220_e0	C00255	-0.1	0	FAD/FMN precursor AND exogenous redox mediator enhancing DIET/AD (Zhao 2026)
+23	Vitamin / Cofactor	Nicotinate / Niacin (B3)	EX_nac_e	EX_cpd00218_e0	C00253	-0.1	0	NAD+/NADP+ precursor in Wolin vitamin mix
+24	Vitamin / Cofactor	Pantothenate (B5)	EX_pnto__R_e	EX_cpd00644_e0	C00864	-0.1	0	Coenzyme A precursor; essential for VFA beta-oxidation & ACS
+25	Vitamin / Cofactor	Pyridoxine (B6)	EX_pydxn_e	EX_cpd00263_e0	C00314	-0.1	0	Transaminase cofactor in Wolin vitamin mix
+26	Vitamin / Cofactor	Biotin (B7)	EX_btn_e	EX_cpd00104_e0	C00120	-0.1	0	Essential for propionyl-CoA carboxylase in M1 propionate oxidisers
+27	Vitamin / Cofactor	Folate (B9)	EX_fol_e	EX_cpd00393_e0	C00504	-0.1	0	C1-transfer cofactor (H4F / H4MPT analog)
+28	Vitamin / Cofactor	Cobalamin (Vitamin B12)	EX_cbl1_e	EX_cpd00635_e0	C00541	-0.1	0	Essential for methylmalonyl-CoA mutase (M1) & methanogen Mtr; classic syntroph auxotrophy
+29	Vitamin / Cofactor	4-Aminobenzoate (pABA)	EX_4abz_e	EX_cpd00443_e0	C00568	-0.1	0	Folate/H4MPT precursor in Wolin anaerobic vitamin solution
+30	Vitamin / Cofactor	Lipoate / Coenzyme M	EX_lipoate_e / EX_com_e	EX_cpd00541_e0 / cpd02229	C00725	-0.1	0	Lipoate (Wolin mix) & CoM (methanogen-specific cofactor)

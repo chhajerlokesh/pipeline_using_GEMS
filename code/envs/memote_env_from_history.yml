@@ -1,0 +1,11 @@
+name: 
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - glpk
+  - memote
+  - pip
+  - python=3.10
+
+prefix: "/Users/lokeshchhajer/.local/share/mamba/envs/memote_env"

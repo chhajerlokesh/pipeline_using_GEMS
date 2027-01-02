@@ -1,0 +1,19 @@
+strain_code	canonical_organism_name	pool	domain	selected_source	sbml_format	reactions_before_5_7	reactions_final	metabolites_final	genes_final	diet_e_role	roundtrip_ok	mu_verified_h1	mu_test_medium	biomass_nonzero	sha256_16
+dpr	Desulfobulbus propionicus	Pool_A	d__Bacteria	gapseq_2.1.0	L3V1_FBCv2	1859	1861	1649	493	DIET_DONOR_EXPORT	PASS	0.30568	default_medium	PASS	d1e379213157070a
+gme	Geobacter metallireducens	Pool_A	d__Bacteria	Published_iAF987_BiGG	L3V1_FBCv2	1285	1287	1110	987	DIET_DONOR_EXPORT	PASS	0.04732	default_medium	PASS	e402f173a334e7ab
+gsu	Geobacter sulfurreducens	Pool_A	d__Bacteria	CarveMe_gramneg	L3V1_FBCv2	1527	1529	1092	795	DIET_DONOR_EXPORT	PASS	23.07427	default_medium	PASS	b89361b6d48dc540
+mac	Methanosarcina acetivorans	Pool_A	d__Archaea	Published_iMB745_opencobra	L3V1_FBCv2	825	827	716	745	DIET_ACCEPTOR_UPTAKE	PASS	0.03094	default_medium	PASS	2ba811eb6c16ed16
+mba	Methanosarcina barkeri	Pool_A	d__Archaea	Published_iMG746_PhysiCelldFBA	L3V1_FBCv2	816	818	719	750	DIET_ACCEPTOR_UPTAKE	PASS	0.02076	default_medium	PASS	f8e10a4d6238f01d
+mbg	Methanoculleus bourgensis	Pool_A	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	1154	1154	1065	353	MIET_ONLY_NO_DIET_EX	PASS	0.07042	default_medium	PASS	a2eff2606d571f55
+mcj	Methanothrix soehngenii	Pool_A	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	1061	1063	1002	320	DIET_ACCEPTOR_UPTAKE	PASS	0.07092	default_medium	PASS	3bb80fec7c98c841
+metz	Methanothermobacter sp. MT-2	Pool_B	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	980	980	924	306	MIET_ONLY_NO_DIET_EX	PASS	0.12847	default_medium	PASS	183d42b92aefc8a9
+mfi	Methanobacterium formicicum	Pool_A	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	1114	1114	1075	352	MIET_ONLY_NO_DIET_EX	PASS	0.29592	default_medium	PASS	02eee4d6e5ae4284
+mhu	Methanospirillum hungatei	Pool_A	d__Archaea	Published_iMhu428_Hamilton2015	L3V1_FBCv2	720	720	639	447	MIET_ONLY_NO_DIET_EX	PASS	13.36039	defined_H2_CO2_min_medium	PASS	1c745d267f1f0990
+mma	Methanosarcina mazei	Pool_A	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	1188	1190	1093	473	DIET_ACCEPTOR_UPTAKE	PASS	0.15167	default_medium	PASS	bdbaea42207f7f7a
+mth	Methanothermobacter thermautotrophicus	Pool_B	d__Archaea	Published_iMTD22IC_BioModels	L3V1_FBCv2	619	619	555	526	MIET_ONLY_NO_DIET_EX	PASS	12.05871	default_medium	PASS	14adf27d6885235d
+mthr	Methanosarcina thermophila	Pool_B	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	1171	1173	1074	432	DIET_ACCEPTOR_UPTAKE	PASS	0.22329	default_medium	PASS	9d5776d7e8514ac7
+mvc	Methanosarcina vacuolata	Pool_A	d__Archaea	gapseq_2.1.0	L3V1_FBCv2	1196	1198	1086	495	DIET_ACCEPTOR_UPTAKE	PASS	0.22329	default_medium	PASS	c7dd01dd4257a722
+pth	Pelotomaculum thermopropionicum	Pool_B	d__Bacteria	gapseq_2.1.0	L3V1_FBCv2	1671	1671	1524	429	MIET_ONLY_NO_DIET_EX	PASS	0.48348	default_medium	PASS	f7facc498842e585
+sat	Syntrophus aciditrophicus	Pool_A	d__Bacteria	CarveMe_gramneg	L3V1_FBCv2	1576	1578	1072	682	DIET_DONOR_EXPORT	PASS	31.77800	default_medium	PASS	fcaab5abeda1a2aa
+sfu	Syntrophobacter fumaroxidans	Pool_A	d__Bacteria	Published_iSfu648_Hamilton2015	L3V1_FBCv2	851	853	896	822	DIET_DONOR_EXPORT	PASS	150.96153	default_medium	PASS	d33557a62503312f
+swo	Syntrophomonas wolfei	Pool_A	d__Bacteria	gapseq_2.1.0	L3V1_FBCv2	1508	1508	1405	370	MIET_ONLY_NO_DIET_EX	PASS	0.08886	default_medium	PASS	3bb164f4f95f015f

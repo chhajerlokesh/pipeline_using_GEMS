@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DIET-SynCom v3 — Final Results</title><style>
+@page { size: A4 portrait; margin: 11mm 12mm 12mm 12mm; }
+* { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: #193147; font-size: 9px; line-height: 1.32; background: #fff; }
+.page { page-break-after: always; position: relative; }
+.page:last-child { page-break-after: auto; }
+.hdr { border-top: 4px solid #0d7f72; padding-top: 6px; display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+.kicker { color: #0d7f72; font-size: 8.5px; font-weight: 800; letter-spacing: 1.3px; text-transform: uppercase; }
+.pgtag { color: #617a8e; font-size: 7.8px; font-weight: 600; }
+h1 { font-size: 21px; line-height: 1.12; margin: 2px 0 4px; color: #11283d; letter-spacing: -0.4px; }
+h2 { font-size: 12px; margin: 9px 0 4px; color: #11283d; border-bottom: 1.5px solid #d5e1e8; padding-bottom: 2px; }
+h3 { font-size: 9.8px; margin: 7px 0 3px; color: #0d6a60; }
+p { margin: 3px 0; }
+.lead { font-size: 9.8px; color: #365066; margin: 2px 0 7px; }
+.notice { background: #e8f5f2; border-left: 3.5px solid #0d7f72; padding: 6px 9px; margin: 5px 0 7px; font-size: 8.4px; }
+.warnbox { background: #fff5e2; border-left: 3.5px solid #c57a14; padding: 6px 9px; margin: 6px 0; font-size: 8.2px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 7px 0 9px; }
+.kpi { background: #f3f7fa; border: 1px solid #d6e1e9; border-radius: 5px; padding: 7px 9px; }
+.kpi .val { font-size: 16px; font-weight: 800; color: #11283d; line-height: 1.15; }
+.kpi .lbl { font-size: 7.6px; color: #4e697d; margin-top: 2px; }
+.kpi.teal { background: #e6f5f2; border-color: #b7ddd6; } .kpi.teal .val { color: #086359; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.funnel { width: 100%; height: auto; margin: 4px 0 6px; }
+.chart { width: 100%; height: auto; display: block; border: 1px solid #e1e8ee; border-radius: 4px; background: #fff; margin: 4px 0; }
+.ctitle { font-size: 8.6px; font-weight: 700; fill: #11283d; }
+.csub { font-size: 6.7px; fill: #556e82; }
+.csubbold { font-size: 6.7px; font-weight: 700; }
+.ctick { font-size: 6.6px; fill: #556e82; }
+.caxis { font-size: 6.9px; fill: #395368; font-weight: 600; }
+.cxlbl { font-size: 6.6px; fill: #1b344a; font-weight: 700; }
+.cxtag { font-size: 5.5px; fill: #6b8194; }
+.cxlbl2 { font-size: 6.9px; fill: #1b344a; font-weight: 600; }
+.cpct { font-size: 6.2px; font-weight: 700; }
+.cleg { font-size: 6.1px; fill: #3f586c; }
+table { width: 100%; border-collapse: collapse; font-size: 7.15px; font-variant-numeric: tabular-nums; margin: 3px 0 5px; }
+table.tight { font-size: 6.55px; }
+table.tiny { font-size: 6.25px; }
+th { background: #19334a; color: #fff; padding: 3px 4px; text-align: left; font-weight: 600; font-size: 6.7px; border-bottom: 1px solid #0f2233; }
+td { padding: 2.3px 4px; border-bottom: 1px solid #e1e8ed; vertical-align: top; }
+tr.best td { background: #dff3ee; }
+tr.ctrl td { background: #f2f5f8; color: #405568; }
+tr.okrow td { background: #e8f6ef; }
+.num { text-align: right; white-space: nowrap; }
+.mono { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 6.5px; }
+.small { font-size: 6.45px; }
+.muted { color: #677e90; }
+.badge { display: inline-block; padding: 1px 4px; border-radius: 3px; font-size: 6px; font-weight: 700; letter-spacing: 0.2px; }
+.b-pass { background: #d6f0e4; color: #0a5e3c; }
+.b-hold { background: #fff0cc; color: #7c5200; }
+.b-fail { background: #fbe0de; color: #8c221b; }
+.sev-hi { color: #8c221b; font-weight: 800; }
+.sev-med { color: #9a6000; font-weight: 700; }
+.sev-lo { color: #2d627d; font-weight: 600; }
+.ftr { border-top: 1px solid #cbd6df; padding-top: 4px; margin-top: 6px; font-size: 6.9px; color: #5b7386; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.ftr span:last-child { white-space: nowrap; flex-shrink: 0; }
+ul.compact { margin: 2px 0 4px 14px; padding: 0; }
+ul.compact li { margin: 1.8px 0; }
+</style></head>
+<body>
+
+<!-- PAGE 1: EXECUTIVE SUMMARY -->
+<div class="page">
+  <div class="hdr"><div class="kicker">DIET-SynCom v3 &nbsp;/&nbsp; Final Computational Results</div><div class="pgtag">Page 1 of 8 &nbsp;·&nbsp; 2027-01-01 14:47 UTC</div></div>
+  <h1>Preliminary In-Silico Consortium Design &amp; Methane Yield Results</h1>
+  <p class="lead">End-to-end 13-stage gated pipeline (Stages 00–12) evaluating <b>27 microbial genome assemblies</b> across anaerobic digestion reactions, <b>18 curated genome-scale metabolic models (GEMs)</b>, <b>DIET vs. MIET</b> electron-transfer pathways, and <b>57 dynamic batch &amp; continuous (CSTR) dFBA simulations</b>.</p>
+  <div class="notice"><b>Design designation (PDF p. 21):</b> <i>Preliminary in-silico consortium design, pending experimental calibration.</i> There are no reactor sensors, wet-lab measurements, or experimental kinetic fits yet. All quantitative outputs are model-predicted hypotheses or literature-informed bounds subject to the 7 ordered bench falsification tests on Page 8.</div>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="val">27 → 18 → 14</div><div class="lbl">Starting genomes → active GEMs (Pool A+B) → unique strains in 11 specified consortia</div></div>
+    <div class="kpi teal"><div class="val">38.30 / 44.72</div><div class="lbl">Highest CH₄ mmol (R06 · 01147 MIET): Batch 120 h / CSTR 240 h (0.3163 / 0.0637 g/g supp.)</div></div>
+    <div class="kpi"><div class="val">0.0273% / 0</div><div class="lbl">Max non-circular COD err (C ≤ 0.0065%) / LP &amp; Radau ODE failures across 57 sims</div></div>
+    <div class="kpi teal"><div class="val">294 / 294 OK</div><div class="lbl">SHA-256 verified files (85+ scripts, 18 SBMLs, 18 MEMOTE HTML, 20 PyCoMo, 29 CSVs)</div></div>
+  </div>
+  <svg viewBox="0 0 740 56" xmlns="http://www.w3.org/2000/svg" class="funnel">
+<rect x="0" y="4" width="136" height="46" rx="5" fill="#1b3d5c"/>
+<text x="68.0" y="24" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">27 Genomes</text>
+<text x="68.0" y="39" text-anchor="middle" fill="#d9f1ee" font-size="7.6">QUAST / CheckM2 / ANI</text>
+<polygon points="138,22 147,27 138,32" fill="#89a2b3"/>
+<rect x="150" y="4" width="136" height="46" rx="5" fill="#215a78"/>
+<text x="218.0" y="24" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">18 Active GEMs</text>
+<text x="218.0" y="39" text-anchor="middle" fill="#d9f1ee" font-size="7.6">Pool A (14) + B (4), MEMOTE 88.6%</text>
+<polygon points="288,22 297,27 288,32" fill="#89a2b3"/>
+<rect x="300" y="4" width="136" height="46" rx="5" fill="#137177"/>
+<text x="368.0" y="24" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">2,659 Consortia</text>
+<text x="368.0" y="39" text-anchor="middle" fill="#d9f1ee" font-size="7.6">2,652 Pool A + 7 Pool B (109-DOI)</text>
+<polygon points="438,22 447,27 438,32" fill="#89a2b3"/>
+<rect x="450" y="4" width="136" height="46" rx="5" fill="#0d7f72"/>
+<text x="518.0" y="24" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">11 Specified</text>
+<text x="518.0" y="39" text-anchor="middle" fill="#d9f1ee" font-size="7.6">6 primary, 1 runner-up, 4 ctrl/sub</text>
+<polygon points="588,22 597,27 588,32" fill="#89a2b3"/>
+<rect x="600" y="4" width="136" height="46" rx="5" fill="#08594f"/>
+<text x="668.0" y="24" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="700">7 Bench Tests</text>
+<text x="668.0" y="39" text-anchor="middle" fill="#d9f1ee" font-size="7.6">Ordered falsification plan</text>
+</svg>
+  <div class="two-col">
+    <div>
+      <h2>Headline Scientific Findings</h2>
+      <ul class="compact">
+        <li><b>Highest dynamic CH₄ (Stage 11b):</b> <b>R06 (Pool_A_K5_01147, MIET, 35 °C)</b> led both modes at <b>38.30 mmol</b> (<b>0.3163 g/g supplied</b>, +24.5% vs. R09) in 120 h Batch and <b>44.72 mmol</b> (<b>0.0637 g/g supplied</b>, +60.1% vs. R09) in 240 h CSTR (ATPM relaxed in 68 batch / 17 CSTR steps; 0 relaxed in R09).</li>
+        <li><b>Thermophilic 55 °C benchmark:</b> <b>R04 (Pool_B_K4_00007, MIET)</b> produced <b>30.44 mmol</b> (0.2514 g/g) Batch and <b>24.46 mmol</b> (0.0348 g/g) CSTR with 0 ATPM relaxations.</li>
+        <li><b>Why MIET beat pure DIET in dynamic dFBA:</b> Under unforced dFBA (max Σ Xᵢμᵢ), pure <b>DIET</b> consortia (R01/R02/R03/R07: 3.39–4.57 mmol Batch; 12.84–15.34 mmol CSTR) consumed <b>100% of acetate (5 → 0 mM)</b> and ≤0.13 mM propionate while leaving butyrate &amp; ethanol untouched. <b>MIET</b> (R05/R06/R04) converted all 4 substrates.</li>
+        <li><b>SteadyCom contrast (Stage 9.4):</b> When all members persist (Xᵢ ≥ 0.05), <b>DIET overtakes MIET on growth rate (μ*) at ≤40 mmol e⁻/gDW/h</b> (16/21 raw Pool A DIET consortia; 2/21 at ≤5), while 18/21 show <code>NEVER_IN_0_80</code> for CH₄ flux due to biomass carbon diversion.</li>
+        <li><b>Resilience leader:</b> <b>Pool_A_K5_01532 (MIET, gme+mcj+mfi+mma+sfu)</b> has <b>0 flags, 0 SPOFs</b>, CCI = 0.8586 (wins at −0.05/−0.10 flag penalty), and <b>4/5</b> CSTR members inside Stage 9 FVA windows.</li>
+        <li><b>Negative controls passed cleanly:</b> Solo <code>sfu</code> (R11) halted at pH₂ = 20.5 kPa (Prop = 10.10 mM, CH₄ = 0.00000); solo <code>gme</code> (R12) = 0.00000; AA-free <code>mbg+mhu</code> (R13b) = 0.00005 mmol (vs. 0.07105 trace from AA=-0.005 in R13a).</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Honest Gate &amp; Stage Status (Stages 00–12)</h2>
+      <table class="tiny"><thead><tr><th>Stage / Gate</th><th>Strict Status</th><th>Key Verified Metric</th></tr></thead>
+      <tbody><tr><td><b>Stage 00 Modules</b></td><td><span class='badge b-pass'>PASS</span></td><td class='small'>11 balanced rxns, 49/49 KEGG=MetaCyc, 8 locked modules</td></tr>
+<tr><td><b>Stage 01 Genomes</b></td><td><span class='badge b-hold'>PASS_WITH_DOCUMENTED_GAPS</span></td><td class='small'>27/27 CheckM2 (&gt;90/&lt;5); FastANI 26/27; metz TYGS pending</td></tr>
+<tr><td><b>Stop-check A (Stage 2)</b></td><td><span class='badge b-hold'>PASS_WITH_DOCUMENTED_GAPS</span></td><td class='small'>M1-M5 &gt;=1 full carrier; 6 acetoclasts vs 5 hydrog. FPs; 2/30 AFDB pending GPU</td></tr>
+<tr><td><b>Stage 03 Overall</b></td><td><span class='badge b-fail'>INCOMPLETE</span></td><td class='small'>Only 3.2 VFDB executed; CARD/AMRFinder/BacMet/geNomad/antiSMASH/QS skipped</td></tr>
+<tr><td><b>Stage 04 Filter v2</b></td><td><span class='badge b-pass'>PASS</span></td><td class='small'>109-DOI kinetics, 2,659 consortia (2,652 Pool A + 7 Pool B), 18 active GEMs</td></tr>
+<tr><td><b>Stage 05 GEMs</b></td><td><span class='badge b-pass'>PASS</span></td><td class='small'>18/18 SBML L3V1 FBCv2, ATPM=0, 0 SBML err, 11/11 DIET dQ=0 &amp; 5/5 cof</td></tr>
+<tr><td><b>Stop-check B / Gate 1 (Stage 6)</b></td><td><span class='badge b-hold'>PASS_WITH_DOCUMENTED_GAPS</span></td><td class='small'>18/18 stoich &amp; 100% Mbal/Cbal, mean MEMOTE 88.56%, 0 real EGCs, 100/109 pheno</td></tr>
+<tr><td><b>Stage 07 Baseline</b></td><td><span class='badge b-pass'>PASS</span></td><td class='small'>18/18 mu=0.014-0.106, CFF mth 31-&gt;2, eQuilibrator 35/55C, 9 true AUX / 21 gap</td></tr>
+<tr><td><b>Stage 08 Pairs + dG&#x27;</b></td><td><span class='badge b-hold'>PASS_WITH_DOCUMENTED_GAPS</span></td><td class='small'>55/55 SMETANA, 99/110 SteadyCom, 10/11 old-INFEASIBLE proven, dpr+mbg @0.0005 only</td></tr>
+<tr><td><b>Stop-check C (Stage 9)</b></td><td><span class='badge b-fail'>STOP_CHECK_C_FAIL_STRICT_T1</span></td><td class='small'>T1 strict 0/4 FAIL; T2 nom 12/14 / tight 14/14; T3 7/8+1 tie; T4 0.8003; T5 41/41</td></tr>
+<tr><td><b>GATE 2 (Stage 9.9)</b></td><td><span class='badge b-hold'>CONDITIONAL_HOLD_PENDING_T1_AND_SAFETY</span></td><td class='small'>26 KEEP, 5 KEEP_WITH_FLAG, 0 DROP (conditional on T1 &amp; Stage 3)</td></tr>
+<tr><td><b>Stage 10 DIET Structure</b></td><td><span class='badge b-hold'>COMPLETE_CAPPED_AT_PARTIAL</span></td><td class='small'>132 cands, 86 AFDB pLDDT&gt;=70, 78 Foldseek (62/62 API OK, 0 err, 562 hits, 52 HC), 3 4/4 e-pili, 51 inferred cyt spacings; 8/8 graded (6 partial, 2 unsupported)</td></tr>
+<tr><td><b>Stage 11b Remediated (11.7-11.8)</b></td><td><span class='badge b-pass'>PASS_ALL_STRICT_CHECKS</span></td><td class='small'>Non-circular COD&lt;=0.0273% (std142&lt;=0.399%), C&lt;=0.0065%, 0 LP/ODE fail, 1.0 atm vent, 29/29 CSV, 4/4 executed nb, PASS=55/TRACE_AA=2/FAIL=0</td></tr>
+<tr><td><b>Stage 12 Specification</b></td><td><span class='badge b-pass'>COMPLETE_PRELIMINARY_DESIGN_PENDING_CALIBRATION</span></td><td class='small'>M5 11/11 exact, 61/61 C(K,2) pairs, 19 risks, 14 regime rows, 30 Meas6 dropouts, 268 unique tagged rows, 0 dups, 0 junk, expanded 00-12 SHA-256 verified</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="warnbox"><b>Critical Transparency Limits:</b> (1) <b>Stage 3</b> is <b>INCOMPLETE</b> (only Step 3.2 VFDB executed; Steps 3.1 &amp; 3.3–3.8 skipped per user instruction). (2) <b>Strict Stage 9 T1 positive controls failed (0/4)</b> because classic H₂-only K=2 pairs leave acetate un-methanized (supplementary T1c: 2/4 #1; T1d +M5: 3/3 2.01–2.91×). (3) <b>ATCC/DSMZ sourcing &amp; BSL-1 certs</b> are pending. (4) <b>Stage 10 DIET competence</b> is capped at <i>partial</i> (no local GPU ColabFold; Foldseek retry: 62/62 OK). (5) <b>MIET dFBA</b> shows 20.6–20.7% Δt-step sensitivity (operator splitting over H₂, sharp 20.66% vs smooth Hill 20.57%).</div>
+  <div class="ftr"><span>Sources: stages/01–12 outputs · analysis/validation_status_matrix.tsv · analysis/methane_yields/yields.csv</span><span>DIET-SynCom v3 · Preliminary Design</span></div>
+</div>
+
+<!-- PAGE 2: MICROBES & CURATION -->
+<div class="page">
+  <div class="hdr"><div class="kicker">Microbes &amp; Genome-Scale Models</div><div class="pgtag">Page 2 of 8</div></div>
+  <h2>1. Active Anaerobic Digestion Microbes (18 Curated SBML L3V1 FBCv2 GEMs)</h2>
+  <p>Mean official <b>MEMOTE 0.17.0</b> total score: <b>88.56%</b> (18/18 passed stoichiometric consistency, 100.00% metabolic mass &amp; charge balance, 0 SBML sev≥2 errors, 0 real energy-generating cycles across 15 sinks + CBS). All 18 active Pool A (35 °C, 14 strains) and Pool B (55 °C, 4 strains) strains are literature <b>BSL-1</b> with <b>0 strict (80/80) VFDB hits</b>.</p>
+  <table class="tiny">
+    <thead><tr><th>Code</th><th>Organism (Canonical)</th><th>NCBI Acc.</th><th>Pool</th><th>Guild (109-DOI)</th><th>Modules (strict 1.00, M5 phys-filt.)</th><th>M6b EET</th><th>CheckM2 C/Ct%</th><th>MEMOTE</th><th>Stage 10 DIET</th><th>Key Flags</th></tr></thead>
+    <tbody><tr><td><b>dpr</b></td><td><i>Desulfobulbus propionicus</i></td><td class='mono'>GCF_000186885.1</td><td>A (35°C)</td><td>Propionate-Oxidising SRB</td><td class='mono'>M1,M2</td><td>3/4</td><td>99.94/0.43</td><td>88.55%</td><td>partial</td><td class='small'>SRB/no-SO₄</td></tr>
+<tr><td><b>gme</b></td><td><i>Geobacter metallireducens</i></td><td class='mono'>GCF_000012925.1</td><td>A (35°C)</td><td>Canonical DIET Electroactive Donor</td><td class='mono'>M2,M6a</td><td>4/4</td><td>100.00/0.56</td><td>89.45%</td><td>partial</td><td class='small'>—</td></tr>
+<tr><td><b>gsu</b></td><td><i>Geobacter sulfurreducens</i></td><td class='mono'>GCF_000007985.2</td><td>A (35°C)</td><td>DIET Electroactive Bacterium</td><td class='mono'>M6a</td><td>3/4</td><td>99.91/0.32</td><td>88.60%</td><td>partial</td><td class='small'>—</td></tr>
+<tr><td><b>mac</b></td><td><i>Methanosarcina acetivorans</i></td><td class='mono'>GCF_000007345.1</td><td>A (35°C)</td><td>Acetoclastic DIET Methanogen</td><td class='mono'>M3,M4,M5,M6a</td><td>3/4</td><td>99.96/1.44</td><td>86.63%</td><td>partial</td><td class='small'>—</td></tr>
+<tr><td><b>mba</b></td><td><i>Methanosarcina barkeri</i></td><td class='mono'>GCF_000970025.1</td><td>A (35°C)</td><td>Mixotrophic DIET Methanogen</td><td class='mono'>M4,M5,M6a</td><td>0/4</td><td>99.88/0.94</td><td>86.68%</td><td>unsupported</td><td class='small'>KEGG sib.</td></tr>
+<tr><td><b>mbg</b></td><td><i>Methanoculleus bourgensis</i></td><td class='mono'>GCF_000304355.2</td><td>A (35°C)</td><td>Hydrogenotrophic Methanogen</td><td class='mono'>M4,M6a</td><td>0/4</td><td>99.91/0.54</td><td>89.34%</td><td>—</td><td class='small'>—</td></tr>
+<tr><td><b>mcj</b></td><td><i>Methanothrix soehngenii</i></td><td class='mono'>GCF_000204415.1</td><td>A (35°C)</td><td>Obligate Acetoclastic DIET Methanogen</td><td class='mono'>M4,M5,M6a</td><td>0/4</td><td>99.97/1.21</td><td>89.24%</td><td>unsupported</td><td class='small'>—</td></tr>
+<tr><td><b>mfi</b></td><td><i>Methanobacterium formicicum</i></td><td class='mono'>GCF_001458655.1</td><td>A (35°C)</td><td>Hydrogenotrophic Methanogen</td><td class='mono'>M4,M6a</td><td>0/4</td><td>99.95/0.50</td><td>89.26%</td><td>—</td><td class='small'>KEGG sib.</td></tr>
+<tr><td><b>mhu</b></td><td><i>Methanospirillum hungatei</i></td><td class='mono'>GCF_000013445.1</td><td>A (35°C)</td><td>Hydrogenotrophic Methanogen</td><td class='mono'>M4,M6a</td><td>1/4</td><td>99.96/1.88</td><td>89.26%</td><td>—</td><td class='small'>—</td></tr>
+<tr><td><b>mma</b></td><td><i>Methanosarcina mazei</i></td><td class='mono'>GCF_000970205.1</td><td>A (35°C)</td><td>Mixotrophic DIET Methanogen</td><td class='mono'>M3,M4,M5,M6a</td><td>2/4</td><td>99.97/2.17</td><td>88.98%</td><td>partial</td><td class='small'>KEGG sib.</td></tr>
+<tr><td><b>mvc</b></td><td><i>Methanosarcina vacuolata</i></td><td class='mono'>GCF_000969905.1</td><td>A (35°C)</td><td>Mixotrophic Methanogen</td><td class='mono'>M3,M4,M5,M6a</td><td>0/4</td><td>99.98/0.79</td><td>88.91%</td><td>partial</td><td class='small'>Ks NR</td></tr>
+<tr><td><b>sat</b></td><td><i>Syntrophus aciditrophicus</i></td><td class='mono'>GCF_000013405.1</td><td>A (35°C)</td><td>Syntrophic Benzoate / Fatty-Acid Oxidiser</td><td class='mono'>M6a</td><td>4/4</td><td>100.00/2.62</td><td>88.94%</td><td>partial</td><td class='small'>Ks NR</td></tr>
+<tr><td><b>sfu</b></td><td><i>Syntrophobacter fumaroxidans</i></td><td class='mono'>GCF_000014965.1</td><td>A (35°C)</td><td>Syntrophic Propionate Oxidiser</td><td class='mono'>M1,M2,M6a</td><td>3/4</td><td>99.15/4.99</td><td>88.61%</td><td>partial</td><td class='small'>CheckM2 4.99%</td></tr>
+<tr><td><b>swo</b></td><td><i>Syntrophomonas wolfei</i></td><td class='mono'>GCF_000014725.1</td><td>A (35°C)</td><td>Syntrophic Butyrate Oxidiser</td><td class='mono'>M2,M6a</td><td>1/4</td><td>99.02/0.29</td><td>88.98%</td><td>—</td><td class='small'>—</td></tr>
+<tr><td><b>metz</b></td><td><i>Methanothermobacter sp. MT-2</i></td><td class='mono'>GCA_003584625.1</td><td>B (55°C)</td><td>Thermophilic Mixotrophic H2-Methanogen</td><td class='mono'>M4,M6a</td><td>0/4</td><td>99.95/0.00</td><td>89.51%</td><td>—</td><td class='small'>TYGS pend.</td></tr>
+<tr><td><b>mth</b></td><td><i>Methanothermobacter thermautotrophicus</i></td><td class='mono'>GCF_027554905.1</td><td>B (55°C)</td><td>Thermophilic Hydrogenotrophic Methanogen</td><td class='mono'>M4,M6a</td><td>1/4</td><td>99.99/0.04</td><td>84.98%</td><td>—</td><td class='small'>—</td></tr>
+<tr><td><b>mthr</b></td><td><i>Methanosarcina thermophila</i></td><td class='mono'>GCF_000969885.1</td><td>B (55°C)</td><td>Thermophilic Acetoclastic Methanogen</td><td class='mono'>M4,M5,M6a</td><td>0/4</td><td>99.95/0.81</td><td>89.06%</td><td>unsupported</td><td class='small'>—</td></tr>
+<tr><td><b>pth</b></td><td><i>Pelotomaculum thermopropionicum</i></td><td class='mono'>GCF_000010565.1</td><td>B (55°C)</td><td>Thermophilic Propionate Oxidiser</td><td class='mono'>M1,M2,M6a</td><td>0/4</td><td>100.00/1.24</td><td>89.13%</td><td>—</td><td class='small'>—</td></tr></tbody>
+  </table>
+  <p class="small muted"><b>Module legend:</b> <b>M1</b> Propionate oxidation · <b>M2</b> Butyrate oxidation · <b>M3</b> Ethanol/acetate oxidation · <b>M4</b> Hydrogenotrophic methanogenesis · <b>M5</b> Acetoclastic methanogenesis (physiology-filtered: excludes 5 obligate-H₂ false positives <code>mbg, metz, mfi, mhu, mth</code>) · <b>M6a</b> Formate/H₂ carrier · <b>M6b_EET</b> curated outer-membrane/pilin EET score (0–4). Note: literature guild label for <code>gme</code> names M3/M6b; its strict 1.00 KO markers are M2/M6a (M3 = 4/5 partial, M6b_EET = 4/4). Stage 10 calls capped at <i>partial</i> (PDF p. 19; no local GPU ColabFold); <code>mba/mcj/mthr</code> scored <i>unsupported</i> on bacterial folds (archaeal membrane redox must be tested at bench).</p>
+
+  <h2>2. Excluded &amp; Pool C Negative-Control / Hard-Veto Microbes (9 of 27 Starting Genomes)</h2>
+  <p>Excluded during Stage 4 v2 (109-DOI curation + Step 3.2 VFDB screening). None of these 9 organisms enters any designed anaerobic reactor consortium.</p>
+  <table class="tight">
+    <thead><tr><th>Code</th><th>Organism</th><th>Assigned Pool / Status</th><th>BSL (109-DOI)</th><th class="num">VFDB Strict (80/80)</th><th>Stage 4.5 / Exclusion Decision</th></tr></thead>
+    <tbody><tr><td><b>cgt</b></td><td><i>Corynebacterium glutamicum</i></td><td>Pool_C</td><td>BSL-1</td><td class='num'>15</td><td>VETO (Aerobic)</td></tr>
+<tr><td><b>ckl</b></td><td><i>Clostridium kluyveri</i></td><td>EXCLUDED_CHAIN_ELONGATOR</td><td>BSL-1</td><td class='num'>3</td><td>VETO (Misclassified Chain Elongator)</td></tr>
+<tr><td><b>dsy</b></td><td><i>Desulfitobacterium hafniense</i></td><td>EXCLUDED_OFF_TARGET</td><td>BSL-1</td><td class='num'>5</td><td>EXCLUDE (Off-Target Dechlorinator)</td></tr>
+<tr><td><b>mmp</b></td><td><i>Methanococcus maripaludis</i></td><td>EXCLUDED_MARINE_SALINITY</td><td>BSL-1</td><td class='num'>0</td><td>EXCLUDE (Marine Salinity)</td></tr>
+<tr><td><b>pae</b></td><td><i>Pseudomonas aeruginosa</i></td><td>Pool_C</td><td>BSL-2 (PATHOGEN)</td><td class='num'>408</td><td>HARD VETO (BSL-2 Pathogen)</td></tr>
+<tr><td><b>ppu</b></td><td><i>Pseudomonas putida</i></td><td>Pool_C</td><td>BSL-1 (HV1)</td><td class='num'>170</td><td>VETO (Obligate Aerobe)</td></tr>
+<tr><td><b>rfr</b></td><td><i>Rhodoferax ferrireducens</i></td><td>EXCLUDED_TEMP_AND_NO_DIET</td><td>BSL-1</td><td class='num'>1</td><td>EXCLUDE (No AD DIET Evidence)</td></tr>
+<tr><td><b>smar</b></td><td><i>Serratia marcescens</i></td><td>Pool_C</td><td>BSL-2 (PATHOGEN)</td><td class='num'>52</td><td>HARD VETO (BSL-2 Pathogen)</td></tr>
+<tr><td><b>son</b></td><td><i>Shewanella oneidensis</i></td><td>Pool_C</td><td>BSL-1</td><td class='num'>8</td><td>VETO / NEGATIVE CONTROL</td></tr></tbody>
+  </table>
+
+  <h2>3. GEM Reconstruction Selection Summary (Stage 5.9 → Stage 6.6b)</h2>
+  <div class="two-col">
+    <div class="notice" style="margin:2px 0">
+      <b>4 Published Models Retained (BiGG NS):</b><br>
+      <code>gme</code> (<i>i</i>AF987_BiGG, omc DIET_e_export wired), <code>mac</code> (<i>i</i>MB745_opencobra, charges restored + MIRIAM/SBO → 86.63%), <code>mba</code> (<i>i</i>MG746_PhysiCelldFBA str. Fusaro proxy, → 86.68%), <code>mth</code> (<i>i</i>MTD22IC_BioModels, 84.98%).
+    </div>
+    <div class="notice" style="margin:2px 0">
+      <b>14 gapseq 2.1.0 Models Selected (ModelSEED NS):</b><br>
+      <code>dpr, gsu, pth, sat, sfu, swo</code> (Bacteria) + <code>mbg, mcj, metz, mfi, mhu, mma, mthr, mvc</code> (Archaea). Replaced CarveMe on 7/7 Archaea (95–97 vs 56–68), Hamilton 2015 <i>i</i>Sfu648/<i>i</i>Mhu428 (ATP loops=1000), and CarveMe <code>gsu/sat</code> (~81% Cbal).
+    </div>
+  </div>
+  <div class="ftr"><span>Sources: stages/01_genomes/output/step07_master_genome_inventory.tsv · stages/02_capability/ · stages/04_filter/ · stages/06_qc/output/step06b_memote_final/ · stages/10_diet_structure/</span><span>Page 2 of 8</span></div>
+</div>
+
+<!-- PAGE 3: CONSORTIA & SUBSTRATES -->
+<div class="page">
+  <div class="hdr"><div class="kicker">Consortia Portfolio &amp; Substrates</div><div class="pgtag">Page 3 of 8</div></div>
+  <h2>1. Specified Consortium Portfolio (11 Entries — M5 Verified 11/11 Against Stage 9)</h2>
+  <table class="tiny">
+    <thead><tr><th>Consortium ID</th><th>Mode</th><th>Role</th><th>Members (codes)</th><th>M1–M5</th><th>Redundant (≥2)</th><th>Sole (1)</th><th class="num">Flags</th><th>CCI (raw / −0.05 / −0.10)</th><th>SPOF</th><th>PyCoMo</th></tr></thead>
+    <tbody><tr class='best'><td><b>Pool_A_K5_02154</b></td><td>DIET</td><td class='small'>DIET VIRTUAL TIE1 0SPOF</td><td class='mono'>dpr,gme,mac,mma,sfu</td><td>5/5</td><td class='mono small'>M1,M2,M3,M4,M5,M6a</td><td class='mono small'>none</td><td class='num'>1</td><td class='mono'>0.9097 / 0.8597 / 0.8097</td><td>none</td><td class='small'>Built</td></tr>
+<tr class='best'><td><b>Pool_A_K5_01536</b></td><td>DIET</td><td class='small'>DIET RAW AND PEN005 TIE1</td><td class='mono'>gme,mcj,mma,mvc,sfu</td><td>5/5</td><td class='mono small'>M2,M3,M4,M5,M6a</td><td class='mono small'>M1</td><td class='num'>1</td><td class='mono'>0.9094 / 0.8594 / 0.8094</td><td>gme</td><td class='small'>Built</td></tr>
+<tr class=''><td><b>Pool_A_K3_00615</b></td><td>DIET</td><td class='small'>DIET STRICT KEEP 0FLAG</td><td class='mono'>gme,mma,sfu</td><td>5/5</td><td class='mono small'>M2,M6a</td><td class='mono small'>M1,M3,M4,M5</td><td class='num'>0</td><td class='mono'>0.8350 / 0.8350 / 0.8350</td><td>mma</td><td class='small'>Built</td></tr>
+<tr class='best'><td><b>Pool_A_K5_01532</b></td><td>MIET</td><td class='small'>MIET STRICT KEEP 0FLAG 0SPOF</td><td class='mono'>gme,mcj,mfi,mma,sfu</td><td>5/5</td><td class='mono small'>M2,M4,M5,M6a</td><td class='mono small'>M1,M3</td><td class='num'>0</td><td class='mono'>0.8586 / 0.8586 / 0.8586</td><td>none</td><td class='small'>Built</td></tr>
+<tr class=''><td><b>Pool_A_K5_01147</b></td><td>MIET</td><td class='small'>MIET RAW TOP1 0SPOF</td><td class='mono'>dpr,gme,mfi,mma,mvc</td><td>5/5</td><td class='mono small'>M2,M3,M4,M5,M6a</td><td class='mono small'>M1</td><td class='num'>2</td><td class='mono'>0.8688 / 0.7688 / 0.6688</td><td>none</td><td class='small'>Built</td></tr>
+<tr class='best'><td><b>Pool_B_K4_00007</b></td><td>MIET</td><td class='small'>55C MIET TOP1</td><td class='mono'>metz,mth,mthr,pth</td><td>4/5</td><td class='mono small'>M4,M6a</td><td class='mono small'>M1,M2,M5</td><td class='num'>1</td><td class='mono'>0.8577 / 0.8077 / 0.7577</td><td>mthr,pth</td><td class='small'>Built</td></tr>
+<tr class=''><td><b>Pool_B_K3_00005</b></td><td>MIET</td><td class='small'>RUNNER UP POOL B 55C MIET</td><td class='mono'>metz,mthr,pth</td><td>4/5</td><td class='mono small'>M4,M6a</td><td class='mono small'>M1,M2,M5</td><td class='num'>1</td><td class='mono'>0.8528 / 0.8028 / 0.7528</td><td>mthr,pth</td><td class='small'>Built</td></tr>
+<tr class=''><td><b>Pool_A_K4_01955</b></td><td>DIET</td><td class='small'>SUB 02154 MINUS MAC REDUNDANCY TEST</td><td class='mono'>dpr,gme,mma,sfu</td><td>5/5</td><td class='mono small'>M1,M2,M6a</td><td class='mono small'>M3,M4,M5</td><td class='num'>1</td><td class='mono'>NOT_IN_CORE51</td><td>NOT_IN_CORE51</td><td class='small'>Built</td></tr>
+<tr class='ctrl'><td><b>Pool_A_K2_00010</b></td><td>DIET</td><td class='small'>CTRL DIET 2M</td><td class='mono'>gme,mba</td><td>3/5</td><td class='mono small'>M6a</td><td class='mono small'>M2,M4,M5</td><td class='num'>0</td><td class='mono'>0.6398 / 0.6398 / 0.6398</td><td>gme,mba</td><td class='small'>Built</td></tr>
+<tr class='ctrl'><td><b>Pool_A_K2_00038</b></td><td>MIET</td><td class='small'>CTRL MIET 2M</td><td class='mono'>mhu,sfu</td><td>3/5</td><td class='mono small'>M6a</td><td class='mono small'>M1,M2,M4</td><td class='num'>0</td><td class='mono'>0.5439 / 0.5439 / 0.5439</td><td>mhu,sfu</td><td class='small'>Built</td></tr>
+<tr class='ctrl'><td><b>Pool_B_K2_00002</b></td><td>MIET</td><td class='small'>CTRL POOL B 2M</td><td class='mono'>mth,pth</td><td>3/5</td><td class='mono small'>M6a</td><td class='mono small'>M1,M2,M4</td><td class='num'>0</td><td class='mono'>0.5867 / 0.5867 / 0.5867</td><td>mth,pth</td><td class='small'>Built</td></tr></tbody>
+  </table>
+  <p class="small muted"><b>Key governance notes:</b> <b>0/11</b> specified consortia pair <code>mac</code> + <code>mcj</code> together (no direct <code>mac+mcj</code> salinity clash). <code>Pool_A_K5_02154</code> (virtual #1 raw DIET tie, 0.9097, 0 SPOF; ΔCCI vs 01536 = 0.0003) and <code>Pool_A_K4_01955</code> (−mac sub-consortium, Stage 9.11 CH₄ = 6.5891) are covered by a supplemental 5-criterion Gate-2 addendum (<code>step12_01_02154_01955_gate2_addendum.tsv</code>). <code>Pool_B</code> flags reflect <code>POOL B ONLY</code> labeling (no safety veto); <code>dpr</code> requires <b>sulfate-free medium</b>.</p>
+
+  <h2>2. Substrate Feed Formulations &amp; Theoretical Buswell Ceilings</h2>
+  <table class="tight">
+    <thead><tr><th>Substrate</th><th>Formula / Ion</th><th class="num">MW (acid, g/mol)</th><th class="num">e⁻/mol</th><th class="num">Buswell (mol CH₄/mol)</th><th class="num">Nominal (mM)</th><th class="num">VFA_NO_AC</th><th class="num">Prop-rich</th><th class="num">EtOH-rich</th><th class="num">VFA shock</th></tr></thead>
+    <tbody>
+      <tr><td><b>Propionate</b></td><td class='mono'>C₃H₆O₂ / C₃H₅O₂⁻</td><td class='num'>74.08</td><td class='num'>14</td><td class='num'><b>1.75</b></td><td class='num'>10.0</td><td class='num'>10.0</td><td class='num'>20.0</td><td class='num'>5.0</td><td class='num'>20.0</td></tr>
+      <tr><td><b>Butyrate</b></td><td class='mono'>C₄H₈O₂ / C₄H₇O₂⁻</td><td class='num'>88.11</td><td class='num'>20</td><td class='num'><b>2.50</b></td><td class='num'>5.0</td><td class='num'>5.0</td><td class='num'>2.5</td><td class='num'>2.5</td><td class='num'>15.0</td></tr>
+      <tr><td><b>Ethanol</b></td><td class='mono'>C₂H₆O</td><td class='num'>46.07</td><td class='num'>12</td><td class='num'><b>1.50</b></td><td class='num'>10.0</td><td class='num'>10.0</td><td class='num'>5.0</td><td class='num'>20.0</td><td class='num'>5.0</td></tr>
+      <tr><td><b>Acetate</b></td><td class='mono'>C₂H₄O₂ / C₂H₃O₂⁻</td><td class='num'>60.05</td><td class='num'>8</td><td class='num'><b>1.00</b></td><td class='num'>5.0</td><td class='num'>0.0</td><td class='num'>2.5</td><td class='num'>2.5</td><td class='num'>0.0</td></tr>
+      <tr class='ctrl'><td colspan='5'><b>Total electron / mass charge (1.0 L liquid)</b></td><td class='num'><b>400 e⁻ (3,200 mgCOD/L)</b></td><td class='num'>360 e⁻</td><td class='num'>410 e⁻</td><td class='num'>400 e⁻</td><td class='num'>640 e⁻</td></tr>
+    </tbody>
+  </table>
+  <div class="two-col">
+    <div class="notice" style="margin:3px 0">
+      <b>Stage 11b Reactor Geometry &amp; Mass Supplied:</b><br>
+      <code>V_liq = 1.0 L</code>, <code>V_gas = 0.5 L</code>, initial <code>X₀ = 0.1 gDW/L</code>, <code>p_CO₂,init = 0.3 atm</code>, <code>kLa = 20.0 h⁻¹</code>, CSTR <code>1.0 atm</code> constant-pressure vent, <code>AA/Vit = -0.005 mmol/gDW/h</code>.<br>
+      • <b>Batch (120 h):</b> <code>1.94227 g</code> acid-equiv. supplied (<code>1.92211 g</code> anion basis).<br>
+      • <b>CSTR (240 h, D = 0.02 h⁻¹):</b> <code>11.26517 g</code> supplied (1 L initial + 4.8 L feed).
+    </div>
+    <div class="notice" style="margin:3px 0">
+      <b>Thermodynamic Operating Boxes (Stage 7.3b / 8.6B):</b><br>
+      • <b>Pool A (35 °C / 308.15 K, pH 7.0):</b> <code>pH₂ ∈ [0.39, 4.85] Pa</code>; <code>[For] ≤ 3.99 µM</code> (28/28 exergonic; SAOB fails above 4.85 Pa; M1→For fails above 3.99 µM).<br>
+      • <b>Pool B (55 °C / 328.15 K, pH 7.0, van 't Hoff):</b> <code>pH₂ ∈ [1.90, 26.82] Pa</code> (M4 lower to M1 upper). Note <code>equilibrator-api 0.6.0</code> ΔH° bias vs van 't Hoff: <code>M4f = −14.52</code>, <code>M5 = −6.52 kJ/mol</code>.<br>
+      • <b>DIET half-rxns @ −0.30 V (35 °C):</b> EtOH −40.89, But −11.26, Prop −1.73, Ac +3.15, CO₂→CH₄ −28.86 kJ/mol.
+    </div>
+  </div>
+  <h2>3. Key Kinetic Constants Wired in Stage 11b (109-DOI Workbook — Non-NR Entries)</h2>
+  <table class="tight">
+    <thead><tr><th>Strain</th><th>H₂ Ks / Km (µM)</th><th>H₂ thresh. (Pa)</th><th>Acetate Ks / Km (mM)</th><th>Ac thresh. (mM)</th><th>μ_max (h⁻¹)</th><th>IET Mode (109-DOI)</th></tr></thead>
+    <tbody>
+      <tr><td><b>dpr</b></td><td>NR</td><td>NR</td><td>N/A (product)</td><td>N/A</td><td>0.110</td><td class='small'>Putative DIET (Type IV pili) / SRB</td></tr><tr><td><b>gme</b></td><td>N/A (cannot use H2)</td><td>N/A</td><td>NR (&lt;0.1 mM retentostat)</td><td>NR</td><td>0.060</td><td class='small'>DIET Donor (e-Pili + PccG)</td></tr><tr><td><b>mac</b></td><td>N/A</td><td>NR (16-68 Pa prod.)</td><td>NR</td><td>NR (genus 0.2-1.2)</td><td>0.029</td><td class='small'>DIET (MmcA / MHC)</td></tr><tr><td><b>mba</b></td><td>9.700</td><td>150.0</td><td>4.60</td><td>1.180</td><td>0.021</td><td class='small'>DIET + MIET</td></tr><tr><td><b>mcj</b></td><td>N/A</td><td>N/A</td><td>1.20</td><td>0.007</td><td>0.030</td><td class='small'>DIET (Genus Proven)</td></tr><tr><td><b>metz</b></td><td>NR</td><td>NR</td><td>N/A (C-source only)</td><td>N/A</td><td>NR</td><td class='small'>MIET (Assumed)</td></tr><tr><td><b>mfi</b></td><td>0.386</td><td>6.5</td><td>N/A</td><td>N/A</td><td>0.063</td><td class='small'>MIET Only (No Geobacter DIET)</td></tr><tr><td><b>mhu</b></td><td>6.600</td><td>9.5</td><td>N/A</td><td>N/A</td><td>0.034</td><td class='small'>MIET Only (Conductive Archaellum)</td></tr><tr><td><b>mma</b></td><td>NR</td><td>120.0</td><td>3.00</td><td>0.396</td><td>0.022</td><td class='small'>DIET + MIET</td></tr><tr><td><b>mth</b></td><td>8.500</td><td>NR (regime split 12 kPa)</td><td>N/A</td><td>N/A</td><td>0.360</td><td class='small'>MIET Only (Thermophilic)</td></tr><tr><td><b>mthr</b></td><td>N/A</td><td>N/A</td><td>17.40</td><td>0.220</td><td>0.030</td><td class='small'>Biochar-DIET (Putative)</td></tr><tr><td><b>mvc</b></td><td>NR</td><td>NR</td><td>NR</td><td>NR</td><td>NR</td><td class='small'>Putative DIET (GAC)</td></tr><tr><td><b>pth</b></td><td>NR (2 um H2 distance)</td><td>NR</td><td>N/A (product)</td><td>N/A</td><td>0.007</td><td class='small'>MIET (Flagellar Contact)</td></tr><tr><td><b>sfu</b></td><td>NR (H2/formate inhibitory)</td><td>NR (&lt;10 Pa req.)</td><td>N/A (product)</td><td>N/A</td><td>0.003</td><td class='small'>MIET (Formate/H2) + BEC-DIET</td></tr>
+    </tbody>
+  </table>
+  <div class="ftr"><span>Sources: stages/12_spec/output/step01_members_roles/ · stages/04_filter/output/step05_kinetics_h2_acetate.tsv · stages/08_pairs_dg/output/step06_resolved/ · stages/11_dynamics/input/stage11_config.json</span><span>Page 3 of 8</span></div>
+</div>
+
+<!-- PAGE 4: METHANE YIELD CHARTS + FULL CORE TABLE -->
+<div class="page">
+  <div class="hdr"><div class="kicker">Methane Yield · DIET vs. MIET · Batch vs. Continuous</div><div class="pgtag">Page 4 of 8</div></div>
+  <h2>1. Visual Comparison — R01–R10 Core Runs (Batch 120 h vs. Continuous CSTR 240 h)</h2>
+  <div class="two-col">
+    <div><svg viewBox="0 0 365 215" xmlns="http://www.w3.org/2000/svg" class="chart">
+<text x="44" y="14" class="ctitle">Cumulative Methane Produced (mmol CH₄)</text>
+<text x="44" y="25" class="csub">120 h Batch vs. 240 h CSTR (D = 0.02 h⁻¹); R08/R09/R10 are 2-member controls</text>
+<line x1="44" y1="171.0" x2="353" y2="171.0" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="174.0" text-anchor="end" class="ctick">0</text>
+<line x1="44" y1="136.8" x2="353" y2="136.8" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="139.8" text-anchor="end" class="ctick">13</text>
+<line x1="44" y1="102.5" x2="353" y2="102.5" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="105.5" text-anchor="end" class="ctick">26</text>
+<line x1="44" y1="68.2" x2="353" y2="68.2" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="71.2" text-anchor="end" class="ctick">39</text>
+<line x1="44" y1="34.0" x2="353" y2="34.0" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="37.0" text-anchor="end" class="ctick">52</text>
+<line x1="44" y1="171" x2="353" y2="171" stroke="#51687d" stroke-width="0.9"/>
+<text x="10" y="102.5" transform="rotate(-90 10 102.5)" text-anchor="middle" class="caxis">CH₄ (mmol)</text>
+<rect x="48.3" y="158.9" width="10.5" height="12.1" rx="1.2" fill="#0d7f72"/>
+<rect x="60.1" y="137.1" width="10.5" height="33.9" rx="1.2" fill="#74c9be"/>
+<text x="59.5" y="181" text-anchor="middle" class="cxlbl">R01</text>
+<text x="59.5" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="79.2" y="160.3" width="10.5" height="10.7" rx="1.2" fill="#0d7f72"/>
+<rect x="91.0" y="130.5" width="10.5" height="40.5" rx="1.2" fill="#74c9be"/>
+<text x="90.3" y="181" text-anchor="middle" class="cxlbl">R02</text>
+<text x="90.3" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="110.1" y="162.0" width="10.5" height="9.0" rx="1.2" fill="#0d7f72"/>
+<rect x="121.9" y="133.7" width="10.5" height="37.3" rx="1.2" fill="#74c9be"/>
+<text x="121.2" y="181" text-anchor="middle" class="cxlbl">R03</text>
+<text x="121.2" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="141.0" y="161.3" width="10.5" height="9.7" rx="1.2" fill="#0d7f72"/>
+<rect x="152.8" y="134.6" width="10.5" height="36.4" rx="1.2" fill="#74c9be"/>
+<text x="152.1" y="181" text-anchor="middle" class="cxlbl">R07</text>
+<text x="152.1" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="171.9" y="161.5" width="10.5" height="9.5" rx="1.2" fill="#0d7f72"/>
+<rect x="183.7" y="140.2" width="10.5" height="30.8" rx="1.2" fill="#74c9be"/>
+<text x="183.0" y="181" text-anchor="middle" class="cxlbl">R08</text>
+<text x="183.0" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="202.8" y="95.2" width="10.5" height="75.8" rx="1.2" fill="#1b3d5c"/>
+<rect x="214.6" y="117.2" width="10.5" height="53.8" rx="1.2" fill="#6b9bc4"/>
+<text x="213.9" y="181" text-anchor="middle" class="cxlbl">R05</text>
+<text x="213.9" y="189" text-anchor="middle" class="cxtag">MIET</text>
+<rect x="233.7" y="69.9" width="10.5" height="101.1" rx="1.2" fill="#1b3d5c"/>
+<rect x="245.5" y="52.9" width="10.5" height="118.1" rx="1.2" fill="#6b9bc4"/>
+<text x="244.8" y="181" text-anchor="middle" class="cxlbl">R06</text>
+<text x="244.8" y="189" text-anchor="middle" class="cxtag">MIET</text>
+<rect x="264.6" y="89.7" width="10.5" height="81.3" rx="1.2" fill="#1b3d5c"/>
+<rect x="276.4" y="97.2" width="10.5" height="73.8" rx="1.2" fill="#6b9bc4"/>
+<text x="275.8" y="181" text-anchor="middle" class="cxlbl">R09</text>
+<text x="275.8" y="189" text-anchor="middle" class="cxtag">MIET</text>
+<rect x="295.5" y="90.6" width="10.5" height="80.4" rx="1.2" fill="#b86d10"/>
+<rect x="307.3" y="106.4" width="10.5" height="64.6" rx="1.2" fill="#ecc07d"/>
+<text x="306.6" y="181" text-anchor="middle" class="cxlbl">R04</text>
+<text x="306.6" y="189" text-anchor="middle" class="cxtag">55C</text>
+<rect x="326.4" y="136.4" width="10.5" height="34.6" rx="1.2" fill="#b86d10"/>
+<rect x="338.2" y="125.2" width="10.5" height="45.8" rx="1.2" fill="#ecc07d"/>
+<text x="337.6" y="181" text-anchor="middle" class="cxlbl">R10</text>
+<text x="337.6" y="189" text-anchor="middle" class="cxtag">55C</text>
+<rect x="44" y="201" width="7" height="7" rx="1" fill="#0d7f72"/>
+<text x="53" y="207" class="cleg">DIET Batch</text>
+<rect x="102.0" y="201" width="7" height="7" rx="1" fill="#74c9be"/>
+<text x="111.0" y="207" class="cleg">DIET CSTR</text>
+<rect x="156.0" y="201" width="7" height="7" rx="1" fill="#1b3d5c"/>
+<text x="165.0" y="207" class="cleg">MIET Batch</text>
+<rect x="214.0" y="201" width="7" height="7" rx="1" fill="#6b9bc4"/>
+<text x="223.0" y="207" class="cleg">MIET CSTR</text>
+<rect x="268.0" y="201" width="7" height="7" rx="1" fill="#b86d10"/>
+<text x="277.0" y="207" class="cleg">55C MIET</text>
+</svg></div>
+    <div><svg viewBox="0 0 365 215" xmlns="http://www.w3.org/2000/svg" class="chart">
+<text x="44" y="14" class="ctitle">Methane Yield per Gram Substrate Supplied (g/g)</text>
+<text x="44" y="25" class="csub">Acid-equiv. mass supplied: 1.942 g (Batch) vs. 11.265 g (CSTR, incl. unused feed)</text>
+<line x1="44" y1="171.0" x2="353" y2="171.0" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="174.0" text-anchor="end" class="ctick">0.00</text>
+<line x1="44" y1="136.8" x2="353" y2="136.8" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="139.8" text-anchor="end" class="ctick">0.09</text>
+<line x1="44" y1="102.5" x2="353" y2="102.5" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="105.5" text-anchor="end" class="ctick">0.18</text>
+<line x1="44" y1="68.2" x2="353" y2="68.2" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="71.2" text-anchor="end" class="ctick">0.28</text>
+<line x1="44" y1="34.0" x2="353" y2="34.0" stroke="#e1e8ee" stroke-width="0.7"/>
+<text x="40" y="37.0" text-anchor="end" class="ctick">0.37</text>
+<line x1="44" y1="171" x2="353" y2="171" stroke="#51687d" stroke-width="0.9"/>
+<text x="10" y="102.5" transform="rotate(-90 10 102.5)" text-anchor="middle" class="caxis">g CH₄ / g supp.</text>
+<rect x="48.3" y="156.9" width="10.5" height="14.1" rx="1.2" fill="#0d7f72"/>
+<rect x="60.1" y="164.2" width="10.5" height="6.8" rx="1.2" fill="#74c9be"/>
+<text x="59.5" y="181" text-anchor="middle" class="cxlbl">R01</text>
+<text x="59.5" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="79.2" y="158.5" width="10.5" height="12.5" rx="1.2" fill="#0d7f72"/>
+<rect x="91.0" y="162.8" width="10.5" height="8.2" rx="1.2" fill="#74c9be"/>
+<text x="90.3" y="181" text-anchor="middle" class="cxlbl">R02</text>
+<text x="90.3" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="110.1" y="160.5" width="10.5" height="10.5" rx="1.2" fill="#0d7f72"/>
+<rect x="121.9" y="163.5" width="10.5" height="7.5" rx="1.2" fill="#74c9be"/>
+<text x="121.2" y="181" text-anchor="middle" class="cxlbl">R03</text>
+<text x="121.2" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="141.0" y="159.7" width="10.5" height="11.3" rx="1.2" fill="#0d7f72"/>
+<rect x="152.8" y="163.7" width="10.5" height="7.3" rx="1.2" fill="#74c9be"/>
+<text x="152.1" y="181" text-anchor="middle" class="cxlbl">R07</text>
+<text x="152.1" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="171.9" y="159.9" width="10.5" height="11.1" rx="1.2" fill="#0d7f72"/>
+<rect x="183.7" y="164.8" width="10.5" height="6.2" rx="1.2" fill="#74c9be"/>
+<text x="183.0" y="181" text-anchor="middle" class="cxlbl">R08</text>
+<text x="183.0" y="189" text-anchor="middle" class="cxtag">DIET</text>
+<rect x="202.8" y="82.5" width="10.5" height="88.5" rx="1.2" fill="#1b3d5c"/>
+<rect x="214.6" y="160.2" width="10.5" height="10.8" rx="1.2" fill="#6b9bc4"/>
+<text x="213.9" y="181" text-anchor="middle" class="cxlbl">R05</text>
+<text x="213.9" y="189" text-anchor="middle" class="cxtag">MIET</text>
+<rect x="233.7" y="52.9" width="10.5" height="118.1" rx="1.2" fill="#1b3d5c"/>
+<rect x="245.5" y="147.2" width="10.5" height="23.8" rx="1.2" fill="#6b9bc4"/>
+<text x="244.8" y="181" text-anchor="middle" class="cxlbl">R06</text>
+<text x="244.8" y="189" text-anchor="middle" class="cxtag">MIET</text>
+<rect x="264.6" y="76.1" width="10.5" height="94.9" rx="1.2" fill="#1b3d5c"/>
+<rect x="276.4" y="156.2" width="10.5" height="14.8" rx="1.2" fill="#6b9bc4"/>
+<text x="275.8" y="181" text-anchor="middle" class="cxlbl">R09</text>
+<text x="275.8" y="189" text-anchor="middle" class="cxtag">MIET</text>
+<rect x="295.5" y="77.1" width="10.5" height="93.9" rx="1.2" fill="#b86d10"/>
+<rect x="307.3" y="158.0" width="10.5" height="13.0" rx="1.2" fill="#ecc07d"/>
+<text x="306.6" y="181" text-anchor="middle" class="cxlbl">R04</text>
+<text x="306.6" y="189" text-anchor="middle" class="cxtag">55C</text>
+<rect x="326.4" y="130.6" width="10.5" height="40.4" rx="1.2" fill="#b86d10"/>
+<rect x="338.2" y="161.8" width="10.5" height="9.2" rx="1.2" fill="#ecc07d"/>
+<text x="337.6" y="181" text-anchor="middle" class="cxlbl">R10</text>
+<text x="337.6" y="189" text-anchor="middle" class="cxtag">55C</text>
+<rect x="44" y="201" width="7" height="7" rx="1" fill="#0d7f72"/>
+<text x="53" y="207" class="cleg">DIET Batch</text>
+<rect x="102.0" y="201" width="7" height="7" rx="1" fill="#74c9be"/>
+<text x="111.0" y="207" class="cleg">DIET CSTR</text>
+<rect x="156.0" y="201" width="7" height="7" rx="1" fill="#1b3d5c"/>
+<text x="165.0" y="207" class="cleg">MIET Batch</text>
+<rect x="214.0" y="201" width="7" height="7" rx="1" fill="#6b9bc4"/>
+<text x="223.0" y="207" class="cleg">MIET CSTR</text>
+<rect x="268.0" y="201" width="7" height="7" rx="1" fill="#b86d10"/>
+<text x="277.0" y="207" class="cleg">55C MIET</text>
+</svg></div>
+  </div>
+  <p class="small muted"><b>Mode key:</b> Dark bar = <b>Batch (120 h)</b>; light bar = <b>CSTR (240 h, D = 0.02 h⁻¹)</b>. Teal = <b>DIET</b> (R01=02154, R02=01536, R03=00615, R07=01955 sub, R08=gme+mba ctrl); Navy = <b>MIET 35 °C</b> (R05=01532, R06=01147, R09=sfu+mhu ctrl); Amber = <b>MIET 55 °C</b> (R04=00007, R10=pth+mth ctrl). Compare R06 (MIET) vs R09: <b>+24.5%</b> Batch, <b>+60.1%</b> CSTR (g/g supplied).</p>
+
+  <h2>2. Complete Stage 11b Core Results Table (R01–R13b: 28 Simulations, Uncapped)</h2>
+  <table class="tiny">
+    <thead><tr><th>Run ID</th><th>Mode·T</th><th>Reactor</th><th class="num">CH₄ (mmol)</th><th class="num">Rate (mmol/L/h)</th><th class="num">g/g supp.</th><th class="num">g/g rem.</th><th class="num">% Buswell</th><th class="num">% tot e⁻</th><th class="num">pH₂ max (Pa)</th><th class="num">≥5%</th><th class="num">ATPM rel.</th><th>Status</th></tr></thead>
+    <tbody><tr class=''><td class='mono'>R01_DIET_02154_batch</td><td>DIET·35°C</td><td>batch</td><td class='num'>4.57113</td><td class='num'>0.03809</td><td class='num'>0.0378</td><td class='num'>0.2379</td><td class='num'>88.11%</td><td class='num'>82.67%</td><td class='num'>1.01</td><td class='num'>5/5</td><td class='num'>98</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R01_DIET_02154_cstr</td><td>DIET·35°C</td><td>cstr</td><td class='num'>12.84349</td><td class='num'>0.05351</td><td class='num'>0.0183</td><td class='num'>0.2262</td><td class='num'>84.58%</td><td class='num'>83.70%</td><td class='num'>1.01</td><td class='num'>2/5</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R02_DIET_01536_batch</td><td>DIET·35°C</td><td>batch</td><td class='num'>4.06281</td><td class='num'>0.03386</td><td class='num'>0.0336</td><td class='num'>0.2135</td><td class='num'>79.36%</td><td class='num'>72.65%</td><td class='num'>1.01</td><td class='num'>5/5</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R02_DIET_01536_cstr</td><td>DIET·35°C</td><td>cstr</td><td class='num'>15.33642</td><td class='num'>0.06390</td><td class='num'>0.0218</td><td class='num'>0.1574</td><td class='num'>58.94%</td><td class='num'>57.49%</td><td class='num'>1.01</td><td class='num'>2/5</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R03_DIET_00615_batch</td><td>DIET·35°C</td><td>batch</td><td class='num'>3.38958</td><td class='num'>0.02825</td><td class='num'>0.0280</td><td class='num'>0.1757</td><td class='num'>64.95%</td><td class='num'>61.22%</td><td class='num'>1.01</td><td class='num'>3/3</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R03_DIET_00615_cstr</td><td>DIET·35°C</td><td>cstr</td><td class='num'>14.11337</td><td class='num'>0.05881</td><td class='num'>0.0201</td><td class='num'>0.2025</td><td class='num'>75.81%</td><td class='num'>74.64%</td><td class='num'>1.01</td><td class='num'>2/3</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R04_B_00007_batch</td><td>MIET·55°C</td><td>batch</td><td class='num'>30.44118</td><td class='num'>0.25368</td><td class='num'>0.2514</td><td class='num'>0.3570</td><td class='num'>88.64%</td><td class='num'>85.51%</td><td class='num'>1.01</td><td class='num'>4/4</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R04_B_00007_cstr</td><td>MIET·55°C</td><td>cstr</td><td class='num'>24.46027</td><td class='num'>0.10192</td><td class='num'>0.0348</td><td class='num'>0.3298</td><td class='num'>89.07%</td><td class='num'>86.63%</td><td class='num'>1.01</td><td class='num'>3/4</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R05_MIET_01532_batch</td><td>MIET·35°C</td><td>batch</td><td class='num'>28.68700</td><td class='num'>0.23906</td><td class='num'>0.2370</td><td class='num'>0.3083</td><td class='num'>73.33%</td><td class='num'>71.74%</td><td class='num'>5051.74</td><td class='num'>5/5</td><td class='num'>75</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R05_MIET_01532_cstr</td><td>MIET·35°C</td><td>cstr</td><td class='num'>20.36024</td><td class='num'>0.08483</td><td class='num'>0.0290</td><td class='num'>0.4110</td><td class='num'>72.21%</td><td class='num'>70.97%</td><td class='num'>5505.07</td><td class='num'>4/5</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='best'><td class='mono'>R06_MIET_01147_batch</td><td>MIET·35°C</td><td>batch</td><td class='num'>38.29870</td><td class='num'>0.31916</td><td class='num'>0.3163</td><td class='num'>0.3163</td><td class='num'>76.60%</td><td class='num'>75.18%</td><td class='num'>1.01</td><td class='num'>5/5</td><td class='num'>68</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='best'><td class='mono'>R06_MIET_01147_cstr</td><td>MIET·35°C</td><td>cstr</td><td class='num'>44.72402</td><td class='num'>0.18635</td><td class='num'>0.0637</td><td class='num'>0.4829</td><td class='num'>72.48%</td><td class='num'>70.65%</td><td class='num'>22302.86</td><td class='num'>2/5</td><td class='num'>17</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R07_SUB_01955_batch</td><td>DIET·35°C</td><td>batch</td><td class='num'>3.67843</td><td class='num'>0.03065</td><td class='num'>0.0304</td><td class='num'>0.1913</td><td class='num'>70.81%</td><td class='num'>65.64%</td><td class='num'>1.01</td><td class='num'>4/4</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class=''><td class='mono'>R07_SUB_01955_cstr</td><td>DIET·35°C</td><td>cstr</td><td class='num'>13.76695</td><td class='num'>0.05736</td><td class='num'>0.0196</td><td class='num'>0.2149</td><td class='num'>80.48%</td><td class='num'>79.15%</td><td class='num'>1.01</td><td class='num'>2/4</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R08_C_2M_DIET_batch</td><td>DIET·35°C</td><td>batch</td><td class='num'>3.59202</td><td class='num'>0.02993</td><td class='num'>0.0297</td><td class='num'>0.1919</td><td class='num'>71.84%</td><td class='num'>69.70%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>91</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R08_C_2M_DIET_cstr</td><td>DIET·35°C</td><td>cstr</td><td class='num'>11.66154</td><td class='num'>0.04859</td><td class='num'>0.0166</td><td class='num'>0.1484</td><td class='num'>55.56%</td><td class='num'>54.63%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R09_C_2M_MIET_batch</td><td>MIET·35°C</td><td>batch</td><td class='num'>30.77137</td><td class='num'>0.25643</td><td class='num'>0.2542</td><td class='num'>0.4420</td><td class='num'>98.96%</td><td class='num'>97.09%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R09_C_2M_MIET_cstr</td><td>MIET·35°C</td><td>cstr</td><td class='num'>27.93005</td><td class='num'>0.11638</td><td class='num'>0.0398</td><td class='num'>0.4358</td><td class='num'>99.09%</td><td class='num'>98.15%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R10_C_2M_B_batch</td><td>MIET·55°C</td><td>batch</td><td class='num'>13.10490</td><td class='num'>0.10921</td><td class='num'>0.1082</td><td class='num'>0.9908</td><td class='num'>86.61%</td><td class='num'>81.97%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R10_C_2M_B_cstr</td><td>MIET·55°C</td><td>cstr</td><td class='num'>17.36062</td><td class='num'>0.07234</td><td class='num'>0.0247</td><td class='num'>0.9103</td><td class='num'>85.79%</td><td class='num'>82.78%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>PASS_ACTIVE</td></tr>
+<tr class='ctrl'><td class='mono'>R11_C_DONOR_SFU_batch</td><td>MIET·35°C</td><td>batch</td><td class='num'>0.00000</td><td class='num'>0.00000</td><td class='num'>—</td><td class='num'>—</td><td class='num'>0.00%</td><td class='num'>0.00%</td><td class='num'>20546.76</td><td class='num'>1/1</td><td class='num'>0</td><td class='small'>EXACT_ZERO</td></tr>
+<tr class='ctrl'><td class='mono'>R11_C_DONOR_SFU_cstr</td><td>MIET·35°C</td><td>cstr</td><td class='num'>0.00000</td><td class='num'>0.00000</td><td class='num'>—</td><td class='num'>—</td><td class='num'>0.00%</td><td class='num'>0.00%</td><td class='num'>11598.44</td><td class='num'>1/1</td><td class='num'>0</td><td class='small'>EXACT_ZERO</td></tr>
+<tr class='ctrl'><td class='mono'>R12_C_DONOR_GME_batch</td><td>DIET·35°C</td><td>batch</td><td class='num'>0.00000</td><td class='num'>0.00000</td><td class='num'>—</td><td class='num'>—</td><td class='num'>NA*</td><td class='num'>NA</td><td class='num'>1.01</td><td class='num'>1/1</td><td class='num'>120</td><td class='small'>EXACT_ZERO</td></tr>
+<tr class='ctrl'><td class='mono'>R12_C_DONOR_GME_cstr</td><td>DIET·35°C</td><td>cstr</td><td class='num'>0.00000</td><td class='num'>0.00000</td><td class='num'>—</td><td class='num'>—</td><td class='num'>NA*</td><td class='num'>NA</td><td class='num'>1.01</td><td class='num'>1/1</td><td class='num'>120</td><td class='small'>EXACT_ZERO</td></tr>
+<tr class='ctrl'><td class='mono'>R13_C_METH_ONLY_batch</td><td>MIET·35°C</td><td>batch</td><td class='num'>0.07105</td><td class='num'>0.00059</td><td class='num'>—</td><td class='num'>—</td><td class='num'>NA*</td><td class='num'>50.19%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>TRACE_AA</td></tr>
+<tr class='ctrl'><td class='mono'>R13_C_METH_ONLY_cstr</td><td>MIET·35°C</td><td>cstr</td><td class='num'>0.02991</td><td class='num'>0.00012</td><td class='num'>—</td><td class='num'>—</td><td class='num'>NA*</td><td class='num'>50.25%</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>TRACE_AA</td></tr>
+<tr class='ctrl'><td class='mono'>R13b_C_METH_AA0_batch</td><td>MIET·35°C</td><td>batch</td><td class='num'>0.00005</td><td class='num'>0.00000</td><td class='num'>—</td><td class='num'>—</td><td class='num'>NA*</td><td class='num'>NA</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>EXACT_ZERO</td></tr>
+<tr class='ctrl'><td class='mono'>R13b_C_METH_AA0_cstr</td><td>MIET·35°C</td><td>cstr</td><td class='num'>0.00005</td><td class='num'>0.00000</td><td class='num'>—</td><td class='num'>—</td><td class='num'>NA*</td><td class='num'>NA</td><td class='num'>1.01</td><td class='num'>2/2</td><td class='num'>0</td><td class='small'>EXACT_ZERO</td></tr></tbody>
+  </table>
+  <p class="small muted"><b>Footnotes:</b> <b>g/g supp.</b> = CH₄ (g, 0.016043 g/mmol) ÷ total acid-equiv. substrate mass supplied (1.94227 g Batch; 11.26517 g CSTR — includes unused feed). <b>g/g rem.</b> = divided by net substrate mass removed; note <b>R10 (0.9908 / 0.9103 g/g rem.)</b> is elevated because acetate accumulated (0→19.33 mM Batch, 6.43 mM CSTR), shrinking net mass removed while consuming Prop+EtOH. <b>% Buswell</b> is strictly uncapped (excludes washed-out CH₄/H₂ in CSTR denominator); <code>NA*</code> indicates zero VFA consumed (no Buswell division). <b>ATPM rel.</b> = LP steps where penalized ATP maintenance slack activated (mac/gme starvation when acetate exhausted). <b>R13a</b> (AA/Vit = −0.005) shows trace maintenance-derived CH₄ honestly; <b>R13b</b> (AA/Vit = 0.0) confirms exact zero control (0.00005 mmol from 1.01 Pa initial H₂).</p>
+  <div class="ftr"><span>Sources: stages/11_dynamics/output/step07_remediated/step07_all_simulations_summary.tsv · analysis/methane_yields/yields.csv</span><span>Page 4 of 8</span></div>
+</div>
+
+<!-- PAGE 5: SUBSTRATE CONSUMPTION BREAKDOWN -->
+<div class="page">
+  <div class="hdr"><div class="kicker">Substrates &amp; Community Persistence</div><div class="pgtag">Page 5 of 8</div></div>
+  <h2>1. Substrate Consumption Pattern — Pure DIET vs. MIET (Batch 120 h)</h2>
+  <svg viewBox="0 0 740 210" xmlns="http://www.w3.org/2000/svg" class="chart">
+<text x="152" y="13" class="ctitle">Fraction of Each Initial Substrate Consumed (%) — Batch (120 h) Key Runs</text>
+<text x="152" y="24" class="csub">Each substrate shown independently (0–100% of initial batch charge; pure DIET consumes Acetate almost exclusively vs MIET degrading all 4)</text>
+<text x="220.8" y="31" text-anchor="middle" class="csubbold" fill="#c45b33">Propionate (10 mM)</text>
+<rect x="152.0" y="34" width="137.5" height="148" fill="#f4f7f9" rx="2"/>
+<rect x="153.0" y="36.0" width="1.5" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="157.5" y="48.0" class="cpct" fill="#263c4f">1.1%</text>
+<rect x="153.0" y="57.7" width="0.9" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="156.9" y="69.7" class="cpct" fill="#263c4f">0.7%</text>
+<rect x="153.0" y="79.4" width="63.5" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="219.5" y="91.5" class="cpct" fill="#263c4f">46.8%</text>
+<rect x="153.0" y="101.1" width="135.5" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="156.0" y="113.2" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="153.0" y="122.9" width="111.1" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="156.0" y="134.9" class="cpct" fill="#ffffff">82.0%</text>
+<rect x="153.0" y="144.6" width="135.5" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="156.0" y="156.6" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="153.0" y="166.3" width="0.0" height="16.7" rx="1.2" fill="#c45b33"/>
+<text x="156.0" y="178.3" class="cpct" fill="#263c4f">0.0%</text>
+<text x="364.2" y="31" text-anchor="middle" class="csubbold" fill="#d49a2a">Butyrate (5 mM)</text>
+<rect x="295.5" y="34" width="137.5" height="148" fill="#f4f7f9" rx="2"/>
+<rect x="296.5" y="36.0" width="0.0" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.5" y="48.0" class="cpct" fill="#263c4f">0.0%</text>
+<rect x="296.5" y="57.7" width="0.0" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.5" y="69.7" class="cpct" fill="#263c4f">0.0%</text>
+<rect x="296.5" y="79.4" width="118.4" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.5" y="91.5" class="cpct" fill="#ffffff">87.4%</text>
+<rect x="296.5" y="101.1" width="135.5" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.5" y="113.2" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="296.5" y="122.9" width="0.1" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.6" y="134.9" class="cpct" fill="#263c4f">0.1%</text>
+<rect x="296.5" y="144.6" width="0.1" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.6" y="156.6" class="cpct" fill="#263c4f">0.1%</text>
+<rect x="296.5" y="166.3" width="0.0" height="16.7" rx="1.2" fill="#d49a2a"/>
+<text x="299.5" y="178.3" class="cpct" fill="#263c4f">0.0%</text>
+<text x="507.8" y="31" text-anchor="middle" class="csubbold" fill="#2a7f9e">Ethanol (10 mM)</text>
+<rect x="439.0" y="34" width="137.5" height="148" fill="#f4f7f9" rx="2"/>
+<rect x="440.0" y="36.0" width="0.0" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="443.0" y="48.0" class="cpct" fill="#263c4f">0.0%</text>
+<rect x="440.0" y="57.7" width="0.0" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="443.0" y="69.7" class="cpct" fill="#263c4f">0.0%</text>
+<rect x="440.0" y="79.4" width="135.5" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="443.0" y="91.5" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="440.0" y="101.1" width="135.5" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="443.0" y="113.2" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="440.0" y="122.9" width="135.5" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="443.0" y="134.9" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="440.0" y="144.6" width="135.5" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="443.0" y="156.6" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="440.0" y="166.3" width="44.8" height="16.7" rx="1.2" fill="#2a7f9e"/>
+<text x="487.8" y="178.3" class="cpct" fill="#263c4f">33.0%</text>
+<text x="651.2" y="31" text-anchor="middle" class="csubbold" fill="#0d7f72">Acetate (5 mM)</text>
+<rect x="582.5" y="34" width="137.5" height="148" fill="#f4f7f9" rx="2"/>
+<rect x="583.5" y="36.0" width="135.5" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="48.0" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="583.5" y="57.7" width="135.5" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="69.7" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="583.5" y="79.4" width="135.5" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="91.5" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="583.5" y="101.1" width="135.5" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="113.2" class="cpct" fill="#ffffff">100.0%</text>
+<rect x="583.5" y="122.9" width="135.3" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="134.9" class="cpct" fill="#ffffff">99.8%</text>
+<rect x="583.5" y="144.6" width="0.0" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="156.6" class="cpct" fill="#263c4f">0.0%</text>
+<rect x="583.5" y="166.3" width="100.3" height="16.7" rx="1.2" fill="#0d7f72"/>
+<text x="586.5" y="178.3" class="cpct" fill="#ffffff">74.0%</text>
+<text x="146" y="48.0" text-anchor="end" class="cxlbl2">R01 · DIET 02154 (Batch)</text>
+<text x="146" y="69.7" text-anchor="end" class="cxlbl2">R02 · DIET 01536 (Batch)</text>
+<text x="146" y="91.5" text-anchor="end" class="cxlbl2">R05 · MIET 01532 (Batch)</text>
+<text x="146" y="113.2" text-anchor="end" class="cxlbl2">R06 · MIET 01147 (Batch)</text>
+<text x="146" y="134.9" text-anchor="end" class="cxlbl2">R04 · 55°C 00007 (Batch)</text>
+<text x="146" y="156.6" text-anchor="end" class="cxlbl2">R09 · 2M MIET ctrl</text>
+<text x="146" y="178.3" text-anchor="end" class="cxlbl2">R11 · Solo sfu ctrl</text>
+<text x="152" y="203" class="cleg">Note: Negative net consumption (e.g., R11 solo sfu acetate accumulation 0→1.30 mM or propionate 10→10.10 mM) is clipped to 0% in visual bars; exact final mM values are in the table below.</text>
+</svg>
+  <div class="notice"><b>Why did DIET produce 4–8× less CH₄ than MIET in unforced dFBA?</b> With objective <code>max Σ Xᵢ μᵢ</code> and zero forced syntroph floor, fast acetate-consuming <b><code>gme + mac/mcj</code></b> immediately captured acetate (5 → 0 mM). Without an active H₂/formate pathway inside strict pure-DIET mode, butyrate (5.0 mM) and ethanol (10.0 mM) remained untouched and propionate dropped only 0.07–0.13 mM (<code>R01 VFA_NO_AC</code>: <b>0.37350 mmol CH₄</b>). By contrast, <b>MIET</b> (R05, R06, R04) degraded propionate, butyrate, ethanol, and acetate simultaneously — showing that real complete-feedstock AD should combine <b>DIET + MIET</b> (and run HRT ≥ 10 d to retain syntrophs).</div>
+
+  <h2>2. Final Substrate Concentrations (mM) &amp; Final Biomass Fractions (Key Runs)</h2>
+  <table class="tiny">
+    <thead><tr><th>Run ID</th><th>Mode</th><th>Reactor</th><th class="num">Prop (10)</th><th class="num">But (5)</th><th class="num">EtOH (10)</th><th class="num">Ac (init)</th><th class="num">CH₄ (mmol)</th><th>Final Member Fractions (gDW/gDW)</th></tr></thead>
+    <tbody><tr><td class='mono'>R01_DIET_02154_batch</td><td>DIET</td><td>batch</td><td class='num'>9.8924</td><td class='num'>5.0000</td><td class='num'>10.0001</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>4.57113</td><td class='small mono'>dpr:0.146;gme:0.329;mac:0.222;mma:0.157;sfu:0.146</td></tr>
+<tr><td class='mono'>R01_DIET_02154_cstr</td><td>DIET</td><td>cstr</td><td class='num'>9.9985</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>3.4506 <span class='muted'>(5.0)</span></td><td class='num'>12.84349</td><td class='small mono'>dpr:0.019;gme:0.776;mac:0.168;mma:0.020;sfu:0.018</td></tr>
+<tr><td class='mono'>R01_DIET_02154_VFA_NO_AC</td><td>DIET</td><td>batch</td><td class='num'>9.8860</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.0000 <span class='muted'>(0.0)</span></td><td class='num'>0.37350</td><td class='small mono'>dpr:0.200;gme:0.200;mac:0.200;mma:0.200;sfu:0.200</td></tr>
+<tr><td class='mono'>R02_DIET_01536_batch</td><td>DIET</td><td>batch</td><td class='num'>9.9317</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>4.06281</td><td class='small mono'>gme:0.278;mcj:0.294;mma:0.149;mvc:0.158;sfu:0.121</td></tr>
+<tr><td class='mono'>R02_DIET_01536_cstr</td><td>DIET</td><td>cstr</td><td class='num'>10.0001</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.4502 <span class='muted'>(5.0)</span></td><td class='num'>15.33642</td><td class='small mono'>gme:0.748;mcj:0.192;mma:0.029;mvc:0.029;sfu:0.002</td></tr>
+<tr><td class='mono'>R03_DIET_00615_batch</td><td>DIET</td><td>batch</td><td class='num'>9.8750</td><td class='num'>5.0000</td><td class='num'>10.0001</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>3.38958</td><td class='small mono'>gme:0.593;mma:0.230;sfu:0.177</td></tr>
+<tr><td class='mono'>R03_DIET_00615_cstr</td><td>DIET</td><td>cstr</td><td class='num'>10.0002</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>2.5552 <span class='muted'>(5.0)</span></td><td class='num'>14.11337</td><td class='small mono'>gme:0.785;mma:0.200;sfu:0.015</td></tr>
+<tr><td class='mono'>R05_MIET_01532_batch</td><td>MIET</td><td>batch</td><td class='num'>5.3172</td><td class='num'>0.6298</td><td class='num'>0.0000</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>28.68700</td><td class='small mono'>gme:0.229;mcj:0.171;mfi:0.346;mma:0.174;sfu:0.080</td></tr>
+<tr><td class='mono'>R05_MIET_01532_cstr</td><td>MIET</td><td>cstr</td><td class='num'>9.9558</td><td class='num'>4.9535</td><td class='num'>9.2745</td><td class='num'>4.5606 <span class='muted'>(5.0)</span></td><td class='num'>20.36024</td><td class='small mono'>gme:0.068;mcj:0.121;mfi:0.706;mma:0.067;sfu:0.038</td></tr>
+<tr><td class='mono'>R06_MIET_01147_batch</td><td>MIET</td><td>batch</td><td class='num'>0.0000</td><td class='num'>0.0000</td><td class='num'>0.0000</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>38.29870</td><td class='small mono'>dpr:0.296;gme:0.243;mfi:0.198;mma:0.131;mvc:0.131</td></tr>
+<tr><td class='mono'>R06_MIET_01147_cstr</td><td>MIET</td><td>cstr</td><td class='num'>9.9071</td><td class='num'>4.9387</td><td class='num'>3.9384</td><td class='num'>7.1537 <span class='muted'>(5.0)</span></td><td class='num'>44.72402</td><td class='small mono'>dpr:0.741;gme:0.010;mfi:0.192;mma:0.028;mvc:0.029</td></tr>
+<tr><td class='mono'>R04_POOLB_00007_batch</td><td>MIET</td><td>batch</td><td class='num'>1.8042</td><td class='num'>4.9975</td><td class='num'>0.0000</td><td class='num'>0.0080 <span class='muted'>(5.0)</span></td><td class='num'>30.44118</td><td class='small mono'>metz:0.076;mth:0.553;mthr:0.207;pth:0.164</td></tr>
+<tr><td class='mono'>R04_POOLB_00007_cstr</td><td>MIET</td><td>cstr</td><td class='num'>9.5960</td><td class='num'>4.9999</td><td class='num'>9.4355</td><td class='num'>4.0640 <span class='muted'>(5.0)</span></td><td class='num'>24.46027</td><td class='small mono'>metz:0.013;mth:0.695;mthr:0.187;pth:0.105</td></tr>
+<tr><td class='mono'>R08_CTRL_2M_DIET_batch</td><td>DIET</td><td>batch</td><td class='num'>10.0000</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>3.59202</td><td class='small mono'>gme:0.404;mba:0.597</td></tr>
+<tr><td class='mono'>R09_CTRL_2M_MIET_batch</td><td>MIET</td><td>batch</td><td class='num'>0.0000</td><td class='num'>4.9968</td><td class='num'>0.0000</td><td class='num'>6.4125 <span class='muted'>(5.0)</span></td><td class='num'>30.77137</td><td class='small mono'>mhu:0.497;sfu:0.503</td></tr>
+<tr><td class='mono'>R10_CTRL_2M_POOLB_batch</td><td>MIET</td><td>batch</td><td class='num'>1.7374</td><td class='num'>4.9975</td><td class='num'>0.0000</td><td class='num'>19.3341 <span class='muted'>(5.0)</span></td><td class='num'>13.10490</td><td class='small mono'>mth:0.646;pth:0.354</td></tr>
+<tr><td class='mono'>R11_CTRL_DONOR_SFU_batch</td><td>MIET</td><td>batch</td><td class='num'>10.0999</td><td class='num'>5.8630</td><td class='num'>6.6967</td><td class='num'>1.3000 <span class='muted'>(5.0)</span></td><td class='num'>0.00000</td><td class='small mono'>sfu:1.000</td></tr>
+<tr><td class='mono'>R12_CTRL_DONOR_GME_batch</td><td>DIET</td><td>batch</td><td class='num'>10.0000</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>0.00000</td><td class='small mono'>gme:1.000</td></tr>
+<tr><td class='mono'>R13_CTRL_METH_ONLY_batch</td><td>MIET</td><td>batch</td><td class='num'>10.0000</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.0146 <span class='muted'>(5.0)</span></td><td class='num'>0.07105</td><td class='small mono'>mbg:0.494;mhu:0.506</td></tr>
+<tr><td class='mono'>R13b_CTRL_METH_AA0_batch</td><td>MIET</td><td>batch</td><td class='num'>10.0000</td><td class='num'>5.0000</td><td class='num'>10.0000</td><td class='num'>0.0000 <span class='muted'>(5.0)</span></td><td class='num'>0.00005</td><td class='small mono'>mbg:0.500;mhu:0.500</td></tr></tbody>
+  </table>
+  <p class="small muted">Initial nominal concentrations shown in column headers (mM): Propionate = 10.0, Butyrate = 5.0, Ethanol = 10.0, Acetate = 5.0 (0.0 in <code>VFA_NO_AC</code>). In CSTR runs, continuous feed continuously replenishes unused substrates at D = 0.02 h⁻¹ (HRT = 50 h), so steady residual values near 10/5/10 indicate washout or inactivity on that substrate.</p>
+  <div class="ftr"><span>Source: stages/11_dynamics/output/step07_remediated/step07_all_simulations_summary.tsv (exact post-ODE concentrations)</span><span>Page 5 of 8</span></div>
+</div>
+
+<!-- PAGE 6: SCENARIOS, OAT, CONVERGENCE -->
+<div class="page">
+  <div class="hdr"><div class="kicker">Scenarios, Sensitivity &amp; Numerical Convergence</div><div class="pgtag">Page 6 of 8</div></div>
+  <h2>1. Stress Scenarios, OAT Sweeps &amp; Mid-Run Knockouts (Stage 11b)</h2>
+  <table class="tiny">
+    <thead><tr><th>Group</th><th>Run ID</th><th class="num">CH₄ (mmol)</th><th class="num">Rate (mmol/L/h)</th><th class="num">pH₂ max (Pa)</th><th class="num">X_final (gDW/L)</th><th class="num">≥5%</th><th class="num">Final Prop / Ac (mM)</th></tr></thead>
+    <tbody><tr><td class='small'>DIET_VFA_NO_AC</td><td class='mono'>R01_DIET_02154_VFA_NO_AC</td><td class='num'>0.37350</td><td class='num'>0.00311</td><td class='num'>1.01</td><td class='num'>0.10000</td><td class='num'>5/5</td><td class='num'>9.8860 / 0.0000</td></tr>
+<tr><td class='small'>SUBSTRATE_MIX</td><td class='mono'>SCEN_02154_propionate_rich</td><td class='num'>2.48582</td><td class='num'>0.02072</td><td class='num'>1.01</td><td class='num'>0.11781</td><td class='num'>5/5</td><td class='num'>19.8870 / 0.0000</td></tr>
+<tr><td class='small'>SUBSTRATE_MIX</td><td class='mono'>SCEN_02154_ethanol_rich</td><td class='num'>2.48582</td><td class='num'>0.02072</td><td class='num'>1.01</td><td class='num'>0.11781</td><td class='num'>5/5</td><td class='num'>4.8870 / 0.0000</td></tr>
+<tr><td class='small'>SUBSTRATE_MIX</td><td class='mono'>SCEN_02154_vfa_acid_shock</td><td class='num'>8.85991</td><td class='num'>0.07383</td><td class='num'>1.01</td><td class='num'>0.17032</td><td class='num'>5/5</td><td class='num'>19.9031 / 0.0000</td></tr>
+<tr><td class='small'>CONDUCTIVE_AMEND</td><td class='mono'>SCEN_02154_dietCap_0</td><td class='num'>5.10363</td><td class='num'>0.04253</td><td class='num'>1.01</td><td class='num'>0.11268</td><td class='num'>5/5</td><td class='num'>9.9055 / 0.0000</td></tr>
+<tr><td class='small'>CONDUCTIVE_AMEND</td><td class='mono'>SCEN_02154_dietCap_20</td><td class='num'>4.97940</td><td class='num'>0.04149</td><td class='num'>1.01</td><td class='num'>0.11942</td><td class='num'>5/5</td><td class='num'>9.8936 / 0.0000</td></tr>
+<tr><td class='small'>CONDUCTIVE_AMEND</td><td class='mono'>SCEN_02154_dietCap_160</td><td class='num'>4.54852</td><td class='num'>0.03790</td><td class='num'>1.01</td><td class='num'>0.13849</td><td class='num'>5/5</td><td class='num'>9.8911 / 0.0000</td></tr>
+<tr><td class='small'>H2_PULSE_500PA</td><td class='mono'>SCEN_02154_DIET_H2pulse_24h</td><td class='num'>4.57113</td><td class='num'>0.03809</td><td class='num'>501.01</td><td class='num'>0.13724</td><td class='num'>5/5</td><td class='num'>9.8924 / 0.0000</td></tr>
+<tr><td class='small'>H2_PULSE_500PA</td><td class='mono'>SCEN_01532_MIET_H2pulse_24h</td><td class='num'>28.73110</td><td class='num'>0.23943</td><td class='num'>500.48</td><td class='num'>0.27811</td><td class='num'>5/5</td><td class='num'>7.4718 / 0.0000</td></tr>
+<tr><td class='small'>MIDRUN_KO_6H</td><td class='mono'>SCEN_02154_minus_dpr_6h</td><td class='num'>4.45643</td><td class='num'>0.03714</td><td class='num'>1.01</td><td class='num'>0.11717</td><td class='num'>4/5</td><td class='num'>9.9128 / 0.0000</td></tr>
+<tr><td class='small'>MIDRUN_KO_6H</td><td class='mono'>SCEN_02154_minus_gme_6h</td><td class='num'>5.00921</td><td class='num'>0.04174</td><td class='num'>1.01</td><td class='num'>0.09182</td><td class='num'>4/5</td><td class='num'>9.8971 / 0.0000</td></tr>
+<tr><td class='small'>MIDRUN_KO_6H</td><td class='mono'>SCEN_02154_minus_mac_6h</td><td class='num'>3.64187</td><td class='num'>0.03035</td><td class='num'>1.01</td><td class='num'>0.15149</td><td class='num'>4/5</td><td class='num'>9.9130 / 0.0000</td></tr>
+<tr><td class='small'>MIDRUN_KO_6H</td><td class='mono'>SCEN_02154_minus_mma_6h</td><td class='num'>4.90886</td><td class='num'>0.04091</td><td class='num'>1.01</td><td class='num'>0.09820</td><td class='num'>4/5</td><td class='num'>9.8962 / 0.0000</td></tr>
+<tr><td class='small'>MIDRUN_KO_6H</td><td class='mono'>SCEN_02154_minus_sfu_6h</td><td class='num'>4.36577</td><td class='num'>0.03638</td><td class='num'>1.01</td><td class='num'>0.11703</td><td class='num'>4/5</td><td class='num'>9.9779 / 0.0000</td></tr>
+<tr><td class='small'>OAT_KLA_MIET</td><td class='mono'>OAT_01532_kLa_2</td><td class='num'>28.69641</td><td class='num'>0.23914</td><td class='num'>27566.76</td><td class='num'>0.29463</td><td class='num'>5/5</td><td class='num'>5.3172 / 0.0000</td></tr>
+<tr><td class='small'>OAT_KLA_MIET</td><td class='mono'>OAT_01532_kLa_5</td><td class='num'>28.68755</td><td class='num'>0.23906</td><td class='num'>14207.55</td><td class='num'>0.29461</td><td class='num'>5/5</td><td class='num'>5.3172 / 0.0000</td></tr>
+<tr><td class='small'>OAT_KLA_MIET</td><td class='mono'>OAT_01532_kLa_60</td><td class='num'>28.68731</td><td class='num'>0.23906</td><td class='num'>3140.10</td><td class='num'>0.29466</td><td class='num'>5/5</td><td class='num'>5.3172 / 0.0000</td></tr>
+<tr><td class='small'>OAT_KLA_DIET</td><td class='mono'>OAT_02154_kLa_5</td><td class='num'>4.57113</td><td class='num'>0.03809</td><td class='num'>1.01</td><td class='num'>0.13724</td><td class='num'>5/5</td><td class='num'>9.8924 / 0.0000</td></tr>
+<tr><td class='small'>OAT_KLA_DIET</td><td class='mono'>OAT_02154_kLa_60</td><td class='num'>4.57113</td><td class='num'>0.03809</td><td class='num'>1.01</td><td class='num'>0.13724</td><td class='num'>5/5</td><td class='num'>9.8924 / 0.0000</td></tr>
+<tr><td class='small'>OAT_CSTR_D</td><td class='mono'>OAT_02154_cstr_D_0.00417</td><td class='num'>8.91309</td><td class='num'>0.03714</td><td class='num'>1.01</td><td class='num'>0.05207</td><td class='num'>5/5</td><td class='num'>9.9183 / 0.2916</td></tr>
+<tr><td class='small'>OAT_CSTR_D</td><td class='mono'>OAT_02154_cstr_D_0.05</td><td class='num'>5.71022</td><td class='num'>0.02379</td><td class='num'>1.01</td><td class='num'>0.00001</td><td class='num'>2/5</td><td class='num'>10.0000 / 4.9973</td></tr></tbody>
+  </table>
+  <div class="two-col" style="margin-top:6px">
+    <div>
+      <svg viewBox="0 0 355 165" xmlns="http://www.w3.org/2000/svg" class="chart">
+<text x="44" y="13" class="ctitle">Time-Step Convergence (Δt: 2.0 → 0.25 h)</text>
+<text x="44" y="23" class="csub">CH₄ total (mmol): DIET converged vs MIET p_crit step chatter</text>
+<rect x="44" y="36" width="283" height="42" fill="#f6f9fb" stroke="#dce5ec" stroke-width="0.6"/>
+<text x="48" y="46" class="csubbold" fill="#0d7f72">R01 DIET (02154) (Δ=0.028% @1h vs 0.25h)</text>
+<circle cx="44.0" cy="61.3" r="2.7" fill="#0d7f72"/>
+<text x="44.0" y="57.3" text-anchor="middle" class="cpct" fill="#0d7f72">4.57</text>
+<circle cx="138.3" cy="60.4" r="2.7" fill="#0d7f72"/>
+<text x="138.3" y="56.4" text-anchor="middle" class="cpct" fill="#0d7f72">4.57</text>
+<circle cx="232.7" cy="58.4" r="2.7" fill="#0d7f72"/>
+<text x="232.7" y="54.4" text-anchor="middle" class="cpct" fill="#0d7f72">4.57</text>
+<circle cx="327.0" cy="58.6" r="2.7" fill="#0d7f72"/>
+<text x="327.0" y="54.6" text-anchor="middle" class="cpct" fill="#0d7f72">4.57</text>
+<polyline points="44.0,61.3 138.3,60.4 232.7,58.4 327.0,58.6" fill="none" stroke="#0d7f72" stroke-width="1.6"/>
+<text x="40" y="45" text-anchor="end" class="ctick">4.6</text>
+<text x="40" y="76" text-anchor="end" class="ctick">4.6</text>
+<rect x="44" y="92" width="283" height="42" fill="#f6f9fb" stroke="#dce5ec" stroke-width="0.6"/>
+<text x="48" y="102" class="csubbold" fill="#1b3d5c">R05 MIET (01532) (Δ=20.7% @1h vs 0.25h)</text>
+<circle cx="44.0" cy="127.1" r="2.7" fill="#1b3d5c"/>
+<text x="44.0" y="123.1" text-anchor="middle" class="cpct" fill="#1b3d5c">28.92</text>
+<circle cx="138.3" cy="127.7" r="2.7" fill="#1b3d5c"/>
+<text x="138.3" y="123.7" text-anchor="middle" class="cpct" fill="#1b3d5c">28.69</text>
+<circle cx="232.7" cy="124.2" r="2.7" fill="#1b3d5c"/>
+<text x="232.7" y="120.2" text-anchor="middle" class="cpct" fill="#1b3d5c">30.07</text>
+<circle cx="327.0" cy="108.7" r="2.7" fill="#1b3d5c"/>
+<text x="327.0" y="104.7" text-anchor="middle" class="cpct" fill="#1b3d5c">36.16</text>
+<polyline points="44.0,127.1 138.3,127.7 232.7,124.2 327.0,108.7" fill="none" stroke="#1b3d5c" stroke-width="1.6"/>
+<text x="40" y="101" text-anchor="end" class="ctick">38.0</text>
+<text x="40" y="132" text-anchor="end" class="ctick">27.0</text>
+<text x="44.0" y="152" text-anchor="middle" class="cxlbl">Δt=2h</text>
+<text x="138.3" y="152" text-anchor="middle" class="cxlbl">Δt=1h</text>
+<text x="232.7" y="152" text-anchor="middle" class="cxlbl">Δt=0.5h</text>
+<text x="327.0" y="152" text-anchor="middle" class="cxlbl">Δt=0.25h</text>
+</svg>
+      <div class="notice" style="margin-top:4px">
+        <b>Convergence &amp; Stage 11c takeaway:</b> Pure DIET (<code>R01_02154</code>) converges at Δt = 1.0 h (<b>0.028% ΔCH₄</b>, 0.432% ΔX vs 0.25 h). MIET (<code>R05_01532</code>) gives <b>20.660% ΔCH₄</b> (sharp) vs <b>20.569%</b> (Stage 11c smooth Hill n=4, <code>COD ≤ 0.0022%</code>, <code>R11 = 0.00000</code>) — isolating the root cause to <b>explicit LP–ODE operator splitting over fast H₂</b>; use <b>Δt ≤ 0.25 h</b> or QSS pH₂ closure.
+      </div>
+    </div>
+    <div>
+      <h3>Key Diagnostic Takeaways</h3>
+      <ul class="compact">
+        <li><b>Propionate- vs Ethanol-rich (Ac=2.5 mM):</b> Both gave identical <code>02154</code> CH₄ (<b>2.48582 mmol</b>) — confirming pure DIET tracks acetate supply, not Prop/EtOH!</li>
+        <li><b>Conductive amendment (dietCap 0→160):</b> CH₄ fell slightly (<b>5.104 → 4.549 mmol</b>) because higher DIET flux boosted biomass synthesis (0.113 → 0.138 gDW/L), diverting electrons from CH₄.</li>
+        <li><b>+500 Pa H₂ pulse (t = 24 h):</b> <code>DIET 02154</code> showed <b>0.00% CH₄ change</b>. <code>MIET 01532</code> shifted its sharp p_crit switching path (pH₂_max 5,051.74 → <b>500.48 Pa</b>; CH₄ +0.15%).</li>
+        <li><b>kLa OAT (2 → 5 → 60 h⁻¹):</b> Sweeping kLa cut <code>MIET 01532</code> pH₂_max <b>9×</b> (<b>27,566.8 → 14,207.6 → 3,140.1 Pa</b>), while <code>DIET 02154</code> stayed flat at 1.01 Pa.</li>
+        <li><b>CSTR dilution D (HRT control):</b> At D = 0.00417 h⁻¹ (HRT 10 d), <code>02154</code> restored <b>5/5 member persistence</b> (CH₄ = 8.91 mmol, Buswell 93.6%). At D = 0.05 h⁻¹, biomass washed out (0.00001 gDW/L).</li>
+        <li><b>t = 6 h KO on R01 (02154):</b> <code>−mac</code> caused the largest drop (<b>−20.3%</b>, 79.7% retained), followed by <code>−sfu</code> (95.5%) and <code>−dpr</code> (97.5%).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr"><span>Sources: stages/11_dynamics/output/step07_remediated/{step07_all_simulations_summary.tsv, step07_convergence_study.tsv}</span><span>Page 6 of 8</span></div>
+</div>
+
+<!-- PAGE 7: STEADYCOM, STAGE 9 FVA, RISKS -->
+<div class="page">
+  <div class="hdr"><div class="kicker">SteadyCom vs. dFBA, FVA Windows &amp; Risk Register</div><div class="pgtag">Page 7 of 8</div></div>
+  <h2>1. Stage 8.6 Signature Pair Interactions (Exact Conserved-e⁻ SteadyCom, err ≤ 3.55e−15)</h2>
+  <table class="tiny">
+    <thead><tr><th>Pair</th><th>Pool</th><th class="num">MIP / MRO</th><th class="num">MIET μ*</th><th class="num">MIET CH₄</th><th class="num">DIET μ*</th><th class="num">DIET e⁻</th><th class="num">DIET CH₄</th><th>Verdict</th></tr></thead>
+    <tbody><tr><td class='mono'><b>dpr+mfi</b></td><td>Pool A 35C</td><td class='num'>4 / 0.2400</td><td class='num'>0.01262</td><td class='num'>+0.925</td><td class='num'>0.00211</td><td class='num'>+0.000</td><td class='num'>+0.093</td><td><b>MIET-only</b></td></tr>
+<tr><td class='mono'><b>gme+mac</b></td><td>Pool A 35C</td><td class='num'>4 / 0.2727</td><td class='num'>0.00553</td><td class='num'>+6.993</td><td class='num'>0.05199</td><td class='num'>+22.781</td><td class='num'>+4.558</td><td><b>BOTH</b></td></tr>
+<tr><td class='mono'><b>gme+mba</b></td><td>Pool A 35C</td><td class='num'>3 / 0.2609</td><td class='num'>0.00438</td><td class='num'>+2.274</td><td class='num'>0.06871</td><td class='num'>+13.016</td><td class='num'>+0.870</td><td><b>BOTH</b></td></tr>
+<tr><td class='mono'><b>gme+mcj</b></td><td>Pool A 35C</td><td class='num'>3 / 0.2500</td><td class='num'>0.00806</td><td class='num'>+1.165</td><td class='num'>0.09364</td><td class='num'>+26.319</td><td class='num'>+1.108</td><td><b>BOTH</b></td></tr>
+<tr><td class='mono'><b>gme+mma</b></td><td>Pool A 35C</td><td class='num'>6 / 0.2308</td><td class='num'>0.00804</td><td class='num'>+1.311</td><td class='num'>0.06810</td><td class='num'>+30.954</td><td class='num'>+3.527</td><td><b>BOTH</b></td></tr>
+<tr><td class='mono'><b>sfu+mfi</b></td><td>Pool A 35C</td><td class='num'>5 / 0.2500</td><td class='num'>0.01338</td><td class='num'>+0.953</td><td class='num'>0.00211</td><td class='num'>+0.000</td><td class='num'>+0.093</td><td><b>MIET-only</b></td></tr>
+<tr><td class='mono'><b>sfu+mhu</b></td><td>Pool A 35C</td><td class='num'>5 / 0.2609</td><td class='num'>0.01339</td><td class='num'>+0.844</td><td class='num'>0.00225</td><td class='num'>+0.000</td><td class='num'>+0.060</td><td><b>MIET-only</b></td></tr>
+<tr><td class='mono'><b>pth+metz</b></td><td>Pool B 55C</td><td class='num'>6 / 0.2500</td><td class='num'>0.00294</td><td class='num'>+0.176</td><td class='num'>0.00099</td><td class='num'>+0.000</td><td class='num'>+0.078</td><td><b>MIET-only</b></td></tr>
+<tr><td class='mono'><b>pth+mth</b></td><td>Pool B 55C</td><td class='num'>4 / 0.3750</td><td class='num'>0.00294</td><td class='num'>+0.229</td><td class='num'>0.00000</td><td class='num'>+0.000</td><td class='num'>+0.000</td><td><b>MIET-only</b></td></tr>
+<tr><td class='mono'><b>pth+mthr</b></td><td>Pool B 55C</td><td class='num'>5 / 0.2727</td><td class='num'>0.00294</td><td class='num'>+0.341</td><td class='num'>0.00214</td><td class='num'>+0.000</td><td class='num'>+0.138</td><td><b>MIET-only</b></td></tr></tbody>
+  </table>
+  <p class="small muted"><b>DIET overtake threshold (Stage 9.4 crossover sweep, 21 Pool A DIET consortia):</b> Growth rate μ* overtaken at <b>≤40 mmol e⁻/gDW/h</b> (16/21 raw: 02154, 01536, 00615), ≤5 (2/21: 01505, gme+mba), ≤80 (2/21: 01956, 00559); 02155 corrected from ≤0 GLPK artifact (Stage 9.10: MIET μ*=0.07390 vs DIET 0.11160). For CH₄ flux at μ*: <b>18/21</b> return <code>NEVER_IN_0_80</code> (faster growth diverts carbon to biomass). Stage 12.2 documents all <b>61/61 C(K,2)</b> pairs (37 OX_METH, 13 METH_METH acetate competition, 10 OX_OX, 1 H2_COMPETITOR).</p>
+
+  <div class="two-col">
+    <div>
+      <h2>2. CSTR Final X vs. Stage 9 FVA 0.95×μ* (6/21 inside)</h2>
+      <table class="tiny">
+        <thead><tr><th>Consortium</th><th>Mode</th><th>Mem</th><th class="num">CSTR X</th><th class="num">FVA 0.95</th><th>In?</th></tr></thead>
+        <tbody><tr class=''><td class='mono'>Pool_A_K5_01536</td><td>DIET</td><td><b>gme</b></td><td class='num'>0.748</td><td class='num'>0.0978 – 0.6055</td><td>OUTSIDE</td></tr>
+<tr class='okrow'><td class='mono'>Pool_A_K5_01536</td><td>DIET</td><td><b>mcj</b></td><td class='num'>0.192</td><td class='num'>0.0500 – 0.7294</td><td>YES</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01536</td><td>DIET</td><td><b>mma</b></td><td class='num'>0.029</td><td class='num'>0.0500 – 0.4753</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01536</td><td>DIET</td><td><b>mvc</b></td><td class='num'>0.029</td><td class='num'>0.0500 – 0.7270</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01536</td><td>DIET</td><td><b>sfu</b></td><td class='num'>0.002</td><td class='num'>0.0500 – 0.1436</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_B_K4_00007</td><td>MIET</td><td><b>metz</b></td><td class='num'>0.013</td><td class='num'>0.1031 – 0.6608</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_B_K4_00007</td><td>MIET</td><td><b>mth</b></td><td class='num'>0.695</td><td class='num'>0.0500 – 0.4427</td><td>OUTSIDE</td></tr>
+<tr class='okrow'><td class='mono'>Pool_B_K4_00007</td><td>MIET</td><td><b>mthr</b></td><td class='num'>0.187</td><td class='num'>0.0500 – 0.6015</td><td>YES</td></tr>
+<tr class=''><td class='mono'>Pool_B_K4_00007</td><td>MIET</td><td><b>pth</b></td><td class='num'>0.105</td><td class='num'>0.1529 – 0.2641</td><td>OUTSIDE</td></tr>
+<tr class='okrow'><td class='mono'>Pool_A_K5_01532</td><td>MIET</td><td><b>gme</b></td><td class='num'>0.068</td><td class='num'>0.0591 – 0.0960</td><td>YES</td></tr>
+<tr class='okrow'><td class='mono'>Pool_A_K5_01532</td><td>MIET</td><td><b>mcj</b></td><td class='num'>0.121</td><td class='num'>0.0500 – 0.4053</td><td>YES</td></tr>
+<tr class='okrow'><td class='mono'>Pool_A_K5_01532</td><td>MIET</td><td><b>mfi</b></td><td class='num'>0.706</td><td class='num'>0.3647 – 0.7802</td><td>YES</td></tr>
+<tr class='okrow'><td class='mono'>Pool_A_K5_01532</td><td>MIET</td><td><b>mma</b></td><td class='num'>0.067</td><td class='num'>0.0500 – 0.3804</td><td>YES</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01532</td><td>MIET</td><td><b>sfu</b></td><td class='num'>0.038</td><td class='num'>0.0500 – 0.1209</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01147</td><td>MIET</td><td><b>dpr</b></td><td class='num'>0.741</td><td class='num'>0.0500 – 0.1009</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01147</td><td>MIET</td><td><b>gme</b></td><td class='num'>0.010</td><td class='num'>0.0661 – 0.0931</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01147</td><td>MIET</td><td><b>mfi</b></td><td class='num'>0.192</td><td class='num'>0.4076 – 0.7792</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01147</td><td>MIET</td><td><b>mma</b></td><td class='num'>0.028</td><td class='num'>0.0500 – 0.3755</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K5_01147</td><td>MIET</td><td><b>mvc</b></td><td class='num'>0.029</td><td class='num'>0.0500 – 0.3710</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K2_00010</td><td>DIET</td><td><b>gme</b></td><td class='num'>0.209</td><td class='num'>0.2280 – 0.3004</td><td>OUTSIDE</td></tr>
+<tr class=''><td class='mono'>Pool_A_K2_00010</td><td>DIET</td><td><b>mba</b></td><td class='num'>0.790</td><td class='num'>0.6996 – 0.7720</td><td>OUTSIDE</td></tr></tbody>
+      </table>
+      <p class="small muted"><code>01532</code> MIET matches <b>4/5</b> windows! Stage 9.12 added <code>02154</code> (<code>gme 0.40–0.53</code>, <code>CH₄ 5.72–6.73</code>), <code>00615</code>, &amp; <code>01955</code> FVA windows (<b>11/11</b> portfolio complete; <b>20/20</b> PyCoMo XMLs, 0 err; <b>5/7</b> Tier A timeouts resolved, <b>2</b> remain: <code>01793, 01978</code>).</p>
+    </div>
+    <div>
+      <h2>3. Risk Register Snapshot (19 Risks, Step 12.3 v2)</h2>
+      <table class="tiny">
+        <thead><tr><th>ID</th><th>Category</th><th>Sev</th><th>Class</th><th>Mitigation / Gate</th></tr></thead>
+        <tbody><tr><td class='mono' style='white-space:nowrap'><b>R-01</b></td><td>H2 Competition</td><td class='sev-med'>MEDIUM</td><td class='small'>Model-predicted</td><td class='small'>Monitor mcrA/16S ratios (Bench Meas. #3); consider Pool_B_K3_00005 runner-up (no mth/metz competition).</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-02</b></td><td>Acetate Accumulation</td><td class='sev-hi'>HIGH</td><td class='small'>Model-predicted</td><td class='small'>Include an M5 acetoclast (mcj preferred for low effluent Ac; threshold 0.007-0.070 mM). Verify Ac peak-and-drop in Bench Meas. #1.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-03</b></td><td>Signal Interference / Unscreened Antagonism</td><td class='sev-hi'>HIGH</td><td class='small'>To be computed</td><td class='small'>Run optional full Stage 3 screens (AMR, MGE, BGCs, QS) prior to environmental release or scale-up. Do NOT cite Stage 3 as PASS.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-04</b></td><td>Biosafety &amp; Pathogenicity</td><td class='sev-hi'>HIGH</td><td class='small'>Literature-informed hypothesis</td><td class='small'>Obtain ATCC/DSMZ material-transfer &amp; BSL-1 certificates before culturing any strain; keep pae/smar/ppu strictly excluded.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-05</b></td><td>Single Points of Failure (SPOF)</td><td class='sev-hi'>HIGH</td><td class='small'>Model-predicted</td><td class='small'>Prefer 0-SPOF consortia (02154 for DIET, 01532 for MIET) when washout resilience matters; verify per-member dropout retention in Bench Meas. #6.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-06</b></td><td>SRB / H2S Competition</td><td class='sev-med'>MEDIUM</td><td class='small'>Literature-informed hypothesis</td><td class='small'>Use strictly sulfate-free medium for Bench Meas. #1-7; fallback to 0-flag 01532 (MIET) or 00615 (DIET) if feedstock contains SO4^2-.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-07</b></td><td>Missing Kinetics &amp; Unnamed Species</td><td class='sev-med'>MEDIUM</td><td class='small'>To be computed</td><td class='small'>Upload metz_genome.fna to TYGS web; measure Ks/mu_max during calibration or prioritize 0-flag 01532/00615.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-08</b></td><td>Salinity Compatibility (Portfolio Clarified)</td><td class='sev-lo'>LOW</td><td class='small'>Literature-informed hypothesis</td><td class='small'>Keep freshwater low-salt medium (~0.5-1.0 g/L NaCl) for mcj-containing consortia (01536/01532); avoid adding &gt;2 g/L NaCl if mcj is present.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-09</b></td><td>Suboptimal Temperature Distance</td><td class='sev-lo'>LOW</td><td class='small'>Literature-informed hypothesis</td><td class='small'>Log actual vessel temperature tightly; consider 30-33 C or 58-60 C sensitivity check if growth lags during Bench Meas. #1.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-10</b></td><td>55 C Thermodynamic dH0 Uncertainty</td><td class='sev-med'>MEDIUM</td><td class='small'>Model-predicted</td><td class='small'>Use van &#x27;t Hoff corrected bounds for Pool B planning (pH2 1.90-26.82 Pa); confirm dissolved H2/formate experimentally (Bench Meas. #4).</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-11</b></td><td>Non-Atomic DIET Proxy &amp; Unproven Conductivity</td><td class='sev-hi'>HIGH</td><td class='small'>Design constraint</td><td class='small'>Prove DIET vs MIET directly in Bench Meas. #4 (dissolved H2/For) and #5 (conductive amendment + H2-incompetent acceptor + PilA/cyt mutant).</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-12</b></td><td>Pure DIET Acetate Dominance &amp; CSTR Washout</td><td class='sev-med'>MEDIUM</td><td class='small'>Model-predicted</td><td class='small'>Operate CSTR at HRT 10-20 d (D=0.0021-0.0042 h-1: restores 5/5 persistence in 02154!) or co-run MIET+DIET/granule retention.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-13</b></td><td>MIET dFBA Time-Step Chatter &amp; H2-Pulse Sensitivity</td><td class='sev-med'>MEDIUM</td><td class='small'>Model-predicted</td><td class='small'>Use dt&lt;=0.25 h or smooth thermodynamic sigmoid when calibrating MIET dynamics to bench time series.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-14</b></td><td>Model &amp; Solver Artifacts</td><td class='sev-lo'>LOW</td><td class='small'>Model-predicted</td><td class='small'>Keep fumarate closed for gsu AD runs; rerun TIME_LIMIT rows only if expanding beyond top-20.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-15</b></td><td>Statistical Power of Validity Tests</td><td class='sev-lo'>LOW</td><td class='small'>Design constraint</td><td class='small'>Label DIET K=2 honestly as TIE_FINITE_SAMPLE (not PASS). Do NOT quote a p-value in Bench Meas. #7 (PDF p. 22).</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-16</b></td><td>Pending PyCoMo XML / Stage 9 FVA Exports</td><td class='sev-lo'>LOW</td><td class='small'>To be computed</td><td class='small'>Run stage09_step02_pycomo_build.py --max-export and extend step07 FVA on demand before wet-lab hand-over.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-17</b></td><td>sfu Borderline CheckM2 Contamination</td><td class='sev-lo'>LOW</td><td class='small'>Model-predicted</td><td class='small'>Retain sfu with explicit CheckM2 flag; confirm culture purity (16S/shotgun) upon ATCC/DSMZ receipt.</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-18</b></td><td>KEGG Same-Species Different-Strain KO Mappings</td><td class='sev-lo'>LOW</td><td class='small'>Literature-informed hypothesis</td><td class='small'>Optionally upload local PGAP .faa for mba/mfi/mma to KofamKOALA web (step02_kofamkoala_6_strains_checklist.md).</td></tr>
+<tr><td class='mono' style='white-space:nowrap'><b>R-19</b></td><td>Intra-Guild METH_METH Competition &amp; 0.0003 CCI Tie</td><td class='sev-med'>MEDIUM</td><td class='small'>Literature-informed hypothesis</td><td class='small'>Treat 02154 and 01536 as a virtual tie in Bench Meas. #7; monitor mcj:mma ratio vs effluent acetate in Bench Meas. #1 &amp; #3.</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="ftr"><span>Sources: stages/08_pairs_dg/output/step06_resolved/ · stages/09_gate2/output/step11_repaired/ · stages/11_dynamics/output/step08_independent_validation/ · stages/12_spec/output/step03_risks/</span><span>Page 7 of 8</span></div>
+</div>
+
+<!-- PAGE 8: FALSIFICATION PLAN & REPRODUCIBILITY -->
+<div class="page">
+  <div class="hdr"><div class="kicker">Ordered Falsification Plan &amp; Reproducibility</div><div class="pgtag">Page 8 of 8</div></div>
+  <h2>1. Seven Ordered Bench Measurements (Stage 12.6 v2 — Run 1 → 7 in Sequence)</h2>
+  <table class="tiny">
+    <thead><tr><th class="num">#</th><th>Measurement &amp; Method</th><th>Unit</th><th>Model / Hypothesis Prediction</th><th>Observation That Refutes It</th></tr></thead>
+    <tbody><tr><td class='num'><b>1</b></td><td><b>Donor substrate and acetate over a batch (co-culture vs donor alone)</b><br><span class='muted small'>HPLC (VFAs, ethanol, acetate) or GC; sulfate-free anoxic serum bottles</span></td><td class='mono small'>mM over time (h)</td><td class='small'>Solo sfu halts at pH2~20.5 kPa with Prop~10.0999 mM intact &amp; CH4=0.000; solo gme CH4=0.000; mbg+mhu AA-free CH4~0.00005 mmol. Active co-cultures deplete substrates; Ac peaks then drops to ~0 mM via M5 (02154 pure DIET predicts Ac 5-&gt;0 mM while testing whether Prop/But require MIET co-activity).</td><td class='small'>Donor substrate consumed significantly alone without a sink, OR not consumed at all in co-culture: the syntrophy does not operate.</td></tr>
+<tr><td class='num'><b>2</b></td><td><b>CH4 yield and production rate against Buswell theory</b><br><span class='muted small'>Headspace GC (CH4, CO2) + substrate HPLC across batch (0-120 h)</span></td><td class='mono small'>mol CH4 / mol substrate; mmol/L/h</td><td class='small'>Near Buswell ceilings per CONSUMED substrate (propionate 1.75, butyrate 2.50, ethanol 1.50, acetate 1.00 mol CH4/mol). Stage 11b biomass-diverted %: 01532 batch 73.33% (all 4 substrates active: Prop 10-&gt;5.3172, But 5-&gt;0.6298, EtOH/Ac-&gt;0), 00007 batch 88.64%; CAVEAT: 02154 pure-DIET batch 88.11% reflects Ac (5-&gt;0 mM) + 0.11 mM Prop ONLY (But=5.0, EtOH=10.0 untouched!).</td><td class='small'>Large CH4 yield shortfall per mole of ACTUALLY consumed substrate (beyond ~10-25% biomass diversion), OR expected substrates left unconsumed: coupling is incomplete.</td></tr>
+<tr><td class='num'><b>3</b></td><td><b>Relative abundance of every member over time</b><br><span class='muted small'>qPCR or 16S rRNA / mcrA amplicon sequencing at t = 0, 24, 48, 96, 120 h (and steady-state CSTR)</span></td><td class='mono small'>% of community or gene copies/mL</td><td class='small'>All members persist &gt;=5% within Stage 9 0.95x mu* FVA windows (01532 MIET: gme 5.9-9.6%, mcj 5.0-40.5%, mfi 36.5-78.0%, mma 5.0-38.0%, sfu 5.0-12.1%; 01536 DIET: gme 9.8-60.6%, mcj 5.0-72.9%, mma 5.0-47.5%, mvc 5.0-72.7%, sfu 5.0-14.4%; 02154 FVA TO_BE_COMPUTED). Stage 11b predicts pure-DIET syntroph washout at D=0.02 h-1 unless HRT&gt;=10 d (D&lt;=0.00417 h-1).</td><td class='small'>Any designed member falls reproducibly below detection limit during steady operation: consortium collapses to fewer members.</td></tr>
+<tr><td class='num'><b>4</b></td><td><b>Dissolved H2 and formate concentrations</b><br><span class='muted small'>H2 microsensor or low-level headspace GC (ppm); formate by HPLC/ion chromatography</span></td><td class='mono small'>uM dissolved (and equivalent Pa via Henry&#x27;s law)</td><td class='small'>Thermo-box target for steady MIET: pH2 0.39-4.85 Pa, [For] &lt;=3.99 uM (NOTE: higher 3.1-27.6 kPa peaks in Stage 11b come strictly from uncalibrated batch/low-kLa simulations, NOT the steady operating box!). DIET candidates stay near detection limit (pH2 ~1.01 Pa baseline, [For] ~0 uM; R01 unperturbed by +500 Pa H2 pulse).</td><td class='small'>Dissolved H2 or formate accumulates high enough to sustain the methanogen alone inside a DIET-labelled consortium: relabel as MIET (not DIET).</td></tr>
+<tr><td class='num'><b>5</b></td><td><b>DIET specificity assay (conductive amendment, H2-incompetent acceptor, deficient donor)</b><br><span class='muted small'>Parallel bottles: (a) +/- biochar/magnetite/GAC (avoid poised -0.7 V cathode which disrupts gme DIET); (b) H2-incompetent acceptor (mac or mcj); (c) pilus- or cytochrome-deficient donor control (or gme-free control)</span></td><td class='mono small'>CH4 rate (mmol/L/h) and lag time (h)</td><td class='small'>True DIET speeds up / shortens lag with conductive amendment, produces CH4 with H2-incompetent mac/mcj (SteadyCom gme+mcj mu*=0.09364, CH4=+1.108; gme+mac mu*=0.05199, CH4=+4.558), and fails with pilus/cytochrome-deficient donor. (Stage 10 calls capped &#x27;partial&#x27;; mba/mcj &#x27;unsupported&#x27; on bacterial folds — test archaeal membrane redox directly.)</td><td class='small'>No effect of conductive amendment AND failure with the H2-incompetent acceptor (or unchanged performance with deficient donor): DIET is NOT the operating route.</td></tr>
+<tr><td class='num'><b>6</b></td><td><b>Leave-one-out drop-out of each redundant member (per-member predictions!)</b><br><span class='muted small'>Re-inoculate consortium omitting exactly one member per bottle; quantify CH4 rate &amp; member abundance (as Meas. #2 &amp; #3)</span></td><td class='mono small'>CH4 rate retained (%) relative to intact consortium</td><td class='small'>Do NOT confuse consortium-mean R with individual dropouts! For 02154 (mean R=0.9037): -mac retains 100.0% in repaired SteadyCom (01955: 6.5891/6.5620) and 79.7% (3.64187/4.571 mmol) in Stage 11b t=6 h KO; -gme drops to 52.0% in SteadyCom (3.4098/6.5620) vs 109.6% (5.00921/4.571 mmol) in t=6 h KO. Consortium-mean R (all members): 02154=0.9037, 01536=0.8931, 01532=0.9078, 01147=0.9079, 00615=0.5284, 00007=0.6248. Sole SPOFs (gme in 01536=48.7%, mma in 00615=0.0%, mthr/pth in 00007=29.9%/20.1%) drop sharply.</td><td class='small'>A supposedly required/redundant member is removed with zero measurable change in CH4 rate, recovery, or partner abundance across stress/load: it was not needed (Gate 2 should have dropped it).</td></tr>
+<tr><td class='num'><b>7</b></td><td><b>Simultaneous rank-order test of top three consortia plus MIET benchmark</b><br><span class='muted small'>Parallel serum bottles/chemostats in the exact same run, measuring CH4 rate (mmol/L/h) and bulk growth rate (h-1); compare rank order vs CCI (raw &amp; -0.05/-0.10 penalized). Do NOT quote a p-value with n=4 consortia.</span></td><td class='mono small'>CH4 rate (mmol/L/h), growth (h-1), visual/rank comparison (NO p-value for n=4!)</td><td class='small'>CAVEAT: 02154 (0.9097) and 01536 (0.9094) differ by only 0.0003 CCI (0.03%), far smaller than weight-shift uncertainty (tau=0.50-0.80) — treat them as a VIRTUAL TIE, not two strictly separable ranks! Testable contrasts: DIET vs MIET growth vs CH4 tradeoff (crossover &lt;=40 e-), and raw order ({02154 ≈ 01536} &gt; 01532 &gt; 00615) vs -0.10/flag order (01532 &gt; 00615 &gt; {01536 ≈ 02154}).</td><td class='small'>Measured rank order contradicts the predicted separable contrasts (e.g., 00615 beats both 5-member DIET &amp; MIET under raw expectations, or DIET fails to outgrow MIET): CCI is not predictive for this system. With only four consortia, do not quote a p-value.</td></tr></tbody>
+  </table>
+
+  <div class="two-col" style="margin-top:6px">
+    <div class="notice" style="margin:0">
+      <b>Validation &amp; Integrity Summary (Verified Dynamically)</b><br>
+      • <b>Stage 11b (57 sims):</b> <code>PASS=55</code>, <code>TRACE_AA_NOTE=0</code>, <code>FAIL=0</code><br>
+      • <b>Non-circular COD err:</b> max <code>0.0273%</code> (std 1.42 gCOD/gDW: <code>0.399%</code>)<br>
+      • <b>Non-circular C err:</b> max <code>0.0065%</code> | <b>CSV reconciled:</b> <code>29/29</code> | <b>Notebook v2:</b> <code>4/4</code><br>
+      • <b>Stage 12 v2:</b> <code>268</code> unique tagged rows (0 dups), <code>0</code> forbidden wording hits<br>
+      • <b>Checksums:</b> <code>294/294</code> SHA-256 <code>OK</code> (incl. 18 SBMLs, 18 MEMOTE HTMLs, 20 PyCoMo XMLs, 29 CSVs, Stage 9.12/10.3/11c outputs)<br>
+      • <b>02154 Meas. #6 detail:</b> <code>−mac</code> SteadyCom = <b>100.0%</b> (vs. mean R = 0.9037, vs. t=6h KO 79.7% (3.64187/4.571 mmol)); <code>−gme</code> SteadyCom = <b>52.0%</b>.
+    </div>
+    <div class="warnbox" style="margin:0">
+      <b>Before Ordering Cultures / Rebuilding This Design</b><br>
+      • Obtain <b>ATCC/DSMZ sourcing &amp; BSL-1 certificates</b> (14 active strains).<br>
+      • Use <b>sulfate-free medium</b> for <code>dpr</code> consortia (02154, 01147, 01955).<br>
+      • <b>Avoid poised −0.7 V cathodes</b> when testing <code>gme</code> DIET.<br>
+      • Optional: TYGS check for <code>metz</code>; skipped Stage 3 (3.1/3.3–3.8); 2 remaining Tier A timeouts (<code>01793, 01978</code>); 36 absent AFDB GPU ColabFold.<br>
+      • <b>Verify integrity:</b> <code>shasum -a 256 -c analysis/STAGE_00_TO_12_SHA256SUMS.txt</code><br>
+      • <b>Python env:</b> <code>/Users/lokeshchhajer/.local/share/mamba/envs/gem_carveme/bin/python</code><br>
+      • <b>Git state:</b> <code>HEAD = 8bff34571bab</code> (Stages 03–12 uncommitted locally; Stage 3 untouched).
+    </div>
+  </div>
+  <h2>2. Key Repository Files</h2>
+  <p class="mono small">
+    final_results.pdf &nbsp;·&nbsp; code/reports/build_final_results_pdf.py &nbsp;·&nbsp; output/pipeline.html &nbsp;·&nbsp;
+    stages/12_spec/output/step05_specification/PRELIMINARY_IN_SILICO_CONSORTIUM_SPECIFICATION.md &nbsp;·&nbsp;
+    stages/12_spec/output/step06_falsification/step12_06_meas6_per_member_dropouts.tsv &nbsp;·&nbsp;
+    stages/11_dynamics/output/step07_remediated/step07_all_simulations_summary.tsv &nbsp;·&nbsp;
+    code/stage11/stage11_dfba_walkthrough_v2.ipynb &nbsp;·&nbsp;
+    analysis/STAGE_00_TO_12_SHA256SUMS.txt &nbsp;·&nbsp; analysis/reproducibility_manifest_v2.json
+  </p>
+  <div class="ftr"><span>Generated by code/reports/build_final_results_pdf.py · Zero fabricated numbers · Stage 3 untouched · No git commit/push</span><span>Page 8 of 8 · 2027-01-01 14:47 UTC</span></div>
+</div>
+
+</body></html>

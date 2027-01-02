@@ -1,0 +1,9 @@
+Stage 9 — Step 9.7 Feasible Abundance Windows (FVA) Audit
+=========================================================
+Timestamp (UTC): 2027-01-01T06:53:18Z
+Consortia evaluated: 24 (TOP8 A-MIET + TOP8 A-DIET + TOP3 B + 4 PDF ctrls)
+Window rows (0.95 & 0.90): 246
+Elapsed: 36.6 s
+OVERALL STATUS: PASS_SCHEMA_SPLIT_IN_STEP_9_11
+[Step 9.11 schema fix, 2027-01-01]: Separated dimensionless biomass fractions (198 rows strictly in [0,1]) from CH4_flux (48 rows, mmol/gDW/h)
+into step11_abundance_windows_fractions_only.tsv and step11_ch4_flux_windows.tsv.

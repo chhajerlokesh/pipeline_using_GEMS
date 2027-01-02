@@ -1,0 +1,144 @@
+{
+  "abundance_floor_X_min": 0.05,
+  "nominal_substrate_feed_mmol_gDW_h": {
+    "propionate": -1.5,
+    "butyrate": -1.0,
+    "ethanol": -1.5,
+    "acetate": -1.0
+  },
+  "nominal_total_COD_me_gDW_h": 67.0,
+  "nominal_operating_box": {
+    "Pool_A_35C": {
+      "T_K": 308.15,
+      "pH": 7.0,
+      "pH2_Pa": 2.0,
+      "pH2_window_Pa": [
+        0.39,
+        4.85
+      ],
+      "formate_uM": 1.0,
+      "formate_max_uM": 3.99
+    },
+    "Pool_B_55C": {
+      "T_K": 328.15,
+      "pH": 7.0,
+      "pH2_Pa": 10.0,
+      "pH2_window_vh_Pa": [
+        1.9,
+        14.41
+      ],
+      "M1_max_vh_Pa": 26.82,
+      "formate_uM": 1.0
+    }
+  },
+  "nominal_diet_capacity_e_gDW_h": 80.0,
+  "hygiene": {
+    "O2": 0.0,
+    "gsu_EX_cpd00106_e0_fumarate": 0.0,
+    "CO_EX_cpd00204_e0_export": 0.0,
+    "L_Cysteine_lb": -0.05,
+    "AA_Vit_trace_cap": 0.05,
+    "SO4_external_lb": -0.01,
+    "Fe3_external_lb": -0.01,
+    "e_diet_pool_conserved": true
+  },
+  "tier_a_keep": {
+    "top_n_per_mode": 20,
+    "within_pct_of_nth": 10.0,
+    "always_keep": [
+      "all_Pool_B_7",
+      "all_4_PDF_pos_controls"
+    ]
+  },
+  "tier_b_sweeps": {
+    "pH2_Pa_7": [
+      0.2,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      25.0
+    ],
+    "dilution_D_h1_7": [
+      0.001,
+      0.002,
+      0.004,
+      0.008,
+      0.015,
+      0.03,
+      0.06
+    ],
+    "ox_abundance_frac_7": [
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      0.65,
+      0.8,
+      0.9
+    ],
+    "diet_cap_e_7": [
+      0.0,
+      2.0,
+      5.0,
+      10.0,
+      20.0,
+      40.0,
+      80.0
+    ],
+    "substrates_7": {
+      "balanced": {
+        "propionate": -1.5,
+        "butyrate": -1.0,
+        "ethanol": -1.5,
+        "acetate": -1.0
+      },
+      "propionate_rich": {
+        "propionate": -3.5,
+        "butyrate": -0.5,
+        "ethanol": -0.5,
+        "acetate": -0.5
+      },
+      "butyrate_rich": {
+        "propionate": -0.5,
+        "butyrate": -2.5,
+        "ethanol": -0.5,
+        "acetate": -0.5
+      },
+      "ethanol_rich": {
+        "propionate": -0.5,
+        "butyrate": -0.5,
+        "ethanol": -3.8,
+        "acetate": -0.5
+      },
+      "acetate_rich": {
+        "propionate": -0.5,
+        "butyrate": -0.5,
+        "ethanol": -0.5,
+        "acetate": -5.5
+      },
+      "vfa_acid_shock": {
+        "propionate": -3.0,
+        "butyrate": -2.0,
+        "ethanol": -0.5,
+        "acetate": -3.0
+      },
+      "low_cod": {
+        "propionate": -0.45,
+        "butyrate": -0.3,
+        "ethanol": -0.45,
+        "acetate": -0.3
+      }
+    },
+    "lhs_n_points": 200,
+    "lhs_seed": 42
+  },
+  "cci_default_weights": {
+    "w_C": 0.2,
+    "w_G": 0.2,
+    "w_T": 0.2,
+    "w_S": 0.2,
+    "w_R": 0.2
+  }
+}

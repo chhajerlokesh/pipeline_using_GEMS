@@ -1,0 +1,15 @@
+Stage 4 — Step 4.6 Stage 3 Risk & BSL Flags Audit (v2)
+======================================================
+Timestamp (UTC):            2026-12-31T07:37:07Z
+Strains logged:             27/27
+Step 3.2 VFDB status:       DONE (ABRicate VFDB, 35,165 translated CDS, DIAMOND 2.2.9)
+Active Pool A+B strains:    18 (14 Pool A + 4 Pool B)
+  - Strict VFDB (80/80):    0 hits across all 18 active Pool A+B strains!
+  - BSL-2 strains in A+B:   0 (0!)
+  - Toxins/T3SS in A+B:     0
+Pool C pathogen isolation:  pae (BSL-2, VFDB=408), smar (BSL-2, VFDB=52), ppu (BSL-1 HV1, VFDB=170),
+                            cgt (BSL-1, VFDB=15), son (BSL-1 neg ctrl, VFDB=8)
+Excluded housekeeping note: ckl (VFDB=3, vetoed chain elongator), dsy (VFDB=5, excl dechlorinator),
+                            rfr (VFDB=1, excl Tmax<35 C / no DIET), mmp (VFDB=0, excl marine)
+Steps 3.1, 3.3-3.8 status:  SKIPPED_BY_USER (no CARD/AMRFinder/BacMet/geNomad/antiSMASH/QS veto)
+OVERALL STATUS: PASS_WITH_STEP3_2_VFDB_AND_BSL_VERIFIED (3.1, 3.3-3.8 SKIPPED)

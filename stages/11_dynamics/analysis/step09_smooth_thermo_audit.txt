@@ -1,0 +1,9 @@
+Stage 11c — Step 11.9 Smooth Thermodynamic Attenuation Audit
+============================================================
+Timestamp (UTC): 2027-01-01T14:07:34Z
+Sims run: 19 | LP fails: 2 | ODE fails: 0
+Max non-circular COD err: 0.0022% | C err: 0.0019%
+R05_MIET_01532 ΔCH4 (1.0h vs 0.25h): sharp=20.660% -> smooth=20.569%
+R11 negative control CH4: batch=0.00000, cstr=0.00000 (exact_zero=True)
+Elapsed: 967.1 s
+STATUS: PASS_WITH_NOTES

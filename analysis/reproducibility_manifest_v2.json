@@ -1,0 +1,92 @@
+{
+  "generated_utc": "2027-01-01T14:47:01Z",
+  "pipeline": "DIET-SynCom v3",
+  "git_head": "8bff34571bab8c5be91934944267078beb2f518c",
+  "git_branch": "main",
+  "uncommitted_work_present": true,
+  "uncommitted_stages": [
+    "03_screens",
+    "04_filter",
+    "05_gems",
+    "06_qc",
+    "07_baseline",
+    "08_pairs_dg",
+    "09_gate2",
+    "10_diet_structure",
+    "11_dynamics",
+    "12_spec"
+  ],
+  "system": {
+    "os": "macOS 27.0 (26A428)",
+    "arch": "arm64",
+    "python_stdlib": "3.9.6",
+    "diamond": "2.2.9",
+    "micromamba": "2.10.0_7"
+  },
+  "environments": {
+    "gem_carveme": {
+      "export_yml": "code/envs/gem_carveme_from_history.yml",
+      "packages": {
+        "cobra": "0.32.1",
+        "optlang": "1.9.1",
+        "swiglpk": "5.0.13",
+        "scipy": "1.15.2",
+        "numpy": "2.2.6",
+        "python-libsbml": "5.21.1",
+        "pycomo": "0.3.0",
+        "reframed": "1.6.0",
+        "smetana": "1.2.1",
+        "carveme": "1.6.6",
+        "pyscipopt": "6.2.1"
+      }
+    },
+    "memote_env": {
+      "export_yml": "code/envs/memote_env_from_history.yml",
+      "packages": {
+        "memote": "0.17.0",
+        "cobra": "0.32.1"
+      }
+    },
+    "eq_env": {
+      "export_yml": "code/envs/eq_env_from_history.yml",
+      "packages": {
+        "equilibrator-api": "0.6.0"
+      }
+    }
+  },
+  "solver_policy_stage9_step11": {
+    "solver": "glpk",
+    "presolve": true,
+    "timeout_s": 30,
+    "primal_bound_tol": 0.0001,
+    "sum_x_tol": 0.001,
+    "e_bal_tol": 0.0001,
+    "abundance_floor": 0.05,
+    "aa_vit_tight_cap_mmol_gDW_h": -0.005,
+    "random_seed": 42
+  },
+  "key_database_sha256": {
+    "step45_verified_kinetics_109doi.xlsx": "de73e8d649f6185697aa1535e8bfa9624821ec98f048423ba6441581258b5371",
+    "abricate_vfdb_sequences.fna": "3fb6970286fde093acdfe188e547ac523870d3089f213fb299c07b23cbc74d5f"
+  },
+  "checksum_manifests": [
+    "raw-data/SHA256SUMS.txt",
+    "stages/07_baseline/raw-data/SHA256SUMS.txt",
+    "analysis/STAGE_03_TO_09_SHA256SUMS.txt",
+    "analysis/STAGE_00_TO_12_SHA256SUMS.txt"
+  ],
+  "stage3_policy": "Step 3.2 VFDB only; 3.1 and 3.3-3.8 NOT_RUN / skipped (no Stage 3 modifications per user 2027-01-01).",
+  "manifest_version": "v2_remediated_stages_00_to_12",
+  "uncommitted_entry_count": 55,
+  "stage12_designation": "Preliminary in-silico consortium design, pending experimental calibration",
+  "stage12_checksum_file_count": 294,
+  "stage12_checksum_verified_ok": 294,
+  "stage12_excluded_files": [
+    "code/stage03/stage03_step03_amr_diamond.py (0-byte untouched stub)",
+    "stages/12_spec/output/step07_vc_package/step12_07_deliverables_inventory.tsv (self-index)"
+  ],
+  "stage03_09_snapshot_delta_expected": [
+    "UPDATED:config/decision_log.md",
+    "UPDATED:config/pipeline_config.json"
+  ]
+}

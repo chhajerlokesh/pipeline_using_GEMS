@@ -1,0 +1,8 @@
+Stage 12 — Step 12.4 Ranges & Envelopes Audit (v2 Remediated)
+=============================================================
+Timestamp (UTC): 2027-01-01T14:46:35Z
+Performance envelopes: 11 | Regime-split rows: 14 | Member rows: 40
+Run-count reconciliation (ab_rows == env_rows) verified: 40/40 EXACT MATCH
+Negative-zero strings remaining: 0
+01532 H2-pulse 500.48 Pa vs unpulsed 5,051.74 Pa (t=43 h) documented explicitly.
+STATUS: DONE (v2 remediated; documentation only, no simulation)

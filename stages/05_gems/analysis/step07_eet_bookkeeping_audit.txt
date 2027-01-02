@@ -1,0 +1,10 @@
+Stage 5 — Step 5.7 DIET Electron Bookkeeping Audit
+==================================================
+Timestamp (UTC):            2026-12-31T11:59:24Z
+DIET donors wired (export): 5 (gme, sat, dpr, gsu, sfu)
+DIET acceptors (uptake):    6 (mac, mba, mma, mcj, mvc, mthr)
+MIET-only (no e- exchange): 7 (swo, pth, mbg, mfi, mhu, mth, metz)
+Atom balance (excl. e-):    11/11 PASS (NADH <-> NAD+ + H+ exact)
+Charge balance check:       9/11 stored delta-charge == 0; 2/11 legacy all-zero-charge SBMLs (mac 715/715, mba 718/718 -> canonical delta == 0, full BiGG charge restore queued for Stage 6.2)
+New ATP loops created:      0 (default EX_e_diet = (0,0) OFF)
+OVERALL STATUS: PASS

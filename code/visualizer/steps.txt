@@ -1,0 +1,116 @@
+#start|27 genome assemblies and the reaction inputs can be traced back to their sources.|A checksum establishes file identity. It cannot verify the biological claims in the file.
+A|Inventory the inputs|The source record identifies genomes, enzyme data and workbooks.|Some source files are local and excluded from Git.
+B|Record checksums|The raw-data manifest provides a reference for detecting file changes.|A changed source needs a new review before the snapshot can be trusted.
+C|Record assumptions|The configuration collects decisions and thresholds used across stages.|Individual scripts may override a setting. Check the run record for the applied value.
+#00|All ten flux reactions passed the recorded balance checks.|The eight modules describe possible functions. Their presence alone cannot predict activity or methane output.
+1|Inventory enzymes and reactions|The workbook and enzyme list were combined into a reaction inventory.|Source names and identifiers may describe the same enzyme differently.
+2|Check reaction balance|Ten reactions balanced for the elements and charge tracked here.|The non-flux entry has no balance test.
+3|Check enzyme identifiers|KEGG records were reconciled and MetaCyc supplied a second check.|Two active enzyme entries lacked a KO mapping. Database versions matter.
+4|Define modules|The project fixed the reaction groups for the downstream analysis.|Changing a group changes the meaning of downstream scores.
+5|Select marker sets|Eight modules received explicit required marker counts.|A match can reflect a related protein with a different function.
+6|Define membership|The rule distinguishes full, partial and absent support.|Small marker sets make scores sensitive to a single missing annotation.
+7|Define transfer scenarios|MIET and DIET were recorded as separate comparison cases.|The scenarios simplify systems where transfer mechanisms may coexist.
+#01|All 27 assemblies passed the recorded completeness and contamination checks.|One genome is near the contamination cutoff and the species assignment for metz remains uncertain.
+1|Inventory assemblies|The inventory links each FASTA to a strain code.|A file label alone cannot confirm strain identity.
+2|Summarize assembly quality|QUAST supplied assembly length, contig counts and continuity statistics.|Contiguity cannot prove completeness.
+3|Estimate completeness and contamination|CheckM2 reported at least 99.02% completeness across the set.|sfu reached 4.99% contamination. The audit also records a software version warning.
+4|Compare taxonomy|The inventory reconciles GTDB and NCBI assignments.|Database naming conventions can disagree.
+5|Check nucleotide identity|The audit distinguishes 21 reference genomes from six FastANI comparisons.|Self-reference entries do not provide an independent identity check.
+6|Flag taxonomy follow-up|metz was identified for additional taxonomic review.|A candidate list does not establish that TYGS verification was completed.
+7|Reconcile the inventory|A single table carries all 27 strain codes and QC fields forward.|The consolidated record retains the unresolved taxonomy flag.
+#02|The evidence matrix covers all 216 strain–module combinations.|Six mappings used a different strain of the same species. Functional calls remain predictions.
+1|Collect annotations|PGAP and Prodigal protein records cover all 27 genomes.|Gene callers can disagree on boundaries and missed genes.
+2|Assign orthologs|All genomes were mapped to KEGG orthology records.|Only 21 of 27 were exact or synonymous strain matches.
+3|Verify the KO dictionary|The initial check confirmed 220 of 220 marker KO entries.|Reference functions may be broader than the specific reactions of interest.
+4|Review electron-transfer evidence|The initial and revised screens record motif, location and neighborhood evidence.|Motifs alone do not demonstrate conductivity. Many candidates lack structures.
+5|Check available structures|28 of 30 priority candidates had AlphaFold database models.|Two were pending prediction and two more fell below the confidence threshold.
+6|Compare structures|All 26 confidence-qualified structures returned Foldseek matches.|Structural similarity does not establish biological function.
+7|Build the capability matrix|Each strain has a record for each of the eight modules.|An absent annotation can represent a detection gap.
+8|Assign carriers and check coverage|Stop-check A confirmed complete matrix coverage and consistent threshold use.|The strict cutoff makes borderline calls sensitive to the marker set.
+#03|The VFDB summary covers all 27 strains. None of the 18 modeled strains had a strict hit.|Only one of eight recorded steps ran. This stage cannot establish biosafety clearance.
+1|Screening prerequisite|Skipped|The repository does not document a completed prerequisite check.
+2|Review VFDB matches|The summary separates strict and relaxed matches for each strain.|Sequence similarity cannot establish safety or pathogenicity.
+3|Resistance screening|Skipped|The AMR script is a placeholder with no recorded result.
+4|Additional screen|Skipped|No Step 3.4 result is available.
+5|Additional screen|Skipped|No Step 3.5 result is available.
+6|Additional screen|Skipped|No Step 3.6 result is available.
+7|Additional screen|Skipped|No Step 3.7 result is available.
+8|Additional screen|Skipped|No Step 3.8 result is available.
+#04|The exclusion ledger traces how 27 genomes became 18 model inputs and 2,659 candidate combinations.|Only 742 combinations contain exclusively strict KEEP strains. The rest retain qualifications.
+1|Group oxygen requirements|The workflow separated aerobic controls from the anaerobic candidate pool.|Literature classifications may depend on growth conditions.
+2|Assign temperature pools|Two temperature groups define the comparison.|A shared temperature label cannot guarantee simultaneous growth.
+3|Compare pH and salinity|The filter records incompatibilities and exclusions.|Reported ranges come from different experimental settings.
+4|Review substrate evidence|Capability records were mapped to candidate roles.|Marker evidence cannot quantify conversion rates.
+5|Reconcile kinetic references|The revised workbook documents 27 organisms across 109 DOI references.|Several strain-specific parameters remain unavailable.
+6|Carry screening flags forward|The ledger preserves recorded risk and screening flags.|Missing Stage 3 evidence remains unresolved.
+7|Enumerate combinations|The frozen list contains 2,652 Pool A and seven Pool B entries.|Enumeration covers only combinations allowed by the configured rules.
+8|Freeze the decision ledger|Each source strain has a recorded decision and role.|HOLD records remain in the broader candidate set.
+#05|All 18 revised models have recorded hashes, positive model growth and zero reported SBML errors.|Model reconstruction and manual changes can influence predicted fluxes. Earlier snapshots differ from the final export.
+1|Review published models|Published reconstructions were matched to the inventory.|Coverage and annotation quality vary by strain.
+2|Compare reconstructions|CarveMe and gapseq model pairs were compared for 12 cases.|The comparison did not cover every strain.
+3|Select the initial model set|18 models were exported in a shared SBML format.|Later remediation changed some model sources.
+4|Review methane pathways|The curation record documents edits to methane-related reactions.|Manual edits are model assumptions until independently verified.
+5|Check reconstruction coverage|The audit separates 12 dual reconstructions from six published-only cases.|Six models lacked a second reconstruction in this step.
+6|Compare reaction identifiers|The comparison mapped exchanges for 15 community metabolites.|Matching identifiers does not guarantee identical reaction definitions.
+7|Account for electron exchange|Transfer reactions were recorded for the direct-transfer scenario.|A balanced exchange does not demonstrate physical transfer.
+8|Archive the initial export|The pre-remediation models remain available for comparison.|These files are superseded for downstream analysis.
+9|Recheck the revised export|The final set includes 14 gapseq and four published models.|The summary verdict omits some recorded checks. Inspect individual fields.
+#06|All 18 models passed the recorded stoichiometric consistency check.|Two MEMOTE flags needed separate interpretation. A software score cannot establish predictive accuracy.
+1|Measure initial quality|MEMOTE established a baseline for the 18 models.|The aggregate score mixes annotation and structural quality.
+2|Review mass and charge|The repair log records stoichiometry and charge changes.|Balance depends on the formulas assigned to compounds.
+3|Check energy cycles|The audit tested for unintended energy production.|The checks cover the tested boundaries and sinks only.
+4|Compare growth phenotypes|The phenotype table records growth under defined model conditions.|A matching phenotype does not uniquely identify the responsible pathway.
+5|Check methane phenotypes|The audit reports checks for 11 methane-producing models.|Predicted activity depends on the test medium.
+6|Repeat MEMOTE and review Gate 1|The before-and-after comparison identifies changes in model quality.|This snapshot predates the last annotation and model revisions.
+6b|Polish and repeat final checks|Mean MEMOTE reached 88.56% across the revised set.|The audit attributes two residual flags to numerical noise. Lookup errors remain distinct from tested negatives.
+#07|All 18 single-model baselines returned positive growth under their recorded conditions.|Individual fluxes depend on the medium and objective. They do not directly predict community yield.
+1|Record baseline media|The bound table documents the inputs for each model.|Available nutrient quantities are assumed.
+2|Summarize parsimonious fluxes|The output lists growth and exchanges for each model.|One selected solution cannot show the full feasible range.
+3|Estimate flux ranges|Flux variability analysis records alternative feasible rates.|Each reaction range is calculated separately. Endpoints need not coexist.
+3b|Review reaction energetics|The project estimated reaction energies for both temperature groups.|The estimates depend on assumed activities and temperature corrections.
+4|Check nutrient dependencies|The matrix covers 18 models and 31 nutrient omissions.|An apparent dependency can arise from a missing modeled reaction.
+5|Review partner dependence|Seven cases were flagged as dependent on modeled sinks.|A mathematical sink cannot establish which partner provides the function.
+6|Reconcile baseline exceptions|Follow-up analysis separated nine supported dependencies from 21 likely model gaps.|These classifications still rely on annotation and model evidence.
+#08|The project classified all 55 pairs. Twelve support both modeled transfer modes.|Pairwise compatibility does not establish stability in a larger community.
+0|Harmonize exchanges|The mapping audit reports 98.3% identifier coverage.|38 unmapped compounds required separate review.
+1|Estimate metabolic overlap|SMETANA produced interaction scores for 55 pairs.|Overlap scores cannot establish actual exchange rates.
+2|Compare transfer modes|Each pair was assessed under two modeled transfer scenarios.|The initial coupling model simplifies shared growth.
+3|Classify interactions|The output distinguishes compatibility and competition cases.|A pair classification may change when another organism is present.
+4|Check exchange energetics|The analysis records energetic feasibility under assumed conditions.|The sign of an energy estimate can change across conditions.
+5|Record pair decisions|A decision table links pair results to downstream filtering.|This version precedes the revised steady-state analysis.
+6|Reconcile shared growth and energetics|The original 99 feasible cases gained one more in the 9.11 recheck.|The results assume a common growth rate and a specified operating range.
+#09|The revised screen recovered 125 previously unresolved cases and corrected all 25 recorded abundance violations.|Gate 2 remains on hold. All four strict positive controls missed their target, seven solves timed out and Stage 3 is incomplete.
+1|Assign candidate modes|2,659 candidates generated 3,075 mode-specific evaluations.|Mode eligibility depends on prior pair-level evidence.
+2|Export selected communities|16 PyCoMo files passed the reported SBML checks.|Only selected communities have an exported model.
+3|Run the initial screen|Tier A originally retained 599 candidate–mode records.|The original solver handling misclassified timeouts. See 9.11.
+4|Test sensitivity|Tier B evaluated 51 selected cases in 10,200 sampled scenarios.|The 548 other original survivors received no equivalent sweep.
+5|Measure removal effects|The leave-one-out analysis records changes after removing a member.|Solver timeouts distorted some original robustness scores.
+6|Compare composite scores|The original score table ranks 51 cases and records alternative weightings.|The weights express preferences. Corrected scores are stored separately.
+7|Estimate feasible ranges|The analysis reports feasible member abundance ranges.|Steady-state ranges may not contain the final dynamic composition.
+8|Evaluate controls|The original tests document control ranks and ranking stability.|Strict positive controls passed 0 of 4. Some negative controls were predefined exclusions.
+9|Review Gate 2|The decision audit covers nine consortia and 31 member records.|The gate remains conditional pending control and screening evidence.
+10|Investigate discrepancies|A follow-up confirmed feasibility for 02155 in MIET mode.|Supplementary controls use modified comparisons and cannot replace the original test.
+11|Repair abundances and solver labels|All 25 reported abundance violations were corrected and timeouts received distinct labels.|Seven time limits remain. The revised results do not resolve strict control failure.
+#10|Six of eight shortlisted strains received partial structural support.|No shortlist call establishes direct electron transfer. Two candidates lack support under the recorded criteria.
+1|Define the structure review set|The review separates eight shortlisted strains from three references.|The review covers a selected subset.
+2|Collect predicted structures|The structure inventory records confidence and missing predictions.|Some structures remain unavailable.
+3|Compare structural matches|Foldseek supplied structural similarity evidence.|A similar fold need not have the same biological role.
+4|Summarize structural features|The metric table brings candidate features together by strain.|Predicted features are proxies for physical properties.
+5|Grade the evidence|The shortlist has six partial and two unsupported calls.|Missing predictions capped the strongest available designation at partial.
+#11|Among seven candidates, 00007 led on substrate yield in both reactors. 01147 produced the most total methane.|These are model predictions. The time-step study found a 20.66% difference in R05 batch methane between the 1 h and 0.25 h runs.
+1|Define the comparison|The run list separates seven candidate cases and six controls.|Only one non-control candidate represents the hotter pool.
+2|Test gas–liquid accounting|Nine equilibrium tests agree with the analytical comparison.|Closed equilibration checks cannot validate the full reactor model.
+3|Simulate changing fluxes|The engine produced dynamic flux records for the original core runs.|The original fallback could turn solver failures into zero rates.
+4|Integrate the reactor state|26 original time courses reached their scheduled final timestamps.|The outer flux update interval introduces uncertainty beyond the ODE tolerance.
+5|Compare scenarios and sensitivity|The original study lists 16 scenario runs and 12 individual parameter changes.|One-at-a-time rankings do not capture interactions between parameters.
+6|Review the original balances|The first report and notebook preserve the initial bookkeeping results.|The residual-based balance and capped yield were superseded in 11.7.
+7|Recalculate yield and check convergence|The revised table preserves uncapped yield, maintenance exceptions and independent balances.|Only two cases were tested for time-step convergence. R05 was sensitive.
+8|Validate the revised simulations|The audit reports 55 passes and two trace-nutrient notes across 57 runs.|Only 6 of 21 checked continuous-reactor fractions matched Stage 9 windows. Numerical checks do not establish experimental accuracy.
+#12|The preliminary specification labels all 213 evidence entries and records 16 risks for review.|22 entries remain to be computed. Experimental calibration, screening and Gate 2 clearance are outstanding.
+1|Document members and roles|40 membership records describe 11 consortia and 14 active strains.|Four of the 11 community XML files were still pending in the audit.
+2|Summarize interactions|The documentation collects 38 pair records and 21 transfer-mode comparisons.|These relationships summarize prior model results without new experimental measurements.
+3|Compile the risk register|16 risks are recorded, including five rated high.|Three risk entries still require computation.
+4|Record performance ranges|The report gives 11 community summaries and 40 member records.|12 member records lack Stage 9 abundance windows.
+5|Assemble the specification|213 entries carry evidence labels, including 134 model predictions.|22 entries remain open and 45 are literature-informed hypotheses.
+6|Document validation questions|The specification lists seven proposed measurements.|The document describes a plan. No experimental outcomes are reported.
+7|Check the release inventory|The completion audit verified 117 of 117 listed hashes.|File integrity does not resolve the scientific holds or prove a clean rerun.

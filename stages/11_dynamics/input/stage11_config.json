@@ -1,0 +1,468 @@
+{
+  "created_utc": "2027-01-01T10:24:09Z",
+  "reactor": {
+    "V_liq_L": 1.0,
+    "V_gas_L": 0.5,
+    "R_gas_L_atm_mol_K": 0.082057366,
+    "p_headspace_init_atm": {
+      "H2": 1e-05,
+      "CH4": 0.0,
+      "CO2": 0.3
+    },
+    "kLa_h1": {
+      "H2": 20.0,
+      "CH4": 20.0,
+      "CO2": 20.0
+    },
+    "batch_t_end_h": 120.0,
+    "batch_dt_h": 1.0,
+    "cstr_t_end_h": 240.0,
+    "cstr_dt_h": 2.0,
+    "cstr_D_h1": 0.02,
+    "cstr_D_hrt10d_ref_h1": 0.00417,
+    "X_total_init_gDW_L": 0.1,
+    "X_min_floor_gDW_L": 1e-06
+  },
+  "substrates_init_mM": {
+    "nominal": {
+      "propionate": 10.0,
+      "butyrate": 5.0,
+      "ethanol": 10.0,
+      "acetate": 5.0
+    },
+    "vfa_etoh_only": {
+      "propionate": 10.0,
+      "butyrate": 5.0,
+      "ethanol": 10.0,
+      "acetate": 0.0
+    },
+    "propionate_rich": {
+      "propionate": 20.0,
+      "butyrate": 2.5,
+      "ethanol": 5.0,
+      "acetate": 2.5
+    },
+    "ethanol_rich": {
+      "propionate": 5.0,
+      "butyrate": 2.5,
+      "ethanol": 20.0,
+      "acetate": 2.5
+    },
+    "vfa_acid_shock": {
+      "propionate": 20.0,
+      "butyrate": 15.0,
+      "ethanol": 5.0,
+      "acetate": 10.0
+    }
+  },
+  "monod_vmax_mmol_gDW_h": {
+    "propionate": 2.5,
+    "butyrate": 2.0,
+    "ethanol": 3.5,
+    "acetate": 4.0,
+    "h2": 20.0
+  },
+  "electron_eq_mmol_e_per_mmol": {
+    "propionate": 14.0,
+    "butyrate": 20.0,
+    "ethanol": 12.0,
+    "acetate": 8.0,
+    "formate": 2.0,
+    "h2": 2.0,
+    "ch4": 8.0,
+    "co2": 0.0
+  },
+  "carbon_atoms_per_mol": {
+    "propionate": 3.0,
+    "butyrate": 4.0,
+    "ethanol": 2.0,
+    "acetate": 2.0,
+    "formate": 1.0,
+    "h2": 0.0,
+    "ch4": 1.0,
+    "co2": 1.0
+  },
+  "hygiene_and_solver": {
+    "solver": "glpk",
+    "presolve": true,
+    "timeout_s": 30,
+    "aa_vit_cap_mmol_gDW_h": -0.005,
+    "o2_bound": [
+      0.0,
+      0.0
+    ],
+    "gsu_fumarate_bound": [
+      0.0,
+      0.0
+    ],
+    "co_export_blocked": true,
+    "so4_fe3_trace_cap": -0.01,
+    "e_diet_pool_conserved": true,
+    "pH2_crit_35C_Pa": 4.85,
+    "pH2_crit_55C_Pa": 14.41
+  },
+  "strain_kinetics": {
+    "dpr": {
+      "mu_max_cited_h1": 0.11,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "gme": {
+      "mu_max_cited_h1": 0.06,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "mac": {
+      "mu_max_cited_h1": 0.029,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "mba": {
+      "mu_max_cited_h1": 0.021,
+      "Ks_acetate_mM": 4.6,
+      "Ks_acetate_src": "109doi_cited",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 9.7,
+      "Ks_h2_src": "109doi_cited"
+    },
+    "mbg": {
+      "mu_max_cited_h1": 0.01,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "mcj": {
+      "mu_max_cited_h1": 0.03,
+      "Ks_acetate_mM": 1.2,
+      "Ks_acetate_src": "109doi_cited",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "metz": {
+      "mu_max_cited_h1": null,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "mfi": {
+      "mu_max_cited_h1": 0.063,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 0.386,
+      "Ks_h2_src": "109doi_cited"
+    },
+    "mhu": {
+      "mu_max_cited_h1": 0.034,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 6.6,
+      "Ks_h2_src": "109doi_cited"
+    },
+    "mma": {
+      "mu_max_cited_h1": 0.022,
+      "Ks_acetate_mM": 3.0,
+      "Ks_acetate_src": "109doi_cited",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "mth": {
+      "mu_max_cited_h1": 0.36,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 8.5,
+      "Ks_h2_src": "109doi_cited"
+    },
+    "mthr": {
+      "mu_max_cited_h1": 0.03,
+      "Ks_acetate_mM": 17.4,
+      "Ks_acetate_src": "109doi_cited",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "mvc": {
+      "mu_max_cited_h1": null,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "pth": {
+      "mu_max_cited_h1": 0.007,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    },
+    "sfu": {
+      "mu_max_cited_h1": 0.003,
+      "Ks_acetate_mM": 0.5,
+      "Ks_acetate_src": "default_NR_0.5mM",
+      "Ks_propionate_mM": 0.5,
+      "Ks_butyrate_mM": 0.5,
+      "Ks_ethanol_mM": 0.5,
+      "Ks_h2_uM": 5.0,
+      "Ks_h2_src": "default_NR_5uM"
+    }
+  },
+  "runs": [
+    {
+      "run_id": "R01_DIET_02154",
+      "consortium_id": "Pool_A_K5_02154",
+      "role": "TOP_CHAMPION_DIET_9_11",
+      "pool": "Pool_A",
+      "mode": "DIET",
+      "temp_K": 308.15,
+      "members": [
+        "dpr",
+        "gme",
+        "mac",
+        "mma",
+        "sfu"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 80.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R02_DIET_01536",
+      "consortium_id": "Pool_A_K5_01536",
+      "role": "TOP_CHAMPION_DIET_TIE",
+      "pool": "Pool_A",
+      "mode": "DIET",
+      "temp_K": 308.15,
+      "members": [
+        "gme",
+        "mcj",
+        "mma",
+        "mvc",
+        "sfu"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 80.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R03_DIET_00615",
+      "consortium_id": "Pool_A_K3_00615",
+      "role": "TOP_ZERO_FLAG_DIET",
+      "pool": "Pool_A",
+      "mode": "DIET",
+      "temp_K": 308.15,
+      "members": [
+        "gme",
+        "mma",
+        "sfu"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 80.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R04_POOLB_00007",
+      "consortium_id": "Pool_B_K4_00007",
+      "role": "TOP_THERMOPHILIC_POOL_B",
+      "pool": "Pool_B",
+      "mode": "MIET",
+      "temp_K": 328.15,
+      "members": [
+        "metz",
+        "mth",
+        "mthr",
+        "pth"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 0.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R05_MIET_01532",
+      "consortium_id": "Pool_A_K5_01532",
+      "role": "BEST_MIET_BENCHMARK_0FLAG",
+      "pool": "Pool_A",
+      "mode": "MIET",
+      "temp_K": 308.15,
+      "members": [
+        "gme",
+        "mcj",
+        "mfi",
+        "mma",
+        "sfu"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 0.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R06_MIET_01147",
+      "consortium_id": "Pool_A_K5_01147",
+      "role": "RAW_TOP1_MIET_BENCHMARK",
+      "pool": "Pool_A",
+      "mode": "MIET",
+      "temp_K": 308.15,
+      "members": [
+        "dpr",
+        "gme",
+        "mfi",
+        "mma",
+        "mvc"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 0.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R07_SUB_01955",
+      "consortium_id": "Pool_A_K4_01955",
+      "role": "SUB_CONSORTIUM_02154_MINUS_MAC",
+      "pool": "Pool_A",
+      "mode": "DIET",
+      "temp_K": 308.15,
+      "members": [
+        "dpr",
+        "gme",
+        "mma",
+        "sfu"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 80.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R08_CTRL_2M_DIET",
+      "consortium_id": "Pool_A_K2_00010",
+      "role": "CTRL_2M_DIET_LIT",
+      "pool": "Pool_A",
+      "mode": "DIET",
+      "temp_K": 308.15,
+      "members": [
+        "gme",
+        "mba"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 80.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R09_CTRL_2M_MIET",
+      "consortium_id": "Pool_A_K2_00037",
+      "role": "CTRL_2M_MIET_LIT",
+      "pool": "Pool_A",
+      "mode": "MIET",
+      "temp_K": 308.15,
+      "members": [
+        "mhu",
+        "sfu"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 0.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R10_CTRL_2M_POOLB",
+      "consortium_id": "Pool_B_K2_00001",
+      "role": "CTRL_2M_POOLB_LIT",
+      "pool": "Pool_B",
+      "mode": "MIET",
+      "temp_K": 328.15,
+      "members": [
+        "mth",
+        "pth"
+      ],
+      "feed_mode": "nominal",
+      "diet_cap": 0.0,
+      "expected_ch4": "POSITIVE"
+    },
+    {
+      "run_id": "R11_CTRL_DONOR_SFU",
+      "consortium_id": "SOLO_sfu",
+      "role": "NEG_CTRL_DONOR_ONLY",
+      "pool": "Pool_A",
+      "mode": "MIET",
+      "temp_K": 308.15,
+      "members": [
+        "sfu"
+      ],
+      "feed_mode": "vfa_etoh_only",
+      "diet_cap": 0.0,
+      "expected_ch4": "ZERO"
+    },
+    {
+      "run_id": "R12_CTRL_DONOR_GME",
+      "consortium_id": "SOLO_gme",
+      "role": "NEG_CTRL_DONOR_ONLY",
+      "pool": "Pool_A",
+      "mode": "DIET",
+      "temp_K": 308.15,
+      "members": [
+        "gme"
+      ],
+      "feed_mode": "vfa_etoh_only",
+      "diet_cap": 0.0,
+      "expected_ch4": "ZERO"
+    },
+    {
+      "run_id": "R13_CTRL_METH_ONLY",
+      "consortium_id": "METH_mbg_mhu",
+      "role": "NEG_CTRL_METH_ONLY_VFA",
+      "pool": "Pool_A",
+      "mode": "MIET",
+      "temp_K": 308.15,
+      "members": [
+        "mbg",
+        "mhu"
+      ],
+      "feed_mode": "vfa_etoh_only",
+      "diet_cap": 0.0,
+      "expected_ch4": "ZERO"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+reaction_id	flux_mmol_gDW_h	lb	ub	name
+EX_h_e	47.742304	-1000.0	1000.0	H+ exchange
+EX_h2o_e	-12.681392	-1000.0	1000.0	H2O exchange
+EX_k_e	-0.007668	-100.0	1000.0	K+ exchange
+DM_5drib_c	0.000083	0.0	999999.0	Sink needed to allow 5'-deoxyribose to leave system
+3HAD100	0.002726	0.0	999999.0	3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C10:0)
+3HAD120	0.002726	0.0	999999.0	3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C12:0)
+BIOMASS_Gm_GS15_WT_79p20M	0.041274	0.0	999999.0	Geobacter metallireducens biomass objective function (iAF987) - WT - w
+3HAD181	0.000366	0.0	999999.0	3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C18:1)
+3HAD40	0.002726	0.0	999999.0	3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C4:0)
+3HAD60	0.002726	0.0	999999.0	3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C6:0)
+3HAD80	0.002726	0.0	999999.0	3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C8:0)
+3HOPCD	0.000009	-999999.0	999999.0	3-hydroxypimeloyl-CoA dehydrogenase
+3MMD	0.011590	0.0	999999.0	3-methylmalate dehydrogenase
+3OAR100	0.002726	-999999.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C10:0)
+3OAR120	0.002726	-999999.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C12:0)
+3OAR140	0.002180	-999999.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C14:0)
+3OAR181	0.000366	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C18:1)
+3OAR40	0.002726	-999999.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C4:0)
+EX_mg2_e	-0.000341	-100.0	1000.0	Mg exchange
+3OAR60	0.002726	-999999.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C6:0)
+EX_ac_e	-7.860000	-7.86	1000.0	Acetate exchange
+3OAR80	0.002726	-999999.0	999999.0	3-oxoacyl-[acyl-carrier-protein] reductase (n-C8:0)
+3OAS100	0.002726	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] synthase (n-C10:0)
+3OAS120	0.002726	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] synthase (n-C12:0)
+3OAS140	0.002180	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] synthase (n-C14:0)
+EX_mn2_e	-0.000027	-10.0	1000.0	Mn2+ exchange
+EX_ca2_e	-0.000204	-100.0	1000.0	Calcium exchange
+3OAS181	0.000366	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] synthase (n-C18:1)
+3OAS60	0.002726	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] synthase (n-C6:0)
+EX_cl_e	-0.000204	-100.0	1000.0	Chloride exchange
+EX_co2_e	13.968389	-100.0	1000.0	CO2 exchange
+EX_cobalt2_e	-0.000010	-10.0	1000.0	Co2+ exchange
+3OAS80	0.002726	0.0	999999.0	3-oxoacyl-[acyl-carrier-protein] synthase (n-C8:0)
+4HBALDt2pp	0.000009	0.0	999999.0	4-hydroxybenzoaldehyde transport in via proton symport  (periplasm)
+EX_cu2_e	-0.000028	-10.0	1000.0	Cu2+ exchange
+4HBZR	0.000009	0.0	999999.0	4-hydroxybenzoylCoA reducatse
+EX_mobd_e	-0.000005	-10.0	1000.0	Molybdate exchange
+EX_fe3_e	-0.000641	-0.1	0.0	Fe3+ exchange
+5DOAN	0.000083	0.0	999999.0	5'-deoxyadenosine nuclosidase
+5HBZIDMT	0.000009	0.0	999999.0	5-hydroxybenzimidazole methyltransferase
+5HBZIDS2	0.000009	0.0	999999.0	5-hydroxybenzimidazole synthase
+EX_nh4_e	-0.401891	-100.0	1000.0	Ammonia exchange
+EX_ni2_e	-0.000013	-10.0	1000.0	Ni2+ exchange
+EX_pi_e	-0.032696	-100.0	1000.0	Phosphate exchange
+A5PISO	0.001090	-999999.0	999999.0	Arabinose-5-phosphate isomerase
+AACPS1	0.002620	0.0	999999.0	Acyl-[acyl-carrier-protein] synthetase (n-C14:0)
+ACONTb	7.230738	-999999.0	999999.0	Aconitase (half-reaction B, Isocitrate hydro-lyase)
+ACOTA	-0.013317	-999999.0	999999.0	Acetylornithine transaminase
+AACPS3	0.006262	0.0	999999.0	Acyl-[acyl-carrier-protein] synthetase  (n-C16:0)
+AACPS4	0.009536	0.0	999999.0	Acyl-[acyl-carrier-protein] synthetase  (n-C16:1)
+ACPPAT140	0.001037	0.0	999999.0	Acyl-(acyl carrier protein):phosphate acyltransferase (C14:0)
+ACPPAT160	0.003131	0.0	999999.0	Acyl-(acyl carrier protein):phosphate acyltransferase (C16:0)
+ACPPAT161	0.004585	0.0	999999.0	Acyl-(acyl carrier protein):phosphate acyltransferase (C16:1)
+EX_so3_e	-0.009889	-0.1	999999.0	Sulfite exchange
+ACPPAT181	0.000183	0.0	999999.0	Acyl-(acyl carrier protein):phosphate acyltransferase (C18:1)
+EX_so4_e	-0.000170	-0.1	999999.0	Sulfate exchange
+ACACT1r	0.018410	-999999.0	999999.0	Acetyl-CoA C-acetyltransferase
+ACACT2r	0.018419	-999999.0	999999.0	Acetyl-CoA C-acyltransferase (butanoyl-CoA) (r)
+ACACT3r	0.018419	-999999.0	999999.0	Acetyl-CoA C-acyltransferase (hexanoyl-CoA) (r)
+ACACT4r	0.018419	-999999.0	999999.0	Acetyl-CoA C-acyltransferase (octanoyl-CoA) (r)
+ACACT5r	0.018419	-999999.0	999999.0	Acetyl-CoA C-acyltransferase (decanoyl-CoA) (r)
+ACACT6r	0.018419	-999999.0	999999.0	Acetyl-CoA C-acyltransferase (dodecanoyl-CoA) (r)
+ACACT7r	0.015799	-999999.0	999999.0	Acetyl-CoA C-acyltransferase (tetradecanoyl-CoA) (r)
+ACBIPGT	0.000009	0.0	999999.0	Adenosyl cobinamide phosphate guanyltransferase
+ACCOAC	0.016176	0.0	999999.0	Acetyl-CoA carboxylase
+ACGK	0.013317	0.0	999999.0	Acetylglutamate kinase
+ACHBS	0.011590	0.0	999999.0	2-aceto-2-hydroxybutanoate synthase
+ACKr	0.971015	-999999.0	999999.0	Acetate kinase
+ACLS	0.034877	0.0	999999.0	Acetolactate synthase
+ACOAD1f	-0.018419	-999999.0	999999.0	Acyl-CoA dehydrogenase (butanoyl-CoA)
+ACOAD2f	-0.018419	-999999.0	999999.0	Acyl-CoA dehydrogenase (hexanoyl-CoA)
+ACOAD3f	-0.018419	-999999.0	999999.0	Acyl-CoA dehydrogenase (octanoyl-CoA)
+ACOAD4f	-0.018419	-999999.0	999999.0	Acyl-CoA dehydrogenase (decanoyl-CoA)
+ACt2rpp	7.860000	0.0	999999.0	Acetate reversible transport via proton symport (periplasm)
+ACtex	7.860000	-999999.0	999999.0	Acetate transport via diffusion (extracellular to periplasm)
+ADCL	0.000037	0.0	999999.0	4-aminobenzoate synthase
+ADCPS2	0.000009	0.0	999999.0	Adenosylcobinamide-phosphate synthase
+ACOAD5f	-0.018419	-999999.0	999999.0	Acyl-CoA dehydrogenase (dodecanoyl-CoA)
+ACOAD6f	-0.018419	-999999.0	999999.0	Acyl-CoA dehydrogenase (tetradecanoyl-CoA)
+ACOAD7f	-0.006262	-999999.0	999999.0	Acyl-CoA dehydrogenase (hexadecanoyl-CoA)
+ADCS	0.000037	0.0	999999.0	4-amino-4-deoxychorismate synthase
+ACONTa	7.230738	-999999.0	999999.0	Aconitase (half-reaction A, Citrate hydro-lyase)
+ADCYRS	0.000009	0.0	999999.0	Adenosylcobyric acid synthase (glutamine-hydrolysing)
+ALAR	0.001203	-999999.0	999999.0	Alanine racemase
+ALATA_L	-0.022988	-999999.0	999999.0	L-alanine transaminase
+ALCD19	0.000018	-999999.0	999999.0	Alcohol dehydrogenase (glycerol)
+AMMQLT8	0.000009	0.0	999999.0	S-adenosylmethione:2-demthylmenaquinole methyltransferase (menaquinone
+AMPMS2	0.000009	0.0	999999.0	4-amino-2-methyl-5-phosphomethylpyrimidine synthetase
+ANPRT	0.002268	0.0	999999.0	Anthranilate phosphoribosyltransferase
+ANS	0.002268	0.0	999999.0	Anthranilate synthase
+APG3PAT140	0.001037	0.0	999999.0	Acyl-phosphate:glycerol-3-phosphate acyltransferase (C14:0)
+APG3PAT160	0.003131	0.0	999999.0	Acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:0)
+APG3PAT161	0.004585	0.0	999999.0	Acyl-phosphate:glycerol-3-phosphate acyltransferase (C16:1)
+APG3PAT181	0.000183	0.0	999999.0	Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:1)
+APRAUR	0.000018	0.0	999999.0	5-amino-6-(5-phosphoribosylamino)uracil reductase
+ARGDC	0.001517	0.0	999999.0	Arginine decarboxylase
+ARGSL	0.013317	-999999.0	999999.0	Argininosuccinate lyase
+ARGSS	0.013317	0.0	999999.0	Argininosuccinate synthase
+ASAD	-0.031566	-999999.0	999999.0	Aspartate-semialdehyde dehydrogenase
+ASNS1	0.009616	0.0	999999.0	Asparagine synthase (glutamine-hydrolysing)
+ASP1DC	0.000024	0.0	999999.0	Aspartate 1-decarboxylase
+ASPCT	0.009761	0.0	999999.0	Aspartate carbamoyltransferase
+ASPK	0.031566	-999999.0	999999.0	Aspartate kinase
+ASPO2	0.000094	0.0	999999.0	L-aspartate oxidase
+ASPTA	-0.095928	-999999.0	999999.0	Aspartate transaminase
+ATPM	0.810000	0.81	999999.0	ATP maintenance requirement
+ATPPRT	0.003779	0.0	999999.0	ATP phosphoribosyltransferase
+ATPS10rpp	1.852353	-999999.0	999999.0	ATP synthase (10 protons for 3 ATP) (periplasm)
+ADK2	0.000009	-999999.0	999999.0	Adenylate kinase (Inorganic triphosphate)
+ADNK1	0.000203	0.0	999999.0	Adenosine kinase
+ADOCBLS	0.000009	0.0	999999.0	Adenosylcobalamin 5'-phosphate synthase
+ADSL1r	0.009334	0.0	999999.0	Adenylsuccinate lyase
+ADSL2r	0.012600	0.0	999999.0	Adenylosuccinate lyase
+ADSS	0.009334	0.0	999999.0	Adenylosuccinate synthase
+AGMDA	0.001517	0.0	999999.0	Agmatine deaminase
+AGMHE	0.001635	0.0	999999.0	ADP-D-glycero-D-manno-heptose epimerase
+AGPAT140	0.001037	0.0	999999.0	1-tetradecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C14:0)
+AGPAT160	0.003131	0.0	999999.0	1-hexadecanoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C16:0)
+AGPAT161	0.004585	0.0	999999.0	1-hexadec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C16:1)
+AGPAT181	0.000183	0.0	999999.0	1-octadec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C18:1)
+AGPR	-0.013317	-999999.0	999999.0	N-acetyl-g-glutamyl-phosphate reductase
+AHCi	0.000120	-999999.0	999999.0	Adenosylhomocysteinase
+AICART	0.016379	-999999.0	999999.0	Phosphoribosylaminoimidazolecarboxamide formyltransferase
+AIRCr	0.012600	-999999.0	999999.0	Phosphoribosylaminoimidazole carboxylase
+AKGDH	7.185910	0.0	999999.0	2-Oxogluterate dehydrogenase
+ALAALAr	0.001203	0.0	999999.0	D-alanine-D-alanine ligase (reversible)
+ALAALAabcpp	0.000163	0.0	999999.0	D-alanyl-D-alanine (DalaDala) transport via ABC system (periplasm)
+BCOALIG2	-0.285933	0.0	999999.0	4-hydroxybenzoate--coenzyme A ligase
+BCR6pp	0.000009	-999999.0	999999.0	BenzoylCoA reductase (Ech associated, periplasm) 6 protons
+BMOCOS	0.000005	0.0	999999.0	Bis-molybdenum cofactor synthase
+BMOGDS1	0.000005	0.0	999999.0	Bis-molybdopterin guanine dinucleotide synthase (single GDP)
+BMOGDS2	0.000005	0.0	999999.0	Bis-molybdopterin guanine dinucleotide synthase
+CA2abcpp	0.000204	0.0	999999.0	Calcium transport via ABC system (periplasm)
+CA2tex	0.000204	-999999.0	999999.0	Calcium (Ca+2) transport via diffusion (extracellular to periplasm)
+CBMKr	0.023078	0.0	999999.0	Carbamate kinase
+CBPAH	0.001517	0.0	999999.0	N-carbamoylputrescine amidohydrolase
+CTECOAI7	-0.009536	-999999.0	999999.0	3-cis-2-trans-enoyl-CoA isomerase
+CDPMEK	0.000200	0.0	999999.0	4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase
+CHDCCH	0.000009	-999999.0	999999.0	Cyclohexa-1,5-dienecarbonyl-CoA hydro-lyase
+CHORM	0.012901	0.0	999999.0	Chorismate mutase
+CHORS	0.015233	0.0	999999.0	Chorismate synthase
+CITCIa	0.011590	-999999.0	999999.0	Citramalate dehydratase
+CITCIb	0.011590	-999999.0	999999.0	3-methylmalate hydratase
+CITMS	0.011590	0.0	999999.0	Citramalate synthase
+CLPNS140pp	0.000050	-999999.0	999999.0	Cardiolipin synthase (periplasmic, n-C14:0)
+CLPNS160pp	0.000152	-999999.0	999999.0	Cardiolipin synthase (periplasmic, n-C16:0)
+CLPNS161pp	0.000223	-999999.0	999999.0	Cardiolipin synthase (periplasmic, n-C16:1)
+CLPNS181pp	0.000009	-999999.0	999999.0	Cardiolipin synthase (periplasmic, n-C18:1)
+CLt3_2pp	0.000102	-999999.0	999999.0	Chloride transport out via proton antiport (2:1) (periplasm)
+CLtex	0.000204	-999999.0	999999.0	Chloride (Cl-1) transport via diffusion (extracellular to periplasm)
+CO2tex	-13.968389	-999999.0	999999.0	CO2 transport via diffusion (extracellular to periplasm)
+CO2tpp	-13.967724	-999999.0	999999.0	CO2 transporter via diffusion (periplasm)
+COBALT2tex	0.000010	-999999.0	999999.0	Cobalt (Co+2) transport via diffusion (extracellular to periplasm)
+Cobalt2abcppI	0.000010	0.0	999999.0	Cobalt II transport via ABC system periplasm I
+CPC2MT	0.000009	0.0	999999.0	Precorrin-2 C20-methyltransferase
+CPC3MT	0.000009	0.0	999999.0	Precorrin-3B C17-methyltransferase
+CPC4MT	0.000009	0.0	999999.0	Precorrin-4 C11-methyltransferase
+CPC5MT	0.000009	0.0	999999.0	Precorrin-5 C1-methyltransferase
+CPC6MT	0.000009	0.0	999999.0	Precorrin-6Y C5,15-methyltransferase (decarboxylating)
+CPC6R	0.000009	0.0	999999.0	Precorrin-6A reductase
+CTPS1	0.005068	0.0	999999.0	CTP synthase  NH3
+CU2tex	0.000028	-999999.0	999999.0	Copper (Cu+2) transport via diffusion (extracellular to periplasm)
+CUabcpp	0.000028	0.0	999999.0	Copper transport via ABC system (periplasm)
+CYRDAAT	0.000009	0.0	999999.0	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+CYRDAR	0.000005	0.0	999999.0	Cob(II)yrinic acid a,c-diamide reductase
+CYRDAS	0.000009	0.0	999999.0	Cob(II)yrinate a,c-diamide synthase (glutamine-hydrolysing)
+CPC8MM	0.000009	-999999.0	999999.0	Precorrin-8X methylmutase
+CPMPS	0.000010	0.0	999999.0	Cyclic pyranopterin monophosphate synthase
+CPPPGOAN2	0.000018	0.0	999999.0	Oxygen Independent coproporphyrinogen-III oxidase
+CRESt2ipp	0.000009	0.0	999999.0	P-cresol transport out via proton antiport (periplasm)
+CYSS	0.003749	0.0	999999.0	Cysteine synthase
+EX_zn2_e	-0.000013	-10.0	1000.0	Zinc exchange
+CS	7.230738	0.0	999999.0	Citrate synthase
+CYTK1	0.010227	-999999.0	999999.0	Cytidylate kinase (CMP)
+CYTMQOR3pp	27.632136	0.0	999999.0	Menaquinone cytochrome oxidoreductase (periplasmic) 3 proton transloca
+CSPMDDC	0.000251	0.0	999999.0	Carboxynorspermidine decarboxylase
+CSPMDDH	0.000251	0.0	999999.0	Carboxyspermidine dehydrogenase
+DHFR	0.001370	-999999.0	999999.0	Dihydrofolate reductase
+DHFS	0.000037	0.0	999999.0	Dihydrofolate synthase
+DALAt2pp	0.001203	0.0	999999.0	D-alanine transport in via proton symport (periplasm)
+DHNAOT4	0.000018	0.0	999999.0	1,4-dihydroxy-2-naphthoate octaprenyltransferase
+DHNAS	0.000018	0.0	999999.0	1,4-dihydroxy-6-naphthoate synthase
+DHNPA2r	0.000037	-999999.0	999999.0	Dihydroneopterin aldolase reversible
+DHORD5	0.009761	0.0	999999.0	Dihydroorotic acid (menaquinone-8)
+DHORTS	-0.009761	-999999.0	999999.0	Dihydroorotase
+DAPDC	0.013689	0.0	999999.0	Diaminopimelate decarboxylase
+DAPE	0.015055	-999999.0	999999.0	Diaminopimelate epimerase
+DHPPDA2	0.000018	0.0	999999.0	Diaminohydroxyphosphoribosylaminopryrimidine deaminase (25drapp)
+DHPS2	0.000037	0.0	999999.0	Dihydropteroate synthase
+DHQTi	0.015233	-999999.0	999999.0	3-dehydroquinate dehydratase, irreversible
+DHQS	0.015233	0.0	999999.0	3-dehydroquinate synthase
+DASYN140	0.001037	0.0	999999.0	CDP-diacylglycerol synthetase (n-C14:0)
+DASYN160	0.003131	0.0	999999.0	CDP-diacylglycerol synthetase (n-C16:0)
+DASYN161	0.004585	0.0	999999.0	CDP-diacylglycerol synthetase (n-C16:1)
+DHXFUTC	0.000018	0.0	999999.0	Dehypoxanthinylfutalosine cyclase
+DASYN181	0.000183	0.0	999999.0	CDP-diacylglycerol synthetase (n-C18:1)
+DMATT	0.000030	0.0	999999.0	Dimethylallyltranstransferase
+DMPPS	0.000030	0.0	999999.0	1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (dmpp)
+DB4PS	0.000037	0.0	999999.0	3,4-Dihydroxy-2-butanone-4-phosphate synthase
+DNMPPA	0.000037	0.0	999999.0	Dihydroneopterin monophosphate dephosphorylase
+DNTPPA	0.000037	0.0	999999.0	Dihydroneopterin triphosphate pyrophosphatase
+DPCOAK	0.000024	0.0	999999.0	Dephospho-CoA kinase
+DDPA	0.015233	0.0	999999.0	3-deoxy-D-arabino-heptulosonate 7-phosphate synthetase
+DPR	0.000024	0.0	999999.0	2-dehydropantoate 2-reductase
+DTMPK	0.001334	-999999.0	999999.0	DTMP kinase
+DHAD1	0.034877	0.0	999999.0	Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylbutanoate)
+DHAD2	0.011590	0.0	999999.0	Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylpentanoate)
+DHDPRy	0.015055	0.0	999999.0	Dihydrodipicolinate reductase (NADPH)
+DHDPS	0.015055	0.0	999999.0	Dihydrodipicolinate synthase
+DUTPDP	0.001334	0.0	999999.0	DUTP diphosphatase
+DXPRIi	0.000200	0.0	999999.0	1-deoxy-D-xylulose reductoisomerase
+DXPS	0.000218	0.0	999999.0	1-deoxy-D-xylulose 5-phosphate synthase
+E4PD	0.000009	-999999.0	999999.0	Erythrose 4-phosphate dehydrogenase
+EAR100y	0.002726	0.0	999999.0	Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C10:0)
+EAR120y	0.002726	0.0	999999.0	Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C12:0)
+ECOAH5	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxydodecanoyl-CoA)
+ECOAH6	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxytetradecanoyl-CoA)
+ECOAH7	0.015799	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxyhexadecanoyl-CoA)
+EDTXS1	0.000545	0.0	999999.0	Endotoxin Synthesis (lauroyl transferase)
+EDTXS2	0.000545	0.0	999999.0	Endotoxin Synthesis (myristoyl transferase)
+ENO	-0.166032	-999999.0	999999.0	Enolase
+EAR181y	0.000366	0.0	999999.0	Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C18:1)
+EAR40y	0.002726	0.0	999999.0	Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C4:0)
+EAR60y	0.002726	0.0	999999.0	Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C6:0)
+EAR80y	0.002726	0.0	999999.0	Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C8:0)
+ECOAH1	0.018410	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxybutanoyl-CoA)
+ECOAH2	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxyhexanoyl-CoA)
+ECOAH3	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxyoctanoyl-CoA)
+FACOAE140	0.002620	0.0	999999.0	Fatty-acid-CoA thioesterase (tetradecanoate)
+FACOAE160	0.006262	0.0	999999.0	Fatty-acid-CoA thioesterase (hexadecanoate)
+ECOAH4	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydratase (3-hydroxydecanoyl-CoA)
+FACOAE161	0.009536	0.0	999999.0	Fatty-acid-CoA thioesterase (hexadecenoate)
+GLCS1	0.007637	0.0	999999.0	Glycogen synthase (ADPGlc)
+FBA	-0.039648	-999999.0	999999.0	Fructose-bisphosphate aldolase
+FBP	0.039648	0.0	999999.0	Fructose-bisphosphatase
+FCLT	0.000018	0.0	999999.0	Ferrochelatase
+FDH5r2pp	0.000665	-999999.0	999999.0	Formate Dehydrogenase (menaquinone-8) (periplasm) 2 protons
+FE2Gabcpp	0.000641	0.0	999999.0	Iron (II) transport via ABC system (GTP) (periplasm)
+FE2tex	0.000641	-999999.0	999999.0	Iron (II) transport via diffusion (extracellular to periplasm)
+FERCYT	0.000641	0.0	999999.0	Fe (III) Reductase: G sulfurreducens
+GLCTR4	0.000545	0.0	999999.0	Glucosyltransferase (LPS core synthesis) (glucosyl-(1->4Hep1)-heptosyl
+FMNAT	0.000009	0.0	999999.0	FMN adenylyltransferase
+GLGC	0.007637	0.0	999999.0	Glucose-1-phosphate adenylyltransferase
+GLNS	0.062357	0.0	999999.0	Glutamine synthetase
+GLU5K	0.008818	0.0	999999.0	Glutamate 5-kinase
+GLUDy	-0.314071	-999999.0	999999.0	Glutamate dehydrogenase (NADP)
+FORt2pp	-0.000665	-999999.0	999999.0	Formate transport via proton symport (uptake only, periplasm)
+GLUPRT	0.012619	0.0	999999.0	Glutamine phosphoribosyldiphosphate amidotransferase
+GLUR	-0.001366	-999999.0	999999.0	Glutamate racemase
+FRD2rpp	7.185906	-999999.0	999999.0	Fumarate reductase / succinate dehydrogenase (irreversible) (periplasm
+FUM	7.221157	-999999.0	999999.0	Fumarase
+GLUTCOADHc	0.000009	0.0	999999.0	Glutaryl-CoA dehydrogenase (citosol)
+GLUTRR	0.000295	0.0	999999.0	Glutamyl-tRNA reductase
+GLUTRS	0.000295	0.0	999999.0	Glutamyl-tRNA synthetase
+FUTH	0.000018	0.0	999999.0	Futalosine hydrolase
+FUTS	0.000018	0.0	999999.0	Futalosine synthase
+G1PACT	0.003822	0.0	999999.0	Glucosamine-1-phosphate N-acetyltransferase
+G1SAT	0.000295	-999999.0	999999.0	Glutamate-1-semialdehyde aminotransferase
+GLYCTO3	0.000037	0.0	999999.0	Glycolate oxidase
+GLYCtpp	-0.000434	-999999.0	999999.0	Glycerol transport via channel (periplasm)
+GLYK	0.000452	0.0	999999.0	Glycerol kinase
+GLYTA	0.000037	-999999.0	999999.0	Glycine transaminase
+G3PD2	3.204247	0.0	999999.0	Glycerol-3-phosphate dehydrogenase (NADP)
+HEMEOS	0.000009	0.0	999999.0	Heme O synthase
+G3PD	-3.193333	0.0	999999.0	Glycerol-3-phosphate dehydrogenase (FAD)
+G5SADs	0.008818	0.0	999999.0	L-glutamate 5-semialdehyde dehydratase (spontaneous)
+G5SD	0.008818	0.0	999999.0	Glutamate-5-semialdehyde dehydrogenase
+GM1LIPAabcpp	0.000545	0.0	999999.0	Geobacter metallireucens modelified lipid A transport via ABC system (
+GM1LIPAabctex	0.000545	0.0	999999.0	G. metallireducens core lipid A transport via ABC system (periplasm to
+GMHEPAT	0.001635	0.0	999999.0	D-glycero-D-manno-hepose 1-phosphate adenyltransferase
+GALUi	0.001090	-999999.0	999999.0	UTP-glucose-1-phosphate uridylyltransferase (irreversible)
+GAPD	-0.107791	-999999.0	999999.0	Glyceraldehyde-3-phosphate dehydrogenase
+GMHEPK	0.001635	0.0	999999.0	D-glycero-D-manno-heptose 7-phosphate kinase
+HEPT1	0.000545	0.0	999999.0	Heptosyltransferase I (LPS core synthesis)
+GMHEPPA	0.001635	0.0	999999.0	D-glycero-D-manno-heptose 1,7-bisphosphate phosphatase
+GMPS2	0.007045	0.0	999999.0	GMP synthase
+GARFT	0.012619	-999999.0	999999.0	Phosphoribosylglycinamide formyltransferase
+GCALDD	0.000037	0.0	999999.0	Glycolaldehyde dehydrogenase
+GCCa	0.000079	0.0	999999.0	Glycine-cleavage complex
+GCCb	0.000079	0.0	999999.0	Glycine cleavage complex
+GRTT	0.000030	0.0	999999.0	Geranyltranstransferase
+GTPCI	0.000037	0.0	999999.0	GTP cyclohydrolase I
+GCCc	0.000079	0.0	999999.0	Glycine-cleavage complex
+GTPCII2	0.000018	0.0	999999.0	GTP cyclohydrolase II (25drapp)
+GF6PTA	0.003822	0.0	999999.0	Glutamine-fructose-6-phosphate transaminase
+GHMT2r	0.037109	-999999.0	999999.0	Glycine hydroxymethyltransferase, reversible
+GK1	0.007054	-999999.0	999999.0	Guanylate kinase (GMP:ATP)
+H2Otex	12.681392	-999999.0	999999.0	H2O transport via diffusion (extracellular to periplasm)
+HEPT2	0.000545	0.0	999999.0	Heptosyltransferase II (LPS core synthesis)
+H2Otpp	12.680383	-999999.0	999999.0	H2O transport via diffusion (periplasm)
+HEPT5	0.000545	0.0	999999.0	Heptosyltransferase (LPS core synthesis) (heptosyl-(1->3Hep2)-glucosyl
+HACD1	0.018410	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (acetoacetyl-CoA)
+HACD2	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (3-oxohexanoyl-CoA)
+HACD3	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (3-oxooctanoyl-CoA)
+HACD4	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (3-oxodecanoyl-CoA)
+HACD5	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (3-oxododecanoyl-CoA)
+HACD6	0.018419	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (3-oxotetradecanoyl-CoA)
+HACD7	0.015799	-999999.0	999999.0	3-hydroxyacyl-CoA dehydrogenase (3-oxohexadecanoyl-CoA)
+IPDPS	0.000170	0.0	999999.0	1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (ipdp)
+HCO3E	0.120167	-999999.0	999999.0	HCO3 equilibration reaction
+IPMD	0.017973	0.0	999999.0	3-isopropylmalate dehydrogenase
+IPPMIa	-0.017973	-999999.0	999999.0	3-isopropylmalate dehydratase
+IPPMIb	-0.017973	-999999.0	999999.0	2-isopropylmalate hydratase
+IPPS	0.017973	0.0	999999.0	2-isopropylmalate synthase
+KARA1	-0.034877	-999999.0	999999.0	Ketol-acid reductoisomerase (2,3-dihydroxy-3-methylbutanoate)
+KARA2	0.011590	-999999.0	999999.0	Ketol-acid reductoisomerase (2-Acetolactate)
+KAS15	0.002726	0.0	999999.0	Beta-ketoacyl-ACP synthase (2)
+MCOATA	0.016174	-999999.0	999999.0	Malonyl-CoA-ACP transacylase
+KDOCT2	0.001090	0.0	999999.0	3-deoxy-manno-octulosonate cytidylyltransferase
+KDOPP	0.001090	0.0	999999.0	3-deoxy-manno-octulosonate-8-phosphatase
+KDOPS	0.001090	0.0	999999.0	3-deoxy -D-manno-octulosonic -acid 8-phosphate synthase
+Kt2pp	0.409560	0.0	999999.0	Potassium transport in via proton symport (periplasm)
+MCTP1App	0.000300	0.0	999999.0	Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm)
+Ktex	0.007668	-999999.0	999999.0	Potassium transport via diffusion (extracellular to periplasm)
+MCTP1Bpp	0.000067	0.0	999999.0	Murein crosslinking transpeptidase 1B:(A2pm->A2pm) (periplasm)
+MCTP2App	0.000033	0.0	999999.0	Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm)
+LA4NTGM1pp	0.000545	0.0	999999.0	4-amino-4-deoxy-L-arabinotransferase (LPS lipid A modification, peripl
+HISTD	0.003779	0.0	999999.0	Histidinol dehydrogenase
+MDDCP1pp	0.000270	0.0	999999.0	Murein D,D-carboxypeptidase (murein5px4p) (periplasm)
+MDDCP2pp	0.000033	0.0	999999.0	Murein D,D-carboxypeptidase (murein5px4px4p) (periplasm)
+MDDCP3pp	0.000267	0.0	999999.0	Murein D,D-carboxypeptidase (murein5p5p) (periplasm)
+MDDCP4pp	0.000267	0.0	999999.0	Murein D,D-carboxypeptidase (murein5p4p) (periplasm)
+MDH	7.221157	-999999.0	999999.0	Malate dehydrogenase
+LDAPAT	-0.015055	-999999.0	999999.0	LL-diaminopimelate aminotransferase
+MECDPDH4	0.000200	0.0	999999.0	2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase
+HISTP	0.003779	0.0	999999.0	Histidinol-phosphatase
+MECDPS	0.000200	0.0	999999.0	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase
+HMBS	0.000037	0.0	999999.0	Hydroxymethylbilane synthase
+MEPCT	0.000200	0.0	999999.0	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase
+AHSERL2	0.006140	-999999.0	999999.0	O acetylhomoserine  thiol  lyase
+LEUTA	-0.017973	-999999.0	999999.0	Leucine transaminase
+METAT	0.000212	0.0	999999.0	Methionine adenosyltransferase
+METS	0.006260	0.0	999999.0	Methionine synthase
+LPADSS	0.000545	0.0	999999.0	Lipid A disaccaride synthase
+MG2tex	0.000341	-999999.0	999999.0	Magnesium (Mg+2) transport via diffusion (extracellular to periplasm)
+MGt2pp	0.000341	-999999.0	999999.0	Magnesium transport in via proton symport (periplasm)
+MLDCP1App	0.000030	0.0	999999.0	Murein L,D-carboxypeptidase (murein5px4p) (periplasm)
+MLDCP3App	0.000067	0.0	999999.0	Murein L,D-carboxypeptidase (murein5px3p) (periplasm)
+MLDEP1pp	0.000067	0.0	999999.0	Murein L,D-endopeptidase (murein3px3p) (periplasm)
+MOBDabcpp	0.000005	0.0	999999.0	Molybdate transport via ABC system (periplasm)
+MOBDtex	0.000005	-999999.0	999999.0	Molybdate transport via diffusion (extracellular to periplasm)
+MOCOS	0.000005	0.0	999999.0	Molybdenum cofactor synthase
+MOGDS	0.000000	0.0	999999.0	Molybdopterin guanine dinucleotide synthase
+MOHMT	0.000024	0.0	999999.0	3-methyl-2-oxobutanoate hydroxymethyltransferase
+MOSDC	0.011590	0.0	999999.0	2-methyl-3-oxosuccinate decarboxylation
+MNabc_1	0.000027	0.0	999999.0	Manganese Mn2 transport via ABC system periplasm
+MNtex	0.000027	-999999.0	999999.0	Manganese (Mn+2) transport via diffusion (extracellular to periplasm)
+MOADSUx	0.000020	0.0	999999.0	MoaD sulfuration (nadh, assumed)
+MOAT	0.000545	0.0	999999.0	3-deoxy-D-manno-octulosonic acid transferase
+MOAT2	0.000545	0.0	999999.0	3-deoxy-D-manno-octulosonic acid transferase
+MPTAT	0.000010	0.0	999999.0	Molybdopterin adenylyltransferase
+MPTG	0.000666	0.0	999999.0	Murein polymerizing transglycosylase
+MPTG2	0.000033	0.0	999999.0	Murein polymerizing transglycosylase 2 (three linked units)
+MPTS	0.000010	0.0	999999.0	Molybdopterin synthase
+NH4t4pp	0.401891	0.0	999999.0	Ammonium transport out via K+ antiport (periplasm)
+MPTSS	0.000020	0.0	999999.0	Molybdopterin synthase sulfurylase
+HOCCD	0.000009	-999999.0	999999.0	6-hydroxycyclohex-1-ene-1-carbonyl CoA dehydrogenase
+NH4tex	0.401891	-999999.0	999999.0	Ammonia transport via diffusion (extracellular to periplasm)
+MTHFC	0.029552	-999999.0	999999.0	Methenyltetrahydrofolate cyclohydrolase
+NI2tex	0.000013	-999999.0	999999.0	Nickel transport via diffusion (extracellular to periplasm)
+NI2uabcpp	0.000013	0.0	999999.0	Nickel transport via ABC system (uptake, periplasm)
+MTHFD	0.029552	-999999.0	999999.0	Methylenetetrahydrofolate dehydrogenase (NADP)
+MTHFR3	0.006269	0.0	999999.0	5 10 methylenetetrahydrofolatereductase  NADPH
+HPPK2	0.000037	0.0	999999.0	6-hydroxymethyl-dihydropterin pyrophosphokinase
+NNATr	0.000094	0.0	999999.0	Nicotinate-nucleotide adenylyltransferase
+NNDMBRT	0.000009	0.0	999999.0	Nicotinate-nucleotide dimethylbenzimidazole phosphoribosyltransferase
+NNDPR	0.000094	0.0	999999.0	Nicotinate-nucleotide diphosphorylase (carboxylating)
+HSDy	-0.016260	-999999.0	999999.0	Homoserine dehydrogenase (NADPH)
+NADFADOR	3.076591	-999999.0	999999.0	NAD:FAD oxidoreductase
+NADH17pp	20.435757	0.0	999999.0	NADH dehydrogenase (menaquinone-8 & 3 protons) (periplasm)
+NADK	0.000018	0.0	999999.0	NAD kinase
+HSERTA	0.006140	-999999.0	999999.0	Homoserine O trans acetylase
+NADS1	0.000094	0.0	999999.0	NAD synthase (nh3)
+NAMNPP	0.000009	0.0	999999.0	Nicotinic acid mononucleotide pyrophosphorylase
+NDPK1	0.015074	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:GDP)
+NDPK2	0.013340	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:UDP)
+HSTPT	0.003779	0.0	999999.0	Histidinol-phosphate transaminase
+NDPK3	0.008295	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:CDP)
+NDPK4	0.001334	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:dTDP)
+NDPK5	0.001956	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:dGDP)
+NDPK6	0.001334	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:dUDP)
+NDPK7	0.001956	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:dCDP)
+NDPK8	0.001334	-999999.0	999999.0	Nucleoside-diphosphate kinase (ATP:dADP)
+OMCDC	0.017973	0.0	999999.0	2-Oxo-4-methyl-3-carboxypentanoate decarboxylation
+OCBT	0.013317	-999999.0	999999.0	Ornithine carbamoyltransferase
+OCHCCH	0.000009	-999999.0	999999.0	6-oxo-cyclohex-1-ene-carbonyl-CoA hydrolase
+OMCPPCO	55.264290	0.0	999999.0	Outer Membrane Cytochrome Periplasmic Cytochrome redox (electrons Out)
+HXPRT	0.000018	0.0	999999.0	Hypoxanthine phosphoribosyltransferase (Hypoxanthine)
+OMPDC	0.009761	0.0	999999.0	Orotidine-5'-phosphate decarboxylase
+OCTDPS	0.000018	0.0	999999.0	Octaprenyl pyrophosphate synthase
+OGCOAAT	0.000009	-999999.0	999999.0	Oxopimelylcoa:glutarylcoa acyltransferase
+OHPBAT	0.000009	-999999.0	999999.0	O-Phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase
+ORNTAC	0.013317	-999999.0	999999.0	Ornithine transacetylase
+ORPT	-0.009761	-999999.0	999999.0	Orotate phosphoribosyltransferase
+P5CR	0.008818	0.0	999999.0	Pyrroline-5-carboxylate reductase
+PGMT	-0.008727	-999999.0	999999.0	Phosphoglucomutase
+Htex	-47.742304	-999999.0	999999.0	Proton transport via diffusion (extracellular to periplasm)
+PANTS	0.000024	0.0	999999.0	Pantothenate synthase
+PAPPT3	0.001366	0.0	999999.0	Phospho-N-acetylmuramoyl-pentapeptide-transferase (meso-2,6-diaminopim
+PGPP140	0.000282	0.0	999999.0	Phosphatidylglycerol phosphate phosphatase (n-C14:0)
+PGPP160	0.000851	0.0	999999.0	Phosphatidylglycerol phosphate phosphatase (n-C16:0)
+PC	0.105509	0.0	999999.0	Pyruvate carboxylase
+PCMEH2pp	0.000009	0.0	999999.0	P-cresol methylhydroxylase (membrane bound, enzyme)
+PCMEH3pp	0.000009	0.0	999999.0	P-cresol methylhydroxylase / 4-hydroxybenzyl alcohol dehydrogenase(mem
+PGPP161	0.001246	0.0	999999.0	Phosphatidylglycerol phosphate phosphatase (n-C16:1)
+I2FE2SS	0.000011	0.0	999999.0	ISC [2Fe-2S] Synthesis
+PDX5PO2	0.000009	0.0	999999.0	Pyridoxine 5'-phosphate oxidase (anaerboic
+PDX5PS	0.000009	0.0	999999.0	Pyridoxine 5'-phosphate synthase
+PGPP181	0.000050	0.0	999999.0	Phosphatidylglycerol phosphate phosphatase (n-C18:1)
+I2FE2SS2	0.000010	0.0	999999.0	ISC [2Fe-2S] Synthesis II
+PE140abcpp	0.000544	0.0	999999.0	Phosphatidylethanolamine transport via ABC system (n-C14:0, periplasm)
+PGSA140	0.000282	0.0	999999.0	Phosphatidylglycerol synthase (n-C14:0)
+PE160abcpp	0.001642	0.0	999999.0	Phosphatidylethanolamine transport via ABC system (n-C16:0, periplasm)
+PE161abcpp	0.002404	0.0	999999.0	Phosphatidylethanolamine transport via ABC system (n-C16:1, periplasm)
+PE181abcpp	0.000037	0.0	999999.0	Phosphatidylethanolamine transport via ABC system (n-C18:1, periplasm)
+PGSA160	0.000851	0.0	999999.0	Phosphatidylglycerol synthase (n-C16:0)
+PGSA161	0.001246	0.0	999999.0	Phosphatidylglycerol synthase (n-C16:1)
+PGSA181	0.000050	0.0	999999.0	Phosphatidylglycerol synthase (n-C18:1)
+I2FE2ST	0.000001	0.0	999999.0	ISC [2Fe-2S] Transfer
+PERD	0.000009	-999999.0	999999.0	Erythronate 4-phosphate (4per) dehydrogenase
+VNDH_2	0.000009	-999999.0	999999.0	4-hydroxybenzaldehyde dehydrogenase
+I4FE4SR	0.000010	0.0	999999.0	ISC [4Fe-4S] Reduction
+PG140abcpp	0.000184	0.0	999999.0	Phosphatidylglycerol transport via ABC system (n-C14:0, periplasm)
+I4FE4ST	0.000010	0.0	999999.0	ISC [4Fe-4S] Transfer
+PG160abcpp	0.000556	0.0	999999.0	Phosphatidylglycerol transport via ABC system (n-C16:0, periplasm)
+PG161abcpp	0.000814	0.0	999999.0	Phosphatidylglycerol transport via ABC system (n-C16:1, periplasm)
+PG181abcpp	0.000035	0.0	999999.0	Phosphatidylglycerol transport via ABC system (n-C18:1, periplasm)
+PGAMT	-0.003822	-999999.0	999999.0	Phosphoglucosamine mutase
+PHETA1	-0.007391	-999999.0	999999.0	Phenylalanine transaminase
+PIt2rpp	0.032696	-999999.0	999999.0	Phosphate reversible transport via symport (periplasm)
+PGCD	0.058241	0.0	999999.0	Phosphoglycerate dehydrogenase
+PGI	-0.008727	-999999.0	999999.0	Glucose-6-phosphate isomerase
+PGK	0.107791	-999999.0	999999.0	Phosphoglycerate kinase
+PItex	0.032696	-999999.0	999999.0	Phosphate transport via diffusion (extracellular to periplasm)
+PGM	0.166032	-999999.0	999999.0	Phosphoglycerate mutase
+PMDPHT	0.000018	0.0	999999.0	Pyrimidine phosphatase
+PMPK	0.000009	0.0	999999.0	Phosphomethylpyrimidine kinase
+PNTK	0.000024	0.0	999999.0	Pantothenate kinase
+POR	-0.433371	-999999.0	999999.0	Pyruvate synthase
+ICDHyr	7.230738	-999999.0	999999.0	Isocitrate dehydrogenase (NADP)
+POR5	0.000018	-999999.0	999999.0	Pyruvate synthase
+PPDK	0.198972	0.0	999999.0	Pyruvate,phosphate dikinase.
+ICYSDS	0.000072	0.0	999999.0	ISC Cysteine desulfuration
+PPK	-0.042785	-999999.0	999999.0	Polyphosphate kinase
+PPM	-0.000083	-999999.0	999999.0	Phosphopentomutase
+PPNCL	0.000024	0.0	999999.0	Phosphopantothenate-cysteine ligase
+PPBNGS	0.000147	0.0	999999.0	Porphobilinogen synthase
+PPND	0.005510	0.0	999999.0	Prephenate dehydrogenase
+PPNDH	0.007391	0.0	999999.0	Prephenate dehydratase
+IG3PS	0.003779	0.0	999999.0	Imidazole-glycerol-3-phosphate synthase
+PPCCYTC1pp	55.264272	-999999.0	999999.0	Periplasmic Cytochromes Intracellular cytochrome electron transfer (pr
+PPCDC	0.000024	0.0	999999.0	Phosphopantothenoylcysteine decarboxylase
+PPPGO4	0.000018	0.0	999999.0	Protoporphyrinogen oxidase (anaerobic, FAD)
+IGPDH	0.003779	0.0	999999.0	Imidazoleglycerol-phosphate dehydratase
+IGPS	0.002268	0.0	999999.0	Indole-3-glycerol-phosphate synthase
+PRAGSr	0.012619	0.0	999999.0	Phosphoribosylglycinamide synthase
+RBFSb	0.000018	0.0	999999.0	Riboflavin synthase
+PRAIi	0.002268	-999999.0	999999.0	Phosphoribosylanthranilate isomerase (irreversible)
+ILETA	-0.011590	-999999.0	999999.0	Isoleucine transaminase
+PRAIS	0.012619	0.0	999999.0	Phosphoribosylaminoimidazole synthase
+RNDR1	0.001334	0.0	999999.0	Ribonucleoside-diphosphate reductase (ADP)
+RNDR2	0.001956	0.0	999999.0	Ribonucleoside-diphosphate reductase (GDP)
+RNDR3	0.001956	0.0	999999.0	Ribonucleoside-diphosphate reductase (CDP)
+RNDR4	0.001334	0.0	999999.0	Ribonucleoside-diphosphate reductase (UDP)
+PRAMPC	0.003779	0.0	999999.0	Phosphoribosyl-AMP cyclohydrolase
+PRASCSi	0.012600	-999999.0	999999.0	Phosphoribosylaminoimidazolesuccinocarboxamide synthase
+PRATPP	0.003779	0.0	999999.0	Phosphoribosyl-ATP pyrophosphatase
+PRFGS	0.012619	0.0	999999.0	Phosphoribosylformylglycinamidine synthase
+PRMICI	0.003779	-999999.0	999999.0	1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino)imidaz
+RPE	-0.025465	-999999.0	999999.0	Ribulose 5-phosphate 3-epimerase
+RPI	-0.024338	-999999.0	999999.0	Ribose-5-phosphate isomerase
+RZ5PP	0.000009	0.0	999999.0	Alpha-ribazole 5-phosphate phosphatase
+S7PI	0.001635	-999999.0	999999.0	Sedoheptulose 7-phosphate isomerase
+PRPPS	0.028548	-999999.0	999999.0	Phosphoribosylpyrophosphate synthetase
+SERAT	0.003749	-999999.0	999999.0	Serine O-acetyltransferase
+PSCVT	0.015233	-999999.0	999999.0	3-phosphoshikimate 1-carboxyvinyltransferase
+SHCHCC	0.000009	0.0	999999.0	Sirohydrochlorin cobaltochelatase
+SHCHD2	0.000009	0.0	999999.0	Sirohydrochlorin dehydrogenase (NAD)
+IMPC	-0.016379	-999999.0	999999.0	IMP cyclohydrolase
+SHCHF	0.000009	0.0	999999.0	Sirohydrochlorin ferrochelatase
+SHK3Dr	0.015233	-999999.0	999999.0	Shikimate dehydrogenase
+SHKK	0.015233	0.0	999999.0	Shikimate kinase
+SO3abcpp	0.009889	0.0	999999.0	Sulfite transport via ABC system (periplasm)
+SO3tex	0.009889	-999999.0	999999.0	Sulfite transport via diffusion (extracellular to periplasm)
+PSD140	0.000755	0.0	999999.0	Phosphatidylserine decarboxylase (n-C14:0)
+PSD160	0.002280	0.0	999999.0	Phosphatidylserine decarboxylase (n-C16:0)
+PSD161	0.003339	0.0	999999.0	Phosphatidylserine decarboxylase (n-C16:1)
+PSD181	0.000133	0.0	999999.0	Phosphatidylserine decarboxylase (n-C18:1)
+PSERT	0.058241	0.0	999999.0	Phosphoserine transaminase
+SO4tex	0.000170	-999999.0	999999.0	Sulfate transport via diffusion (extracellular to periplasm)
+PSP_L	0.048112	0.0	999999.0	Phosphoserine phosphatase (L-serine)
+IMPD	0.007045	0.0	999999.0	IMP dehydrogenase
+PSSA140	0.000755	0.0	999999.0	Phosphatidylserine syntase (n-C14:0)
+PSSA160	0.002280	0.0	999999.0	Phosphatidylserine syntase (n-C16:0)
+PSSA161	0.003339	0.0	999999.0	Phosphatidylserine syntase (n-C16:1)
+PSSA181	0.000133	0.0	999999.0	Phosphatidylserine syntase (n-C18:1)
+STPT1	0.010120	0.0	999999.0	Phosphoserine:homoserine phosphotransferase
+STPT2	0.000009	0.0	999999.0	Threonine phosphotransferase
+PTAr	-0.971015	-999999.0	999999.0	Phosphotransacetylase
+SUCBZT2	0.285942	-999999.0	999999.0	Succinyl:4-hydroxybenzoate CoA transferase
+THZPSN3	0.000009	0.0	999999.0	Thiazole phosphate synthesis
+SUCOAACTr	6.899964	-999999.0	999999.0	Succinyl-CoA:acetate CoA transferase
+SULR3	-1.170048	0.0	999999.0	Sulfite reductase (ferredoxin dependent)
+SULR	1.179937	0.0	999999.0	Sulfite reductase (NADPH2)
+SULabcpp	0.000170	0.0	999999.0	Sulfate transport via ABC system (periplasm)
+PTPATi	0.000024	-999999.0	999999.0	Pantetheine-phosphate adenylyltransferase
+PUNP1	-0.000083	-999999.0	999999.0	Purine-nucleoside phosphorylase (Adenosine)
+QULNS	0.000094	0.0	999999.0	Quinolinate synthase
+RBFK	0.000009	0.0	999999.0	Riboflavin kinase
+RBFSa	0.000037	0.0	999999.0	Riboflavin synthase
+TALA	-0.005929	-999999.0	999999.0	Transaldolase
+UPLA4FNF	0.000545	0.0	999999.0	Undecaprenyl phosphate-L-Ara4FN formylase
+UPLA4FNT	0.000545	0.0	999999.0	Undecaprenyl phosphate-L-Ara4FN transferase
+UPP3MT	0.000018	0.0	999999.0	Uroporphyrinogen methyltransferase
+UPP3S	0.000037	0.0	999999.0	Uroporphyrinogen-III synthase
+UPPDC1	0.000018	0.0	999999.0	Uroporphyrinogen decarboxylase (uroporphyrinogen III)
+TDSK	0.000545	0.0	999999.0	Tetraacyldisaccharide 4'kinase
+TKT1	-0.004294	-999999.0	999999.0	Transketolase
+THRA	-0.000009	-999999.0	999999.0	Threonine aldolase
+UMPK	0.011672	0.0	999999.0	UMP kinase
+USHD	0.000545	0.0	999999.0	UDP-sugar hydrolase
+TKT2	-0.021171	-999999.0	999999.0	Transketolase
+THRPDC	0.000009	0.0	999999.0	L threonine phosphate decarboxylase
+THRS	0.010120	0.0	999999.0	Threonine synthase
+TMDS	0.001334	0.0	999999.0	Thymidylate synthase
+VALTA	-0.016881	-999999.0	999999.0	Valine transaminase
+TMPK	0.000009	0.0	999999.0	Thiamine-phosphate kinase
+TMPPP	0.000009	0.0	999999.0	Thiamine-phosphate diphosphorylase
+TPI	-0.050657	-999999.0	999999.0	Triose-phosphate isomerase
+TRDR	0.006579	0.0	999999.0	Thioredoxin reductase (NADPH)
+TRPS1	0.002268	0.0	999999.0	Tryptophan synthase (indoleglycerol phosphate)
+ZNabcpp	0.000013	0.0	999999.0	Zinc (Zn+2) transport via ABC system (periplasm)
+Zn2tex	0.000013	-999999.0	999999.0	Zinc (Zn+2) transport via diffusion (extracellular to periplasm)
+TYRL	0.000009	0.0	999999.0	Tyrosine lyase
+TYRTA	-0.005510	-999999.0	999999.0	Tyrosine transaminase
+U23GAAT	0.001090	0.0	999999.0	UDP-3-O-(3-hydroxymyristoyl)glucosamine acyltransferase
+UAAGDS	0.001366	0.0	999999.0	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimelate synt
+UAGAAT	0.001090	-999999.0	999999.0	UDP-N-acetylglucosamine acyltransferase
+UAGCVT	0.001366	0.0	999999.0	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+UAGDP	0.003822	0.0	999999.0	UDP-N-acetylglucosamine diphosphorylase
+UAGPT3	0.001366	0.0	999999.0	UDP-N-acetylglucosamine-N-acetylmuramyl-(pentapeptide)pyrophosphoryl-u
+UAMAGS	0.001366	0.0	999999.0	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate synthetase
+UAMAS	0.001366	0.0	999999.0	UDP-N-acetylmuramoyl-L-alanine synthetase
+UAPGR	0.001366	0.0	999999.0	UDP-N-acetylenolpyruvoylglucosamine reductase
+UDCPDP	0.001366	0.0	999999.0	Undecaprenyl-diphosphatase
+UDCPDPS	0.000002	0.0	999999.0	Undecaprenyl diphosphate synthase
+UDCPPtppi	0.000545	0.0	999999.0	Undecaprenyl phosphate transport (cytoplasm to periplasm)
+UDPGD	0.000545	0.0	999999.0	UDPglucose 6-dehydrogenase
+UDPGDC	0.000545	0.0	999999.0	UDP-glucuronate C-4'' decarboxylase
+UDPKAAT	0.000545	-999999.0	999999.0	UDP-4''-ketopentose:UDP-4-amino-4-deoxy-L-arabinose aminotransferase
+UGMDDS	0.001366	0.0	999999.0	UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-meso-2,6-diaminopimeloyl-D-al
+UHGADA	0.001090	0.0	999999.0	UDP-3-O-acetylglucosamine deacetylase
+ULA4NFT	0.000545	0.0	999999.0	UDP-L-Ara4N formyltransferase
+ULA4Ntppi	0.000545	0.0	999999.0	Transport (cytoplasm to periplasm)
+DIET_e_export	27.631824	0.0	1000.0	DIET extracellular electron export via outer-membrane cyt c (2 omchr_e
+EX_e_diet_e	55.263649	0.0	1000.0	Extracellular DIET electron exchange (default OFF; enabled in Stage 8/

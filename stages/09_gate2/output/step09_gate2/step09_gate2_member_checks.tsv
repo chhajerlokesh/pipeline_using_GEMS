@@ -1,0 +1,32 @@
+label	consortium_id	pool	mode	member	modules	bsl	vfdb_strict	step45_flag	cap_ok	compat_ok	safe_ok	dg_ok	loo_ok	delta_mu_i	delta_ch4_i	lost_modules	X_window_95	gate2_member_decision
+Pool_A_DIET_TOP1_CCI	Pool_A_K5_01536	Pool_A	DIET	gme	M2,M6a	BSL-1	0	KEEP (Pool A DIET Donor Core)	True	True	True	True	True	+0.07564	+3.5101	none	0.0978 – 0.6055	KEEP
+Pool_A_DIET_TOP1_CCI	Pool_A_K5_01536	Pool_A	DIET	mcj	M4,M5,M6a	BSL-1	0	KEEP (Pool A High-Affinity Ac)	True	True	True	True	True	+0.00000	+0.1053	none	0.0500 – 0.7294	KEEP
+Pool_A_DIET_TOP1_CCI	Pool_A_K5_01536	Pool_A	DIET	mma	M3,M4,M5,M6a	BSL-1	0	KEEP (Pool A Candidate)	True	True	True	True	True	+0.00000	-0.0053	none	0.0500 – 0.4753	KEEP
+Pool_A_DIET_TOP1_CCI	Pool_A_K5_01536	Pool_A	DIET	mvc	M3,M4,M5,M6a	BSL-1	0	HOLD (Missing Kinetics)	True	True	True	True	True	+0.00000	-0.0119	none	0.0500 – 0.7270	KEEP_WITH_FLAG
+Pool_A_DIET_TOP1_CCI	Pool_A_K5_01536	Pool_A	DIET	sfu	M1,M2,M6a	BSL-1	0	KEEP (Pool A VFA-DIET Core)	True	True	True	True	True	+0.00000	+0.0440	M1	0.0500 – 0.1436	KEEP
+Pool_A_DIET_TOP1_STRICT_KEEP	Pool_A_K3_00615	Pool_A	DIET	gme	M2,M6a	BSL-1	0	KEEP (Pool A DIET Donor Core)	True	True	True	True	True	+0.08046	+2.7357	none	see core51	KEEP
+Pool_A_DIET_TOP1_STRICT_KEEP	Pool_A_K3_00615	Pool_A	DIET	mma	M3,M4,M5,M6a	BSL-1	0	KEEP (Pool A Candidate)	True	True	True	True	True	+0.09970	+6.5948	M3,M4,M5	see core51	KEEP
+Pool_A_DIET_TOP1_STRICT_KEEP	Pool_A_K3_00615	Pool_A	DIET	sfu	M1,M2,M6a	BSL-1	0	KEEP (Pool A VFA-DIET Core)	True	True	True	True	True	+0.01154	-0.1545	M1	see core51	KEEP
+Pool_A_MIET_TOP1_CCI	Pool_A_K5_01147	Pool_A	MIET	dpr	M1,M2	BSL-1	0	CAUTION (SRB Competition Risk)	True	True	True	True	True	+0.03409	+1.5160	M1	0.0500 – 0.1009	KEEP_WITH_FLAG
+Pool_A_MIET_TOP1_CCI	Pool_A_K5_01147	Pool_A	MIET	gme	M2,M6a	BSL-1	0	KEEP (Pool A DIET Donor Core)	True	True	True	True	True	+0.04983	+1.4468	none	0.0661 – 0.0931	KEEP
+Pool_A_MIET_TOP1_CCI	Pool_A_K5_01147	Pool_A	MIET	mfi	M4,M6a	BSL-1	0	KEEP (MIET Benchmark / Competitor)	True	True	True	True	True	+0.03736	-0.7831	none	0.4076 – 0.7792	KEEP
+Pool_A_MIET_TOP1_CCI	Pool_A_K5_01147	Pool_A	MIET	mma	M3,M4,M5,M6a	BSL-1	0	KEEP (Pool A Candidate)	True	True	True	True	True	+0.00000	+0.1042	none	0.0500 – 0.3755	KEEP
+Pool_A_MIET_TOP1_CCI	Pool_A_K5_01147	Pool_A	MIET	mvc	M3,M4,M5,M6a	BSL-1	0	HOLD (Missing Kinetics)	True	True	True	True	True	+0.00000	-0.0153	none	0.0500 – 0.3710	KEEP_WITH_FLAG
+Pool_A_MIET_TOP1_STRICT_KEEP	Pool_A_K5_01532	Pool_A	MIET	gme	M2,M6a	BSL-1	0	KEEP (Pool A DIET Donor Core)	True	True	True	True	True	+0.04681	+1.4133	none	0.0591 – 0.0960	KEEP
+Pool_A_MIET_TOP1_STRICT_KEEP	Pool_A_K5_01532	Pool_A	MIET	mcj	M4,M5,M6a	BSL-1	0	KEEP (Pool A High-Affinity Ac)	True	True	True	True	True	+0.00000	+0.0359	none	0.0500 – 0.4053	KEEP
+Pool_A_MIET_TOP1_STRICT_KEEP	Pool_A_K5_01532	Pool_A	MIET	mfi	M4,M6a	BSL-1	0	KEEP (MIET Benchmark / Competitor)	True	True	True	True	True	+0.03409	-0.8061	none	0.3647 – 0.7802	KEEP
+Pool_A_MIET_TOP1_STRICT_KEEP	Pool_A_K5_01532	Pool_A	MIET	mma	M3,M4,M5,M6a	BSL-1	0	KEEP (Pool A Candidate)	True	True	True	True	True	-0.00253	+0.0639	M3	0.0500 – 0.3804	KEEP
+Pool_A_MIET_TOP1_STRICT_KEEP	Pool_A_K5_01532	Pool_A	MIET	sfu	M1,M2,M6a	BSL-1	0	KEEP (Pool A VFA-DIET Core)	True	True	True	True	True	+0.03200	+1.5850	M1	0.0500 – 0.1209	KEEP
+Pool_B_MIET_TOP1_CCI	Pool_B_K4_00007	Pool_B	MIET	metz	M4,M6a	BSL-1	0	POOL B ONLY (No Kinetics)	True	True	True	True	True	+0.00784	-0.2838	none	0.1031 – 0.6608	KEEP_WITH_FLAG
+Pool_B_MIET_TOP1_CCI	Pool_B_K4_00007	Pool_B	MIET	mth	M4,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.00015	-0.1288	none	0.0500 – 0.4427	KEEP
+Pool_B_MIET_TOP1_CCI	Pool_B_K4_00007	Pool_B	MIET	mthr	M4,M5,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.02401	+3.5939	M5	0.0500 – 0.6015	KEEP
+Pool_B_MIET_TOP1_CCI	Pool_B_K4_00007	Pool_B	MIET	pth	M1,M2,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.04997	+4.0964	M1,M2	0.1529 – 0.2641	KEEP
+Pool_B_MIET_RUNNER_UP	Pool_B_K3_00005	Pool_B	MIET	metz	M4,M6a	BSL-1	0	POOL B ONLY (No Kinetics)	True	True	True	True	True	+0.00770	-0.1733	none	0.1029 – 0.6989	KEEP_WITH_FLAG
+Pool_B_MIET_RUNNER_UP	Pool_B_K3_00005	Pool_B	MIET	mthr	M4,M5,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.02494	+3.6908	M5	0.0571 – 0.6533	KEEP
+Pool_B_MIET_RUNNER_UP	Pool_B_K3_00005	Pool_B	MIET	pth	M1,M2,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.04978	+4.2185	M1,M2	0.1526 – 0.2651	KEEP
+BENCHMARK_DIET_2M	Pool_A_K2_00010	Pool_A	DIET	gme	M2,M6a	BSL-1	0	KEEP (Pool A DIET Donor Core)	True	True	True	True	True	+0.14749	+3.4152	M2	0.2280 – 0.3004	KEEP
+BENCHMARK_DIET_2M	Pool_A_K2_00010	Pool_A	DIET	mba	M4,M5,M6a	BSL-1	0	KEEP (Pool A Core)	True	True	True	True	True	+0.14749	+3.4152	M4,M5	0.6996 – 0.7720	KEEP
+BENCHMARK_MIET_2M	Pool_A_K2_00038	Pool_A	MIET	mhu	M4,M6a	BSL-1	0	KEEP (Pool A MIET Partner)	True	True	True	True	True	+0.00722	+4.2201	M4	0.1371 – 0.8522	KEEP
+BENCHMARK_MIET_2M	Pool_A_K2_00038	Pool_A	MIET	sfu	M1,M2,M6a	BSL-1	0	KEEP (Pool A VFA-DIET Core)	True	True	True	True	True	+0.03197	+4.1024	M1,M2	0.1478 – 0.8629	KEEP
+BENCHMARK_POOL_B_2M	Pool_B_K2_00002	Pool_B	MIET	mth	M4,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.00628	+1.6903	M4	0.1365 – 0.5178	KEEP
+BENCHMARK_POOL_B_2M	Pool_B_K2_00002	Pool_B	MIET	pth	M1,M2,M6a	BSL-1	0	POOL B ONLY (Thermophilic)	True	True	True	True	True	+0.02664	+1.6335	M1,M2	0.4822 – 0.8635	KEEP

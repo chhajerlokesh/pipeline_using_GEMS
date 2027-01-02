@@ -1,0 +1,18 @@
+name: 
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - carveme
+  - cobra
+  - diamond
+  - openpyxl
+  - pandas
+  - pip
+  - pyscipopt
+  - python=3.10
+  - python-libsbml
+  - scip=10.0
+  - scipy
+
+prefix: "/Users/lokeshchhajer/.local/share/mamba/envs/gem_carveme"

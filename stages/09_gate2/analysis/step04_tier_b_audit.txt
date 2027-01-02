@@ -1,0 +1,10 @@
+Stage 9 — Step 9.4 Tier B Sweeps Audit
+======================================
+Timestamp (UTC): 2027-01-01T06:29:27Z
+Survivors swept: 51
+OAT sweep rows: 1575
+LHS points evaluated: 10200 (seed=42)
+Mean LHS stability S: 0.9184
+DIET crossover tables computed: 21
+Elapsed: 591.0 s
+OVERALL STATUS: PASS

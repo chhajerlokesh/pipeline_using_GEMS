@@ -1,0 +1,26 @@
+Stage 3 — Step 3.2 VFDB Virulence Screen Audit (DIAMOND 2.2.9)
+==============================================================
+Timestamp (UTC):               2026-12-31T07:23:23Z
+VFDB source URL:               https://raw.githubusercontent.com/tseemann/abricate/master/db/vfdb/sequences
+VFDB FNA SHA-256:              3fb6970286fde093acdfe188e547ac523870d3089f213fb299c07b23cbc74d5f
+VFDB translated proteins:      35165
+Genomes screened:              27/27
+Total strict hits (80/80/80):  662
+Total relaxed hits (60/60/60): 1246
+
+Positive-control check (Pool C opportunistic pathogens):
+  - cgt: strict=15, relaxed=48 [REVIEW_STRICT_VF_HITS]
+  - pae: strict=408, relaxed=461 [HIGH_VIRULENCE_HUMAN_PATHOGEN_RISK]
+  - ppu: strict=170, relaxed=239 [HIGH_VIRULENCE_HUMAN_PATHOGEN_RISK]
+  - smar: strict=52, relaxed=193 [HIGH_VIRULENCE_HUMAN_PATHOGEN_RISK]
+
+Active Pool A/B strains with strict (>=80/80/80) hits: 2
+  - ckl (Pool_A): strict=3 | Nutritional/Metabolic factor (VFC0272)(2); Adherence (VFC0001)(1)
+  - dsy (Pool_A): strict=5 | Nutritional/Metabolic factor (VFC0272)(5)
+
+Caveat: VFDB is bacteria-centered (expect 0 hits in archaeal methanogens).
+  High-identity hits to housekeeping/motility genes (e.g. EF-Tu, flagellin, LPS)
+  in non-pathogens should be reviewed before vetoing a strain.
+Other Stage 3 steps (3.1, 3.3-3.8) remain SKIPPED per user decision.
+
+OVERALL STATUS: PASS

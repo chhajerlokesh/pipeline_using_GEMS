@@ -1,28 +1,28 @@
-strain_code	canonical_organism_name	domain	M6b_generic_EC_score	M6b_EET_machinery_score	multiheme_cxxch_ge5_count	has_pila_arom_or_K02650_or_dmnd	diamond_outer_cyt_homologs	foldseek_recovered_et_cyt	eet_assessment_note
-cgt	Corynebacterium glutamicum	d__Bacteria	2/4 (0.50)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-ckl	Clostridium kluyveri	d__Bacteria	3/4 (0.75)	2/4	0	YES	rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	MODERATE_EET_CANDIDATE
-dpr	Desulfobulbus propionicus	d__Bacteria	2/4 (0.50)	3/4	7	YES	macA	none	STRONG_EET_MACHINERY
-dsy	Desulfitobacterium hafniense	d__Bacteria	2/4 (0.50)	3/4	4	YES	rnfC;rnfG	none	STRONG_EET_MACHINERY
-gme	Geobacter metallireducens	d__Bacteria	2/4 (0.50)	4/4	41	YES	macA;mtrA;omcB;omcE;omcZ;ppcA	GMET_RS04570(C-type,e=3.097e-21);GMET_RS04655(OmcZ,e=1.888e-17);GMET_RS18345(OmcE,e=1.081e-11);GMET_RS02710(Diheme,e=3.105e-09)	STRONG_EET_MACHINERY
-gsu	Geobacter sulfurreducens	d__Bacteria	2/4 (0.50)	3/4	53	YES	macA;mtrA;omcB;omcE;omcS;omcZ;ppcA	none	STRONG_EET_MACHINERY
-mac	Methanosarcina acetivorans	d__Archaea	2/4 (0.50)	3/4	2	YES	MmcA_mac;macA;rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY
-mba	Methanosarcina barkeri	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-mbg	Methanoculleus bourgensis	d__Archaea	0/4 (0.00)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-mcj	Methanothrix soehngenii	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-metz	Methanothermobacter sp. MT-2	d__Archaea	2/4 (0.50)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-mfi	Methanobacterium formicicum	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-mhu	Methanospirillum hungatei	d__Archaea	2/4 (0.50)	1/4	0	YES	none	none	LOW_EET_SIGNAL
-mma	Methanosarcina mazei	d__Archaea	2/4 (0.50)	2/4	1	YES	none	none	MODERATE_EET_CANDIDATE
-mmp	Methanococcus maripaludis	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-mth	Methanothermobacter thermautotrophicus	d__Archaea	3/4 (0.75)	1/4	0	YES	none	none	LOW_EET_SIGNAL
-mthr	Methanosarcina thermophila	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-mvc	Methanosarcina vacuolata	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-pae	Pseudomonas aeruginosa	d__Bacteria	3/4 (0.75)	3/4	1	YES	cymA;macA;rnfA;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY
-ppu	Pseudomonas putida	d__Bacteria	3/4 (0.75)	2/4	0	YES	macA;rnfD;rnfG	none	MODERATE_EET_CANDIDATE
-pth	Pelotomaculum thermopropionicum	d__Bacteria	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED
-rfr	Rhodoferax ferrireducens	d__Bacteria	4/4 (1.00)	3/4	16	YES	cymA;macA;mtrA;omcE	none	STRONG_EET_MACHINERY
-sat	Syntrophus aciditrophicus	d__Bacteria	3/4 (0.75)	4/4	3	YES	rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	SYN_RS00465(Octaheme,e=6.49e-06)	STRONG_EET_MACHINERY
-sfu	Syntrophobacter fumaroxidans	d__Bacteria	3/4 (0.75)	3/4	4	YES	rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY
-smar	Serratia marcescens	d__Bacteria	4/4 (1.00)	3/4	1	YES	cymA;rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY
-son	Shewanella oneidensis	d__Bacteria	3/4 (0.75)	3/4	11	YES	cymA;macA;mtrA;mtrB;mtrC;omcA;rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY
-swo	Syntrophomonas wolfei	d__Bacteria	3/4 (0.75)	1/4	0	YES	none	none	LOW_EET_SIGNAL
+strain_code	canonical_organism_name	domain	M6b_generic_EC_score	M6b_EET_machinery_score	multiheme_cxxch_ge5_count	has_pila_arom_or_K02650_or_dmnd	diamond_outer_cyt_homologs	foldseek_recovered_et_cyt	eet_assessment_note	step2_4u_s_annot	step2_4u_tier	step2_4u_note
+cgt	Corynebacterium glutamicum	d__Bacteria	2/4 (0.50)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+ckl	Clostridium kluyveri	d__Bacteria	3/4 (0.75)	2/4	0	YES	rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	MODERATE_EET_CANDIDATE	0.50	pending_structure_check	no_change
+dpr	Desulfobulbus propionicus	d__Bacteria	2/4 (0.50)	3/4	7	YES	macA	none	STRONG_EET_MACHINERY	0.75	confirmed_annotated	FP_rej:DESPR_RS04265;FP_rej:DESPR_RS06970
+dsy	Desulfitobacterium hafniense	d__Bacteria	2/4 (0.50)	3/4	4	YES	rnfC;rnfG	none	STRONG_EET_MACHINERY	0.75	confirmed_annotated	no_change
+gme	Geobacter metallireducens	d__Bacteria	2/4 (0.50)	4/4	41	YES	macA;mtrA;omcB;omcE;omcZ;ppcA	GMET_RS04570(C-type,e=3.097e-21);GMET_RS04655(OmcZ,e=1.888e-17);GMET_RS18345(OmcE,e=1.081e-11);GMET_RS02710(Diheme,e=3.105e-09)	STRONG_EET_MACHINERY	1.00	confirmed_annotated	rec*:GMET_RS18345;FP_rej:GMET_RS06025;rec*:GMET_RS02710;rec*:GMET_RS04570;OmcZ:qcov=0.54(cryoEM_core_review);FP_rej:GMET_RS08570;rec*:GMET_RS04140;rec*:GMET_RS02990
+gsu	Geobacter sulfurreducens	d__Bacteria	2/4 (0.50)	3/4	53	YES	macA;mtrA;omcB;omcE;omcS;omcZ;ppcA	none	STRONG_EET_MACHINERY	1.00	confirmed_annotated	no_change
+mac	Methanosarcina acetivorans	d__Archaea	2/4 (0.50)	3/4	2	YES	MmcA_mac;macA;rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY	1.00	confirmed_annotated	no_change
+mba	Methanosarcina barkeri	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+mbg	Methanoculleus bourgensis	d__Archaea	0/4 (0.00)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+mcj	Methanothrix soehngenii	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+metz	Methanothermobacter sp. MT-2	d__Archaea	2/4 (0.50)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+mfi	Methanobacterium formicicum	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+mhu	Methanospirillum hungatei	d__Archaea	2/4 (0.50)	1/4	0	YES	none	none	LOW_EET_SIGNAL	0.25	pending_structure_check	no_change
+mma	Methanosarcina mazei	d__Archaea	2/4 (0.50)	2/4	1	YES	none	none	MODERATE_EET_CANDIDATE	0.25	pending_structure_check	no_change
+mmp	Methanococcus maripaludis	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+mth	Methanothermobacter thermautotrophicus	d__Archaea	3/4 (0.75)	1/4	0	YES	none	none	LOW_EET_SIGNAL	0.25	pending_structure_check	no_change
+mthr	Methanosarcina thermophila	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+mvc	Methanosarcina vacuolata	d__Archaea	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+pae	Pseudomonas aeruginosa	d__Bacteria	3/4 (0.75)	3/4	1	YES	cymA;macA;rnfA;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY	0.75	confirmed_annotated	rec*:PA2481;FP_rej:PA4371
+ppu	Pseudomonas putida	d__Bacteria	3/4 (0.75)	2/4	0	YES	macA;rnfD;rnfG	none	MODERATE_EET_CANDIDATE	0.75	confirmed_annotated	no_change
+pth	Pelotomaculum thermopropionicum	d__Bacteria	1/4 (0.25)	0/4	0	NO	none	none	NO_EET_MACHINERY_DETECTED	0.00	pending_structure_check	no_change
+rfr	Rhodoferax ferrireducens	d__Bacteria	4/4 (1.00)	3/4	16	YES	cymA;macA;mtrA;omcE	none	STRONG_EET_MACHINERY	1.00	confirmed_annotated	FP_rej:RFER_RS14575
+sat	Syntrophus aciditrophicus	d__Bacteria	3/4 (0.75)	4/4	3	YES	rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	SYN_RS00465(Octaheme,e=6.49e-06)	STRONG_EET_MACHINERY	0.75	confirmed_annotated	rec*:SYN_RS00465
+sfu	Syntrophobacter fumaroxidans	d__Bacteria	3/4 (0.75)	3/4	4	YES	rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY	0.75	confirmed_annotated	no_change
+smar	Serratia marcescens	d__Bacteria	4/4 (1.00)	3/4	1	YES	cymA;rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY	1.00	confirmed_annotated	no_change
+son	Shewanella oneidensis	d__Bacteria	3/4 (0.75)	3/4	11	YES	cymA;macA;mtrA;mtrB;mtrC;omcA;rnfA;rnfB;rnfC;rnfD;rnfE;rnfG	none	STRONG_EET_MACHINERY	1.00	REJECTED_EXPERIMENTAL_NEGATIVE_VETO	Holmes2022_exp_neg_veto;no_change
+swo	Syntrophomonas wolfei	d__Bacteria	3/4 (0.75)	1/4	0	YES	none	none	LOW_EET_SIGNAL	0.00	pending_structure_check	no_change

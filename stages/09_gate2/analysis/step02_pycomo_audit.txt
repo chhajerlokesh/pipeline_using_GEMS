@@ -1,0 +1,7 @@
+Stage 9 — Step 9.2 PyCoMo 0.3.0 Community Model Audit
+=====================================================
+Timestamp (UTC): 2027-01-01T06:40:04Z
+Tool: pycomo 0.3.0 + libsbml L3V1 FBCv2 consistency check
+Exported XMLs: 16 (457.1 MB), 0-error SBML: 16/16
+Includes: 4 PDF pos controls + TOP MIET (01147, 01539, 02173, 02172, 02152) + TOP DIET (01144, 02170, 01536, 02169, 02160) + TOP2 Pool B (00005, 00007)
+OVERALL STATUS: PASS

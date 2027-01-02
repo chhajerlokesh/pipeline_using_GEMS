@@ -1,0 +1,8 @@
+Stage 9 — Step 9.6 Full CCI, Pareto Front & 20-Weight Audit
+===========================================================
+Timestamp (UTC): 2027-01-01T06:53:06Z
+Consortia scored: 51 (core51)
+C-G Pareto front entries: 10
+20-weight median Kendall tau: 0.7995 (min=0.5000, max=0.9996)
+Most frequent #1 across 20 weights: Pool_A_MIET: ('Pool_A_K5_01147', 17); Pool_A_DIET: ('Pool_A_K5_01536', 20); Pool_B_MIET: ('Pool_B_K4_00007', 11)
+OVERALL STATUS: PASS

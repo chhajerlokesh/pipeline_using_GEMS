@@ -1,0 +1,12 @@
+Stage 9 — Step 9.5 Leave-One-Out (LOO) Robustness Audit
+=======================================================
+Timestamp (UTC): 2027-01-01T06:49:58Z
+Consortia evaluated: 51 (core51)
+Member knockout rows: 200
+Mean Robustness R: 0.6383
+02155 MIET 15s re-check: status=INFEASIBLE mu*=0.00000 CH4=0.0000
+Elapsed: 186.3 s
+OVERALL STATUS: SUPERSEDED_BY_STEP_9_11
+[Step 9.11 audit, 2027-01-01]: 02155 MIET resolved FEASIBLE in Step 9.10 (mu*=0.07390, CH4=7.4542).
+Of 6 old-INFEASIBLE LOO rows: 3 recovered FEASIBLE (dpr,gme,mma,sfu CH4=6.5891 -> lifts 02154 R 0.7037->0.9037 / CCI 0.8697->0.9097,
+02169 R 0.6298->0.8221 / CCI 0.8572->0.8957, 02176 R 0.6724->0.8681 / CCI 0.8613->0.9004) and 3 PROVEN_INFEASIBLE (K=2 solo members).

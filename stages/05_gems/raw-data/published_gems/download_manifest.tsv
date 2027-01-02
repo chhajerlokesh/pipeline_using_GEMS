@@ -1,0 +1,12 @@
+strain_code	filename	bytes	sha256	url	reference
+gme	iAF987_BiGG.xml	5926876	641570049c1b7400d0cbbc3eebc9407d7549e1177fccda9514ede441b006cba2	https://bigg.ucsd.edu/static/models/iAF987.xml	Feist et al. 2014 (BiGG primary)
+gme	iJS747_opencobra.xml	769017	7868e9327632b5367d5afdaa8320b42462a11d2f3d785902ca8f308f35eb4ec6	https://raw.githubusercontent.com/opencobra/m_model_collection/master/sbml3/iJS747.xml	Sun et al. 2009 (legacy backup)
+gsu	iRM588_opencobra.xml	600908	63c378283dcc9cfa3110693d1337a7e6b421def88408877d50948725a9496ac2	https://raw.githubusercontent.com/opencobra/m_model_collection/master/sbml3/iRM588.xml	Mahadevan et al. 2006 (opencobra sbml3)
+gsu	iRM588_BioModels.xml	908421	ea7107d8324676f1aa4f798ed03500ae23628cf985f5db1a46c054734272bfc0	https://www.ebi.ac.uk/biomodels/model/download/MODEL1507180000?filename=MODEL1507180000_url.xml	Mahadevan et al. 2006 (BioModels backup)
+sfu_or_mhu	Hamilton2015_S3_Dataset.xml	1305727	3769e1fcedcb3bb7a1c5645425a44151e10ed628bbcb32e5058e23888cbe98f4	https://raw.githubusercontent.com/fcentler/microbialSim/master/models/S3_Dataset.xml	Hamilton et al. 2015 S3_Dataset (verify iSfu648 vs iMhu428)
+sfu_or_mhu	Hamilton2015_S5_Dataset.xml	1600314	2a82e9129d8c2aa0139ee0663c11d7ef72e329b866a597acbfb3b5f3f128baeb	https://raw.githubusercontent.com/fcentler/microbialSim/master/models/S5_Dataset_SDH_Coupling.xml	Hamilton et al. 2015 S5_Dataset_SDH_Coupling
+mba	iAF692_BiGG.xml	3597737	f41d5addd4a4f264ba34b8097c69e519eb4dcb39ea599a0612704a4bda58e472	https://bigg.ucsd.edu/static/models/iAF692.xml	Feist et al. 2006 (BiGG str. Fusaro)
+mba	iMG746_PhysiCelldFBA.xml	1256130	e829d6afb91d8c60e42758c53c5cf5daa86a43a6071bd030762191b502950302	https://raw.githubusercontent.com/PhysiCelldFBA/dfba_sbml_models/main/models/M_barkeri_model_iMG746.xml	Gonnerman et al. 2013 (updated str. Fusaro)
+mac	iMB745_opencobra.xml	858365	770a6a0a19df3e5a26d5a616b07e8dba2151c0f3d2fd8372c94859b73e473ca9	https://raw.githubusercontent.com/opencobra/m_model_collection/master/sbml3/iMB745.xml	Benedict et al. 2012 (C2A, opencobra sbml3)
+mac	iVS941_opencobra.xml	626162	9e517102fcd3a65facce5234409d300ca76d421e09655a8722c969555f67ecd7	https://raw.githubusercontent.com/opencobra/m_model_collection/master/sbml3/iVS941_fixed.xml	Kumar et al. 2011 (C2A, opencobra sbml3)
+mth	iMTD22IC_BioModels.xml	1790073	1c1190287e5dcda91be61468f6a8fff7c5a9f6c4453490e311c35f32bcd0e8b8	https://www.ebi.ac.uk/biomodels/model/download/MODEL2211290001?filename=Casini2022_iMTD22IC_unbound.xml	Casini et al. 2023 iScience (BioModels MODEL2211290001, Delta H)

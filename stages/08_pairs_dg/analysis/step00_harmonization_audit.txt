@@ -1,0 +1,8 @@
+Stage 8 — Step 8.0 Namespace Harmonization Audit
+================================================
+Timestamp (UTC): 2026-12-31T20:10:57Z
+Models harmonized: 18/18
+Extracellular mets mapped: 2166/2204 (98.3%), 38 unmapped kept as bigg_*
+Stage 7.6 hygiene: O2=0 (18/18), gsu EX_cpd00106_e0=0, L-Cys>=-0.05, EX_e_diet_e0=(0,0)
+BiGG iAF987 fix: cleared 283 legacy objective coeffs in gme -> single BIOMASS_Gm_GS15_WT_79p20M (18/18 reframed==cobra OK)
+OVERALL STATUS: PASS

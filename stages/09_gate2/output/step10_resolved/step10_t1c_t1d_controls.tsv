@@ -1,0 +1,9 @@
+test	control	guild_scope	rank_metric	rank	mu_star	v_CH4	top_ranked	top20_pass
+T1c_GUILD_MATCHED	sfu+mhu (Prop, M1xM4)	3ox x 3me (MIET)	CH4	1/9 (11.1%)	0.02271	1.5994	sfu,mhu (mu=0.0227, CH4=1.599)	PASS
+T1c_GUILD_MATCHED	sfu+mhu (Prop, M1xM4, mu*)	3ox x 3me (MIET)	mu	1/9 (11.1%)	0.02271	1.5994	sfu,mhu (mu=0.0227, CH4=1.599)	PASS
+T1c_GUILD_MATCHED	swo+mhu (But, M2xM4)	2ox x 3me (MIET)	CH4	6/6 (100.0%)	0.00186	0.1496	sat,mfi (mu=0.0054, CH4=0.266)	MISS
+T1c_GUILD_MATCHED	pth+mth (Prop 55C, M1xM4)	1ox x 2me (MIET)	CH4	2/2 (100.0%)	0.00284	0.1823	pth,metz (mu=0.0028, CH4=0.202)	MISS
+T1c_GUILD_MATCHED	gme+mba (EtOH, DIET 12 pairs, mu*)	12 DIET K=2 pairs	mu	1/12 (8.3%)	0.11135	1.2107	gme,mba (mu=0.1114, CH4=1.211)	PASS
+T1d_TRIAD_PLUS_M5	sfu+mhu+mcj (Prop + M5)	2m vs 3m (+M5)	CH4_gain	2.08x	0.0227->0.0352	1.599->3.328	Adds M5 acetate->CH4 sink	PASS
+T1d_TRIAD_PLUS_M5	swo+mhu+mcj (But + M5)	2m vs 3m (+M5)	CH4_gain	2.91x	0.0019->0.0019	0.150->0.435	Adds M5 acetate->CH4 sink	PASS
+T1d_TRIAD_PLUS_M5	pth+mth+mthr (Prop 55C + M5)	2m vs 3m (+M5)	CH4_gain	2.01x	0.0028->0.0028	0.182->0.366	Adds M5 acetate->CH4 sink	PASS

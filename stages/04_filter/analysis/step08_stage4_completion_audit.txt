@@ -1,0 +1,14 @@
+Stage 4 — Completion Audit (v2 — 109-DOI + Step 3.2 VFDB Verified)
+=================================================================
+Timestamp (UTC):            2026-12-31T07:37:07Z
+Deliverables verified:      21/21 present (+ v1 snapshot preserved)
+Active Pool_A (35 C):       14 strains (6 ox x 8 meth) -> 2652 consortia (strict KEEP-only 4x7 = 742)
+Active Pool_B (55 C):       4 strains  (1 ox x 3 meth) -> 7 consortia
+Pool_C (neg. controls):     5 strains  (cgt, pae, ppu, smar, son)
+Excluded:                   4 strains  (ckl, dsy, mmp, rfr)
+Total accounted for:        14 + 4 + 5 + 4 = 27/27 PASS
+Active GEMs for Stage 5:    18 (7 Bacteria + 11 Archaea)
+Stage 3 status:             Step 3.2 VFDB DONE (0 toxins/T3SS in 18 A+B); 3.1, 3.3-3.8 SKIPPED
+109-DOI workbook SHA-256:   de73e8d649f6185697aa1535e8bfa9624821ec98f048423ba6441581258b5371
+Stage 8.4 dG' check:        PENDING_STAGE_8_4_EQUILIBRATOR
+STAGE 4 v2 OVERALL STATUS:  COMPLETE — PASS

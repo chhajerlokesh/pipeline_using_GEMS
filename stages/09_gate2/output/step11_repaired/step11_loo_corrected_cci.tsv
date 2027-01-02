@@ -1,0 +1,4 @@
+consortium_id	mode	members	removed_previously_timed_out	old_R	new_R	old_CCI	new_CCI	n_flags	new_CCI_adj_005	old_SPOF	new_SPOF	note
+Pool_A_K5_02154	DIET	dpr,gme,mac,mma,sfu	mac	0.7037	0.9037	0.8697	0.9097	1	0.8597	mac	none	Virtual #1 raw DIET tie with Pool_A_K5_01536 (0.9094, -0.05: 0.8594)! Flag=CAUTION_dpr_SRB_NO_SULFATE
+Pool_A_K5_02169	DIET	dpr,gme,mcj,mma,sfu	mcj	0.6298	0.8221	0.8572	0.8957	1	0.8457	gme,mcj	gme	mcj no longer a SPOF after recovering dpr,gme,mma,sfu (CH4=6.5891)
+Pool_A_K5_02176	DIET	dpr,gme,mma,mvc,sfu	mvc	0.6724	0.8681	0.8613	0.9004	2	0.8004	gme,mvc	gme	mvc no longer a SPOF after recovering dpr,gme,mma,sfu (CH4=6.5891)

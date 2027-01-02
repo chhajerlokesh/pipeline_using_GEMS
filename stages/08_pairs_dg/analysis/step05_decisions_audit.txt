@@ -1,0 +1,9 @@
+Stage 8 — Step 8.5 Decisions Audit
+==================================
+Timestamp (UTC): 2026-12-31T20:18:08Z
+  BOTH: 2
+  CUT_H2_COMPETITOR: 4
+  DIET-only: 3
+  MIET-only: 17
+  NEITHER: 29
+OVERALL STATUS: PASS

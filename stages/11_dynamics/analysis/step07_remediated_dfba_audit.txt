@@ -1,0 +1,14 @@
+Stage 11b — Step 11.7 Remediated dFBA Engine Audit
+====================================================
+Timestamp (UTC): 2027-01-01T11:02:05Z
+Total simulations: 57
+Max INDEPENDENT COD err: 0.0273% (std 1.42 max=0.399%)
+Max INDEPENDENT C err:   0.0065%
+LP non-optimal steps (total across all runs): 0
+Radau ODE failures (total): 0
+Max CSTR p_tot (1.0 atm vent): 1.0000 atm
+R11 solo sfu batch: Prop_final=10.0999 mM, pH2_max=20546.76 Pa, CH4=0.00000
+R13a (AA=-0.005): CH4=0.07105 status=TRACE_AA_ONLY_NOT_ZERO_CH4
+R13b (AA=0.0):    CH4=0.00005 status=PASS_EXACT_ZERO
+Elapsed: 472.3 s
+DYNAMIC STATUS: PASS

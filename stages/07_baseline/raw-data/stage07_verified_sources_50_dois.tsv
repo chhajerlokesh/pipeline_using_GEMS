@@ -1,0 +1,51 @@
+#	Verified DOI	Clickable DOI URL	Stage 7 Sheet / Organism Supported
+1	10.1002/biot.201200266	https://doi.org/10.1002/biot.201200266	mba
+2	10.1002/bit.260300510	https://doi.org/10.1002/bit.260300510	mma
+3	10.1007/bf00176532	https://doi.org/10.1007/bf00176532	mthr
+4	10.1007/bf00874139	https://doi.org/10.1007/bf00874139	7.5-dpr, dpr
+5	10.1007/s00203-008-0428-9	https://doi.org/10.1007/s00203-008-0428-9	7.1-Medium
+6	10.1007/s002030050685	https://doi.org/10.1007/s002030050685	7.5-sat, sat
+7	10.1016/0378-1097(92)90802-u	https://doi.org/10.1016/0378-1097(92)90802-u	mcj
+8	10.1016/j.bioelechem.2025.108978	https://doi.org/10.1016/j.bioelechem.2025.108978	gsu
+9	10.1016/j.biortech.2026.134752	https://doi.org/10.1016/j.biortech.2026.134752	7.4-Auxotrophy
+10	10.1016/j.biortech.2026.135718	https://doi.org/10.1016/j.biortech.2026.135718	7.4-Auxotrophy
+11	10.1016/j.crmeth.2022.100383	https://doi.org/10.1016/j.crmeth.2022.100383	7.2-7.4-Config, 7.4-Auxotrophy
+12	10.1016/j.wasman.2023.09.017	https://doi.org/10.1016/j.wasman.2023.09.017	7.1-Medium
+13	10.1016/j.watres.2023.119911	https://doi.org/10.1016/j.watres.2023.119911	mma
+14	10.1038/msb4100046	https://doi.org/10.1038/msb4100046	7.1-Medium, mba
+15	10.1038/s41540-024-00384-y	https://doi.org/10.1038/s41540-024-00384-y	7.2-7.4-Config
+16	10.1038/s41598-018-27594-9	https://doi.org/10.1038/s41598-018-27594-9	7.5-ckl
+17	10.1073/pnas.1016761108	https://doi.org/10.1073/pnas.1016761108	mfi
+18	10.1093/bioinformatics/bty499	https://doi.org/10.1093/bioinformatics/bty499	7.2-7.4-Config
+19	10.1093/nar/gkab1106	https://doi.org/10.1093/nar/gkab1106	7.2-7.4-Config
+20	10.1099/00207713-36-2-297	https://doi.org/10.1099/00207713-36-2-297	mbg
+21	10.1099/00207713-48-4-1383	https://doi.org/10.1099/00207713-48-4-1383	7.5-sfu
+22	10.1099/00207713-52-5-1729	https://doi.org/10.1099/00207713-52-5-1729	7.5-pth, pth
+23	10.1111/j.1462-2920.2008.01716.x	https://doi.org/10.1111/j.1462-2920.2008.01716.x	sat
+24	10.1111/j.1574-6941.2000.tb00687.x	https://doi.org/10.1111/j.1574-6941.2000.tb00687.x	mthr
+25	10.1128/aem.00895-14	https://doi.org/10.1128/aem.00895-14	7.5-gme
+26	10.1128/aem.02986-06	https://doi.org/10.1128/aem.02986-06	gme
+27	10.1128/aem.41.4.1029-1039.1981	https://doi.org/10.1128/aem.41.4.1029-1039.1981	7.5-swo, swo
+28	10.1128/aem.44.3.549-554.1982	https://doi.org/10.1128/aem.44.3.549-554.1982	mfi, mhu
+29	10.1128/aem.55.4.977-983.1989	https://doi.org/10.1128/aem.55.4.977-983.1989	swo
+30	10.1128/aem.55.7.1735-1741.1989	https://doi.org/10.1128/aem.55.7.1735-1741.1989	7.5-swo
+31	10.1128/aem.60.10.3752-3759.1994	https://doi.org/10.1128/aem.60.10.3752-3759.1994	7.5-gsu
+32	10.1128/aem.60.7.2394-2399.1994	https://doi.org/10.1128/aem.60.7.2394-2399.1994	7.5-dpr, dpr
+33	10.1128/aem.62.6.2037-2044.1996	https://doi.org/10.1128/aem.62.6.2037-2044.1996	mcj, sfu, swo
+34	10.1128/aem.66.7.2934-2942.2000	https://doi.org/10.1128/aem.66.7.2934-2942.2000	mhu, sfu
+35	10.1128/aem.67.12.5520-5525.2001	https://doi.org/10.1128/aem.67.12.5520-5525.2001	7.5-sat
+36	10.1128/aem.71.12.7838-7845.2005	https://doi.org/10.1128/aem.71.12.7838-7845.2005	7.5-pth, pth
+37	10.1128/aem.72.2.1558-1568.2006	https://doi.org/10.1128/aem.72.2.1558-1568.2006	7.1-Medium, 7.5-gsu, gsu
+38	10.1128/jb.05031-11	https://doi.org/10.1128/jb.05031-11	mcj
+39	10.1128/jb.06040-11	https://doi.org/10.1128/jb.06040-11	mac
+40	10.1128/msystems.00833-23	https://doi.org/10.1128/msystems.00833-23	7.2-7.4-Config
+41	10.1186/1752-0509-3-15	https://doi.org/10.1186/1752-0509-3-15	gme
+42	10.1186/1752-0509-5-28	https://doi.org/10.1186/1752-0509-5-28	mac
+43	10.1186/s12934-015-0404-4	https://doi.org/10.1186/s12934-015-0404-4	mac
+44	10.1371/journal.pcbi.1003575	https://doi.org/10.1371/journal.pcbi.1003575	7.1-Medium, 7.5-gme, gme, gsu
+45	10.1371/journal.pcbi.1004364	https://doi.org/10.1371/journal.pcbi.1004364	7.1-Medium, 7.5-sfu, mhu, sfu
+46	10.1371/journal.pone.0056905	https://doi.org/10.1371/journal.pone.0056905	7.1-Medium
+47	10.1371/journal.pone.0168357	https://doi.org/10.1371/journal.pone.0168357	mbg
+48	10.18174/139194	https://doi.org/10.18174/139194	7.1-Medium
+49	10.18174/157273	https://doi.org/10.18174/157273	7.1-Medium
+50	10.3390/fermentation11120702	https://doi.org/10.3390/fermentation11120702	7.4-Auxotrophy

@@ -1,0 +1,18 @@
+Stage 7 — Step 7.3b eQuilibrator 3.0 Thermodynamic Audit
+======================================================
+Timestamp (UTC): 2026-12-31T19:51:15Z
+Tool:            equilibrator-api 0.6.0 (eq_env)
+Conditions:      pH=7.0, I=0.15 M, pMg=3.0, T=35 C & 55 C
+  Pool_A_35C M1_Prop_to_H2: dG'0=+135.48 kJ/mol -> pH2 < 8.25 Pa
+  Pool_A_35C M2_But_to_H2: dG'0=+84.54 kJ/mol -> pH2 < 59.32 Pa
+  Pool_A_35C M3_EtOH_to_H2: dG'0=+41.34 kJ/mol -> pH2 < 19239.37 Pa
+  Pool_A_35C SAOB_Ac_to_H2: dG'0=+185.87 kJ/mol -> pH2 < 4.85 Pa
+  Pool_A_35C M4_H2_CO2_CH4: dG'0=-195.10 kJ/mol -> pH2 > 0.39 Pa
+  Pool_A_35C M5_Ac_to_CH4: dG'0=-9.22 kJ/mol -> YES (H2-indep)
+  Pool_B_55C M1_Prop_to_H2: dG'0=+135.48 kJ/mol -> pH2 < 26.65 Pa
+  Pool_B_55C M2_But_to_H2: dG'0=+81.71 kJ/mol -> pH2 < 300.91 Pa
+  Pool_B_55C M3_EtOH_to_H2: dG'0=+38.51 kJ/mol -> pH2 < 58360.41 Pa
+  Pool_B_55C SAOB_Ac_to_H2: dG'0=+188.70 kJ/mol -> pH2 < 12.46 Pa
+  Pool_B_55C M4_H2_CO2_CH4: dG'0=-195.10 kJ/mol -> pH2 > 1.39 Pa
+  Pool_B_55C M5_Ac_to_CH4: dG'0=-6.39 kJ/mol -> YES (H2-indep)
+OVERALL STATUS:  PASS

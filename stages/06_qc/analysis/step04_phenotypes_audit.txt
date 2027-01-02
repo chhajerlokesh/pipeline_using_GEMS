@@ -1,0 +1,7 @@
+Stage 6 (GATE 1) — Step 6.4 Growth Phenotypes & Obligate Syntrophy Audit
+========================================================================
+Timestamp (UTC):  2026-12-31T18:23:18Z
+Curations logged: 27 (step04_05_curation_log.tsv)
+Total tests:      109 (100 PASS, 7 INFO/NOTE, 2 MISMATCH/GAP)
+Syntroph no-sink: pth=0.00001 | sat=0.00002 | sfu=0.00003 | swo=0.00000 (trace cap -0.001)
+OVERALL STATUS:   PASS_WITH_DOCUMENTED_GAPS

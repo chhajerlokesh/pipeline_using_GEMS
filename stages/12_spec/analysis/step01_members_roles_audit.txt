@@ -1,0 +1,10 @@
+Stage 12 — Step 12.1 Members & Roles Audit (v2 Remediated)
+==========================================================
+Timestamp (UTC): 2027-01-01T14:46:35Z
+Consortia specified: 11 | Member rows: 40 | Unique active: 14
+M5 TRUE_ACETOCLAST assertion passed (6/6 YES, 5/5 NO) & Stage 9 M1-M5 cross-asserted: 11/11 EXACT MATCH
+Pool_A_K4_01955 dynamic flags: 1 (dpr:CAUTION (SRB Competition Risk))
+Consortia containing both mac+mcj: 0/11
+Supplemental Gate-2 addendum rows (02154+01955): 9
+Active strains BSL-1 & VFDB==0: True
+STATUS: DONE (v2 remediated; documentation only, no simulation)

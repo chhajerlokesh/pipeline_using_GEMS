@@ -1,0 +1,11 @@
+Stage 9 — Step 9.10 Resolution Audit (All 5 Critiques)
+======================================================
+Timestamp (UTC): 2027-01-01T07:21:08Z
+02155 MIET (GLPK pre=True): FEASIBLE mu*=0.07390 CH4=7.4542
+02155 MIET (GLPK pre=False): INFEASIBLE mu*=0.00000 CH4=0.0000
+02155 DIET (GLPK pre=True): FEASIBLE mu*=0.11160 CH4=6.6893
+T1 strict PDF K=2 rule: 0/4 FAIL (honestly reported; see T1c guild-matched & T1d +M5 triads)
+T2 AA/Vit trace audit: exact leak quantified; all 4 winners verified at AA=-0.005
+T3 exact finite-sample stats: 7/8 PASS (1 finite-sample tie: DIET K=2, n=12, rank 1/12)
+CCI_adj -0.05 winners: DIET=Pool_A_K5_01536 (gme,mcj,mma,mvc,sfu), MIET=Pool_A_K5_01532 (gme,mcj,mfi,mma,sfu)
+OVERALL STATUS: COMPLETE_WITH_HONEST_T1_CAVEAT

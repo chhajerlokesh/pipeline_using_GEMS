@@ -1,0 +1,133 @@
+strain_code	scope_group	locus_tag	protein_id	candidate_class	source_table	length_aa	cxxch_count	product	localization_2_4u	step2_4u_decision	uniprot_hint	stage25_pdb	stage25_plddt
+dpr	SHORTLIST_DIET_8	DESPR_RS04265	WP_015723579.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	590	11	hypothetical protein	TM_anchored(n=1,UniProt)	KEEP	A0A7U3YKK1	alphafold_pdbs/dpr_DESPR_RS04265_A0A7U3YKK1.pdb	90.12
+dpr	SHORTLIST_DIET_8	DESPR_RS06970	WP_015724105.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	491	9	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	A0A7U3YLH1	alphafold_pdbs/dpr_DESPR_RS06970_A0A7U3YLH1.pdb	88.12
+dpr	SHORTLIST_DIET_8	DESPR_RS13675	WP_015725385.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	851	8	c-type cytochrome	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS05780	WP_015723876.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	635	7	cytochrome c3 family protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS18785	WP_015724886.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	239	6	c(7)-type cytochrome triheme domain-containing protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS03055	WP_015723346.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	176	5	cytochrome c3 family protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS12650	WP_015725188.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	408	5	multiheme c-type cytochrome (seleno)protein ExtKL	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS01135	WP_015722972.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	132	4	cytochrome c3 family protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS06860	WP_015724082.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	121	4	cytochrome c3 family protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS09795	WP_015724655.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	130	4	cytochrome c3 family protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS09845	WP_015724665.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	498	4	ammonia-forming cytochrome c nitrite reductase	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS09850	WP_015724666.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	170	4	cytochrome c nitrite reductase small subunit	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS01445	WP_015723029.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	123	3	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS06365	WP_015723987.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	100	3	cytochrome c3 family protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS09490	WP_245529418.1	ET_OPERON_HYPO;STAGE25_AFDB_HYPO	pgap_pm5_rnf_hyd_operon;step05_alphafold_db_results	107	2	hypothetical protein	Membrane_Anchored_TMH_BIOPHYS(TMH_pred)	KEEP			
+dpr	SHORTLIST_DIET_8	DESPR_RS06760	WP_015724061.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	91	1	4Fe-4S dicluster domain-containing protein	NA	NA			
+dpr	SHORTLIST_DIET_8	DESPR_RS16710	WP_015725980.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	106	1	hypothetical protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02900	WP_004512279.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	2883	27	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS11600	WP_004514497.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	709	27	cytochrome c3 family protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS12435	WP_148206084.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1507	27	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02850	WP_004512268.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1848	26	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02785	WP_004512255.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1036	23	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02985	WP_011365692.1	ET_OPERON_HYPO;MULTIHEME_CXXCH	multiheme_cxxch_candidates;pgap_pm5_rnf_hyd_operon	806	23	PKD domain-containing protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS03000	WP_011365693.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	712	19	PKD domain-containing protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02870	WP_004512272.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1127	18	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02895	WP_004512278.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	869	14	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02875	WP_011365688.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1284	13	cytochrome c	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS02675	WP_004512232.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	631	12	selenite/tellurite reduction operon c-type cytochrome ExtM	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS10335	WP_004514056.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	340	12	cytochrome c3 family protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS14225	WP_004513964.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	289	12	cytochrome c3 family protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS14710	WP_004512866.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	329	12	cytochrome c3 family protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS04130	WP_004514412.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	305	11	cytochrome c3 family protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS04570	WP_004513943.1	ET_OPERON_HYPO;MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;pgap_pm5_rnf_hyd_operon;step05_alphafold_db_results	490	9	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39X69	alphafold_pdbs/gme_GMET_RS04570_Q39X69.pdb	81.62
+gme	SHORTLIST_DIET_8	GMET_RS04565	WP_004513942.1	ET_OPERON_HYPO;MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;pgap_pm5_rnf_hyd_operon;step05_alphafold_db_results	228	8	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39X70	alphafold_pdbs/gme_GMET_RS04565_Q39X70.pdb	70.69
+gme	SHORTLIST_DIET_8	GMET_RS02990	WP_004514788.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	360	7	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	J7M081	alphafold_pdbs/gme_GMET_RS02990_J7M081.pdb	76.00
+gme	SHORTLIST_DIET_8	GMET_RS03005	WP_004514731.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	349	7	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39Y30	alphafold_pdbs/gme_GMET_RS03005_Q39Y30.pdb	83.81
+gme	SHORTLIST_DIET_8	GMET_RS06025	WP_004512173.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	392	7	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39WE0	alphafold_pdbs/gme_GMET_RS06025_Q39WE0.pdb	80.56
+gme	SHORTLIST_DIET_8	GMET_RS08570	WP_004514151.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	487	7	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP	Q39UZ0	alphafold_pdbs/gme_GMET_RS08570_Q39UZ0.pdb	84.75
+gme	SHORTLIST_DIET_8	GMET_RS04655	WP_004513960.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	489	6	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39X52	alphafold_pdbs/gme_GMET_RS04655_Q39X52.pdb	75.50
+gme	SHORTLIST_DIET_8	GMET_RS18125	WP_049756788.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	251	6	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP			
+gme	SHORTLIST_DIET_8	GMET_RS04140	WP_004514414.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	156	5	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39XF5	alphafold_pdbs/gme_GMET_RS04140_Q39XF5.pdb	75.56
+gme	SHORTLIST_DIET_8	GMET_RS18345	WP_004511978.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	254	4	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39UH7	alphafold_pdbs/gme_GMET_RS18345_Q39UH7.pdb	84.25
+gme	SHORTLIST_DIET_8	GMET_RS18335	WP_004511980.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	142	3	hypothetical protein	NA	NA	Q39UH9	alphafold_pdbs/gme_GMET_RS18335_Q39UH9.pdb	76.38
+gme	SHORTLIST_DIET_8	GMET_RS00610	WP_004514126.1	STAGE25_AFDB_HYPO	step05_alphafold_db_results	111	2	hypothetical protein	NA	NA	Q39ZF4	alphafold_pdbs/gme_GMET_RS00610_Q39ZF4.pdb	66.00
+gme	SHORTLIST_DIET_8	GMET_RS01465	WP_011365648.1	STAGE25_AFDB_HYPO	step05_alphafold_db_results	916	2	hypothetical protein	NA	NA	Q39YY7	alphafold_pdbs/gme_GMET_RS01465_Q39YY7.pdb	83.56
+gme	SHORTLIST_DIET_8	GMET_RS02710	WP_004512239.1	STAGE25_AFDB_HYPO	step05_alphafold_db_results	96	2	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP	Q39Y88	alphafold_pdbs/gme_GMET_RS02710_Q39Y88.pdb	88.19
+gme	SHORTLIST_DIET_8	GMET_RS08275	WP_004511417.1	STAGE25_AFDB_HYPO	step05_alphafold_db_results	522	2	hypothetical protein	SignalP_SP(UniProt)+TM=0	KEEP	Q39V46	alphafold_pdbs/gme_GMET_RS08275_Q39V46.pdb	90.38
+gme	SHORTLIST_DIET_8	GMET_RS03680	WP_004514451.1	PILA_LIKE	pila_aromatic_candidates	132	0	type IV pilus modification PilV family protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS09350	WP_004511989.1	PILA_LIKE	pila_aromatic_candidates	134	0	type IV pilin protein	NA	NA			
+gme	SHORTLIST_DIET_8	GMET_RS19160	WP_004511668.1	PILA_LIKE	pila_aromatic_candidates	69	0	type IV pilin protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS03460	WP_048064939.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	497	5	methanogenesis multiheme c-type cytochrome	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS19485	WP_052279209.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	460	5	multiheme c-type cytochrome	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS03495	WP_011020712.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	111	0	DUF4870 domain-containing protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS03615	WP_011020735.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	210	0	DUF116 domain-containing protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS07175	WP_048065104.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	171	0	hypothetical protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS07770	WP_011021511.1	PILA_LIKE	pila_aromatic_candidates	158	0	F420H2 dehydrogenase subunit FpoC	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS16875	WP_011023167.1	PILA_LIKE	pila_aromatic_candidates	126	0	hypothetical protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS16985	WP_011023190.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	112	0	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP	Q8TKY7		
+mac	SHORTLIST_DIET_8	MA_RS22220	WP_011024138.1	PILA_LIKE	pila_aromatic_candidates	142	0	hypothetical protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS27800	WP_157860409.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	56	0	hypothetical protein	NA	NA			
+mac	SHORTLIST_DIET_8	MA_RS28960	WP_011023481.1	PILA_LIKE	pila_aromatic_candidates	99	0	type IV pilin	NA	NA			
+mba	SHORTLIST_DIET_8	MSBRM_RS05925	WP_048118942.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	170	0	hypothetical protein	NA	NA			
+mba	SHORTLIST_DIET_8	MSBRM_RS13530	WP_048156007.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	83	0	hypothetical protein	NA	NA			
+mba	SHORTLIST_DIET_8	MSBRM_RS14880	WP_048121504.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	147	0	hypothetical protein	NA	NA			
+mba	SHORTLIST_DIET_8	MSBRM_RS15120	WP_048121575.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	70	0	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred)	KEEP	A0A0E3QYC5		
+mba	SHORTLIST_DIET_8	MSBRM_RS15955	WP_048156285.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	279	0	DUF2971 domain-containing protein	NA	NA			
+mcj	SHORTLIST_DIET_8	MCON_RS06800	WP_052297536.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	414	0	proton-conducting transporter transmembrane domain-containing protein	NA	NA			
+mcj	SHORTLIST_DIET_8	MCON_RS06805	WP_048132053.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	119	0	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP			
+mcj	SHORTLIST_DIET_8	MCON_RS12940	WP_013720396.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	376	0	CHAT domain-containing protein	NA	NA			
+mcj	SHORTLIST_DIET_8	MCON_RS13155	WP_013720434.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	187	0	hypothetical protein	NA	NA			
+mcj	SHORTLIST_DIET_8	MCON_RS15150	WP_052297537.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	161	0	MnhB domain-containing protein	NA	NA			
+mma	SHORTLIST_DIET_8	MSMAS_RS03590	WP_048041324.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	461	5	multiheme c-type cytochrome	NA	NA			
+mma	SHORTLIST_DIET_8	MSMAS_RS01755	WP_048046295.1	PILA_LIKE	pila_aromatic_candidates	101	0	hypothetical protein	NA	NA			
+mma	SHORTLIST_DIET_8	MSMAS_RS10575	WP_011034643.1	PILA_LIKE	pila_aromatic_candidates	100	0	hypothetical protein	NA	NA			
+mma	SHORTLIST_DIET_8	MSMAS_RS12065	WP_048038376.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	122	0	hypothetical protein	NA	NA			
+mma	SHORTLIST_DIET_8	MSMAS_RS12095	WP_152558012.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	258	0	hypothetical protein	OuterMembrane_OR_Periplasmic_BIOPHYS(Sec_SP_pred;TMH_pred;OM_beta_barrel_Cterm_motif)	KEEP			
+mma	SHORTLIST_DIET_8	MSMAS_RS12660	WP_011034253.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	86	0	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP			
+mma	SHORTLIST_DIET_8	MSMAS_RS13430	WP_048037169.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	115	0	hypothetical protein	NA	NA			
+mma	SHORTLIST_DIET_8	MSMAS_RS13440	WP_050035528.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	150	0	hypothetical protein	NA	NA			
+mvc	SHORTLIST_DIET_8	MSVAZ_RS01210	WP_232316172.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	492	0	proton-conducting transporter transmembrane domain-containing protein	NA	NA			
+mvc	SHORTLIST_DIET_8	MSVAZ_RS09870	WP_048120611.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	284	0	hypothetical protein	NA	NA			
+mvc	SHORTLIST_DIET_8	MSVAZ_RS13725	WP_048121856.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	344	0	hypothetical protein	NA	NA			
+mvc	SHORTLIST_DIET_8	MSVAZ_RS14710	WP_048122167.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	211	0	DUF116 domain-containing protein	NA	NA			
+mvc	SHORTLIST_DIET_8	MSVAZ_RS14840	WP_048122214.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	368	0	hypothetical protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS08395	WP_011698479.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	974	10	multiheme c-type cytochrome	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS00470	WP_011696966.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	550	8	tetrathionate reductase family octaheme c-type cytochrome	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS13200	WP_011699396.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	511	8	multiheme c-type cytochrome	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS03145	WP_011697483.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	184	5	menaquinone reductase multiheme cytochrome c subunit QrcA	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS12405	WP_150109651.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	468	4	ammonia-forming cytochrome c nitrite reductase subunit c552	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS12410	WP_011699248.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	153	4	cytochrome c nitrite reductase small subunit	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS22230	WP_011700826.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	149	4	cytochrome c3 family protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS22430	WP_011698306.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	114	4	cytochrome c3 family protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS05975	WP_011698012.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	137	3	sulfate reduction electron transfer complex DsrMKJOP subunit DsrJ	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS00105	WP_011696894.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	93	1	4Fe-4S dicluster domain-containing protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS11110	WP_011698998.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	261	1	4Fe-4S dicluster domain-containing protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS04795	WP_011697791.1	PILA_LIKE	pila_aromatic_candidates	160	0	hypothetical protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS07740	WP_011698355.1	PILA_LIKE	pila_aromatic_candidates	160	0	TadE/TadG family type IV pilus assembly protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS11460	WP_041440360.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	64	0	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP			
+sfu	SHORTLIST_DIET_8	SFUM_RS18950	WP_041441010.1	PILA_LIKE	pila_aromatic_candidates	153	0	pilus assembly FimT family protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS23875	WP_086014334.1	PILA_LIKE	pila_aromatic_candidates	147	0	type IV pilin protein	NA	NA			
+sfu	SHORTLIST_DIET_8	SFUM_RS23955	WP_153307217.1	PILA_LIKE	pila_aromatic_candidates	144	0	type IV pilin protein	NA	NA			
+gsu	REFERENCE_3	GS_RS11100	WP_010942850.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	711	27	cytochrome c3 family protein	NA	NA			
+gsu	REFERENCE_3	GS_RS14525	WP_010943516.1	ET_OPERON_HYPO;MULTIHEME_CXXCH	multiheme_cxxch_candidates;pgap_pm5_rnf_hyd_operon	884	27	PKD domain-containing protein	NA	NA			
+gsu	REFERENCE_3	GS_RS17725	WP_010943528.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	2803	27	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gsu	REFERENCE_3	GS_RS03505	WP_235044961.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1893	26	CxxxxCH/CxxCH domain c-type cytochrome	NA	NA			
+gsu	REFERENCE_3	GS_RS12535	WP_235044893.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	660	26	cytochrome c3 family protein	NA	NA			
+gsu	REFERENCE_3	GS_RS14510	WP_235044907.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	1038	24	cytochrome c3 family protein	NA	NA			
+gsu	REFERENCE_3	GS_RS16185	WP_010943845.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	991	7	PKD domain-containing protein	NA	NA			
+gsu	REFERENCE_3	GS_RS16205	WP_010943849.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	1063	7	PKD domain-containing protein	NA	NA			
+gsu	REFERENCE_3	GS_RS00620	WP_010940795.1	PILA_LIKE	pila_aromatic_candidates	116	0	VOC family protein	NA	NA			
+gsu	REFERENCE_3	GS_RS05965	WP_010941853.1	PILA_LIKE	pila_aromatic_candidates	127	0	HsmA family protein	NA	NA			
+gsu	REFERENCE_3	GS_RS08870	WP_010942420.1	PILA_LIKE	pila_aromatic_candidates	137	0	type IV pilin protein	NA	NA			
+mthr	REFERENCE_3	MSTHT_RS03465	WP_226999538.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	97	0	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP			
+mthr	REFERENCE_3	MSTHT_RS04435	WP_048166732.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	170	0	hypothetical protein	NA	NA			
+mthr	REFERENCE_3	MSTHT_RS05860	WP_048166975.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	263	0	cytochrome b/b6 domain-containing protein	NA	NA			
+mthr	REFERENCE_3	MSTHT_RS07455	WP_048167233.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	153	0	hypothetical protein	NA	NA			
+mthr	REFERENCE_3	MSTHT_RS11910	WP_048167971.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	206	0	DUF116 domain-containing protein	NA	NA			
+sat	REFERENCE_3	SYN_RS00460	WP_011416007.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	351	10	cytochrome c3 family protein	NA	NA			
+sat	REFERENCE_3	SYN_RS00475	WP_011416010.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	617	9	cytochrome b/b6 domain-containing protein	NA	NA			
+sat	REFERENCE_3	SYN_RS00465	WP_011416008.1	MULTIHEME_CXXCH;STAGE25_AFDB_HYPO	multiheme_cxxch_candidates;step05_alphafold_db_results	548	7	hypothetical protein	Sec_Tat_Secreted_BIOPHYS(Sec_SP_pred;TMH_pred)	KEEP	Q2LQK3	alphafold_pdbs/sat_SYN_RS00465_Q2LQK3.pdb	84.81
+sat	REFERENCE_3	SYN_RS13310	WP_011418725.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	427	4	ammonia-forming cytochrome c nitrite reductase subunit c552	NA	NA			
+sat	REFERENCE_3	SYN_RS13315	WP_011418726.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	153	4	cytochrome c3 family protein	NA	NA			
+sat	REFERENCE_3	SYN_RS04490	WP_041584717.1	MULTIHEME_CXXCH	multiheme_cxxch_candidates	353	3	molecular chaperone DnaJ	NA	NA			
+sat	REFERENCE_3	SYN_RS00585	WP_011416037.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	345	0	4Fe-4S dicluster domain-containing protein	NA	NA			
+sat	REFERENCE_3	SYN_RS02275	WP_011416390.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	657	0	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein	NA	NA			
+sat	REFERENCE_3	SYN_RS05235	WP_041584762.1	PILA_LIKE	pila_aromatic_candidates	151	0	hypothetical protein	NA	NA			
+sat	REFERENCE_3	SYN_RS06120	WP_148202507.1	PILA_LIKE	pila_aromatic_candidates	140	0	TadE/TadG family type IV pilus assembly protein	NA	NA			
+sat	REFERENCE_3	SYN_RS06145	WP_011417205.1	PILA_LIKE	pila_aromatic_candidates	54	0	Flp family type IVb pilin	NA	NA			
+sat	REFERENCE_3	SYN_RS09525	WP_011417895.1	PILA_LIKE	pila_aromatic_candidates	139	0	pilus assembly FimT family protein	NA	NA			
+sat	REFERENCE_3	SYN_RS14280	WP_011418934.1	ET_OPERON_HYPO	pgap_pm5_rnf_hyd_operon	686	0	aldehyde ferredoxin oxidoreductase N-terminal domain-containing protein	NA	NA			
+sat	REFERENCE_3	SYN_RS15790	WP_148202519.1	PILA_LIKE	pila_aromatic_candidates	128	0	type IV pilin protein	NA	NA			
+sat	REFERENCE_3	SYN_RS16930	WP_011418175.1	PILA_LIKE	pila_aromatic_candidates	127	0	prepilin-type N-terminal cleavage/methylation domain-containing protein	NA	NA			

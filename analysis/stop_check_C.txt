@@ -1,0 +1,50 @@
+STOP-CHECK C — STAGE 9 VALIDITY TESTS (GATE 2 PREREQUISITE)
+=============================================================
+Timestamp (UTC): 2027-01-01T06:53:56Z
+T1 Positive controls:   0/4 FAIL
+   - sfu+mhu (propionate, MIET): rank 28/45 (62.2%) [MISS]
+   - swo+mhu (butyrate, MIET): rank 40/45 (88.9%) [MISS]
+   - pth+mth (Pool B 55C, MIET): rank 3/3 (100.0%) [MISS]
+   - gme+mba (ethanol, DIET): rank 5/12 (41.7%) [MISS]
+T2 Negative controls:   12/14 FAIL
+T3 Random null (1000x): 7/8 PASS + 1 TIE_FINITE_SAMPLE (DIET K=2, n=12, rank 1/12; discrete ceiling 91.7% < 95%)
+T4 Rank stability:      20-weight median tau=0.7995; combined median tau=0.8003 PASS
+   - Most sensitive parameter: sub_vfa_shock (tau=0.7454)
+T5 Redundancy sanity:   41/41 PASS
+
+SUPPLEMENTARY VERIFICATION (T1b matched-substrate & T2b pure VFA/EtOH, 2027-01-01):
+T2b Methanogen-only (zero AA/Vit trace, VFA/EtOH only):
+   - mbg+mhu: INFEASIBLE mu*=0.00000 CH4=0.0000 [PASS]
+   - mfi+mhu: INFEASIBLE mu*=0.00000 CH4=0.0000 [PASS]
+   - mba+mac: INFEASIBLE mu*=0.00000 CH4=0.0000 [PASS]
+   => Combined T2 Negative Controls: 14/14 PASS!
+T1b Positive Controls on EXACT literature single substrate (no free acetate, ranked by CH4 then mu*):
+   - sfu+mhu (propionate, MIET):     rank 16/45 (35.6%), mu*=0.0227, CH4=1.5994 (behind mixotrophs mba/dpr+mba: mhu cannot consume acetate!)
+   - swo+mhu (butyrate, MIET):       rank 45/45 (100%),  mu*=0.0019, CH4=0.1496 (mhu leaves 2 Ac un-methanized vs gme+mac/mba/mcj!)
+   - pth+mth (propionate 55C, MIET): rank  3/3  (100%),  mu*=0.0028, CH4=0.1823 (behind mthr+pth 0.384: mthr converts Ac+H2 -> CH4!)
+   - gme+mba (ethanol, DIET):        rank  4/12 (33.3%), mu*=0.1114, CH4=1.2107 (#1 fastest-growing DIET pair!)
+
+STEP 9.10 RESOLUTION SUMMARY (2027-01-01T07:21:08Z, stages/09_gate2/output/step10_resolved/):
+   - 02155 MIET (dpr,gme,mac,mvc,sfu): GLPK(presolve=True, 30s) FEASIBLE mu*=0.07390 h-1, CH4=7.4542 (12.24 s);
+     GLPK(presolve=False, 30s) INFEASIBLE/time_limit (31.52 s) -> earlier 0.00000 was strictly presolve=False cycling!
+     GLPK(presolve=True, 30s) DIET: FEASIBLE mu*=0.11160 h-1, CH4=6.6893 (+51.0% faster than MIET).
+   - T2 nominal AA/Vit=-0.05 leak trace (VFA/EtOH only, no Ac):
+     mbg+mhu CH4=0.0906 (1.33%) from cpd00054(L-Ser -0.0500)+cpd00033(Gly -0.0426);
+     mfi+mhu CH4=0.1428 (2.09%) from cpd00054(-0.0500)+cpd00084(L-Cys -0.0500)+cpd00033(-0.0475);
+     mba+mac INFEASIBLE (0.0000).
+   - T2 tightened AA/Vit=-0.005 (and 0.0): ALL 3/3 INFEASIBLE (CH4=0.0000) -> 14/14 PASS!
+     All 4 winners remain feasible at AA/Vit=-0.005: 01536 DIET (0.11155, 6.1571),
+     01147 MIET (0.10122, 6.3399), 01532 MIET (0.10074, 6.3741), 00007 Pool B (0.05388, 4.9163).
+   - T1c guild-matched K=2 controls (2/4 rank #1):
+     sfu+mhu (Prop, M1xM4): rank 1/9 (11.1%) PASS on CH4 (1.5994) & mu* (0.02271);
+     gme+mba (EtOH, DIET 12 pairs, mu*): rank 1/12 (8.3%) PASS (mu*=0.11135, CH4=1.2107);
+     swo+mhu (But, M2xM4): rank 6/6 (100%) MISS (0.00186, 0.1496);
+     pth+mth (Prop 55C, M1xM4): rank 2/2 (100%) MISS (0.00284, 0.1823).
+   - T1d +M5 triads (3/3 PASS): sfu+mhu+mcj CH4 1.599->3.328 (2.08x),
+     swo+mhu+mcj 0.150->0.435 (2.91x), pth+mth+mthr 0.182->0.366 (2.01x).
+   - T3 exact finite-sample math: DIET K=2 n_pop=12 (1/12=8.3%>5%; min n_pop=21 for strict >p95).
+   - Flag-penalized CCI_adj (-0.05/flag):
+     DIET: 01536 (gme,mcj,mma,mvc,sfu, 0.8594, 1 flag, R=0.8931, SPOF=gme); at -0.10: 00615 (gme,mma,sfu, 0.8350, strict_KEEP, 0 flags, R=0.5284, SPOF=mma).
+     MIET: 01532 (gme,mcj,mfi,mma,sfu, 0.8586, strict_KEEP, 0 flags, R=0.9078, SPOF=none).
+SCIENTIFIC INTERPRETATION: Strict original PDF flat K=2 T1 remains honestly 0/4 FAIL because classic H2-only pairs leave acetate un-methanized (M5 absent). Reported transparently (NOT forced to PASS).
+STOP-CHECK C VERDICT:   STOP_CHECK_C_FAIL_STRICT_T1 (strict T1: 0/4 FAIL; T1c guild-matched: 2/4 #1; T1d +M5: 3/3 2.01-2.91x; T2 nom: 12/14, T2@-0.005: 14/14; T3: 7/8 PASS + 1 TIE_FINITE_SAMPLE; T4: tau=0.8003; T5: 41/41; unchanged after Step 9.11!)

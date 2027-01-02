@@ -1,0 +1,13 @@
+Stage 9 — Step 9.1 Candidate Gating & Config Audit
+==================================================
+Timestamp (UTC): 2027-01-01T05:23:59Z
+Total candidates ingested: 2659 (2652 Pool A + 7 Pool B)
+Locked abundance floor X_min: 0.05 (5%)
+Pool A MIET_eligible: 2645
+Pool B MIET_eligible: 7
+Pool A DIET_all_members_wired & feasible: 423
+Pool A DIET_has_feasible_pair: 1664
+Cut (0 feasible Stage 8.6 pairs): 7
+PDF positive controls tagged: 4/4
+Thermo operating box: 28/28 exergonic (35C pH2=2 Pa, [For]=1 uM; 55C pH2=10 Pa)
+OVERALL STATUS: PASS

@@ -1,0 +1,9 @@
+Stage 5 — Steps 5.2 & 5.3 CarveMe vs gapseq Audit + 18-GEM Selection
+====================================================================
+Timestamp (UTC):            2026-12-31T11:23:47Z
+Compared pairs:             12 (4 non-pub Bacteria + 7 non-pub Archaea + gsu benchmark)
+Winner tally:               {'d__Archaea_Published': 4, 'd__Archaea_gapseq': 7, 'd__Bacteria_CarveMe': 2, 'd__Bacteria_Published': 2, 'd__Bacteria_gapseq': 3}
+Final 18-GEM manifest:      18/18 standardized to SBML L3 FBC v2
+Selected directory:         stages/05_gems/output/step03_selected/
+Next steps (pending):       5.4 (M4/M5 methanogenesis curation), 5.6 (diff), 5.7 (e- exchange), Stage 6 (MEMOTE Gate 1)
+OVERALL STATUS: PASS

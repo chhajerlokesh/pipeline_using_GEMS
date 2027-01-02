@@ -1,0 +1,8 @@
+Stage 10 — Step 10.3 Foldseek Structural Homology Audit
+=======================================================
+Timestamp (UTC): 2027-01-01T14:04:41Z
+Total candidates: 132
+Status counts: {'REUSED_STAGE26_FOLDSEEK': 16, 'FOLDSEEK_API_COMPLETE': 62, 'SKIPPED_NO_PDB_PENDING_COLABFOLD': 36, 'SKIPPED_LOW_PLDDT_LT70': 10, 'SKIPPED_LOW_PRIORITY_REF': 8}
+Raw hits saved: 562
+Proteins with >=1 high-conf fold hit (e<=1e-3, prob>=0.90): 52
+OVERALL STATUS: PASS

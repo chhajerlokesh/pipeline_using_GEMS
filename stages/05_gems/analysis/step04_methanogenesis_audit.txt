@@ -1,0 +1,9 @@
+Stage 5 — Step 5.4 Methanogenesis (M4/M5) Curation Audit
+========================================================
+Timestamp (UTC):            2026-12-31T11:57:29Z
+Archaea audited:            11/11
+Balanced MCR present:       11/11
+All 5 cofactors (5/5):      10/11
+HDR complex present:        11/11
+Clean vs flagged (Stage 6): 5 clean / 6 flagged for Stage 6.4-6.5 guild tuning
+OVERALL STATUS: PASS (all 11 curated & flagged honestly)

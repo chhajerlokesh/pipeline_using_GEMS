@@ -1,0 +1,12 @@
+Stage 4 — Step 4.2 Temperature Split Audit
+==========================================
+Timestamp (UTC):            2026-12-29T05:59:47Z
+Pool A (35 C / 308 K):      18 PASS (ckl, dpr, dsy, gme, gsu, mac, mba, mbg, mcj, mfi, mhu, mma, mmp, mvc, sat, sfu, son, swo)
+  - PASS_UPPER_EDGE:        son (Tmax=35 C)
+  - PASS_SUBOPTIMAL (|dT|>=5): gme, gsu, mbg
+Pool B (55 C / 328 K):      4 PASS (metz, mth, mthr, pth)
+  - PASS_SUBOPTIMAL (|dT|>=5): mth (opt 65 C), metz (opt 60 C)
+Pool C (O2 excluded):       4 (cgt, pae, ppu, smar)
+EXCLUDED (Tmax < 35 C):     1 (rfr; rfr Tmax=30 C)
+Zero Pool A / Pool B overlap: PASS
+OVERALL STATUS: PASS

@@ -1,0 +1,28 @@
+strain_code	canonical_organism_name	domain	stage4_pool	strict_vf_hits_80_80	relaxed_vf_hits_60_60	top_strict_vf_categories	top_strict_ref_organisms	pathogenicity_screen_flag
+cgt	Corynebacterium glutamicum	d__Bacteria	Pool_C	15	48	Nutritional/Metabolic factor (VFC0272)(8); Adherence (VFC0001)(5); Others (VFC0346)(1)	Corynebacterium glutamicum ATCC 13032 (DSM 20300)(8); Corynebacterium glutamicum ATCC 13032(4)	REVIEW_STRICT_VF_HITS
+ckl	Clostridium kluyveri	d__Bacteria	Pool_A	3	20	Nutritional/Metabolic factor (VFC0272)(2); Adherence (VFC0001)(1)	Fusobacterium canifelinum strain FDAARGOS_1126(2); Clostridium acetobutylicum ATCC 824(1)	REVIEW_STRICT_VF_HITS
+dpr	Desulfobulbus propionicus	d__Bacteria	Pool_A	0	17	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+dsy	Desulfitobacterium hafniense	d__Bacteria	Pool_A	5	24	Nutritional/Metabolic factor (VFC0272)(5)	Fusobacterium nucleatum subsp. nucleatum ATCC 23726(3); Bacillus anthracis str. Ames Ancestor(2)	REVIEW_STRICT_VF_HITS
+gme	Geobacter metallireducens	d__Bacteria	Pool_A	0	21	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+gsu	Geobacter sulfurreducens	d__Bacteria	Pool_A	0	21	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mac	Methanosarcina acetivorans	d__Archaea	Pool_A	0	2	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mba	Methanosarcina barkeri	d__Archaea	Pool_A	0	4	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mbg	Methanoculleus bourgensis	d__Archaea	Pool_A	0	0	none	none	CLEAN_NO_VFDB_HITS
+mcj	Methanothrix soehngenii	d__Archaea	Pool_A	0	2	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+metz	Methanothermobacter sp. MT-2	d__Archaea	Pool_B	0	1	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mfi	Methanobacterium formicicum	d__Archaea	Pool_A	0	3	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mhu	Methanospirillum hungatei	d__Archaea	Pool_A	0	3	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mma	Methanosarcina mazei	d__Archaea	Pool_A	0	2	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mmp	Methanococcus maripaludis	d__Archaea	Pool_A	0	0	none	none	CLEAN_NO_VFDB_HITS
+mth	Methanothermobacter thermautotrophicus	d__Archaea	Pool_B	0	1	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mthr	Methanosarcina thermophila	d__Archaea	Pool_B	0	4	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+mvc	Methanosarcina vacuolata	d__Archaea	Pool_A	0	5	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+pae	Pseudomonas aeruginosa	d__Bacteria	Pool_C	408	461	Effector delivery system (VFC0086)(132); Nutritional/Metabolic factor (VFC0272)(71); Adherence (VFC0001)(62)	Pseudomonas aeruginosa PAO1(275); Pseudomonas aeruginosa LESB58(73)	HIGH_VIRULENCE_HUMAN_PATHOGEN_RISK
+ppu	Pseudomonas putida	d__Bacteria	Pool_C	170	239	Motility (VFC0204)(51); Effector delivery system (VFC0086)(49); Adherence (VFC0001)(22)	Pseudomonas putida KT2440(125); Pseudomonas putida F1(20)	HIGH_VIRULENCE_HUMAN_PATHOGEN_RISK
+pth	Pelotomaculum thermopropionicum	d__Bacteria	Pool_B	0	10	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+rfr	Rhodoferax ferrireducens	d__Bacteria	EXCLUDED_TEMP_FAIL	1	39	Enzyme (VFC0251)(1)	Klebsiella pneumoniae subsp. pneumoniae MGH 78578(1)	REVIEW_STRICT_VF_HITS
+sat	Syntrophus aciditrophicus	d__Bacteria	Pool_A	0	18	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+sfu	Syntrophobacter fumaroxidans	d__Bacteria	Pool_A	0	13	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK
+smar	Serratia marcescens	d__Bacteria	Pool_C	52	193	Motility (VFC0204)(26); Nutritional/Metabolic factor (VFC0272)(7); Immune modulation (VFC0258)(7)	Yersinia enterocolitica subsp. palearctica 105.5R(r)(9); Yersinia enterocolitica subsp. enterocolitica 8081(8)	HIGH_VIRULENCE_HUMAN_PATHOGEN_RISK
+son	Shewanella oneidensis	d__Bacteria	EXCLUDED_SUBSTRATE	8	82	Adherence (VFC0001)(3); Motility (VFC0204)(2); Regulation (VFC0301)(1)	Francisella noatunensis subsp. orientalis str. Toba 04(2); Aeromonas salmonicida subsp. salmonicida A449(2)	REVIEW_STRICT_VF_HITS
+swo	Syntrophomonas wolfei	d__Bacteria	Pool_A	0	13	none	none	LOW_RELAXED_ONLY_HOUSEKEEPING_CHECK

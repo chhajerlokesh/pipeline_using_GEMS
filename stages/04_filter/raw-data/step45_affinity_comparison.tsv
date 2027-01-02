@@ -1,0 +1,16 @@
+table	code	organism	pool	primary_ks_km	primary_ks_unit	threshold	threshold_unit	secondary_param	secondary_unit	mu_max_h1	specific_affinity_L_mmol_h	ecological_niche
+2A_Acetoclastic_Mixotrophic	mba	Methanosarcina barkeri MS / 227 / Fusaro	Pool A (35 C)	4.60	mM_acetate	1.180	mM_acetate			0.021	0.005	High-rate generalist / DIET core; dominates under VFA shock (>3-5 mM acetate)
+2A_Acetoclastic_Mixotrophic	mac	Methanosarcina acetivorans C2A	Pool A (35 C, Halotolerant)	NR	mM_acetate	NR (genus 0.2-1.2)	mM_acetate			0.029	NR	MmcA DIET electron-uptake specialist; complements M. barkeri in 3-member DIET
+2A_Acetoclastic_Mixotrophic	mma	Methanosarcina mazei S-6	Pool A (35 C)	3.00	mM_acetate	0.396	mM_acetate			0.022	0.007	High-rate mesophilic generalist; Ks = 3.0 mM, threshold 0.396 mM
+2A_Acetoclastic_Mixotrophic	mcj	Methanosaeta concilii GP-6 (listed as M. soehngenii)	Pool A (35 C)	1.20	mM_acetate	0.007	mM_acetate			0.030	0.025	High-affinity specialist (Ks 1.2 mM, threshold 0.007 mM); polishes low acetate
+2A_Acetoclastic_Mixotrophic	mvc	Methanosarcina vacuolata Z-761	Pool A (35-40 C)	NR	mM_acetate	NR	mM_acetate			NR	NR	Kinetics NR; putative GAC-DIET partner
+2A_Acetoclastic_Mixotrophic	mthr	Methanosarcina thermophila TM-1	Pool B (55 C)	17.40	mM_acetate	0.220	mM_acetate			0.030	0.002	Thermophilic Pool B only (Ks 17.4 mM at 50 C)
+2A_KEY_RATIO	mba/mcj	M. barkeri / M. concilii (GP-6)	Pool A	3.83	ratio_Ac_Ks_mba_to_mcj	168.57	ratio_Ac_thr_mba_to_mcj					Justifies dual M5 carriers: high-rate Methanosarcina (shock) + high-affinity Methanothrix/Methanosaeta (polishing)
+2B_Hydrogenotrophic_Mixotrophic	mbg	Methanoculleus bourgensis MS2T	Pool A (35-37 C)	NR	uM_H2	0.1	Pa_H2	NR (utilizes formate)	mM_formate	0.010		Lowest pure-culture H2 threshold (0.1 Pa); ammonia-tolerant MIET bioaugment
+2B_Hydrogenotrophic_Mixotrophic	mfi	Methanobacterium formicicum Mb9	Pool A (35-37 C)	0.386	uM_H2	6.5	Pa_H2	0.58	mM_formate	0.063		Artifact-free H2 Km 0.386 uM (batch 6 uM); strong MIET competitor / sludge proxy
+2B_Hydrogenotrophic_Mixotrophic	mhu	Methanospirillum hungatei JF-1	Pool A (35-37 C)	6.600	uM_H2	9.5	Pa_H2	0.22	mM_formate	0.034		Classic syntrophic MIET sink (Ks 6.6 uM, formate Km 0.22 mM); no Geobacter DIET
+2B_Hydrogenotrophic_Mixotrophic	mmp	Methanococcus maripaludis DSM 2067	Pool A (35-37 C, Marine)	NR	uM_H2	NR	Pa_H2	3.60	mM_formate	0.230		Marine salinity; fast grower (0.23 h-1); cathodic EET capable
+2B_Hydrogenotrophic_Mixotrophic	mth	Methanothermobacter thermautotrophicus Delta H	Pool B (65 C)	8.500	uM_H2	NR (regime split 12 kPa)	Pa_H2	N/A (lacks fdhCAB)	mM_formate	0.360		Thermophilic Pool B only; lacks fdhCAB (no formate growth)
+2B_Hydrogenotrophic_Mixotrophic	metz	Methanothermobacter sp. MT-2 (Met2-1)	Pool B (55 C)	NR	uM_H2	NR	Pa_H2	NR	mM_formate	NR		Thermophilic Pool B obligate mixotroph; kinetics NR
+2B_Hydrogenotrophic_Mixotrophic	mba	Methanosarcina barkeri MS / 227 / Fusaro	Pool A (35 C)	9.700	uM_H2	150.0	Pa_H2	N/A	mM_formate	0.021		Cytochrome-containing generalist: high H2 threshold (150 Pa) -> outcompeted at low pH2, thrives via DIET
+2B_Hydrogenotrophic_Mixotrophic	mma	Methanosarcina mazei S-6	Pool A (35 C)	NR	uM_H2	120.0	Pa_H2	N/A	mM_formate	0.022		High H2 threshold (120 Pa, preprint) -> relies on acetate or DIET at low pH2

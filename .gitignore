@@ -50,3 +50,6 @@ venv/
 
 # Raw solver/tool logs (keep curated analysis/*_audit.txt files tracked)
 *.log
+
+# Rebuildable large PyCoMo community SBML XMLs (~582 MB; manifests + SHA-256 stay tracked)
+stages/09_gate2/output/step02_community_models/*.xml

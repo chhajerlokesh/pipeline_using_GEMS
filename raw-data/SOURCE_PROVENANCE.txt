@@ -2,3 +2,10 @@ Source repository: https://github.com/gautammadhavi/KEGG_to_DIET_Consortium
 Commit SHA: 9b41e350cbec6ba14a590a9127be1bee44288461
 Extracted on: 2026-12-25T17:39:31Z
 Files extracted: 27 genome FASTAs (genome_data/*.fna), Enzyme list.txt, heat map 12.12.25.xlsx, Micro - organisms with KEGG Code.txt
+
+Supplemental Stage 4.5 curated workbook:
+File: step45_verified_kinetics_109doi.xlsx (original upload: Step4_5_27_Organisms_Kinetics_DIET_MIET_Bioaugmentation.xlsx)
+SHA-256: de73e8d649f6185697aa1535e8bfa9624821ec98f048423ba6441581258b5371
+Added on: 2026-12-31T07:34:26Z
+Contents: 4 sheets — Step 4.5 Master (27 Strains), Step 4.5 Affinity Comparison, Bioaugmentation & DIET Params (8 scenarios), Verified Sources (109 peer-reviewed DOIs)
+Copied byte-identically to: raw-data/step45_verified_kinetics_109doi.xlsx and stages/04_filter/raw-data/step45_verified_kinetics_109doi.xlsx

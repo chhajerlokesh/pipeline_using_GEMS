@@ -1,0 +1,9 @@
+name: 
+channels:
+  - conda-forge
+dependencies:
+  - equilibrator-api
+  - pip
+  - python=3.10
+
+prefix: "/Users/lokeshchhajer/.local/share/mamba/envs/eq_env"

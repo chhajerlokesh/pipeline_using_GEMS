@@ -1,0 +1,20 @@
+{
+  "python.defaultInterpreterPath": "/Users/lokeshchhajer/.local/share/mamba/envs/gem_carveme/bin/python",
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.extraPaths": [
+    "/Users/lokeshchhajer/.local/share/mamba/envs/gem_carveme/lib/python3.10/site-packages",
+    "${workspaceFolder}/code/stage06",
+    "${workspaceFolder}/code/stage07",
+    "${workspaceFolder}/code/stage08",
+    "${workspaceFolder}/code/stage09",
+    "${workspaceFolder}/code/stage11"
+  ],
+  "python.autoComplete.extraPaths": [
+    "/Users/lokeshchhajer/.local/share/mamba/envs/gem_carveme/lib/python3.10/site-packages",
+    "${workspaceFolder}/code/stage06",
+    "${workspaceFolder}/code/stage07",
+    "${workspaceFolder}/code/stage08",
+    "${workspaceFolder}/code/stage09",
+    "${workspaceFolder}/code/stage11"
+  ]
+}

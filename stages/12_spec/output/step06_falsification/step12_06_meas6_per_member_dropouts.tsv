@@ -1,0 +1,31 @@
+consortium_id	mode	dropped_member	members_remaining	steadycom_status	ch4_intact_mmol_gDW_h	ch4_minus_i_mmol_gDW_h	steadycom_CH4_retained_pct	lost_modules_raw_stage95	is_SPOF_post911	stage11b_t6h_KO_retained	source	evidence_class
+Pool_A_K5_01147	MIET	dpr	gme,mfi,mma,mvc	FEASIBLE	6.6610	5.1450	77.2%	M1	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01147	MIET	gme	dpr,mfi,mma,mvc	FEASIBLE	6.6610	5.2142	78.3%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01147	MIET	mfi	dpr,gme,mma,mvc	FEASIBLE	6.6610	7.4441	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01147	MIET	mma	dpr,gme,mfi,mvc	FEASIBLE	6.6610	6.5569	98.4%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01147	MIET	mvc	dpr,gme,mfi,mma	FEASIBLE	6.6610	6.6763	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01532	MIET	gme	mcj,mfi,mma,sfu	FEASIBLE	6.7175	5.3042	79.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01532	MIET	mcj	gme,mfi,mma,sfu	FEASIBLE	6.7175	6.6816	99.5%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01532	MIET	mfi	gme,mcj,mma,sfu	FEASIBLE	6.7175	7.5236	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01532	MIET	mma	gme,mcj,mfi,sfu	FEASIBLE	6.7175	6.6536	99.1%	M3	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01532	MIET	sfu	gme,mcj,mfi,mma	FEASIBLE	6.7175	5.1325	76.4%	M1	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01536	DIET	gme	mcj,mma,mvc,sfu	FEASIBLE	6.8449	3.3347	48.7%	none	YES	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01536	DIET	mcj	gme,mma,mvc,sfu	FEASIBLE	6.8449	6.7396	98.5%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01536	DIET	mma	gme,mcj,mvc,sfu	FEASIBLE	6.8449	6.8502	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01536	DIET	mvc	gme,mcj,mma,sfu	FEASIBLE	6.8449	6.8568	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_01536	DIET	sfu	gme,mcj,mma,mvc	FEASIBLE	6.8449	6.8009	99.4%	M1	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K3_00615	DIET	gme	mma,sfu	FEASIBLE	6.5948	3.8591	58.5%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K3_00615	DIET	mma	gme,sfu	FEASIBLE	6.5948	0.0000	0.0%	M3,M4,M5	YES	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K3_00615	DIET	sfu	gme,mma	FEASIBLE	6.5948	6.7492	100.0%	M1	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_02154	DIET	dpr	gme,mac,mma,sfu	FEASIBLE	6.5620	6.5677	100.0%	none	NO	97.5% (4.45643/4.571 mmol)	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_02154	DIET	gme	dpr,mac,mma,sfu	FEASIBLE	6.5620	3.4098	52.0%	none	NO	109.6% (5.00921/4.571 mmol)	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_02154	DIET	mac	dpr,gme,mma,sfu	FEASIBLE (Stage 9.11 recovered from timeout)	6.5620	6.5891	100.0%	none	NO	79.7% (3.64187/4.571 mmol)	Stage 9.11 LOO recovery	Model-predicted
+Pool_A_K5_02154	DIET	mma	dpr,gme,mac,sfu	FEASIBLE	6.5620	6.7955	100.0%	none	NO	107.4% (4.90886/4.571 mmol)	Stage 9.5 LOO	Model-predicted
+Pool_A_K5_02154	DIET	sfu	dpr,gme,mac,mma	FEASIBLE	6.5620	6.5562	99.9%	none	NO	95.5% (4.36577/4.571 mmol)	Stage 9.5 LOO	Model-predicted
+Pool_B_K3_00005	MIET	metz	mthr,pth	FEASIBLE	5.2533	5.4266	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_B_K3_00005	MIET	mthr	metz,pth	FEASIBLE	5.2533	1.5625	29.7%	M5	YES	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_B_K3_00005	MIET	pth	metz,mthr	FEASIBLE	5.2533	1.0348	19.7%	M1,M2	YES	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_B_K4_00007	MIET	metz	mth,mthr,pth	FEASIBLE	5.1245	5.4083	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_B_K4_00007	MIET	mth	metz,mthr,pth	FEASIBLE	5.1245	5.2533	100.0%	none	NO	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_B_K4_00007	MIET	mthr	metz,mth,pth	FEASIBLE	5.1245	1.5305	29.9%	M5	YES	NOT_RUN	Stage 9.5 LOO	Model-predicted
+Pool_B_K4_00007	MIET	pth	metz,mth,mthr	FEASIBLE	5.1245	1.0281	20.1%	M1,M2	YES	NOT_RUN	Stage 9.5 LOO	Model-predicted

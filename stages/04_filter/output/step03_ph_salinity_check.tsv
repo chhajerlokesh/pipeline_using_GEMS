@@ -1,0 +1,28 @@
+strain_code	assigned_pool_after_4_2	ph_min	ph_opt	ph_max	overlaps_ph_7_0	delta_from_ph_7_0	ph_status	nacl_opt_pct	nacl_range_pct	salinity_flag
+cgt	Pool_C	6.5	7.5	8.0	YES	0.50	FLAG_PH_OPT_SHIFT_0.50	low	freshwater	OK
+ckl	Pool_A	6.0	6.9	7.5	YES	0.10	OK	low	freshwater	OK
+dpr	Pool_A	6.0	7.3	8.6	YES	0.30	OK	low	0-1.5% (fresh/brackish)	OK
+dsy	Pool_A	6.5	7.1	7.8	YES	0.10	OK	low	freshwater	OK
+gme	Pool_A	6.5	6.9	7.5	YES	0.10	OK	low	freshwater	OK
+gsu	Pool_A	6.0	6.9	8.1	YES	0.10	OK	low	freshwater	OK
+mac	Pool_A	6.0	6.8	8.0	YES	0.20	OK	1.2	0-3.5% (0.2 M opt)	FLAG_MODERATE_SALT_OPT
+mba	Pool_A	5.0	6.3	7.5	YES	0.70	FLAG_PH_OPT_SHIFT_0.70	1.0	0-3.1% (0.17 M opt)	FLAG_MODERATE_SALT_OPT
+mbg	Pool_A	6.2	7.3	8.0	YES	0.30	OK	0.9	0.6-1.2% (0.1-0.2 M)	OK
+mcj	Pool_A	6.8	7.6	8.3	YES	0.60	FLAG_PH_OPT_SHIFT_0.60	low	freshwater_salt_sensitive	FLAG_FRESHWATER_SALT_SENSITIVE
+metz	Pool_B	6.8	7.3	7.8	YES	0.30	OK	low	freshwater	OK
+mfi	Pool_A	6.5	7.6	8.6	YES	0.60	FLAG_PH_OPT_SHIFT_0.60	low	0.5-2.0%	OK
+mhu	Pool_A	5.5	7.1	7.5	YES	0.10	OK	low	freshwater (<=0.3%)	OK
+mma	Pool_A	6.0	7.0	8.3	YES	0.00	OK	0.6	0-4.7% (0.1 M opt)	OK
+mmp	Pool_A	6.0	7.0	8.0	YES	0.00	OK	2.0	0.5-4.0% (MARINE_REQ)	FLAG_MARINE_NACL_REQUIRED
+mth	Pool_B	6.0	7.4	8.7	YES	0.40	OK	low	freshwater	OK
+mthr	Pool_B	6.0	6.8	8.0	YES	0.20	OK	low	freshwater/low-salt	OK
+mvc	Pool_A	6.0	6.9	8.0	YES	0.10	OK	0.4	0-2.1% (0.07 M opt)	OK
+pae	Pool_C	6.0	7.1	8.0	YES	0.10	OK	low	broad	OK
+ppu	Pool_C	4.5	7.1	8.0	YES	0.10	OK	low	broad	OK
+pth	Pool_B	6.5	7.0	8.0	YES	0.00	OK	low	freshwater	OK
+rfr	EXCLUDED_TEMP_FAIL	6.7	6.9	7.1	YES	0.10	OK	low	freshwater	OK
+sat	Pool_A	6.5	7.1	7.8	YES	0.10	OK	low	freshwater	OK
+sfu	Pool_A	6.0	7.0	8.0	YES	0.00	OK	low	freshwater	OK
+smar	Pool_C	5.0	6.8	9.0	YES	0.20	OK	low	broad	OK
+son	Pool_A	6.0	7.2	8.5	YES	0.20	OK	low	fresh/brackish	OK
+swo	Pool_A	6.5	7.2	7.8	YES	0.20	OK	low	freshwater	OK

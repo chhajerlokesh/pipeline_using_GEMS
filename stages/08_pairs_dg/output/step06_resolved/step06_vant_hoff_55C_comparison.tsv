@@ -1,0 +1,8 @@
+rxn_id	dH0_lit_kJ_mol	dG0_25C_kJ	dG0_55C_eq06	dG0_55C_vantHoff	bias_vh_minus_eq_kJ	dG_AD_10Pa_eq	dG_AD_10Pa_vh	pH2_crit_eq	pH2_crit_vh	source
+MIET_M1_Prop_H2	+136.0	+135.48	+135.48	+135.42	-0.05	-8.02	-8.08	26.65 Pa	26.82 Pa	Thauer 1977 / Amend & Shock 2001 (propionate->Ac+CO2+3H2)
+MIET_M2_But_H2	+102.0	+85.95	+81.71	+84.34	+2.63	-18.58	-15.94	300.91 Pa	185.74 Pa	Amend & Shock 2001 (butyrate->2Ac+2H2)
+MIET_M3_EtOH_H2	+74.0	+42.75	+38.51	+39.60	+1.10	-47.32	-46.22	58360.41 Pa	47713.22 Pa	NIST WebBook aq (EtOH+H2O->Ac+2H2)
+MIET_SAOB_Ac_H2	+158.0	+184.46	+188.70	+187.12	-1.58	-2.40	-3.98	12.46 Pa	14.41 Pa	Thauer 1977 / Hattori 2008 (Ac+2H2O->2CO2+4H2)
+MIET_M4_H2_CH4	-229.0	-195.10	-195.10	-191.68	+3.41	-21.55	-18.14	1.39 Pa	1.90 Pa	Thauer 1977 / Amend & Shock 2001 (4H2(aq)+CO2(aq)->CH4(aq)+2H2O)
+MIET_M4f_For_CH4	-135.0	-110.54	-93.56	-108.08	-14.52	+0.06	-14.46	H2-indep	H2-indep	Amend & Shock 2001 (4For+4H+->CH4+3CO2+2H2O)
+M5_Ac_to_CH4	+12.0	-10.63	-6.39	-12.91	-6.52	-23.96	-30.48	H2-indep	H2-indep	Thauer 1977 / NIST aq (Ac+H+->CH4+CO2)

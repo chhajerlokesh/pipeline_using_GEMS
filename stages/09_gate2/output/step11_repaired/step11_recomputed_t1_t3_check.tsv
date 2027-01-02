@@ -1,0 +1,13 @@
+check	item	value	status
+T1_REPAIRED	sfu+mhu (propionate, MIET)	rank 28/45 (62.2%)	FAIL
+T1_REPAIRED	swo+mhu (butyrate, MIET)	rank 40/45 (88.9%)	FAIL
+T1_REPAIRED	pth+mth (Pool B 55C, MIET)	rank 3/3 (100.0%)	FAIL
+T1_REPAIRED	gme+mba (ethanol, DIET)	rank 5/12 (41.7%)	FAIL
+T3_REPAIRED	Pool_A_MIET_K2	top=0.8215 vs p95=0.7423 (n_pop=45)	PASS
+T3_REPAIRED	Pool_A_MIET_K3	top=0.8171 vs p95=0.7904 (n_pop=285)	PASS
+T3_REPAIRED	Pool_A_MIET_K4	top=0.8265 vs p95=0.7843 (n_pop=913)	PASS
+T3_REPAIRED	Pool_A_MIET_K5	top=0.8337 vs p95=0.7665 (n_pop=1398)	PASS
+T3_REPAIRED	Pool_A_DIET_K2	top=0.8693 vs p95=0.8693 (n_pop=12)	TIE_FINITE_SAMPLE
+T3_REPAIRED	Pool_A_DIET_K3	top=0.8887 vs p95=0.8882 (n_pop=66)	PASS
+T3_REPAIRED	Pool_A_DIET_K4	top=0.8911 vs p95=0.8867 (n_pop=159)	PASS
+T3_REPAIRED	Pool_A_DIET_K5	top=0.8929 vs p95=0.8885 (n_pop=183)	PASS

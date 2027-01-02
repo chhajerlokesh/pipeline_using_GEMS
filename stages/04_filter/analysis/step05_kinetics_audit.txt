@@ -1,0 +1,17 @@
+Stage 4 — Step 4.5 Verified Kinetics Audit (v2 — 109-DOI Workbook)
+==================================================================
+Timestamp (UTC):            2026-12-31T07:37:07Z
+Source workbook:            stages/04_filter/raw-data/step45_verified_kinetics_109doi.xlsx
+SHA-256:                    de73e8d649f6185697aa1535e8bfa9624821ec98f048423ba6441581258b5371
+Organisms documented:       27/27 (upgraded from 12 methanogens in v1)
+Numeric parameters verified:
+  - H2 Ks/Km (uM):          4 (mba=9.700, mfi=0.386, mhu=6.600, mth=8.500)
+  - H2 Threshold (Pa):      8 (mbg=0.1, gsu=3.0, sat=5.9, mfi=6.5, mhu=9.5, swo=10.6, mma=120.0, mba=150.0)
+  - Acetate Ks/Km (mM):     7 (gsu=0.01, mcj=1.20, mma=3.00, ckl=3.80, mba=4.60, son=12.30, mthr=17.40)
+  - Acetate Threshold (mM): 4 (mcj=0.007, mthr=0.220, mma=0.396, mba=1.180)
+  - Formate Ks/Km (mM):     3 (mhu=0.22, mfi=0.58, mmp=3.60)
+  - mu_max (h-1):           22/27
+Key dual-M5 ratio:          mba/mcj Ac Ks = 3.83x (4.60/1.20); Ac thr = 168.57x (1.180/0.007)
+BioAug param rows saved:    8 (stages/04_filter/raw-data/bioaugmentation_diet_params.tsv)
+Verified DOI integrity:     109 unique DOIs; 0 missing cross-sheet citations
+OVERALL STATUS: PASS (v2 VERIFIED)

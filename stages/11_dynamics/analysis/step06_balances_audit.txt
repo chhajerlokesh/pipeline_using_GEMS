@@ -1,0 +1,9 @@
+Stage 11 — Step 11.6 Mass & COD Balance Closure Audit
+=====================================================
+Timestamp (UTC): 2027-01-01T10:36:20Z
+Exact COD closure (<1%): 26/26 (max=0.0004% across dfba+scenarios)
+Exact C closure (<1%):   26/26 (max=0.0003%)
+Max e_diet pool error:   3.62e-10
+Negative controls zero CH4: 6/6
+Runnable notebook written: code/stage11/stage11_dfba_walkthrough.ipynb (nbformat 4)
+OVERALL STATUS: PASS
